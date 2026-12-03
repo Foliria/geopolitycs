@@ -74,6 +74,10 @@ MATCH_STOP_WORDS = {
 
 ANALYSIS_LENSES = [
     (
+        ("disuasion nuclear", "paraguas nuclear", "arsenal nuclear", "armas nucleares"),
+        "Los cambios en los compromisos de disuasión pueden redefinir las garantías de seguridad entre aliados y el equilibrio estratégico europeo; habrá que comprobar qué compromisos concretos se acuerdan.",
+    ),
+    (
         ("militar", "ataque", "guerra", "defensa", "otan", "misil", "armada", "ejercicios", "maniobras", "frontera", "seguridad"),
         "Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo.",
     ),
@@ -112,6 +116,11 @@ STRATEGIC_GEO_KEYWORDS = [
 POLITICAL_CHANGE_KEYWORDS = [
     "gobierno", "coalicion", "eleccion", "presidente", "presidencia", "primer ministro",
     "parlamento", "formar gobierno",
+]
+
+GOVERNMENT_FORMATION_KEYWORDS = [
+    "formacion de gobierno", "formacion del gobierno", "formar gobierno",
+    "coalicion de gobierno", "coalicion parlamentaria", "cambio de gobierno",
 ]
 
 REGION_KEYWORDS = {
@@ -206,13 +215,10 @@ def _group_feed_items(items: list[dict]) -> list[list[dict]]:
 
 def _geopolitical_analysis(text: str) -> str:
     normalized = _normalize_text(text)
-    has_regional_actor = any(
-        _normalize_text(keyword) in normalized
-        for keywords in REGION_KEYWORDS.values()
-        for keyword in keywords
+    has_government_formation = any(
+        keyword in normalized for keyword in GOVERNMENT_FORMATION_KEYWORDS
     )
-    has_political_change = any(keyword in normalized for keyword in POLITICAL_CHANGE_KEYWORDS)
-    if has_regional_actor and has_political_change:
+    if has_government_formation:
         region_label = classify_region(text)[1]
         return (
             f"La formación de gobierno en un actor de {region_label} puede reorientar sus prioridades "

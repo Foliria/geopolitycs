@@ -29,6 +29,17 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertIn("política exterior", analysis)
         self.assertIn("posible efecto", analysis)
 
+    def test_nuclear_deterrence_analysis_is_not_mislabeled_as_government_formation(self):
+        story = (
+            "Dinamarca busca protección bajo el paraguas nuclear de Francia. "
+            "La primera ministra danesa se suma a la iniciativa de disuasión nuclear."
+        )
+
+        analysis = update_news._geopolitical_analysis(story)
+
+        self.assertIn("disuasión", analysis)
+        self.assertNotIn("formación de gobierno", analysis)
+
     def test_groups_reports_about_the_same_event(self):
         reports = [
             {
