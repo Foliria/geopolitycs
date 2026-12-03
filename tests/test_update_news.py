@@ -40,6 +40,50 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertIn("disuasión", analysis)
         self.assertNotIn("formación de gobierno", analysis)
 
+    def test_includes_cultural_diplomacy_and_air_patrols_in_geopolitical_scope(self):
+        cultural_story = (
+            "La UNESCO reconoce patrimonio cultural inmaterial en varios países, "
+            "un ejemplo de diplomacia cultural y poder blando."
+        )
+        security_story = (
+            "Japón y China despliegan patrullas aéreas y cazas cerca de aguas disputadas."
+        )
+        business_story = (
+            "Jensen Huang comparece ante el Senado de EE. UU. por el caso Nvidia."
+        )
+        security_model_story = (
+            "El macrojuicio contra las maras en El Salvador plantea si se consolida el modelo "
+            "de seguridad de Bukele y por qué su réplica enfrenta límites fuera de El Salvador."
+        )
+
+        self.assertTrue(update_news.is_geopolitical(cultural_story))
+        self.assertIn("cultura", update_news._geopolitical_analysis(cultural_story))
+        self.assertTrue(update_news.is_geopolitical(security_story))
+        self.assertIn("cálculos de seguridad", update_news._geopolitical_analysis(security_story))
+        self.assertTrue(update_news.is_geopolitical(business_story))
+        self.assertTrue(update_news.is_geopolitical(security_model_story))
+
+    def test_refreshes_existing_analysis_without_claiming_unregistered_sources(self):
+        article = {
+            "title": "Japón y China despliegan patrullas aéreas",
+            "excerpt": "Ambos países movilizaron aviones de combate cerca de aguas disputadas.",
+            "source_name": "BBC Mundo",
+            "source_url": "https://example.com/bbc",
+            "body": [
+                "La cobertura archivada describe las patrullas.",
+                "Contraste de cobertura: se encontraron reportes en medios.",
+                "Lectura geopolítica provisional: análisis anterior.",
+            ],
+        }
+
+        refreshed = update_news._refresh_article_analysis(article)
+        refreshed_again = update_news._refresh_article_analysis(article)
+
+        self.assertEqual(refreshed["body"], refreshed_again["body"])
+        self.assertEqual(refreshed["body"][0], "La cobertura archivada describe las patrullas.")
+        self.assertIn("una fuente enlazada", refreshed["body"][-2])
+        self.assertIn("Relevancia geopolítica", refreshed["body"][-1])
+
     def test_groups_reports_about_the_same_event(self):
         reports = [
             {

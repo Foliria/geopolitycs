@@ -4,6 +4,7 @@ EJE GLOBAL — Generador multipágina SEO + Actualizador diario de noticias RSS.
 Uso:
   python scripts/update_news.py              # Descarga noticias RSS y reconstruye el sitio
   python scripts/update_news.py --build-only # Solo reconstruye las páginas HTML desde data/articles.json
+  python scripts/update_news.py --refresh-analysis # Actualiza el análisis de artículos ya publicados
 """
 
 from __future__ import annotations
@@ -78,7 +79,15 @@ ANALYSIS_LENSES = [
         "Los cambios en los compromisos de disuasión pueden redefinir las garantías de seguridad entre aliados y el equilibrio estratégico europeo; habrá que comprobar qué compromisos concretos se acuerdan.",
     ),
     (
-        ("militar", "ataque", "guerra", "defensa", "otan", "misil", "armada", "ejercicios", "maniobras", "frontera", "seguridad"),
+        ("conflicto armado", "guerra", "invasion", "ataque militar", "misil", "ocupado", "tropas"),
+        "El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales.",
+    ),
+    (
+        (
+            "militar", "ataque", "guerra", "defensa", "otan", "misil", "armada",
+            "ejercicios", "maniobras", "frontera", "seguridad", "patrulla",
+            "avion de combate", "cazas", "aguas disputadas", "provocacion",
+        ),
         "Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo.",
     ),
     (
@@ -97,6 +106,22 @@ ANALYSIS_LENSES = [
         ("cumbre", "negocia", "diplomacia", "tratado", "acuerdo", "embajador", "presidente", "ministro", "onu"),
         "La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables.",
     ),
+    (
+        ("diplomacia cultural", "intercambio cultural", "patrimonio cultural", "unesco", "poder blando", "soft power"),
+        "La cultura puede proyectar identidad e influencia y abrir espacios de diplomacia pública; el artículo no demuestra por sí solo un cambio de alineamientos, por lo que conviene observar la recepción y los acuerdos concretos.",
+    ),
+    (
+        ("ceo", "consejero delegado", "multinacional", "transnacional", "nvidia", "tsmc", "spacex", "tesla", "magnate"),
+        "La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria.",
+    ),
+    (
+        ("salud global", "cooperacion sanitaria", "pandemia", "oms", "hambruna", "crisis humanitaria", "refugiados"),
+        "La dimensión humanitaria o sanitaria puede exigir coordinación transfronteriza y afectar la estabilidad regional; el texto disponible no permite atribuir resultados sin datos sobre la respuesta y los actores involucrados.",
+    ),
+    (
+        ("modelo de seguridad", "regimen de excepcion", "replica fuera", "replica enfrenta", "exportar el modelo"),
+        "El debate sobre la posible réplica de un modelo de seguridad convierte una política doméstica en referencia regional; su influencia dependerá de límites legales, resultados verificables y decisiones de otros gobiernos.",
+    ),
 ]
 
 INTERNATIONAL_GEO_KEYWORDS = [
@@ -104,13 +129,18 @@ INTERNATIONAL_GEO_KEYWORDS = [
     "relaciones internacionales", "diplomaci", "cumbre", "tratado", "sancion", "arancel",
     "comercio internacional", "frontera", "disputa territorial", "ocupacion", "mar rojo",
     "ormuz", "malaca", "ruta maritima", "estrecho", "exportacion", "importacion",
+    "visado", "exencion de visado", "patrimonio cultural", "unesco",
+    "intercambio cultural", "poder blando", "soft power", "acuerdo de paz",
+    "replica fuera", "replica enfrenta", "exportar el modelo",
 ]
 
 STRATEGIC_GEO_KEYWORDS = [
     "guerra", "conflicto armado", "invasion", "ataque transfronterizo", "ataque militar",
     "ofensiva", "misil", "ejercicios militares", "maniobras militares", "operacion militar",
+    "ataque", "ocupado", "tropas", "patrulla", "avion de combate", "cazas",
     "seguridad regional", "seguridad internacional", "defensa regional", "energia", "petroleo",
-    "gas", "nuclear", "semiconductor", "litio", "mineral critico", "cadena de suministro",
+    "gas", "nuclear", "semiconductor", "chip", "litio", "mineral critico", "cadena de suministro",
+    "tecnologia espacial", "estacion espacial", "programa espacial", "espacial",
 ]
 
 POLITICAL_CHANGE_KEYWORDS = [
@@ -173,7 +203,15 @@ def is_geopolitical(text: str) -> bool:
     )
     has_strategic_issue = any(keyword in normalized for keyword in STRATEGIC_GEO_KEYWORDS)
     has_political_change = any(keyword in normalized for keyword in POLITICAL_CHANGE_KEYWORDS)
-    return has_regional_actor and (has_strategic_issue or has_political_change)
+    has_business_influence = any(
+        keyword in normalized
+        for keyword in (
+            "ceo", "consejero delegado", "magnate", "inversor", "multinacional", "nvidia"
+        )
+    )
+    return has_regional_actor and (
+        has_strategic_issue or has_political_change or has_business_influence
+    )
 
 
 def _story_tokens(text: str) -> set[str]:
@@ -214,6 +252,13 @@ def _group_feed_items(items: list[dict]) -> list[list[dict]]:
 
 
 def _geopolitical_analysis(text: str) -> str:
+    if not is_geopolitical(text):
+        return (
+            "Con la información archivada no se identifica una conexión directa con relaciones "
+            "internacionales, diplomacia, influencia transnacional o seguridad; por ello no se "
+            "formula una conclusión geopolítica."
+        )
+
     normalized = _normalize_text(text)
     has_government_formation = any(
         keyword in normalized for keyword in GOVERNMENT_FORMATION_KEYWORDS
@@ -237,10 +282,71 @@ def _geopolitical_analysis(text: str) -> str:
     )
     if not relevant_lenses:
         return (
-            "La consecuencia geopolítica aún no puede establecerse con los titulares y resúmenes disponibles; "
-            "habrá que observar las decisiones posteriores de los actores implicados."
+            "El contenido apunta a una dimensión internacional, pero los datos archivados no bastan "
+            "para establecer su efecto; habrá que observar decisiones y consecuencias verificables."
         )
     return " ".join(analysis for _, analysis in relevant_lenses[:2])
+
+
+def _article_source_contrast(article: dict) -> str:
+    sources = [
+        source for source in article.get("sources", [])
+        if source.get("name") and source.get("url")
+    ]
+    if len(sources) >= 2:
+        names = ", ".join(source["name"] for source in sources)
+        return (
+            f"Contraste de cobertura: el registro conserva enlaces a {names}. "
+            "Estos enlaces permiten cotejar los reportes, pero no constituyen una verificación "
+            "independiente realizada para esta actualización."
+        )
+
+    if len(sources) == 1:
+        return (
+            f"Contraste de cobertura: solo hay un enlace registrado ({sources[0]['name']}); "
+            "el archivo no permite confirmar una segunda cobertura independiente."
+        )
+
+    if article.get("source_url") and article.get("source_name"):
+        return (
+            f"Contraste de cobertura: se conserva una fuente enlazada ({article['source_name']}); "
+            "el archivo no permite confirmar una segunda cobertura independiente."
+        )
+
+    if article.get("source_name"):
+        return (
+            f"Contraste de cobertura: la ficha menciona {article['source_name']}, "
+            "pero no conserva un enlace externo verificable ni una segunda fuente."
+        )
+
+    return (
+        "Contraste de cobertura: la ficha no conserva enlaces a medios; no es posible comprobar "
+        "una cobertura independiente con la información archivada."
+    )
+
+
+def _refresh_article_analysis(article: dict) -> dict:
+    generated_prefixes = (
+        "Contraste de cobertura:",
+        "Relevancia geopolítica:",
+        "Lectura geopolítica provisional:",
+    )
+    body = [
+        paragraph for paragraph in article.get("body", [])
+        if not paragraph.startswith(generated_prefixes)
+    ]
+    source_text = " ".join(
+        [article.get("title", ""), article.get("excerpt", ""), *body]
+    )
+    article["body"] = body + [
+        _article_source_contrast(article),
+        (
+            f"Relevancia geopolítica: {_geopolitical_analysis(source_text)} "
+            "Es una lectura editorial basada en el contenido archivado, no una verificación "
+            "independiente de los hechos."
+        ),
+    ]
+    return article
 
 
 def _build_story_article(group: list[dict], today_str: str) -> dict:
@@ -823,11 +929,23 @@ def build_sitemap(articles: list[dict]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--build-only", action="store_true", help="Reconstruye HTML sin consultar RSS")
+    parser.add_argument(
+        "--refresh-analysis",
+        action="store_true",
+        help="Actualiza el análisis editorial de artículos existentes sin consultar RSS",
+    )
     args = parser.parse_args()
 
     articles = json.loads(DATA_FILE.read_text(encoding="utf-8"))
 
-    if not args.build_only:
+    if args.refresh_analysis:
+        articles = [_refresh_article_analysis(article) for article in articles]
+        DATA_FILE.write_text(
+            json.dumps(articles, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        print(f"[OK] Se actualizó el análisis de {len(articles)} artículos.")
+    elif not args.build_only:
         new_items = fetch_rss_news(articles, max_new=30)
         if new_items:
             articles = new_items + articles
