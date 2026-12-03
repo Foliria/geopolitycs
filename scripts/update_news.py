@@ -17,6 +17,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "articles.json"
@@ -58,6 +59,40 @@ RSS_FEEDS = [
     ("DW Español", "https://rss.dw.com/xml/rss-sp-all"),
     ("France 24 Español", "https://www.france24.com/es/rss"),
     ("ONU Noticias", "https://news.un.org/feed/subscribe/es/news/all/rss.xml"),
+    ("EL PAÍS Internacional", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"),
+    ("ABC Internacional", "https://www.abc.es/rss/feeds/abc_Internacional.xml"),
+]
+
+MATCH_STOP_WORDS = {
+    "acerca", "ademas", "ahora", "algunos", "ante", "cada", "como", "con", "contra",
+    "cuando", "desde", "donde", "durante", "entre", "esta", "este", "estos", "hacia",
+    "hasta", "luego", "mientras", "mismo", "mundo", "nueva", "nuevo", "otros", "para",
+    "pero", "porque", "puede", "que", "quien", "sobre", "tambien", "tras", "una", "uno",
+    "unos", "unas", "segun", "the", "and", "for", "from", "with", "that", "this", "after",
+    "over", "into", "its", "their", "they", "will", "has", "have", "was", "were",
+}
+
+ANALYSIS_LENSES = [
+    (
+        ("militar", "ataque", "guerra", "defensa", "otan", "misil", "armada", "ejercicios", "maniobras", "frontera", "seguridad"),
+        "Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo.",
+    ),
+    (
+        ("energia", "petroleo", "gas", "nuclear", "electricidad", "oleoducto", "ormuz"),
+        "Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación.",
+    ),
+    (
+        ("arancel", "comercio", "export", "import", "sancion", "inversion", "mercado", "moneda", "deuda"),
+        "La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios.",
+    ),
+    (
+        ("tecnologia", "inteligencia artificial", "semiconductor", "chip", "datos", "ciber", "telecomunic"),
+        "El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten.",
+    ),
+    (
+        ("cumbre", "negocia", "diplomacia", "tratado", "acuerdo", "embajador", "presidente", "ministro", "onu"),
+        "La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables.",
+    ),
 ]
 
 GEO_KEYWORDS = [
@@ -108,15 +143,122 @@ def is_geopolitical(text: str) -> bool:
     return any(kw in lower for kw in GEO_KEYWORDS)
 
 
+def _story_tokens(text: str) -> set[str]:
+    normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+    return {
+        token for token in re.findall(r"[a-z0-9]{3,}", normalized)
+        if token not in MATCH_STOP_WORDS and not token.isdigit()
+    }
+
+
+def _same_story(first: dict, second: dict) -> bool:
+    first_title = _story_tokens(first["title"])
+    second_title = _story_tokens(second["title"])
+    shared_title = first_title & second_title
+    title_overlap = len(shared_title) / max(1, min(len(first_title), len(second_title)))
+    if len(shared_title) >= 2 and title_overlap >= 0.6:
+        return True
+
+    first_terms = _story_tokens(f"{first['title']} {first['description']}")
+    second_terms = _story_tokens(f"{second['title']} {second['description']}")
+    shared_terms = first_terms & second_terms
+    content_overlap = len(shared_terms) / max(1, min(len(first_terms), len(second_terms)))
+    return len(shared_title) >= 1 and len(shared_terms) >= 4 and content_overlap >= 0.35
+
+
+def _group_feed_items(items: list[dict]) -> list[list[dict]]:
+    groups: list[list[dict]] = []
+    for item in items:
+        matching_group = next(
+            (group for group in groups if any(_same_story(item, member) for member in group)),
+            None,
+        )
+        if matching_group is None:
+            groups.append([item])
+        else:
+            matching_group.append(item)
+    return groups
+
+
+def _geopolitical_analysis(text: str) -> str:
+    normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+    relevant_lenses = [
+        (sum(normalized.count(keyword) for keyword in keywords), analysis)
+        for keywords, analysis in ANALYSIS_LENSES
+    ]
+    relevant_lenses = sorted(
+        (entry for entry in relevant_lenses if entry[0] > 0),
+        key=lambda entry: entry[0],
+        reverse=True,
+    )
+    if not relevant_lenses:
+        return (
+            "La consecuencia geopolítica aún no puede establecerse con los titulares y resúmenes disponibles; "
+            "habrá que observar las decisiones posteriores de los actores implicados."
+        )
+    return " ".join(analysis for _, analysis in relevant_lenses[:2])
+
+
+def _build_story_article(group: list[dict], today_str: str) -> dict:
+    primary = max(group, key=lambda report: len(report["description"]))
+    title = primary["title"]
+    combined_text = " ".join(
+        f"{report['title']} {report['description']}" for report in group
+    )
+    region, region_label = classify_region(combined_text)
+
+    sources = []
+    seen_sources = set()
+    for report in group:
+        if report["source_name"] not in seen_sources:
+            sources.append({"name": report["source_name"], "url": report["link"]})
+            seen_sources.add(report["source_name"])
+
+    description = primary["description"]
+    excerpt = description[:220].rsplit(" ", 1)[0] + "..." if len(description) > 220 else (description or title)
+    if description:
+        coverage = f"Resumen de la reseña RSS de {primary['source_name']}: {description[:420]}"
+        if len(description) > 420:
+            coverage = coverage.rsplit(" ", 1)[0] + "..."
+    else:
+        coverage = f"El reporte de {primary['source_name']} informa sobre: {title}."
+
+    source_names = ", ".join(source["name"] for source in sources)
+    contrast = (
+        f"Contraste de cobertura: se encontraron reportes en {source_names}. "
+        "La agrupación es automática y se basa en similitudes entre titulares y resúmenes; "
+        "consulta cada enlace para comprobar el contexto y los detalles."
+    )
+
+    body = [
+        coverage,
+        contrast,
+        f"Lectura geopolítica provisional: {_geopolitical_analysis(combined_text)} "
+        "Es una interpretación preliminar basada en información RSS, no una verificación independiente de los hechos.",
+    ]
+    return {
+        "slug": f"{today_str}-{slugify(title)}",
+        "title": title,
+        "excerpt": excerpt,
+        "region": region,
+        "region_label": region_label,
+        "date": today_str,
+        "read_time": "3 min",
+        "source_name": f"EJE GLOBAL · {' / '.join(source['name'] for source in sources)}",
+        "source_url": sources[0]["url"] if sources else "",
+        "sources": sources,
+        "is_dossier": False,
+        "body": body,
+    }
+
+
 def fetch_rss_news(existing_articles: list[dict], max_new: int = 4) -> list[dict]:
     existing_titles = {a["title"].strip().lower() for a in existing_articles}
     existing_slugs = {a["slug"] for a in existing_articles}
     today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    added: list[dict] = []
+    feed_items: list[dict] = []
 
     for source_name, feed_url in RSS_FEEDS:
-        if len(added) >= max_new:
-            break
         try:
             req = urllib.request.Request(
                 feed_url,
@@ -131,47 +273,43 @@ def fetch_rss_news(existing_articles: list[dict], max_new: int = 4) -> list[dict
 
         items = root.findall(".//item")
         for item in items:
-            if len(added) >= max_new:
-                break
             title = strip_html(item.findtext("title", ""))
             desc = strip_html(item.findtext("description", ""))
             link = (item.findtext("link") or "").strip()
 
-            if not title or title.lower() in existing_titles:
+            parsed_link = urlparse(link)
+            if (
+                not title
+                or title.lower() in existing_titles
+                or parsed_link.scheme not in {"http", "https"}
+                or not parsed_link.netloc
+            ):
                 continue
             combined = f"{title} {desc}"
             if not is_geopolitical(combined):
                 continue
 
-            region, region_label = classify_region(combined)
-            slug = f"{today_str}-{slugify(title)}"
-            if slug in existing_slugs:
-                continue
-
-            excerpt = desc[:220].rsplit(" ", 1)[0] + "..." if len(desc) > 220 else (desc or title)
-            body = [
-                desc if desc else title,
-                f"Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en {region_label}.",
-                "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
-            ]
-
-            new_article = {
-                "slug": slug,
+            feed_items.append({
                 "title": title,
-                "excerpt": excerpt,
-                "region": region,
-                "region_label": region_label,
-                "date": today_str,
-                "read_time": "3 min",
+                "description": desc,
+                "link": link,
                 "source_name": source_name,
-                "source_url": link,
-                "is_dossier": False,
-                "body": body,
-            }
-            added.append(new_article)
-            existing_titles.add(title.lower())
-            existing_slugs.add(slug)
+            })
 
+    groups = _group_feed_items(feed_items)
+    groups.sort(key=lambda group: len({report["source_name"] for report in group}), reverse=True)
+
+    added: list[dict] = []
+    for group in groups:
+        if len(added) >= max_new:
+            break
+        if len({report["source_name"] for report in group}) < 2:
+            continue
+        article = _build_story_article(group, today_str)
+        if article["slug"] in existing_slugs:
+            continue
+        added.append(article)
+        existing_slugs.add(article["slug"])
     return added
 
 
@@ -654,7 +792,7 @@ def main() -> None:
             DATA_FILE.write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
             print(f"[OK] Se agregaron {len(new_items)} noticias nuevas.")
         else:
-            print("[INFO] No se encontraron noticias nuevas o los feeds no respondieron.")
+            print("[INFO] No se encontraron noticias nuevas con contraste multifuente o los feeds no respondieron.")
 
     build_index(articles)
     build_region_pages(articles)

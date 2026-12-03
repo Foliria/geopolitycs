@@ -1,0 +1,120 @@
+from io import BytesIO
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from scripts import update_news
+
+
+class NewsAggregationTests(unittest.TestCase):
+    def test_groups_reports_about_the_same_event(self):
+        reports = [
+            {
+                "title": "China inicia ejercicios militares cerca de Taiwán",
+                "description": "Las maniobras se realizan en aguas próximas a la isla.",
+                "source_name": "BBC Mundo",
+                "link": "https://example.com/bbc",
+            },
+            {
+                "title": "Taiwán alerta por maniobras militares de China",
+                "description": "Los ejercicios comenzaron cerca de la isla y elevan la tensión.",
+                "source_name": "DW Español",
+                "link": "https://example.com/dw",
+            },
+        ]
+
+        groups = update_news._group_feed_items(reports)
+
+        self.assertEqual(len(groups), 1)
+        self.assertEqual(len(groups[0]), 2)
+
+    def test_keeps_distinct_stories_separate(self):
+        reports = [
+            {
+                "title": "China aumenta aranceles a importaciones de Estados Unidos",
+                "description": "La medida afecta a varios productos industriales.",
+                "source_name": "BBC Mundo",
+                "link": "https://example.com/bbc",
+            },
+            {
+                "title": "China prueba un nuevo misil junto a Taiwán",
+                "description": "Las autoridades taiwanesas elevaron su nivel de alerta.",
+                "source_name": "DW Español",
+                "link": "https://example.com/dw",
+            },
+        ]
+
+        self.assertEqual(len(update_news._group_feed_items(reports)), 2)
+
+    def test_fetches_all_feeds_before_limiting_new_articles(self):
+        def fake_urlopen(request, timeout):
+            source_index = next(
+                index for index, (_, url) in enumerate(update_news.RSS_FEEDS)
+                if request.full_url == url
+            )
+            xml = f"""<rss><channel><item>
+              <title>China inicia ejercicios militares cerca de Taiwán</title>
+              <description>Las maniobras se realizan en aguas próximas a la isla.</description>
+              <link>https://source{source_index}.example/noticia</link>
+            </item></channel></rss>"""
+            return BytesIO(xml.encode("utf-8"))
+
+        with patch("scripts.update_news.urllib.request.urlopen", side_effect=fake_urlopen) as urlopen:
+            articles = update_news.fetch_rss_news([], max_new=1)
+
+        self.assertEqual(urlopen.call_count, len(update_news.RSS_FEEDS))
+        self.assertEqual(len(articles), 1)
+        self.assertEqual(len(articles[0]["sources"]), len(update_news.RSS_FEEDS))
+
+    def test_does_not_publish_a_story_found_in_only_one_feed(self):
+        first_feed_url = update_news.RSS_FEEDS[0][1]
+
+        def fake_urlopen(request, timeout):
+            if request.full_url != first_feed_url:
+                return BytesIO(b"<rss><channel /></rss>")
+            xml = """<rss><channel><item>
+              <title>China inicia ejercicios militares cerca de Taiwán</title>
+              <description>Las maniobras se realizan en aguas próximas a la isla.</description>
+              <link>https://source.example/noticia</link>
+            </item></channel></rss>"""
+            return BytesIO(xml.encode("utf-8"))
+
+        with patch("scripts.update_news.urllib.request.urlopen", side_effect=fake_urlopen):
+            articles = update_news.fetch_rss_news([], max_new=1)
+
+        self.assertEqual(articles, [])
+
+    def test_article_includes_sources_analysis_and_rendered_links(self):
+        reports = [
+            {
+                "title": "China inicia ejercicios militares cerca de Taiwán",
+                "description": "Las maniobras se realizan en aguas próximas a la isla.",
+                "source_name": "BBC Mundo",
+                "link": "https://example.com/bbc",
+            },
+            {
+                "title": "Taiwán alerta por maniobras militares de China",
+                "description": "Los ejercicios comenzaron cerca de la isla.",
+                "source_name": "DW Español",
+                "link": "https://example.com/dw",
+            },
+        ]
+        article = update_news._build_story_article(reports, "2026-01-01")
+
+        self.assertEqual([source["name"] for source in article["sources"]], ["BBC Mundo", "DW Español"])
+        self.assertIn("Contraste de cobertura", article["body"][1])
+        self.assertIn("Lectura geopolítica provisional", article["body"][2])
+
+        with tempfile.TemporaryDirectory() as output_dir:
+            with patch.object(update_news, "ARTICLES_DIR", Path(output_dir)):
+                update_news.build_article_pages([article])
+            page = (Path(output_dir) / f"{article['slug']}.html").read_text(encoding="utf-8")
+
+        self.assertIn('href="https://example.com/bbc"', page)
+        self.assertIn('href="https://example.com/dw"', page)
+        self.assertIn("Lectura geopolítica provisional", page)
+
+
+if __name__ == "__main__":
+    unittest.main()
