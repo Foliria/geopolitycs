@@ -18,7 +18,7 @@ El workflow `.github/workflows/daily-geopolitics.yml` se ejecuta todos los días
 2. Consulta fuentes RSS internacionales (BBC Mundo, DW Español, France 24 Español, ONU Noticias), filtra noticias geopolíticas y las clasifica por región.
 3. Crea nuevas páginas HTML en `articulos/`, actualiza `data/articles.json`, reconstruye la portada, las secciones regionales y `sitemap.xml`, y hace `git push` automático a GitHub Pages.
 
-> **Nota SEO:** Antes de publicar, cambia `SITE_URL` en `scripts/update_news.py` por tu URL real de GitHub Pages (por ejemplo `https://tu-usuario.github.io/tu-repo`) y vuelve a ejecutar `python scripts/update_news.py --build-only`.
+> **Nota SEO:** El dominio canónico está configurado como `https://geopolitycs.com` en `scripts/update_news.py`. Si cambias de dominio, actualiza `SITE_URL` y vuelve a ejecutar `python scripts/update_news.py --build-only`.
 
 ## Publicación en GitHub Pages
 

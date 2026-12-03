@@ -1,0 +1,675 @@
+#!/usr/bin/env python3
+"""
+EJE GLOBAL — Generador multipágina SEO + Actualizador diario de noticias RSS.
+Uso:
+  python scripts/update_news.py              # Descarga noticias RSS y reconstruye el sitio
+  python scripts/update_news.py --build-only # Solo reconstruye las páginas HTML desde data/articles.json
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import re
+import unicodedata
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data" / "articles.json"
+ARTICLES_DIR = ROOT / "articulos"
+REGIONS_DIR = ROOT / "regiones"
+
+SITE_URL = "https://geopolitycs.com"
+
+REGIONS = {
+    "norteamerica": {
+        "label": "Norteamérica",
+        "title": "Norteamérica — Estrategia, Comercio, Tecnología y Defensa",
+        "description": "Análisis geopolítico de Estados Unidos y Canadá: política comercial, IA, energía, seguridad hemisférica y el Ártico.",
+    },
+    "indo-pacifico": {
+        "label": "Indo-Pacífico",
+        "title": "Indo-Pacífico — Geopolítica, Semiconductores y Rutas Marítimas",
+        "description": "Análisis sobre el Estrecho de Malaca, China, Taiwán, Japón, India, ASEAN y cadenas tecnológicas en el Indo-Pacífico.",
+    },
+    "europa-eurasia": {
+        "label": "Europa y Eurasia",
+        "title": "Europa y Eurasia — Seguridad, Energía y Corredores Continentales",
+        "description": "Cobertura estratégica sobre la Unión Europea, OTAN, Ucrania, el Cáucaso, Asia Central y el Ártico.",
+    },
+    "america-latina": {
+        "label": "América Latina",
+        "title": "América Latina — Minerales Críticos, Comercio y Diplomacia",
+        "description": "Análisis geopolítico de América Latina: litio, Canal de Panamá, integración regional y relaciones con grandes potencias.",
+    },
+    "oriente-medio": {
+        "label": "Oriente Medio",
+        "title": "Oriente Medio — Energía, Mar Rojo y Equilibrio Regional",
+        "description": "Seguimiento estratégico del Golfo Pérsico, Estrecho de Ormuz, Mar Rojo, Bab el-Mandeb y diplomacia regional.",
+    },
+}
+
+RSS_FEEDS = [
+    ("BBC Mundo", "https://feeds.bbci.co.uk/mundo/internacional/rss.xml"),
+    ("DW Español", "https://rss.dw.com/xml/rss-sp-all"),
+    ("France 24 Español", "https://www.france24.com/es/rss"),
+    ("ONU Noticias", "https://news.un.org/feed/subscribe/es/news/all/rss.xml"),
+]
+
+GEO_KEYWORDS = [
+    "geopolític", "geopolitic", "otan", "nato", "china", "taiwán", "taiwan", "ee. uu.", "estados unidos",
+    "rusia", "ucrania", "unión europea", "brics", "orient", "gaza", "irán", "iran", "israel",
+    "mar rojo", "ormuz", "malaca", "panamá", "panama", "litio", "semiconductor", "sancion",
+    "arancel", "diplomaci", "cumbre", "seguridad", "defensa", "energía", "petróleo", "gas", "ártico",
+    "guerra", "guerra civil", "litigio", "territori", "mercado", "piratería", "pirateria",
+    "hambruna", "epidemia", "pandemia", "cooperación", "cooperacion", "científ", "cientif",
+    "inteligencia artificial", "tratado", "conflicto", "frontera",
+]
+
+REGION_KEYWORDS = {
+    "norteamerica": ["estados unidos", "ee. uu.", "washington", "canadá", "canada", "ottawa", "norad", "pentágono", "casa blanca", "reserva federal"],
+    "indo-pacifico": ["china", "taiwán", "taiwan", "japón", "japon", "corea", "india", "pacífico", "pacifico", "malaca", "filipinas", "australia", "asean"],
+    "europa-eurasia": ["europa", "ucrania", "rusia", "otan", "bruselas", "alemania", "francia", "reino unido", "ártico", "artico", "cáucaso", "kazajistán", "turquía"],
+    "america-latina": ["américa latina", "latinoamérica", "méxico", "brasil", "argentina", "chile", "colombia", "perú", "venezuela", "panamá", "bolivia", "litio", "mercosur"],
+    "oriente-medio": ["oriente medio", "medio oriente", "israel", "gaza", "irán", "iran", "siria", "líbano", "arabia saudita", "yemen", "mar rojo", "ormuz", "qatar", "catar"],
+}
+
+
+def slugify(text: str) -> str:
+    norm = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    cleaned = re.sub(r"[^a-zA-Z0-9\s-]", "", norm).strip().lower()
+    return re.sub(r"[-\s]+", "-", cleaned)[:72].strip("-") or "analisis-geopolitico"
+
+
+def strip_html(raw: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def classify_region(text: str) -> tuple[str, str]:
+    lower = text.lower()
+    best_region = "europa-eurasia"
+    best_score = 0
+    for region, keywords in REGION_KEYWORDS.items():
+        score = sum(1 for kw in keywords if kw in lower)
+        if score > best_score:
+            best_score = score
+            best_region = region
+    return best_region, REGIONS[best_region]["label"]
+
+
+def is_geopolitical(text: str) -> bool:
+    lower = text.lower()
+    return any(kw in lower for kw in GEO_KEYWORDS)
+
+
+def fetch_rss_news(existing_articles: list[dict], max_new: int = 4) -> list[dict]:
+    existing_titles = {a["title"].strip().lower() for a in existing_articles}
+    existing_slugs = {a["slug"] for a in existing_articles}
+    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    added: list[dict] = []
+
+    for source_name, feed_url in RSS_FEEDS:
+        if len(added) >= max_new:
+            break
+        try:
+            req = urllib.request.Request(
+                feed_url,
+                headers={"User-Agent": "EjeGlobalBot/1.0 (+https://pages.github.com)"},
+            )
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                xml_bytes = resp.read()
+            root = ET.fromstring(xml_bytes)
+        except Exception as exc:
+            print(f"[WARN] No se pudo leer {source_name} ({feed_url}): {exc}")
+            continue
+
+        items = root.findall(".//item")
+        for item in items:
+            if len(added) >= max_new:
+                break
+            title = strip_html(item.findtext("title", ""))
+            desc = strip_html(item.findtext("description", ""))
+            link = (item.findtext("link") or "").strip()
+
+            if not title or title.lower() in existing_titles:
+                continue
+            combined = f"{title} {desc}"
+            if not is_geopolitical(combined):
+                continue
+
+            region, region_label = classify_region(combined)
+            slug = f"{today_str}-{slugify(title)}"
+            if slug in existing_slugs:
+                continue
+
+            excerpt = desc[:220].rsplit(" ", 1)[0] + "..." if len(desc) > 220 else (desc or title)
+            body = [
+                desc if desc else title,
+                f"Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en {region_label}.",
+                "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+            ]
+
+            new_article = {
+                "slug": slug,
+                "title": title,
+                "excerpt": excerpt,
+                "region": region,
+                "region_label": region_label,
+                "date": today_str,
+                "read_time": "3 min",
+                "source_name": source_name,
+                "source_url": link,
+                "is_dossier": False,
+                "body": body,
+            }
+            added.append(new_article)
+            existing_titles.add(title.lower())
+            existing_slugs.add(slug)
+
+    return added
+
+
+def layout_head(
+    title: str,
+    description: str,
+    rel_root: str,
+    canonical_path: str,
+    og_type: str = "website",
+    json_ld: dict | None = None,
+) -> str:
+    ld_block = ""
+    if json_ld:
+        ld_json = json.dumps(json_ld, ensure_ascii=False, indent=2)
+        ld_block = f'\n  <script type="application/ld+json">\n{ld_json}\n  </script>'
+
+    return f"""<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{html.escape(title)}</title>
+  <meta name="description" content="{html.escape(description)}" />
+  <link rel="canonical" href="{SITE_URL}/{canonical_path.lstrip('/')}" />
+  <meta property="og:type" content="{og_type}" />
+  <meta property="og:title" content="{html.escape(title)}" />
+  <meta property="og:description" content="{html.escape(description)}" />
+  <meta property="og:site_name" content="EJE GLOBAL" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{rel_root}styles.css" />{ld_block}
+</head>"""
+
+
+def layout_header(rel_root: str, active: str = "") -> str:
+    today_label = datetime.now(timezone.utc).strftime("%d %b %Y").upper()
+    nav_items = [
+        ("inicio", f"{rel_root}index.html", "Portada"),
+        ("norteamerica", f"{rel_root}regiones/norteamerica.html", "Norteamérica"),
+        ("indo-pacifico", f"{rel_root}regiones/indo-pacifico.html", "Indo-Pacífico"),
+        ("europa-eurasia", f"{rel_root}regiones/europa-eurasia.html", "Europa y Eurasia"),
+        ("america-latina", f"{rel_root}regiones/america-latina.html", "América Latina"),
+        ("oriente-medio", f"{rel_root}regiones/oriente-medio.html", "Oriente Medio"),
+        ("puntos-criticos", f"{rel_root}puntos-criticos.html", "Puntos Críticos"),
+        ("dossiers", f"{rel_root}dossiers.html", "Dossiers"),
+    ]
+    links_html = "\n        ".join(
+        f'<a href="{href}" class="{"active" if key == active else ""}">{label}</a>'
+        for key, href, label in nav_items
+    )
+
+    return f"""<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="ticker-wrap">
+        <span class="ticker-badge">RADAR GLOBAL</span>
+        <p class="ticker-text">Cobertura estratégica multipágina · Actualización diaria automatizada</p>
+      </div>
+      <span class="utility-meta">{today_label}</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead">
+        <a href="{rel_root}index.html" class="brand">
+          <span class="brand-title">EJE GLOBAL</span>
+          <span class="brand-sub">Observatorio de Geopolítica y Estrategia</span>
+        </a>
+        <div class="header-controls">
+          <button class="theme-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro">☾ Modo Oscuro</button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
+        {links_html}
+      </nav>
+    </div>
+  </header>"""
+
+
+def layout_footer(rel_root: str) -> str:
+    return f"""  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>EJE GLOBAL</strong>
+        <p>Publicación independiente de análisis geopolítico. HTML puro, SEO multipágina y despliegue gratuito en GitHub Pages.</p>
+      </div>
+      <div class="footer-links">
+        <a href="{rel_root}index.html">Portada</a>
+        <a href="{rel_root}puntos-criticos.html">Puntos Críticos</a>
+        <a href="{rel_root}dossiers.html">Dossiers</a>
+        <a href="{rel_root}sitemap.xml">Sitemap SEO</a>
+      </div>
+    </div>
+  </footer>
+  <script src="{rel_root}app.js"></script>
+</body>
+</html>"""
+
+
+def render_card(article: dict, rel_root: str) -> str:
+    href = f"{rel_root}articulos/{article['slug']}.html"
+    return f"""        <article class="editorial-card">
+          <div>
+            <div class="meta-line">
+              <span class="kicker">{html.escape(article['region_label'])}</span>
+              <span>{html.escape(article['date'])} · {html.escape(article['read_time'])}</span>
+            </div>
+            <h3><a href="{href}">{html.escape(article['title'])}</a></h3>
+            <p>{html.escape(article['excerpt'])}</p>
+          </div>
+          <a class="card-read" href="{href}">Leer artículo completo →</a>
+        </article>"""
+
+
+def build_index(articles: list[dict]) -> None:
+    lead = articles[0]
+    briefs = articles[1:5]
+    latest = articles[1:7]
+
+    briefs_html = "\n".join(
+        f"""          <article class="brief-item">
+            <span class="kicker">{html.escape(a['region_label'])}</span>
+            <h3><a href="articulos/{a['slug']}.html">{html.escape(a['title'])}</a></h3>
+            <p>{html.escape(a['date'])} · {html.escape(a['source_name'])}</p>
+          </article>"""
+        for a in briefs
+    )
+
+    cards_html = "\n".join(render_card(a, "") for a in latest)
+    json_ld = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "EJE GLOBAL",
+        "url": f"{SITE_URL}/index.html",
+        "description": "Observatorio independiente de geopolítica, rutas estratégicas, energía y equilibrio de poder global.",
+    }
+
+    content = (
+        layout_head(
+            "EJE GLOBAL — Análisis Geopolítico y Estrategia Internacional",
+            "Portal editorial de geopolítica con cobertura diaria por regiones, corredores marítimos y dossiers estratégicos.",
+            "",
+            "index.html",
+            "website",
+            json_ld,
+        )
+        + "\n"
+        + layout_header("", "inicio")
+        + f"""
+  <main>
+    <section class="lead-section">
+      <div class="container lead-grid">
+        <article class="lead-story">
+          <div class="meta-line">
+            <span class="kicker">PORTADA · {html.escape(lead['region_label'])}</span>
+            <span>{html.escape(lead['date'])} · {html.escape(lead['read_time'])} lectura</span>
+          </div>
+          <h1><a href="articulos/{lead['slug']}.html">{html.escape(lead['title'])}</a></h1>
+          <p class="lead-excerpt">{html.escape(lead['excerpt'])}</p>
+          <a class="btn btn-primary" href="articulos/{lead['slug']}.html">Leer análisis principal →</a>
+          <a class="btn btn-outline" href="puntos-criticos.html">Explorar puntos críticos</a>
+        </article>
+
+        <aside class="sidebar-briefs" aria-label="Últimos despachos">
+          <h2>Últimos despachos</h2>
+{briefs_html}
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Cobertura reciente</h2>
+          <a class="section-link" href="regiones/indo-pacifico.html">Explorar por regiones →</a>
+        </div>
+        <div class="articles-grid">
+{cards_html}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container newsletter-box">
+        <div>
+          <span class="kicker">EDICIÓN AUTOMATIZADA</span>
+          <h2>Actualización diaria en GitHub Pages</h2>
+          <p>Cada artículo y cada sección regional cuenta con su propia URL indexable, metadatos OpenGraph y datos estructurados Schema.org.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="email-input" class="sr-only">Correo electrónico</label>
+          <input type="email" id="email-input" placeholder="tu@correo.com" required />
+          <button type="submit" class="btn btn-primary">Suscribirse</button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+"""
+        + layout_footer("")
+    )
+    (ROOT / "index.html").write_text(content, encoding="utf-8")
+
+
+def build_region_pages(articles: list[dict]) -> None:
+    REGIONS_DIR.mkdir(parents=True, exist_ok=True)
+    for region_key, info in REGIONS.items():
+        region_articles = [a for a in articles if a["region"] == region_key]
+        cards_html = "\n".join(render_card(a, "../") for a in region_articles) or "<p>No hay artículos publicados aún en esta región.</p>"
+        json_ld = {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": info["title"],
+            "description": info["description"],
+            "url": f"{SITE_URL}/regiones/{region_key}.html",
+        }
+        content = (
+            layout_head(
+                f"{info['title']} | EJE GLOBAL",
+                info["description"],
+                "../",
+                f"regiones/{region_key}.html",
+                "website",
+                json_ld,
+            )
+            + "\n"
+            + layout_header("../", region_key)
+            + f"""
+  <main class="section">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="../index.html">Portada</a> / <span>{html.escape(info['label'])}</span>
+      </div>
+      <div class="section-head">
+        <div>
+          <span class="kicker">SECCIÓN REGIONAL</span>
+          <h1>{html.escape(info['label'])}</h1>
+          <p>{html.escape(info['description'])}</p>
+        </div>
+      </div>
+      <div class="articles-grid">
+{cards_html}
+      </div>
+    </div>
+  </main>
+"""
+            + layout_footer("../")
+        )
+        (REGIONS_DIR / f"{region_key}.html").write_text(content, encoding="utf-8")
+
+
+def build_article_pages(articles: list[dict]) -> None:
+    ARTICLES_DIR.mkdir(parents=True, exist_ok=True)
+    for idx, article in enumerate(articles):
+        paragraphs = "\n          ".join(f"<p>{html.escape(p)}</p>" for p in article["body"])
+        source_html = ""
+        if article.get("sources"):
+            lis = "".join(
+                f'<li><a href="{html.escape(s["url"])}" target="_blank" rel="noopener noreferrer">{html.escape(s["name"])}</a></li>'
+                if s.get("url") else f'<li>{html.escape(s["name"])}</li>'
+                for s in article["sources"]
+            )
+            source_html = f"""
+          <aside class="source-box" aria-label="Fuentes y agencias consultadas">
+            <strong>Fuentes y agencias de referencia:</strong>
+            <ul>{lis}</ul>
+          </aside>"""
+        elif article.get("source_name"):
+            link_part = (
+                f' — <a href="{html.escape(article["source_url"])}" target="_blank" rel="noopener noreferrer">Consultar despacho original</a>'
+                if article.get("source_url") else ""
+            )
+            source_html = f"""
+          <aside class="source-box" aria-label="Fuentes y agencias consultadas">
+            <strong>Fuentes y agencias de referencia:</strong> {html.escape(article['source_name'])}{link_part}
+          </aside>"""
+
+        related = [a for a in articles if a["slug"] != article["slug"]][:3]
+        related_html = "\n".join(
+            f"""          <article class="brief-item">
+            <span class="kicker">{html.escape(r['region_label'])}</span>
+            <h3><a href="{r['slug']}.html">{html.escape(r['title'])}</a></h3>
+            <p>{html.escape(r['date'])}</p>
+          </article>"""
+            for r in related
+        )
+
+        json_ld = {
+            "@context": "https://schema.org",
+            "@type": "NewsArticle",
+            "headline": article["title"],
+            "description": article["excerpt"],
+            "datePublished": article["date"],
+            "author": {"@type": "Organization", "name": article.get("source_name", "EJE GLOBAL")},
+            "publisher": {"@type": "Organization", "name": "EJE GLOBAL"},
+            "mainEntityOfPage": f"{SITE_URL}/articulos/{article['slug']}.html",
+        }
+
+        content = (
+            layout_head(
+                f"{article['title']} | EJE GLOBAL",
+                article["excerpt"],
+                "../",
+                f"articulos/{article['slug']}.html",
+                "article",
+                json_ld,
+            )
+            + "\n"
+            + layout_header("../", article["region"])
+            + f"""
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación">
+      <a href="../index.html">Portada</a> /
+      <a href="../regiones/{article['region']}.html">{html.escape(article['region_label'])}</a> /
+      <span>Artículo</span>
+    </nav>
+
+    <div class="article-layout">
+      <article>
+        <header class="article-header">
+          <div class="meta-line">
+            <span class="kicker">{html.escape(article['region_label'])}</span>
+            <span>{html.escape(article['date'])} · {html.escape(article['read_time'])}</span>
+          </div>
+          <h1>{html.escape(article['title'])}</h1>
+          <p class="article-deck">{html.escape(article['excerpt'])}</p>
+        </header>
+
+        <div class="article-prose">
+          {paragraphs}{source_html}
+        </div>
+      </article>
+
+      <aside class="sidebar-briefs" aria-label="Lecturas relacionadas">
+        <h2>Lecturas relacionadas</h2>
+{related_html}
+      </aside>
+    </div>
+  </main>
+"""
+            + layout_footer("../")
+        )
+        (ARTICLES_DIR / f"{article['slug']}.html").write_text(content, encoding="utf-8")
+
+
+def build_chokepoints_page() -> None:
+    content = (
+        layout_head(
+            "Puntos Críticos del Comercio y la Energía | EJE GLOBAL",
+            "Análisis interactivo de los principales estrechos y canales marítimos: Malaca, Ormuz, Suez y Panamá.",
+            "",
+            "puntos-criticos.html",
+        )
+        + "\n"
+        + layout_header("", "puntos-criticos")
+        + """
+  <main class="section">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Portada</a> / <span>Puntos Críticos</span>
+      </div>
+      <div class="section-head">
+        <div>
+          <span class="kicker">GEOGRAFÍA DEL PODER</span>
+          <h1>Puntos críticos del comercio y la energía</h1>
+          <p>Selecciona un nodo estratégico para consultar su volumen de tránsito, riesgos geopolíticos y actores involucrados.</p>
+        </div>
+      </div>
+
+      <div class="chokepoints-grid">
+        <div class="choke-list">
+          <button class="choke-btn active" type="button" data-choke="malaca">
+            <span class="kicker">01 · ASIA</span>
+            <strong>Estrecho de Malaca</strong>
+            <small>Conector entre el Índico y el Pacífico</small>
+          </button>
+          <button class="choke-btn" type="button" data-choke="ormuz">
+            <span class="kicker">02 · GOLFO PÉRSICO</span>
+            <strong>Estrecho de Ormuz</strong>
+            <small>Arteria energética de hidrocarburos</small>
+          </button>
+          <button class="choke-btn" type="button" data-choke="suez">
+            <span class="kicker">03 · MAR ROJO</span>
+            <strong>Canal de Suez y Bab el-Mandeb</strong>
+            <small>Ruta directa Europa - Asia</small>
+          </button>
+          <button class="choke-btn" type="button" data-choke="panama">
+            <span class="kicker">04 · AMÉRICA</span>
+            <strong>Canal de Panamá</strong>
+            <small>Puente interoceánico</small>
+          </button>
+        </div>
+        <div class="choke-panel" id="choke-panel" aria-live="polite"></div>
+      </div>
+    </div>
+  </main>
+"""
+        + layout_footer("")
+    )
+    (ROOT / "puntos-criticos.html").write_text(content, encoding="utf-8")
+
+
+def build_dossiers_page(articles: list[dict]) -> None:
+    dossiers = [a for a in articles if a.get("is_dossier")]
+    cards_html = "\n".join(render_card(a, "") for a in dossiers)
+    content = (
+        layout_head(
+            "Dossiers Estratégicos | EJE GLOBAL",
+            "Informes temáticos en profundidad sobre minerales críticos, cables submarinos y rutas del Ártico.",
+            "",
+            "dossiers.html",
+        )
+        + "\n"
+        + layout_header("", "dossiers")
+        + f"""
+  <main class="section">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Portada</a> / <span>Dossiers</span>
+      </div>
+      <div class="section-head">
+        <div>
+          <span class="kicker">SERIES ESPECIALES</span>
+          <h1>Dossiers de lectura profunda</h1>
+          <p>Investigaciones temáticas de largo plazo sobre recursos, infraestructura digital y cambios geográficos.</p>
+        </div>
+      </div>
+      <div class="articles-grid">
+{cards_html}
+      </div>
+    </div>
+  </main>
+"""
+        + layout_footer("")
+    )
+    (ROOT / "dossiers.html").write_text(content, encoding="utf-8")
+
+
+def build_sitemap(articles: list[dict]) -> None:
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    urls = [
+        ("index.html", today, "1.0"),
+        ("puntos-criticos.html", today, "0.8"),
+        ("dossiers.html", today, "0.8"),
+    ]
+    for region in REGIONS:
+        urls.append((f"regiones/{region}.html", today, "0.8"))
+    for a in articles:
+        urls.append((f"articulos/{a['slug']}.html", a["date"], "0.9"))
+
+    entries = "\n".join(
+        f"""  <url>
+    <loc>{SITE_URL}/{path}</loc>
+    <lastmod>{lastmod}</lastmod>
+    <priority>{prio}</priority>
+  </url>"""
+        for path, lastmod, prio in urls
+    )
+    xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{entries}
+</urlset>
+"""
+    (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--build-only", action="store_true", help="Reconstruye HTML sin consultar RSS")
+    args = parser.parse_args()
+
+    articles = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+
+    if not args.build_only:
+        new_items = fetch_rss_news(articles, max_new=30)
+        if new_items:
+            articles = new_items + articles
+            # Mantiene hasta 300 artículos para cubrir múltiples ediciones diarias
+            articles = articles[:300]
+            DATA_FILE.write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
+            print(f"[OK] Se agregaron {len(new_items)} noticias nuevas.")
+        else:
+            print("[INFO] No se encontraron noticias nuevas o los feeds no respondieron.")
+
+    build_index(articles)
+    build_region_pages(articles)
+    build_article_pages(articles)
+    build_chokepoints_page()
+    build_dossiers_page(articles)
+    build_sitemap(articles)
+    print(f"[OK] Sitio generado: {len(articles)} artículos + regiones + sitemap.xml")
+
+
+if __name__ == "__main__":
+    main()

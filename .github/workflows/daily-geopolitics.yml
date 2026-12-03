@@ -1,0 +1,35 @@
+name: Borrador diario de noticias geopolíticas (con revisión)
+
+on:
+  schedule:
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  prepare-draft:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recopilar noticias y regenerar en rama de borrador
+        run: python scripts/update_news.py
+
+      - name: Crear Pull Request para revisión antes de publicar
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "draft: borrador diario de noticias geopolíticas"
+          branch: borrador-diario
+          title: "Revisión editorial diaria de geopolítica"
+          body: |
+            Este Pull Request contiene las noticias recopiladas automáticamente.
+            Revisa la neutralidad y el contenido antes de hacer **Merge** a `main` para publicar en GitHub Pages.
