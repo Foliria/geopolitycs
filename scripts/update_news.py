@@ -95,14 +95,23 @@ ANALYSIS_LENSES = [
     ),
 ]
 
-GEO_KEYWORDS = [
-    "geopolític", "geopolitic", "otan", "nato", "china", "taiwán", "taiwan", "ee. uu.", "estados unidos",
-    "rusia", "ucrania", "unión europea", "brics", "orient", "gaza", "irán", "iran", "israel",
-    "mar rojo", "ormuz", "malaca", "panamá", "panama", "litio", "semiconductor", "sancion",
-    "arancel", "diplomaci", "cumbre", "seguridad", "defensa", "energía", "petróleo", "gas", "ártico",
-    "guerra", "guerra civil", "litigio", "territori", "mercado", "piratería", "pirateria",
-    "hambruna", "epidemia", "pandemia", "cooperación", "cooperacion", "científ", "cientif",
-    "inteligencia artificial", "tratado", "conflicto", "frontera",
+INTERNATIONAL_GEO_KEYWORDS = [
+    "geopolitic", "otan", "nato", "brics", "politica exterior", "relaciones exteriores",
+    "relaciones internacionales", "diplomaci", "cumbre", "tratado", "sancion", "arancel",
+    "comercio internacional", "frontera", "disputa territorial", "ocupacion", "mar rojo",
+    "ormuz", "malaca", "ruta maritima", "estrecho", "exportacion", "importacion",
+]
+
+STRATEGIC_GEO_KEYWORDS = [
+    "guerra", "conflicto armado", "invasion", "ataque transfronterizo", "ataque militar",
+    "ofensiva", "misil", "ejercicios militares", "maniobras militares", "operacion militar",
+    "seguridad regional", "seguridad internacional", "defensa regional", "energia", "petroleo",
+    "gas", "nuclear", "semiconductor", "litio", "mineral critico", "cadena de suministro",
+]
+
+POLITICAL_CHANGE_KEYWORDS = [
+    "gobierno", "coalicion", "eleccion", "presidente", "presidencia", "primer ministro",
+    "parlamento", "formar gobierno",
 ]
 
 REGION_KEYWORDS = {
@@ -126,6 +135,10 @@ def strip_html(raw: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def _normalize_text(text: str) -> str:
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+
+
 def classify_region(text: str) -> tuple[str, str]:
     lower = text.lower()
     best_region = "europa-eurasia"
@@ -139,12 +152,23 @@ def classify_region(text: str) -> tuple[str, str]:
 
 
 def is_geopolitical(text: str) -> bool:
-    lower = text.lower()
-    return any(kw in lower for kw in GEO_KEYWORDS)
+    normalized = _normalize_text(text)
+    has_international_signal = any(keyword in normalized for keyword in INTERNATIONAL_GEO_KEYWORDS)
+    if has_international_signal:
+        return True
+
+    has_regional_actor = any(
+        _normalize_text(keyword) in normalized
+        for keywords in REGION_KEYWORDS.values()
+        for keyword in keywords
+    )
+    has_strategic_issue = any(keyword in normalized for keyword in STRATEGIC_GEO_KEYWORDS)
+    has_political_change = any(keyword in normalized for keyword in POLITICAL_CHANGE_KEYWORDS)
+    return has_regional_actor and (has_strategic_issue or has_political_change)
 
 
 def _story_tokens(text: str) -> set[str]:
-    normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+    normalized = _normalize_text(text)
     return {
         token for token in re.findall(r"[a-z0-9]{3,}", normalized)
         if token not in MATCH_STOP_WORDS and not token.isdigit()
@@ -181,7 +205,21 @@ def _group_feed_items(items: list[dict]) -> list[list[dict]]:
 
 
 def _geopolitical_analysis(text: str) -> str:
-    normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+    normalized = _normalize_text(text)
+    has_regional_actor = any(
+        _normalize_text(keyword) in normalized
+        for keywords in REGION_KEYWORDS.values()
+        for keyword in keywords
+    )
+    has_political_change = any(keyword in normalized for keyword in POLITICAL_CHANGE_KEYWORDS)
+    if has_regional_actor and has_political_change:
+        region_label = classify_region(text)[1]
+        return (
+            f"La formación de gobierno en un actor de {region_label} puede reorientar sus prioridades "
+            "de política exterior y seguridad regional. Las reseñas RSS no detallan compromisos concretos; "
+            "ese posible efecto debe comprobarse en las decisiones posteriores."
+        )
+
     relevant_lenses = [
         (sum(normalized.count(keyword) for keyword in keywords), analysis)
         for keywords, analysis in ANALYSIS_LENSES
@@ -233,7 +271,7 @@ def _build_story_article(group: list[dict], today_str: str) -> dict:
     body = [
         coverage,
         contrast,
-        f"Lectura geopolítica provisional: {_geopolitical_analysis(combined_text)} "
+        f"Relevancia geopolítica: {_geopolitical_analysis(combined_text)} "
         "Es una interpretación preliminar basada en información RSS, no una verificación independiente de los hechos.",
     ]
     return {

@@ -8,6 +8,27 @@ from scripts import update_news
 
 
 class NewsAggregationTests(unittest.TestCase):
+    def test_rejects_domestic_military_justice_without_geopolitical_context(self):
+        story = (
+            "La ejecución por fusilamiento de Nidal Hasan se reprograma al sábado. "
+            "Las autoridades de Estados Unidos aplazaron la ejecución de un condenado por un tiroteo "
+            "en una base militar."
+        )
+
+        self.assertFalse(update_news.is_geopolitical(story))
+
+    def test_contextualizes_regional_government_change_as_geopolitical(self):
+        story = (
+            "Netanyahu busca frenar la formación de gobierno de Eisenkot en Israel y negocia "
+            "el apoyo de una coalición parlamentaria."
+        )
+
+        self.assertTrue(update_news.is_geopolitical(story))
+        analysis = update_news._geopolitical_analysis(story)
+        self.assertIn("Oriente Medio", analysis)
+        self.assertIn("política exterior", analysis)
+        self.assertIn("posible efecto", analysis)
+
     def test_groups_reports_about_the_same_event(self):
         reports = [
             {
@@ -104,7 +125,7 @@ class NewsAggregationTests(unittest.TestCase):
 
         self.assertEqual([source["name"] for source in article["sources"]], ["BBC Mundo", "DW Español"])
         self.assertIn("Contraste de cobertura", article["body"][1])
-        self.assertIn("Lectura geopolítica provisional", article["body"][2])
+        self.assertIn("Relevancia geopolítica", article["body"][2])
 
         with tempfile.TemporaryDirectory() as output_dir:
             with patch.object(update_news, "ARTICLES_DIR", Path(output_dir)):
@@ -113,7 +134,7 @@ class NewsAggregationTests(unittest.TestCase):
 
         self.assertIn('href="https://example.com/bbc"', page)
         self.assertIn('href="https://example.com/dw"', page)
-        self.assertIn("Lectura geopolítica provisional", page)
+        self.assertIn("Relevancia geopolítica", page)
 
 
 if __name__ == "__main__":
