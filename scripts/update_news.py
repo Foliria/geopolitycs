@@ -230,7 +230,6 @@ def layout_header(rel_root: str, active: str = "") -> str:
     <div class="container utility-inner">
       <div class="ticker-wrap">
         <span class="ticker-badge">RADAR GLOBAL</span>
-        <p class="ticker-text">Cobertura estratégica multipágina · Actualización diaria automatizada</p>
       </div>
       <span class="utility-meta">{today_label}</span>
     </div>
@@ -260,10 +259,6 @@ def layout_header(rel_root: str, active: str = "") -> str:
 def layout_footer(rel_root: str) -> str:
     return f"""  <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
-        <strong>EJE GLOBAL</strong>
-        <p>Publicación independiente de análisis geopolítico. HTML puro, SEO multipágina y despliegue gratuito en GitHub Pages.</p>
-      </div>
       <div class="footer-links">
         <a href="{rel_root}index.html">Portada</a>
         <a href="{rel_root}puntos-criticos.html">Puntos Críticos</a>
@@ -365,7 +360,6 @@ def build_index(articles: list[dict]) -> None:
         <div>
           <span class="kicker">EDICIÓN AUTOMATIZADA</span>
           <h2>Actualización diaria en GitHub Pages</h2>
-          <p>Cada artículo y cada sección regional cuenta con su propia URL indexable, metadatos OpenGraph y datos estructurados Schema.org.</p>
         </div>
         <form class="newsletter-form" id="newsletter-form">
           <label for="email-input" class="sr-only">Correo electrónico</label>
