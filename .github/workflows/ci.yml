@@ -1,0 +1,31 @@
+name: Verificación de calidad y build (CI)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches-ignore: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ejecutar pruebas unitarias
+        run: python -m unittest discover -s tests -v
+
+      - name: Validar metadatos editoriales y archivos SEO
+        run: python scripts/validate_editorial.py
+
+      - name: Verificar ensamblaje limpio de dist/
+        run: python scripts/build_dist.py

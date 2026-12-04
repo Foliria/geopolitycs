@@ -323,6 +323,9 @@ def main() -> int:
         errors.append("Falta guia-editorial.html.")
     if not SITEMAP_FILE.is_file() or "guia-editorial.html" not in SITEMAP_FILE.read_text(encoding="utf-8"):
         errors.append("sitemap.xml debe incluir guia-editorial.html.")
+    robots_file = ROOT / "robots.txt"
+    if not robots_file.is_file() or "https://geopolitycs.com/sitemap.xml" not in robots_file.read_text(encoding="utf-8"):
+        errors.append("robots.txt debe incluir la URL absoluta https://geopolitycs.com/sitemap.xml.")
     if errors:
         for error in errors:
             print(f"[ERROR] {error}")

@@ -29,6 +29,11 @@ ARTICLES_DIR = ROOT / "articulos"
 REGIONS_DIR = ROOT / "regiones"
 
 SITE_URL = "https://geopolitycs.com"
+MAX_FEED_BYTES = 2 * 1024 * 1024
+SPANISH_MONTHS = {
+    1: "ENE", 2: "FEB", 3: "MAR", 4: "ABR", 5: "MAY", 6: "JUN",
+    7: "JUL", 8: "AGO", 9: "SEP", 10: "OCT", 11: "NOV", 12: "DIC",
+}
 
 REGIONS = {
     "norteamerica": {
@@ -505,8 +510,35 @@ def strip_html(raw: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+PREFIX_KEYWORDS = {
+    "geopolitic", "diplomaci", "sancion", "arancel", "export", "import",
+    "telecomunic", "negocia", "estrategic", "ciber", "eleccion", "migracion",
+    "sanction", "tariff", "negotiation",
+}
+
+
 def _normalize_text(text: str) -> str:
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+
+
+def _keyword_pattern(keyword: str, exact: bool = False) -> str:
+    norm_kw = _normalize_text(keyword).strip()
+    if not norm_kw:
+        return r"(?!)"
+    escaped = re.escape(norm_kw)
+    if exact:
+        return rf"(?<![a-z0-9]){escaped}(?![a-z0-9])"
+    if norm_kw in PREFIX_KEYWORDS:
+        return rf"(?<![a-z0-9]){escaped}"
+    return rf"(?<![a-z0-9]){escaped}(?:e?s)?(?![a-z0-9])"
+
+
+def _contains_keyword(normalized_text: str, keyword: str, exact: bool = False) -> bool:
+    return re.search(_keyword_pattern(keyword, exact=exact), normalized_text) is not None
+
+
+def _count_keyword(normalized_text: str, keyword: str, exact: bool = False) -> int:
+    return len(re.findall(_keyword_pattern(keyword, exact=exact), normalized_text))
 
 
 def _geopolitical_categories(text: str) -> list[str]:
@@ -514,7 +546,7 @@ def _geopolitical_categories(text: str) -> list[str]:
     return [
         category
         for category, keywords in GEO_CATEGORIES.items()
-        if any(_normalize_text(keyword) in normalized for keyword in keywords)
+        if any(_contains_keyword(normalized, keyword) for keyword in keywords)
     ]
 
 
@@ -528,7 +560,7 @@ def classify_region(text: str) -> tuple[str, str]:
     best_region = "europa-eurasia"
     best_score = 0
     for region, keywords in REGION_KEYWORDS.items():
-        score = sum(1 for kw in keywords if _normalize_text(kw) in normalized)
+        score = sum(1 for kw in keywords if _contains_keyword(normalized, kw, exact=True))
         if score > best_score:
             best_score = score
             best_region = region
@@ -539,42 +571,53 @@ def _region_confidence(text: str) -> tuple[str | None, int, bool]:
     normalized = _normalize_text(text)
     normalized = re.sub(r"\b(?:cocina|comida|gastronomia) china\b", " ", normalized)
     scores = {
-        region: sum(1 for keyword in keywords if _normalize_text(keyword) in normalized)
+        region: sum(1 for keyword in keywords if _contains_keyword(normalized, keyword, exact=True))
         for region, keywords in REGION_KEYWORDS.items()
     }
     ranked = sorted(scores.items(), key=lambda item: item[1], reverse=True)
+    has_global_signal = any(
+        _contains_keyword(normalized, keyword) for keyword in GLOBAL_REGION_SIGNALS
+    )
     if not ranked or ranked[0][1] == 0:
-        if any(_normalize_text(keyword) in normalized for keyword in GLOBAL_REGION_SIGNALS):
+        if has_global_signal:
             return "global", 1, True
         return None, 0, False
     clear = ranked[0][1] > ranked[1][1]
     if not clear:
-        return "global", ranked[0][1], True
+        if has_global_signal:
+            return "global", ranked[0][1], True
+        return None, ranked[0][1], False
     return ranked[0][0], ranked[0][1], clear
 
 
 def is_geopolitical(text: str) -> bool:
     normalized = _normalize_text(text)
-    has_international_signal = any(keyword in normalized for keyword in INTERNATIONAL_GEO_KEYWORDS)
+    has_international_signal = any(
+        _contains_keyword(normalized, keyword) for keyword in INTERNATIONAL_GEO_KEYWORDS
+    )
     if has_international_signal:
         return True
 
     has_regional_actor = any(
-        _normalize_text(keyword) in normalized
+        _contains_keyword(normalized, keyword, exact=True)
         for keywords in REGION_KEYWORDS.values()
         for keyword in keywords
     )
-    has_strategic_issue = any(keyword in normalized for keyword in STRATEGIC_GEO_KEYWORDS)
-    has_political_change = any(keyword in normalized for keyword in POLITICAL_CHANGE_KEYWORDS)
+    has_strategic_issue = any(
+        _contains_keyword(normalized, keyword) for keyword in STRATEGIC_GEO_KEYWORDS
+    )
+    has_political_change = any(
+        _contains_keyword(normalized, keyword) for keyword in POLITICAL_CHANGE_KEYWORDS
+    )
     has_business_actor = any(
-        keyword in normalized
+        _contains_keyword(normalized, keyword)
         for keyword in (
             "ceo", "consejero delegado", "multinacional", "nvidia", "tsmc", "spacex",
             "tesla",
         )
     )
     has_cross_border_business_signal = any(
-        keyword in normalized
+        _contains_keyword(normalized, keyword)
         for keyword in (
             "export", "import", "comercio", "sancion", "control de chips", "contrabando",
             "cadena de suministro", "regulacion", "senado", "estrategic", "internacional",
@@ -928,7 +971,7 @@ def _analysis_lenses(text: str) -> dict[str, str]:
         return [
             label
             for label, keywords in groups.items()
-            if any(_normalize_text(keyword) in normalized for keyword in keywords)
+            if any(_contains_keyword(normalized, keyword) for keyword in keywords)
         ]
 
     realist_topics = matching_topics(REALIST_SIGNAL_GROUPS)
@@ -994,7 +1037,7 @@ def _selection_reason(text: str) -> str:
         ("impacto humanitario transfronterizo", ("refugiados", "crisis humanitaria", "hambruna", "pandemia")),
     )
     for label, keywords in selection_groups:
-        if any(_normalize_text(keyword) in normalized for keyword in keywords):
+        if any(_contains_keyword(normalized, keyword) for keyword in keywords):
             categories.append(label)
     reason = ", ".join(categories) if categories else "relaciones internacionales"
     return (
@@ -1013,7 +1056,7 @@ def _geopolitical_analysis(text: str) -> str:
 
     normalized = _normalize_text(text)
     has_government_formation = any(
-        keyword in normalized for keyword in GOVERNMENT_FORMATION_KEYWORDS
+        _contains_keyword(normalized, keyword) for keyword in GOVERNMENT_FORMATION_KEYWORDS
     )
     if has_government_formation:
         region_label = classify_region(text)[1]
@@ -1024,7 +1067,7 @@ def _geopolitical_analysis(text: str) -> str:
         )
 
     relevant_lenses = [
-        (sum(normalized.count(keyword) for keyword in keywords), analysis)
+        (sum(_count_keyword(normalized, keyword) for keyword in keywords), analysis)
         for keywords, analysis in ANALYSIS_LENSES
     ]
     relevant_lenses = sorted(
@@ -1204,9 +1247,11 @@ def fetch_rss_news(
                 headers={"User-Agent": "EjeGlobalBot/1.0 (+https://pages.github.com)"},
             )
             with urllib.request.urlopen(req, timeout=12) as resp:
-                xml_bytes = resp.read()
+                xml_bytes = resp.read(MAX_FEED_BYTES + 1)
+            if len(xml_bytes) > MAX_FEED_BYTES:
+                raise ValueError(f"El feed excede el límite de {MAX_FEED_BYTES} bytes.")
             root = ET.fromstring(xml_bytes)
-        except (urllib.error.URLError, TimeoutError, OSError, ET.ParseError) as exc:
+        except (urllib.error.URLError, TimeoutError, OSError, ET.ParseError, ValueError) as exc:
             print(f"[WARN] No se pudo leer {source_name} ({feed_url}): {exc}")
             run_report["feed_failures"].append({"medio": source_name, "error": str(exc)})
             continue
@@ -1241,7 +1286,9 @@ def fetch_rss_news(
                     "motivo": "No se encontró una señal geopolítica suficiente.",
                 })
                 continue
-            region_key, _, region_is_clear = _region_confidence(combined)
+            region_key, _, region_is_clear = _region_confidence(title)
+            if not region_key or not region_is_clear:
+                region_key, _, region_is_clear = _region_confidence(combined)
             if not region_key or not region_is_clear:
                 run_report["excluded_region_unclear"].append({
                     "titular": title,
@@ -1327,9 +1374,12 @@ def fetch_rss_news(
             })
             continue
         article = _build_story_article(group, today_str)
-        region_key, _, region_is_clear = _region_confidence(
-            " ".join(f"{item['title']} {item['description']}" for item in group)
-        )
+        group_titles = " ".join(item["title"] for item in group)
+        region_key, _, region_is_clear = _region_confidence(group_titles)
+        if not region_key or not region_is_clear:
+            region_key, _, region_is_clear = _region_confidence(
+                " ".join(f"{item['title']} {item['description']}" for item in group)
+            )
         if not region_key or not region_is_clear:
             run_report["excluded_region_unclear"].append({
                 "titular": article["title"],
@@ -1339,6 +1389,7 @@ def fetch_rss_news(
             continue
         article["region"] = region_key
         article["region_label"] = REGIONS[region_key]["label"]
+        article["region_principal"] = REGIONS[region_key]["label"]
 
         if article["slug"] in existing_slugs:
             base_slug = article["slug"]
@@ -1454,7 +1505,7 @@ def _write_daily_review(today: str, report: dict, corrections: list[dict]) -> Pa
         if not items:
             return f"- {empty}"
         return "\n".join(
-            f"- **{item.get('titular', 'Sin titular')}** — {item_reason(item)}"
+            f"- **{item.get('titular') or item.get('medio') or 'Sin titular'}** — {item_reason(item)}"
             for item in items
         )
 
@@ -1564,8 +1615,13 @@ def layout_head(
 </head>"""
 
 
+def _format_spanish_date(dt: datetime | None = None) -> str:
+    now = dt or datetime.now(timezone.utc)
+    return f"{now.day:02d} {SPANISH_MONTHS[now.month]} {now.year}"
+
+
 def layout_header(rel_root: str, active: str = "") -> str:
-    today_label = datetime.now(timezone.utc).strftime("%d %b %Y").upper()
+    today_label = _format_spanish_date()
     nav_items = [
         ("inicio", f"{rel_root}index.html", "Portada"),
         ("norteamerica", f"{rel_root}regiones/norteamerica.html", "Norteamérica"),
@@ -1650,7 +1706,7 @@ def render_card(article: dict, rel_root: str) -> str:
 def build_index(articles: list[dict]) -> None:
     lead = articles[0]
     briefs = articles[1:5]
-    latest = articles[1:7]
+    latest = articles[5:11] or articles[1:7]
 
     briefs_html = "\n".join(
         f"""          <article class="brief-item">
@@ -2080,6 +2136,29 @@ def build_sitemap(articles: list[dict]) -> None:
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
 
 
+def sync_navigation_chrome(articles: list[dict]) -> int:
+    """Sincroniza únicamente el bloque <nav class="nav-bar"> en páginas HTML existentes sin tocar su contenido."""
+    nav_pattern = re.compile(
+        r'<nav class="nav-bar" id="main-nav" aria-label="Secciones principales">.*?</nav>',
+        re.DOTALL,
+    )
+    updated = 0
+    for article in articles:
+        page_path = ARTICLES_DIR / f"{article['slug']}.html"
+        if not page_path.is_file():
+            continue
+        original = page_path.read_text(encoding="utf-8")
+        header_html = layout_header("../", article.get("region", ""))
+        nav_match = nav_pattern.search(header_html)
+        if not nav_match:
+            continue
+        new_content = nav_pattern.sub(nav_match.group(0), original, count=1)
+        if new_content != original:
+            page_path.write_text(new_content, encoding="utf-8")
+            updated += 1
+    return updated
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--build-only", action="store_true", help="Reconstruye HTML sin consultar RSS")
@@ -2087,6 +2166,11 @@ def main() -> None:
         "--refresh-analysis",
         action="store_true",
         help="Actualiza el análisis editorial de artículos existentes sin consultar RSS",
+    )
+    parser.add_argument(
+        "--sync-nav",
+        action="store_true",
+        help="Sincroniza la barra de navegación en páginas HTML históricas sin modificar su contenido",
     )
     args = parser.parse_args()
 
@@ -2109,8 +2193,6 @@ def main() -> None:
         new_items = fetch_rss_news(articles, max_new=30, report=report)
         if new_items or region_corrections:
             articles = new_items + articles
-            # Mantiene hasta 300 artículos para cubrir múltiples ediciones diarias
-            articles = articles[:300]
             DATA_FILE.write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
             print(
                 f"[OK] Se agregaron {len(new_items)} noticias nuevas y "
@@ -2122,6 +2204,9 @@ def main() -> None:
     build_index(articles)
     build_region_pages(articles)
     build_article_pages(articles, refresh_slugs=refresh_slugs)
+    if args.sync_nav:
+        synced = sync_navigation_chrome(articles)
+        print(f"[OK] Navegación sincronizada en {synced} artículos históricos.")
     build_chokepoints_page()
     build_dossiers_page(articles)
     build_sitemap(articles)
@@ -2132,4 +2217,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
