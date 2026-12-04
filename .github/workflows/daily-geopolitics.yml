@@ -21,8 +21,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Ejecutar pruebas
+        run: python -m unittest discover -s tests -v
+
       - name: Recopilar noticias y regenerar en rama de borrador
         run: python scripts/update_news.py
+
+      - name: Validar fichas y comprobar enlaces de fuentes
+        id: quality
+        run: python scripts/validate_editorial.py --check-links
 
       - name: Crear Pull Request para revisión antes de publicar
         uses: peter-evans/create-pull-request@v6
@@ -31,5 +38,8 @@ jobs:
           branch: borrador-diario
           title: "Revisión editorial diaria de geopolítica"
           body: |
-            Este Pull Request contiene las noticias recopiladas automáticamente.
-            Revisa la neutralidad y el contenido antes de hacer **Merge** a `main` para publicar en GitHub Pages.
+            Este Pull Request contiene un borrador automatizado. No se fusiona ni se publica automáticamente.
+
+            Antes de fusionar, revisa fuentes, corroboración, relevancia, región, duplicados y las dos lentes de análisis. El informe de control está en `borradores/`.
+
+            ${{ steps.quality.outputs.summary }}

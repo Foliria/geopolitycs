@@ -1,0 +1,148 @@
+import unittest
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError, URLError
+from uuid import uuid4
+
+from scripts import validate_editorial
+
+
+class EditorialValidationTests(unittest.TestCase):
+    def test_legacy_articles_without_source_urls_remain_valid(self):
+        article = {
+            "slug": "legacy-story",
+            "title": "Ficha histórica",
+            "excerpt": "Resumen archivado",
+            "region": "europa-eurasia",
+            "date": "2026-01-01",
+            "body": ["Contenido preservado."],
+        }
+
+        self.assertEqual(validate_editorial.validate_articles([article]), [])
+
+    def test_source_url_fallback_is_used_when_sources_have_no_links(self):
+        article = {
+            "sources": [{"medio": "Medio sin URL"}],
+            "source_name": "Fuente principal",
+            "source_url": "https://example.org/report",
+        }
+
+        self.assertEqual(
+            validate_editorial._source_records(article)[-1],
+            {"url": "https://example.org/report", "medio": "Fuente principal"},
+        )
+
+    def test_new_article_requires_complete_source_and_analysis_fields(self):
+        article = {
+            "slug": "new-story",
+            "title": "Nueva noticia",
+            "excerpt": "Lectura editorial",
+            "region": "europa-eurasia",
+            "date": "2026-01-01",
+            "body": ["Contenido."],
+            "editorial_schema_version": 1,
+            "editorial_review_required": True,
+            "selection_reason": "Vínculo internacional explícito.",
+            "analysis_lenses": {
+                "realista": "Sin evidencia suficiente para esta lente.",
+                "liberal": "Sin evidencia suficiente para esta lente.",
+                "sintesis": "Interpretación basada en límites conocidos.",
+            },
+            "sources": [{
+                "url": "https://example.org/report",
+                "medio": "Medio",
+                "tipo": "medio-secundario",
+                "agenciaCompartida": "",
+                "independiente": False,
+            }],
+        }
+
+        self.assertEqual(validate_editorial.validate_articles([article]), [])
+
+        article["sources"][0]["tipo"] = "tipo-inventado"
+        article["sources"][0]["url"] = "no-es-url"
+        errors = validate_editorial.validate_articles([article])
+        self.assertTrue(any("tipo de fuente no reconocido" in error for error in errors))
+        self.assertTrue(any("URL inválida" in error for error in errors))
+
+    def test_schema_two_requires_structured_metadata_and_validates_publication_dates(self):
+        article = {
+            "slug": "new-structured-story",
+            "title": "China y Taiwán",
+            "excerpt": "Lectura editorial",
+            "region": "indo-pacifico",
+            "date": "2026-02-11",
+            "body": ["Contenido."],
+            "editorial_schema_version": 2,
+            "id": str(uuid4()),
+            "fecha_publicacion": "2026-02-11T10:00:00Z",
+            "resumen_neutral": None,
+            "categoria_geopolitica": ["Conflicto y seguridad"],
+            "region_principal": "Indo-Pacífico",
+            "actores_clave": ["China", "Taiwán"],
+            "nivel_triangulacion": "Alto",
+            "editorial_review_required": True,
+            "selection_reason": "Vínculo internacional explícito.",
+            "analysis_lenses": {
+                "realista": "Lectura de intereses estatales.",
+                "liberal": "Lectura institucional.",
+                "sintesis": "Interpretación con límites.",
+            },
+            "sources": [{
+                "url": "https://example.org/report",
+                "medio": "Medio",
+                "tipo": "medio-secundario",
+                "agenciaCompartida": "",
+                "independiente": False,
+                "pais_fuente": "GB",
+                "region_fuente": "Europa",
+                "id_publicador": "bbc",
+                "fecha_publicacion": "2026-02-11T10:00:00Z",
+                "origen_informativo": "publisher:bbc",
+            }],
+        }
+
+        self.assertEqual(validate_editorial.validate_articles([article]), [])
+
+        article["sources"][0]["fecha_publicacion"] = "fecha-inválida"
+        self.assertTrue(any(
+            "fecha_publicacion debe ser una fecha ISO 8601" in error
+            for error in validate_editorial.validate_articles([article])
+        ))
+
+    def test_not_found_source_link_is_reported_without_raising(self):
+        opener = Mock(side_effect=HTTPError("https://example.org/a", 404, "Not Found", {}, None))
+
+        status, detail = validate_editorial.check_link(
+            "https://example.org/a",
+            opener=opener,
+        )
+
+        self.assertEqual((status, detail), ("broken", "404"))
+        opener.assert_called_once()
+
+    def test_request_url_percent_encodes_unicode_path_and_query(self):
+        request_url = validate_editorial._request_url(
+            "https://example.org/café?q=niño"
+        )
+
+        self.assertEqual(
+            request_url,
+            "https://example.org/caf%C3%A9?q=ni%C3%B1o",
+        )
+
+    def test_transient_link_error_is_retried_and_marked_unverified(self):
+        opener = Mock(side_effect=URLError("temporary timeout"))
+        with patch("scripts.validate_editorial.time.sleep"):
+            status, detail = validate_editorial.check_link(
+                "https://example.org/a",
+                opener=opener,
+                attempts=2,
+            )
+
+        self.assertEqual(status, "unverified")
+        self.assertIn("temporary timeout", detail)
+        self.assertEqual(opener.call_count, 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,6 +1,6 @@
-﻿$root = "C:\Users\danie\.gemini\antigravity\scratch\web-geopolitica"
+﻿$root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $articles = Get-Content "$root\data\articles.json" -Raw -Encoding UTF8 | ConvertFrom-Json
-$siteUrl = "https://tu-usuario.github.io/tu-repo"
+$siteUrl = "https://geopolitycs.com"
 $today = (Get-Date).ToUniversalTime().ToString("yyyy-MM-dd")
 $todayLabel = (Get-Date).ToUniversalTime().ToString("dd MMM yyyy").ToUpper()
 
@@ -26,10 +26,13 @@ function Get-Head($title, $desc, $rel, $canon, $ogType, $jsonLd) {
   <meta name="description" content="$(Esc $desc)" />
   <link rel="canonical" href="$siteUrl/$canon" />
   <meta property="og:type" content="$ogType" />
+  <meta property="og:url" content="$siteUrl/$canon" />
   <meta property="og:title" content="$(Esc $title)" />
   <meta property="og:description" content="$(Esc $desc)" />
   <meta property="og:site_name" content="EJE GLOBAL" />
   <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="$(Esc $title)" />
+  <meta name="twitter:description" content="$(Esc $desc)" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -94,6 +97,8 @@ function Get-Footer($rel) {
         <a href="${rel}index.html">Portada</a>
         <a href="${rel}puntos-criticos.html">Puntos Críticos</a>
         <a href="${rel}dossiers.html">Dossiers</a>
+        <a href="${rel}guia-editorial.html">Guía editorial</a>
+        <a href="${rel}guia-editorial.html#correcciones">Correcciones</a>
         <a href="${rel}sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
@@ -210,19 +215,27 @@ $regCards
 }
 
 foreach ($a in $articles) {
+  $articlePath = Join-Path "$root\articulos" "$($a.slug).html"
+  if (Test-Path $articlePath) { continue }
+
   $paras = ($a.body | ForEach-Object { "          <p>$(Esc $_)</p>" }) -join "`n"
   $sourceBox = ""
   if ($a.sources -and $a.sources.Count -gt 0) {
     $srcItems = ($a.sources | ForEach-Object {
-      if ($_.url) { "<li><a href=`"$(Esc $_.url)`" target=`"_blank`" rel=`"noopener noreferrer`">$(Esc $_.name)</a></li>" }
-      else { "<li>$(Esc $_.name)</li>" }
+      $name = if ($_.medio) { $_.medio } else { $_.name }
+      $details = if ($_.tipo) { " ($(Esc $_.tipo))" } else { "" }
+      if ($_.agenciaCompartida) { $details += " — origen: $(Esc $_.agenciaCompartida)" }
+      if ($_.url) { "<li><a href=`"$(Esc $_.url)`" target=`"_blank`" rel=`"noopener noreferrer`">$(Esc $name)</a>$details</li>" }
+      else { "<li>$(Esc $name)$details</li>" }
     }) -join "`n            "
+    $corroboration = if ($a.corroboration_status) { Esc $a.corroboration_status } else { "independencia no verificada" }
     $sourceBox = @"
           <aside class="source-box" aria-label="Fuentes y agencias consultadas">
-            <strong>Fuentes y agencias de referencia:</strong>
+            <h2>Fuentes enlazadas</h2>
             <ul>
             $srcItems
             </ul>
+            <p><strong>Corroboración:</strong> $corroboration</p>
           </aside>
 "@
   } elseif ($a.source_name) {
@@ -233,6 +246,47 @@ foreach ($a in $articles) {
           </aside>
 "@
   }
+  $analysisHtml = ""
+  if ($a.analysis_lenses) {
+    $realista = Esc $a.analysis_lenses.realista
+    $liberal = Esc $a.analysis_lenses.liberal
+    $sintesis = Esc $a.analysis_lenses.sintesis
+    $analysisHtml = @"
+          <section class="analysis-lenses" aria-labelledby="analysis-lenses-title">
+            <h2 id="analysis-lenses-title">Dos lentes de análisis</h2>
+            <div class="policy-grid">
+              <div class="policy-card"><h3>Lente realista</h3><p>$realista</p></div>
+              <div class="policy-card"><h3>Lente liberal</h3><p>$liberal</p></div>
+            </div>
+            <div class="policy-note">
+              <h3>Síntesis basada en evidencia</h3>
+              <p>$sintesis</p>
+              <p><strong>Interpretación editorial; no es un hecho verificado.</strong></p>
+            </div>
+          </section>
+"@
+  }
+  $selectionHtml = if ($a.selection_reason) { "<p class=`"selection-reason`"><strong>Razón de selección:</strong> $(Esc $a.selection_reason)</p>" } else { "" }
+  $coverageHtml = ""
+  if ($a.coverage_reports -and $a.coverage_reports.Count -gt 0) {
+    $coverageItems = ($a.coverage_reports | ForEach-Object {
+      "<li><strong>$(Esc $_.medio)</strong>: <a href=`"$(Esc $_.url)`" target=`"_blank`" rel=`"noopener noreferrer`">$(Esc $_.titular)</a></li>"
+    }) -join "`n"
+    $coverageHtml = @"
+          <section class="coverage-reports">
+            <h2>Qué reportan las fuentes</h2>
+            <p>Se muestran titulares RSS atribuidos; no se reproducen descripciones ni se presentan como verificación independiente.</p>
+            <ul>$coverageItems</ul>
+          </section>
+"@
+  }
+  $perspectivesHtml = ""
+  if ($a.perspectives -and $a.perspectives.Count -gt 0) {
+    $perspectiveItems = ($a.perspectives | ForEach-Object {
+      "<div class=`"policy-card`"><h3>$(Esc $_.label) · $(Esc $_.medio)</h3><p><a href=`"$(Esc $_.url)`" target=`"_blank`" rel=`"noopener noreferrer`">$(Esc $_.titular)</a></p></div>"
+    }) -join "`n"
+    $perspectivesHtml = "<section class=`"policy-section`"><h2>Encuadres en los titulares</h2><div class=`"policy-grid`">$perspectiveItems</div><p>Los titulares no bastan para afirmar que los medios sostienen perspectivas editoriales distintas.</p></section>"
+  }
   $related = ($articles | Where-Object { $_.slug -ne $a.slug } | Select-Object -First 3 | ForEach-Object {
     @"
           <article class="brief-item">
@@ -242,7 +296,17 @@ foreach ($a in $articles) {
           </article>
 "@
   }) -join "`n"
-  $ldArt = @{ "@context" = "https://schema.org"; "@type" = "NewsArticle"; "headline" = $a.title; "datePublished" = $a.date; "mainEntityOfPage" = "$siteUrl/articulos/$($a.slug).html" } | ConvertTo-Json -Compress
+  $citationSources = @()
+  if ($a.sources) {
+    $citationSources = @($a.sources | Where-Object { $_.url } | ForEach-Object {
+      $name = if ($_.medio) { $_.medio } else { $_.name }
+      @{ "@type" = "CreativeWork"; "name" = $name; "url" = $_.url }
+    })
+  } elseif ($a.source_url) {
+    $citationSources = @(@{ "@type" = "CreativeWork"; "name" = $a.source_name; "url" = $a.source_url })
+  }
+  $sourceUrls = @($citationSources | ForEach-Object { $_.url })
+  $ldArt = @{ "@context" = "https://schema.org"; "@type" = "NewsArticle"; "headline" = $a.title; "datePublished" = $a.date; "mainEntityOfPage" = "$siteUrl/articulos/$($a.slug).html"; "citation" = $citationSources; "isBasedOn" = $sourceUrls } | ConvertTo-Json -Compress
   $artHtml = (Get-Head "$($a.title) | EJE GLOBAL" $a.excerpt "../" "articulos/$($a.slug).html" "article" $ldArt) + "`n" + (Get-Header "../" $a.region) + @"
   <main class="container">
     <nav class="breadcrumbs" aria-label="Ruta de navegación">
@@ -260,6 +324,10 @@ foreach ($a in $articles) {
         </header>
         <div class="article-prose">
 $paras
+$selectionHtml
+$coverageHtml
+$perspectivesHtml
+$analysisHtml
 $sourceBox
         </div>
       </article>
@@ -270,7 +338,7 @@ $related
     </div>
   </main>
 "@ + (Get-Footer "../")
-  [System.IO.File]::WriteAllText("$root\articulos\$($a.slug).html", $artHtml, [System.Text.UTF8Encoding]::new($false))
+  [System.IO.File]::WriteAllText($articlePath, $artHtml, [System.Text.UTF8Encoding]::new($false))
 }
 
 $chokeHtml = (Get-Head "Puntos Críticos del Comercio y la Energía | EJE GLOBAL" "Análisis interactivo de los principales estrechos y canales marítimos: Malaca, Ormuz, Suez y Panamá." "" "puntos-criticos.html" "website" $null) + "`n" + (Get-Header "" "puntos-criticos") + @"
@@ -318,7 +386,7 @@ $dossCards
 "@ + (Get-Footer "")
 [System.IO.File]::WriteAllText("$root\dossiers.html", $dossHtml, [System.Text.UTF8Encoding]::new($false))
 
-$urls = @("index.html", "puntos-criticos.html", "dossiers.html") + ($regions.Keys | ForEach-Object { "regiones/$_.html" }) + ($articles | ForEach-Object { "articulos/$($_.slug).html" })
+$urls = @("index.html", "puntos-criticos.html", "dossiers.html", "guia-editorial.html") + ($regions.Keys | ForEach-Object { "regiones/$_.html" }) + ($articles | ForEach-Object { "articulos/$($_.slug).html" })
 $urlNodes = ($urls | ForEach-Object { "  <url><loc>$siteUrl/$_</loc><lastmod>$today</lastmod></url>" }) -join "`n"
 $sitemap = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n$urlNodes`n</urlset>`n"
 [System.IO.File]::WriteAllText("$root\sitemap.xml", $sitemap, [System.Text.UTF8Encoding]::new($false))
