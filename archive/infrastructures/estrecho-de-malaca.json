@@ -1,0 +1,29 @@
+{
+  "infrastructure_id": "infra_malaca",
+  "slug": "estrecho-de-malaca",
+  "name": "Estrecho de Malaca",
+  "code": "NODO 01 · SUDESTE ASIÁTICO",
+  "category": "estrecho_maritimo",
+  "region": "indo-pacifico",
+  "summary": "Paso de ~800 km entre la península Malaya y Sumatra. Es la vía marítima más corta entre el océano Índico y el Pacífico.",
+  "strategic_importance": "Cuello de botella crítico para el abastecimiento energético y manufacturero de Asia Oriental.",
+  "flows_and_resources": "~30% del comercio marítimo global y >20M barriles/día",
+  "risks_and_uncertainties": "Congestión extrema, piratería y tensiones navales en Asia Oriental",
+  "key_actors": [
+    "Singapur",
+    "Malasia",
+    "Indonesia",
+    "China",
+    "Estados Unidos",
+    "Japón",
+    "India"
+  ],
+  "geojson": {
+    "type": "Point",
+    "coordinates": [
+      101.2,
+      2.5
+    ]
+  },
+  "baseline_timeline": []
+}

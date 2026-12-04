@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block content %}
+  <main class="section">
+    <article class="container editorial-policy">
+      <nav class="breadcrumbs" aria-label="Ruta de navegación">
+        <a href="index.html">Portada</a> / <span>Guía editorial</span>
+      </nav>
+      <header class="section-head">
+        <div>
+          <span class="kicker">TRANSPARENCIA Y MÉTODO</span>
+          <h1>Guía editorial de EJE GLOBAL</h1>
+          <p>Explicamos qué cubrimos, cómo elegimos los temas, qué podemos afirmar con las fuentes disponibles y cómo corregimos errores.</p>
+        </div>
+      </header>
+
+      <section class="policy-section" id="alcance">
+        <h2>1. Alcance</h2>
+        <p>EJE GLOBAL es un observatorio de geopolítica y estrategia internacional. Estudiamos las relaciones de poder que configuran el orden mundial mediante el seguimiento informativo, la contrastación documental, el análisis histórico y diferentes perspectivas teóricas de las relaciones internacionales.</p>
+        <p>No todo lo internacional es geopolítico. Una noticia local, un perfil empresarial o un acontecimiento cultural se incluye solo si se explica su conexión transfronteriza, estratégica o institucional. No ofrecemos asesoría financiera, militar ni legal.</p>
+      </section>
+
+      <section class="policy-section" id="seleccion">
+        <h2>2. Criterios de inclusión y exclusión</h2>
+        <p>Cada acontecimiento evaluado recibe una clasificación de relevancia geopolítica (alta, media, contextual o sin relevancia demostrable) acompañada de una justificación explícita.</p>
+        <ul>
+          <li>Cubrimos poder político y militar, soberanía y seguridad internacional, economía política internacional, comercio y cadenas globales de suministro, recursos naturales y energía, infraestructuras estratégicas, tecnología e inteligencia artificial, conflictos y cooperación internacional, hegemonía y transformaciones del orden mundial, y geopolítica del conocimiento.</li>
+          <li>La cobertura comprende todas las regiones, incluida África y asuntos transregionales. Ningún país o región tiene cuota fija: cada candidato debe superar los mismos criterios de relevancia, fuentes y corroboración.</li>
+          <li>Excluimos rumores sin fuente identificable, contenido promocional presentado como noticia, afirmaciones no atribuibles y temas sin vínculo geopolítico demostrable.</li>
+          <li>Un algoritmo o modelo de IA puede proponer o descartar candidatos, pero no sustituye la decisión editorial humana.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section" id="fuentes">
+        <h2>3. Fuentes y contrastación documental</h2>
+        <ol>
+          <li><strong>Documentos primarios:</strong> tratados, leyes, datos públicos, informes y comunicados originales. Un comunicado oficial prueba que una entidad hizo esa declaración; por sí solo no demuestra que todas sus afirmaciones sean verdaderas.</li>
+          <li><strong>Medios y agencias:</strong> buscamos reportes atribuibles y orígenes informativos independientes. Dos medios que reproducen el mismo cable de agencia no cuentan como corroboración independiente.</li>
+          <li><strong>Análisis especializados:</strong> se presentan como interpretación de sus autores, nunca como hechos comprobados.</li>
+        </ol>
+        <p>Distinguimos entre hechos corroborados, información no corroborada, afirmaciones de fuente única y datos en disputa. No inventamos enlaces ni completamos fuentes del archivo histórico sin poder comprobarlas.</p>
+      </section>
+
+      <section class="policy-section" id="analisis">
+        <h2>4. Marco teórico: cuatro perspectivas analíticas</h2>
+        <p>Separamos visual y estructuralmente la información periodística, el análisis geopolítico contextual, la interpretación teórica y los escenarios prospectivos. Incorporamos cuatro perspectivas de Relaciones Internacionales sin presentar ninguna como verdad absoluta:</p>
+        <div class="policy-grid">
+          <div class="policy-card">
+            <h3>Realismo Político</h3>
+            <p><strong>Referencias:</strong> Tucídides, Maquiavelo, Hobbes, Hans Morgenthau. Examina poder, seguridad, interés nacional, equilibrio de poder, alianzas y disuasión.</p>
+          </div>
+          <div class="policy-card">
+            <h3>Economía Política Internacional</h3>
+            <p><strong>Referencias:</strong> Karl Marx, Lenin, Susan Strange, Robert Cox. Examina capital, dependencia, comercio, recursos, finanzas, infraestructuras, cadenas de suministro y control tecnológico.</p>
+          </div>
+          <div class="policy-card">
+            <h3>Constructivismo</h3>
+            <p><strong>Referencias:</strong> Alexander Wendt, Nicholas Onuf, Martha Finnemore. Examina identidades, narrativas, discursos, normas internacionales, legitimidad, construcción de amenazas y representaciones del enemigo.</p>
+          </div>
+          <div class="policy-card">
+            <h3>Teoría Crítica</h3>
+            <p><strong>Referencias:</strong> Robert Cox, Antonio Gramsci y perspectivas críticas poscoloniales. Examina hegemonía, desigualdad, colonialidad, concentración del conocimiento, dominación y transformación del orden internacional.</p>
+          </div>
+        </div>
+        <p>Estas perspectivas no son etiquetas decorativas: cada lectura debe declarar pregunta analítica, conceptos, evidencia disponible, limitaciones y explicaciones alternativas. Si la evidencia no basta, se indica expresamente.</p>
+      </section>
+
+      <section class="policy-section" id="incertidumbre">
+        <h2>5. Escenarios prospectivos e incertidumbre</h2>
+        <ul>
+          <li><strong>Confirmado documentalmente:</strong> respaldado por documentos primarios o fuentes independientes contrastadas.</li>
+          <li><strong>Reportado, no corroborado independientemente:</strong> atribuido a una fuente o a múltiples enlaces de origen no verificado.</li>
+          <li><strong>Escenario o hipótesis:</strong> ejercicios prospectivos (continuidad, escalada, desescalada, transformación estructural) con supuestos, variables, indicadores observables e incertidumbres. Nunca se presentan como predicciones seguras.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section" id="archivo">
+        <h2>6. Archivo histórico y trazabilidad</h2>
+        <p>Cada acontecimiento se conserva con identificador único dentro de un archivo acumulativo inmutable, preservando fuentes originales, versiones sucesivas del análisis e historial de correcciones sin sobrescribir registros previos.</p>
+      </section>
+
+      <section class="policy-section" id="correcciones">
+        <h2>7. Correcciones y contacto</h2>
+        <p>Para reportar un error, abre un <a href="https://github.com/Foliria/geopolitycs/issues/new" target="_blank" rel="noopener noreferrer">reporte en el repositorio de EJE GLOBAL</a>. Indica la URL de la ficha, el dato o pasaje cuestionado, la corrección propuesta y enlaces o documentos que permitan revisarlo. No incluyas datos personales sensibles.</p>
+        <p>El objetivo editorial es acusar recibo en un máximo de <strong>3 días hábiles</strong> y publicar una decisión o actualización de estado en un máximo de <strong>10 días hábiles</strong>. Toda corrección publicada conserva su registro visible y fecha de actualización.</p>
+      </section>
+
+      <p class="policy-note"><strong>Automatización y revisión:</strong> las propuestas diarias se preparan en un Pull Request con controles de calidad automatizados y revisión humana obligatoria antes de fusionar en <code>main</code> y publicar en GitHub Pages.</p>
+    </article>
+  </main>
+{% endblock %}

@@ -1,0 +1,108 @@
+{
+  "site": {
+    "name": "EJE GLOBAL",
+    "subtitle": "Observatorio de Geopolítica y Estrategia Internacional",
+    "url": "https://geopolitycs.com",
+    "language": "es"
+  },
+  "regions": {
+    "norteamerica": {
+      "label": "Norteamérica",
+      "title": "Norteamérica — Estrategia, Comercio, Tecnología y Defensa",
+      "description": "Análisis geopolítico de Estados Unidos y Canadá: política comercial, IA, energía, seguridad hemisférica y el Ártico."
+    },
+    "indo-pacifico": {
+      "label": "Indo-Pacífico",
+      "title": "Indo-Pacífico — Geopolítica, Semiconductores y Rutas Marítimas",
+      "description": "Análisis sobre el Estrecho de Malaca, China, Taiwán, Japón, India, ASEAN y cadenas tecnológicas en el Indo-Pacífico."
+    },
+    "europa-eurasia": {
+      "label": "Europa y Eurasia",
+      "title": "Europa y Eurasia — Seguridad, Energía y Corredores Continentales",
+      "description": "Cobertura estratégica sobre la Unión Europea, OTAN, Ucrania, el Cáucaso, Asia Central y el Ártico."
+    },
+    "america-latina": {
+      "label": "América Latina",
+      "title": "América Latina — Minerales Críticos, Comercio y Diplomacia",
+      "description": "Análisis geopolítico de América Latina: litio, Canal de Panamá, integración regional y relaciones con grandes potencias."
+    },
+    "oriente-medio": {
+      "label": "Oriente Medio",
+      "title": "Oriente Medio — Energía, Mar Rojo y Equilibrio Regional",
+      "description": "Seguimiento estratégico del Golfo Pérsico, Estrecho de Ormuz, Mar Rojo, Bab el-Mandeb y diplomacia regional."
+    },
+    "africa": {
+      "label": "África",
+      "title": "África — Seguridad, Recursos y Gobernanza Regional",
+      "description": "Cobertura de seguridad, diplomacia, recursos, integración regional y relaciones internacionales en África."
+    },
+    "global": {
+      "label": "Agenda global",
+      "title": "Agenda global — Orden Internacional y Gobernanza",
+      "description": "Temas transregionales sobre orden internacional, instituciones, multipolaridad y desafíos globales."
+    }
+  },
+  "strategic_sectors": [
+    "Poder político y militar",
+    "Soberanía y seguridad internacional",
+    "Economía política internacional",
+    "Comercio y cadenas globales de suministro",
+    "Recursos naturales y energía",
+    "Infraestructuras estratégicas",
+    "Tecnología e inteligencia artificial",
+    "Conflictos y cooperación internacional",
+    "Hegemonía y transformaciones del orden mundial",
+    "Geopolítica del conocimiento"
+  ],
+  "theoretical_schools": {
+    "realismo_politico": {
+      "label": "Realismo Político",
+      "reference_authors": ["Tucídides", "Maquiavelo", "Hobbes", "Hans Morgenthau"],
+      "variables": ["Poder", "Seguridad", "Interés nacional", "Equilibrio de poder", "Alianzas", "Disuasión"]
+    },
+    "economia_politica_internacional": {
+      "label": "Economía Política Internacional",
+      "reference_authors": ["Karl Marx", "Lenin", "Susan Strange", "Robert Cox"],
+      "variables": ["Capital", "Dependencia", "Comercio", "Recursos", "Finanzas", "Infraestructuras", "Cadenas de suministro", "Control tecnológico"]
+    },
+    "constructivismo": {
+      "label": "Constructivismo",
+      "reference_authors": ["Alexander Wendt", "Nicholas Onuf", "Martha Finnemore"],
+      "variables": ["Identidades", "Narrativas", "Discursos", "Normas internacionales", "Legitimidad", "Construcción de amenazas", "Representaciones del enemigo"]
+    },
+    "teoria_critica": {
+      "label": "Teoría Crítica",
+      "reference_authors": ["Robert Cox", "Antonio Gramsci", "Perspectivas críticas poscoloniales"],
+      "variables": ["Hegemonía", "Desigualdad", "Colonialidad", "Concentración del conocimiento", "Relaciones de dominación", "Transformación del orden internacional"]
+    }
+  },
+  "relevance_levels": [
+    "1_alta",
+    "2_media",
+    "3_contextual",
+    "4_sin_relevancia"
+  ],
+  "actor_types": [
+    "estado",
+    "organizacion_internacional",
+    "empresa",
+    "institucion_financiera",
+    "organizacion_social",
+    "actor_no_estatal"
+  ],
+  "relation_types": [
+    "cooperacion",
+    "competencia",
+    "dependencia",
+    "alianza",
+    "conflicto",
+    "intercambio_comercial",
+    "influencia"
+  ],
+  "scenario_types": [
+    "continuidad",
+    "escalada",
+    "desescalada",
+    "transformacion_estructural"
+  ]
+}

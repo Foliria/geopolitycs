@@ -1,0 +1,25 @@
+{
+  "infrastructure_id": "infra_panama",
+  "slug": "canal-de-panama",
+  "name": "Canal de Panamá",
+  "code": "NODO 04 · CENTROAMÉRICA",
+  "category": "canal",
+  "region": "america-latina",
+  "summary": "Vía interoceánica de 82 km que conecta el Atlántico con el Pacífico mediante esclusas alimentadas por agua dulce.",
+  "strategic_importance": "Puente estratégico entre las costas de América y las cadenas comerciales del Pacífico.",
+  "flows_and_resources": "~5% del comercio marítimo global",
+  "risks_and_uncertainties": "Sequías asociadas a El Niño que reducen el calado disponible",
+  "key_actors": [
+    "Panamá",
+    "Estados Unidos",
+    "China"
+  ],
+  "geojson": {
+    "type": "Point",
+    "coordinates": [
+      -79.68,
+      9.08
+    ]
+  },
+  "baseline_timeline": []
+}

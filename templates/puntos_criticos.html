@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+  <main class="section">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Portada</a> / <span>Puntos Críticos</span>
+      </div>
+      <div class="section-head">
+        <div>
+          <span class="kicker">GEOGRAFÍA DEL PODER</span>
+          <h1>Puntos críticos del comercio y la energía</h1>
+          <p>Selecciona un nodo estratégico para consultar su volumen de tránsito, riesgos geopolíticos y actores involucrados.</p>
+        </div>
+      </div>
+
+      <div class="chokepoints-grid">
+        <div class="choke-list">
+          <button class="choke-btn active" type="button" data-choke="malaca">
+            <span class="kicker">01 · ASIA</span>
+            <strong>Estrecho de Malaca</strong>
+            <small>Conector entre el Índico y el Pacífico</small>
+          </button>
+          <button class="choke-btn" type="button" data-choke="ormuz">
+            <span class="kicker">02 · GOLFO PÉRSICO</span>
+            <strong>Estrecho de Ormuz</strong>
+            <small>Arteria energética de hidrocarburos</small>
+          </button>
+          <button class="choke-btn" type="button" data-choke="suez">
+            <span class="kicker">03 · MAR ROJO</span>
+            <strong>Canal de Suez y Bab el-Mandeb</strong>
+            <small>Ruta directa Europa - Asia</small>
+          </button>
+          <button class="choke-btn" type="button" data-choke="panama">
+            <span class="kicker">04 · AMÉRICA</span>
+            <strong>Canal de Panamá</strong>
+            <small>Puente interoceánico</small>
+          </button>
+        </div>
+        <div class="choke-panel" id="choke-panel" aria-live="polite"></div>
+      </div>
+    </div>
+  </main>
+{% endblock %}

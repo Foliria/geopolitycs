@@ -1,0 +1,263 @@
+{% extends "base.html" %}
+{% block content %}
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación">
+      <a href="../index.html">Portada</a> /
+      <a href="../regiones/{{ event.primary_region }}.html">{{ event.region_label }}</a> /
+      <span>{{ 'Ficha editorial' if event.schema_version == 3 else 'Artículo' }}</span>
+    </nav>
+
+    <div class="article-layout">
+      <article>
+        <header class="article-header">
+          <div class="meta-line">
+            <span class="kicker">{{ event.region_label }}</span>
+            <span>{{ event.event_date }} · {{ event.read_time }}</span>
+            {%- if event.relevance_level %}
+            <span class="badge-meta">Relevancia: {{ event.relevance_level }}</span>
+            {%- endif %}
+            {%- if event.schema_version == 3 %}
+            <span class="badge-meta">ID: {{ event.event_id }}</span>
+            {%- endif %}
+          </div>
+          <h1>{{ event.headline }}</h1>
+          <p class="article-deck">{{ event.event_summary }}</p>
+        </header>
+
+        <div class="article-prose">
+          {%- if event.schema_version == 3 and analysis %}
+          {# =================================================================== #}
+          {# FICHA EDITORIAL ESTRUCTURADA v3 (14 SECCIONES · 4 CAPAS EPISTÉMICAS) #}
+          {# =================================================================== #}
+
+          <section class="epistemic-band band-journalism" aria-labelledby="sec-hechos">
+            <span class="band-tag">CAPA 1 · INFORMACIÓN PERIODÍSTICA</span>
+            <h2 id="sec-hechos">Acontecimiento y resumen informativo</h2>
+            <p>{{ event.informative_summary or event.event_summary }}</p>
+
+            <h3>Hechos corroborados</h3>
+            {%- set corroborated = event.claims | selectattr('epistemic_status', 'equalto', 'hecho_corroborado') | list %}
+            {%- if corroborated %}
+            <ul>
+              {%- for c in corroborated %}
+              <li>{{ c.text }}{% if c.attribution %} <em>({{ c.attribution }})</em>{% endif %}</li>
+              {%- endfor %}
+            </ul>
+            {%- else %}
+            <p>Sin hechos corroborados por múltiples fuentes independientes en esta versión.</p>
+            {%- endif %}
+
+            <h3>Información no corroborada o en disputa</h3>
+            {%- set uncorroborated = event.claims | rejectattr('epistemic_status', 'equalto', 'hecho_corroborado') | list %}
+            {%- if uncorroborated %}
+            <ul>
+              {%- for c in uncorroborated %}
+              <li><strong>[{{ c.epistemic_status }}]</strong> {{ c.text }}{% if c.attribution %} <em>({{ c.attribution }})</em>{% endif %}</li>
+              {%- endfor %}
+            </ul>
+            {%- else %}
+            <p>No se registran afirmaciones no corroboradas adicionales.</p>
+            {%- endif %}
+          </section>
+
+          <section class="epistemic-band band-analysis" aria-labelledby="sec-contexto">
+            <span class="band-tag">CAPA 2 · ANÁLISIS GEOPOLÍTICO Y CONTEXTO</span>
+            <h2 id="sec-contexto">Actores, intereses estratégicos y contexto histórico</h2>
+            {%- if event.actor_names %}
+            <p><strong>Actores involucrados:</strong> {{ event.actor_names | join(', ') }}</p>
+            {%- endif %}
+
+            {%- if analysis.strategic_interests %}
+            <h3>Intereses estratégicos</h3>
+            <ul>
+              {%- for item in analysis.strategic_interests %}
+              <li><strong>{{ item.actor_name }}:</strong> {{ item.interes }}</li>
+              {%- endfor %}
+            </ul>
+            {%- endif %}
+
+            <h3>Contexto histórico (separado del acontecimiento actual)</h3>
+            {%- if analysis.historical_context.antecedentes %}
+            <ul>
+              {%- for ant in analysis.historical_context.antecedentes %}
+              <li>{{ ant }}</li>
+              {%- endfor %}
+            </ul>
+            {%- endif %}
+            {%- if analysis.historical_context.cronologia %}
+            <ol class="timeline-list">
+              {%- for hito in analysis.historical_context.cronologia %}
+              <li><strong>{{ hito.date }}:</strong> {{ hito.milestone }}</li>
+              {%- endfor %}
+            </ol>
+            {%- endif %}
+
+            {%- if event.strategic_geography.descripcion or event.strategic_geography.ubicaciones %}
+            <h3>Geografía estratégica</h3>
+            {%- if event.strategic_geography.ubicaciones %}
+            <p><strong>Ubicaciones:</strong> {{ event.strategic_geography.ubicaciones | join(', ') }}</p>
+            {%- endif %}
+            {%- if event.strategic_geography.descripcion %}
+            <p>{{ event.strategic_geography.descripcion }}</p>
+            {%- endif %}
+            {%- endif %}
+          </section>
+
+          <section class="epistemic-band band-theory" aria-labelledby="sec-teorias">
+            <span class="band-tag">CAPA 3 · INTERPRETACIÓN TEÓRICA MULTIDIMENSIONAL</span>
+            <h2 id="sec-teorias">Cuatro perspectivas de Relaciones Internacionales</h2>
+            <p><em>Cada escuela ofrece una lectura analítica distinta basada en la evidencia disponible; ninguna se presenta como verdad absoluta.</em></p>
+            <div class="policy-grid">
+              {%- for key, label in theory_labels %}
+              {%- set persp = analysis.theoretical_perspectives.get(key) %}
+              <div class="policy-card">
+                <h3>{{ label }}</h3>
+                {%- if persp and persp.evidencia_suficiente %}
+                <p><strong>Pregunta analítica:</strong> {{ persp.pregunta_analitica }}</p>
+                <p><strong>Conceptos:</strong> {{ persp.conceptos_utilizados | join(', ') }}</p>
+                <p><strong>Interpretación:</strong> {{ persp.interpretacion }}</p>
+                <p><strong>Limitaciones:</strong> {{ persp.limitaciones }}</p>
+                <p><strong>Explicaciones alternativas:</strong> {{ persp.explicaciones_alternativas }}</p>
+                {%- else %}
+                <p>Evidencia insuficiente en las fuentes disponibles para sostener una lectura rigurosa desde {{ label }}.</p>
+                {%- endif %}
+              </div>
+              {%- endfor %}
+            </div>
+          </section>
+
+          <section class="epistemic-band band-prospective" aria-labelledby="sec-escenarios">
+            <span class="band-tag">CAPA 4 · ESCENARIOS PROSPECTIVOS (NO ES PREDICCIÓN)</span>
+            <h2 id="sec-escenarios">Posibles escenarios y nivel de confianza</h2>
+            {%- if analysis.prospective_scenarios %}
+            <div class="policy-grid">
+              {%- for sc in analysis.prospective_scenarios %}
+              <div class="policy-card">
+                <h3>{{ sc.titulo or sc.tipo }}</h3>
+                {%- if sc.supuestos %}<p><strong>Supuestos:</strong> {{ sc.supuestos | join('; ') }}</p>{% endif %}
+                {%- if sc.indicadores_observables %}<p><strong>Indicadores observables:</strong> {{ sc.indicadores_observables | join('; ') }}</p>{% endif %}
+                {%- if sc.posibles_consecuencias %}<p><strong>Posibles consecuencias:</strong> {{ sc.posibles_consecuencias | join('; ') }}</p>{% endif %}
+                {%- if sc.incertidumbres %}<p><strong>Incertidumbres:</strong> {{ sc.incertidumbres | join('; ') }}</p>{% endif %}
+              </div>
+              {%- endfor %}
+            </div>
+            {%- endif %}
+
+            <div class="policy-note">
+              <h3>Nivel de confianza, limitaciones y trazabilidad</h3>
+              <p><strong>Nivel de confianza:</strong> {{ analysis.confidence_and_limits.nivel_confianza }} · <strong>Versión del análisis:</strong> v{{ analysis.version_number }} · <strong>Última actualización:</strong> {{ event.updated_at }}</p>
+              {%- if analysis.confidence_and_limits.nota_metodologica %}
+              <p>{{ analysis.confidence_and_limits.nota_metodologica }}</p>
+              {%- endif %}
+              {%- if analysis.confidence_and_limits.vacios_informacion %}
+              <ul>
+                {%- for gap in analysis.confidence_and_limits.vacios_informacion %}
+                <li>{{ gap }}</li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
+            </div>
+          </section>
+
+          {%- else %}
+          {# =================================================================== #}
+          {# FICHA LEGADA / SCHEMA v0, v1, v2 (COMPATIBILIDAD TOTAL PRESERVADA)  #}
+          {# =================================================================== #}
+          {%- if event.schema_version in (1, 2) %}
+          <p class="editorial-label"><strong>Reporte e interpretación:</strong> el contenido automatizado parte de titulares y metadatos RSS; no sustituye la lectura y verificación de las fuentes completas.</p>
+          {%- endif %}
+          {%- for paragraph in event.body %}
+          <p>{{ paragraph }}</p>
+          {%- endfor %}
+          {%- if event.selection_reason %}
+          <p class="selection-reason"><strong>Razón de selección:</strong> {{ event.selection_reason }}</p>
+          {%- endif %}
+          {%- if event.coverage_reports %}
+          <section class="coverage-reports" aria-labelledby="coverage-title">
+            <h2 id="coverage-title">Qué reportan las fuentes</h2>
+            <p>Se muestran los titulares RSS atribuidos a cada medio; no se reproducen sus descripciones ni se presentan como verificación independiente.</p>
+            <ul>
+              {%- for report in event.coverage_reports %}
+              <li><strong>{{ report.medio }}</strong>: <a href="{{ report.url }}" target="_blank" rel="noopener noreferrer">{{ report.titular }}</a></li>
+              {%- endfor %}
+            </ul>
+          </section>
+          {%- endif %}
+          {%- if event.perspectives %}
+          <section class="policy-section" aria-labelledby="perspectives-title">
+            <h2 id="perspectives-title">Encuadres en los titulares</h2>
+            <div class="policy-grid">
+              {%- for item in event.perspectives %}
+              <div class="policy-card">
+                <h3>{{ item.label }} · {{ item.medio }}</h3>
+                <p><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.titular }}</a></p>
+              </div>
+              {%- endfor %}
+            </div>
+            <p>Los titulares permiten comparar encuadres; no bastan para afirmar que los medios sostienen perspectivas editoriales distintas.</p>
+          </section>
+          {%- endif %}
+          {%- if event.legacy_analysis_lenses %}
+          <section class="analysis-lenses" aria-labelledby="analysis-lenses-title">
+            <h2 id="analysis-lenses-title">Dos lentes de análisis</h2>
+            <div class="policy-grid">
+              <div class="policy-card"><h3>Lente realista</h3><p>{{ event.legacy_analysis_lenses.realista }}</p></div>
+              <div class="policy-card"><h3>Lente liberal</h3><p>{{ event.legacy_analysis_lenses.liberal }}</p></div>
+            </div>
+            <div class="policy-note">
+              <h3>Síntesis basada en evidencia</h3>
+              <p>{{ event.legacy_analysis_lenses.sintesis }}</p>
+              <p><strong>Interpretación editorial; no es un hecho verificado.</strong></p>
+            </div>
+          </section>
+          {%- endif %}
+          {%- endif %}
+
+          {# FUENTES ORIGINALES (COMÚN A TODAS LAS VERSIONES) #}
+          <aside class="source-box" aria-label="Fuentes y agencias consultadas">
+            {%- if event.sources %}
+            <h2>Fuentes originales y enlazadas</h2>
+            <ul>
+              {%- for src in event.sources %}
+              <li>
+                {%- if src.url %}
+                <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.publisher_name }}</a>
+                {%- else %}
+                {{ src.publisher_name }}
+                {%- endif %}
+                <span>({{ src.legacy_tipo or src.source_tier }}{% if src.shared_agency %}; cable/origen: {{ src.shared_agency }}{% endif %})</span>
+              </li>
+              {%- endfor %}
+            </ul>
+            <p><strong>Corroboración:</strong> {{ event.corroboration_level | replace('_', ' ') }}.</p>
+            {%- else %}
+            <strong>Archivo histórico con trazabilidad limitada:</strong> sin URL de fuente verificable registrada.
+            {%- endif %}
+          </aside>
+
+          {%- if event.corrections %}
+          <aside class="source-box" aria-label="Historial de correcciones">
+            <h2>Historial de correcciones</h2>
+            <ul>
+              {%- for corr in event.corrections %}
+              <li><strong>{{ corr.date_utc }}</strong> [{{ corr.correction_type }} · {{ corr.field_changed }}]: {{ corr.reason }} ({{ corr.author }})</li>
+              {%- endfor %}
+            </ul>
+          </aside>
+          {%- endif %}
+        </div>
+      </article>
+
+      <aside class="sidebar-briefs" aria-label="Lecturas relacionadas">
+        <h2>Lecturas relacionadas</h2>
+        {%- for r in related %}
+        <article class="brief-item">
+          <span class="kicker">{{ r.region_label }}</span>
+          <h3><a href="{{ r.slug }}.html">{{ r.headline }}</a></h3>
+          <p>{{ r.event_date }}</p>
+        </article>
+        {%- endfor %}
+      </aside>
+    </div>
+  </main>
+{% endblock %}

@@ -1,0 +1,26 @@
+{
+  "infrastructure_id": "infra_suez",
+  "slug": "canal-de-suez",
+  "name": "Canal de Suez y Bab el-Mandeb",
+  "code": "NODO 03 · EGIPTO / MAR ROJO",
+  "category": "canal",
+  "region": "oriente-medio",
+  "summary": "Eje marítimo que une el Mediterráneo con el océano Índico, evitando rodear África por el Cabo de Buena Esperanza.",
+  "strategic_importance": "Ruta directa Europa–Asia clave para el tráfico de contenedores, energía y cereales.",
+  "flows_and_resources": "~12% del comercio mundial y ~30% del tráfico de contenedores",
+  "risks_and_uncertainties": "Inseguridad en el Mar Rojo y desvíos de +10 a 14 días",
+  "key_actors": [
+    "Egipto",
+    "Yemen",
+    "Arabia Saudita",
+    "Unión Europea"
+  ],
+  "geojson": {
+    "type": "Point",
+    "coordinates": [
+      32.34,
+      30.58
+    ]
+  },
+  "baseline_timeline": []
+}
