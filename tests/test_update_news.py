@@ -1,6 +1,4 @@
 from io import BytesIO
-from datetime import datetime, timedelta, timezone
-from email.utils import format_datetime
 import tempfile
 import unittest
 from pathlib import Path
@@ -15,13 +13,6 @@ class NewsAggregationTests(unittest.TestCase):
             "La ejecución por fusilamiento de Nidal Hasan se reprograma al sábado. "
             "Las autoridades de Estados Unidos aplazaron la ejecución de un condenado por un tiroteo "
             "en una base militar."
-        )
-
-        self.assertFalse(update_news.is_geopolitical(story))
-
-    def test_rejects_business_profile_without_cross_border_geopolitical_context(self):
-        story = (
-            "Cómo el fallecido magnate Warren Buffett se convirtió en el inversor más exitoso del mundo."
         )
 
         self.assertFalse(update_news.is_geopolitical(story))
@@ -49,150 +40,19 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertIn("disuasión", analysis)
         self.assertNotIn("formación de gobierno", analysis)
 
-    def test_includes_cultural_diplomacy_and_air_patrols_in_geopolitical_scope(self):
-        cultural_story = (
-            "La UNESCO reconoce patrimonio cultural inmaterial en varios países, "
-            "un ejemplo de diplomacia cultural y poder blando."
-        )
-        security_story = (
-            "Japón y China despliegan patrullas aéreas y cazas cerca de aguas disputadas."
-        )
-        business_story = (
-            "Jensen Huang comparece ante el Senado de EE. UU. por el caso Nvidia."
-        )
-        security_model_story = (
-            "El macrojuicio contra las maras en El Salvador plantea si se consolida el modelo "
-            "de seguridad de Bukele y por qué su réplica enfrenta límites fuera de El Salvador."
-        )
-
-        self.assertTrue(update_news.is_geopolitical(cultural_story))
-        self.assertIn("cultura", update_news._geopolitical_analysis(cultural_story))
-        self.assertTrue(update_news.is_geopolitical(security_story))
-        self.assertIn("cálculos de seguridad", update_news._geopolitical_analysis(security_story))
-        self.assertTrue(update_news.is_geopolitical(business_story))
-        self.assertTrue(update_news.is_geopolitical(security_model_story))
-
-    def test_includes_china_geoeconomics_and_indopacific_maritime_issues(self):
-        stories = [
-            "Pekín amplía los controles de exportación de tierras raras y semiconductores.",
-            "Beijing anuncia un nuevo tramo de la iniciativa Belt and Road.",
-            "China y Filipinas disputan la libertad de navegación en el mar de China Meridional.",
-        ]
-
-        for story in stories:
-            with self.subTest(story=story):
-                self.assertTrue(update_news.is_geopolitical(story))
-                region, _, clear = update_news._region_confidence(story)
-                self.assertEqual(region, "indo-pacifico")
-                self.assertTrue(clear)
-
-        analysis = update_news._geopolitical_analysis(stories[0])
-        self.assertIn("cadenas de suministro", analysis)
-        self.assertIn("autonomía estratégica", analysis)
-        self.assertIn(
-            "economía y dependencias estratégicas",
-            update_news._selection_reason(stories[0]),
-        )
-
-        maritime_analysis = update_news._geopolitical_analysis(stories[2])
-        self.assertIn("soberanía", maritime_analysis)
-        lenses = update_news._analysis_lenses(stories[2])
-        self.assertIn("poder, alianzas o soberanía", lenses["realista"])
-        self.assertIn("instituciones, normas o acuerdos", lenses["liberal"])
-
-    def test_classifies_africa_and_transregional_topics_without_forcing_a_region(self):
-        african_story = (
-            "Nigeria y la Unión Africana coordinan ayuda humanitaria ante una crisis de seguridad."
-        )
-        global_story = (
-            "Los BRICS debaten la multipolaridad y una reforma del orden internacional."
-        )
-
-        self.assertEqual(update_news._region_confidence(african_story)[0], "africa")
-        self.assertEqual(update_news.classify_region(global_story)[0], "global")
-        self.assertIn("Salud y medicamentos", update_news._geopolitical_categories(
-            "El suministro internacional de medicamentos esenciales enfrenta restricciones."
-        ))
-        self.assertIn("Armamentos y control de armas", update_news._geopolitical_categories(
-            "La carrera armamentista y el control de armamento dominan el debate."
-        ))
-
-    def test_china_region_alias_alone_does_not_make_a_story_geopolitical(self):
-        story = "Pekín inaugura un festival de cine y un restaurante chino."
-
-        self.assertFalse(update_news.is_geopolitical(story))
-
-    def test_classifies_guatemala_and_panama_as_latin_america_not_china(self):
-        story = (
-            "La UNESCO reconoce recados mayas y cocina china, además de tradiciones de Guatemala y Panamá."
-        )
-
-        self.assertEqual(update_news.classify_region(story)[0], "america-latina")
-        self.assertEqual(update_news._region_confidence(story), ("america-latina", 4, True))
-
-    def test_corrects_only_objectively_misclassified_legacy_region(self):
-        article = {
-            "slug": "unesco-guatemala-panama",
-            "title": "UNESCO reconoce recados mayas, cocina china y el Cristo Negro de Esquipulas",
-            "excerpt": "Tradiciones de Guatemala y Panamá reciben reconocimiento cultural.",
-            "region": "indo-pacifico",
-            "region_label": "Indo-Pacífico",
-        }
-
-        corrections = update_news._correct_legacy_regions([article])
-
-        self.assertEqual(article["region"], "america-latina")
-        self.assertEqual(article["region_label"], "América Latina")
-        self.assertEqual(len(corrections), 1)
-        self.assertIn("Guatemala y Panamá", corrections[0]["motivo"])
-
-    def test_refreshes_existing_analysis_without_claiming_unregistered_sources(self):
-        article = {
-            "title": "Japón y China despliegan patrullas aéreas",
-            "excerpt": "Ambos países movilizaron aviones de combate cerca de aguas disputadas.",
-            "source_name": "BBC Mundo",
-            "source_url": "https://example.com/bbc",
-            "body": [
-                "La cobertura archivada describe las patrullas.",
-                "Contraste de cobertura: se encontraron reportes en medios.",
-                "Lectura geopolítica provisional: análisis anterior.",
-            ],
-        }
-
-        refreshed = update_news._refresh_article_analysis(article)
-        refreshed_again = update_news._refresh_article_analysis(article)
-
-        self.assertEqual(refreshed["body"], refreshed_again["body"])
-        self.assertEqual(refreshed["body"][0], "La cobertura archivada describe las patrullas.")
-        self.assertIn("fuente unica", refreshed["body"][-2])
-        self.assertIn("Relevancia geopolítica", refreshed["body"][-1])
-
-    def test_article_source_url_fallback_is_used_when_sources_have_no_links(self):
-        sources = update_news._article_sources({
-            "title": "Titular",
-            "source_name": "Fuente principal",
-            "source_url": "https://example.org/report",
-            "sources": [{"medio": "Medio sin URL"}],
-        })
-
-        self.assertEqual(
-            [source["url"] for source in sources if source["url"]],
-            ["https://example.org/report"],
-        )
-
     def test_groups_reports_about_the_same_event(self):
         reports = [
             {
                 "title": "China inicia ejercicios militares cerca de Taiwán",
-                "description": "China despliega ejercicios militares en aguas próximas a Taiwán; el Ministerio de Defensa taiwanés alerta.",
+                "description": "Las maniobras se realizan en aguas próximas a la isla.",
                 "source_name": "BBC Mundo",
                 "link": "https://example.com/bbc",
             },
             {
-                "title": "Pekín despliega maniobras navales frente a Taiwán",
-                "description": "El Ministerio de Defensa de Taiwán detectó ejercicios militares de China cerca de la isla.",
+                "title": "Taiwán alerta por maniobras militares de China",
+                "description": "Los ejercicios comenzaron cerca de la isla y elevan la tensión.",
                 "source_name": "DW Español",
-                "link": "https://dw.example/dw",
+                "link": "https://example.com/dw",
             },
         ]
 
@@ -219,121 +79,7 @@ class NewsAggregationTests(unittest.TestCase):
 
         self.assertEqual(len(update_news._group_feed_items(reports)), 2)
 
-    def test_does_not_merge_matching_headlines_when_reported_years_conflict(self):
-        first = {
-            "title": "China anuncia ejercicios militares cerca de Taiwán en 2025",
-            "description": "Las maniobras se realizan en aguas próximas a la isla.",
-            "source_name": "BBC Mundo",
-            "link": "https://bbc.example/2025",
-        }
-        second = {
-            "title": "China anuncia ejercicios militares cerca de Taiwán en 2026",
-            "description": "Las maniobras se realizan en aguas próximas a la isla.",
-            "source_name": "DW Español",
-            "link": "https://dw.example/2026",
-        }
-
-        self.assertFalse(update_news._same_story(first, second))
-        self.assertEqual(len(update_news._group_feed_items([first, second])), 2)
-
-    def test_does_not_merge_similar_headlines_about_different_events(self):
-        reports = [
-            {
-                "title": "China aumenta aranceles a importaciones de Estados Unidos",
-                "description": "China aumentó aranceles a productos agrícolas estadounidenses.",
-                "source_name": "Reuters",
-                "link": "https://www.reuters.com/world/china-tariffs",
-            },
-            {
-                "title": "China prueba un nuevo misil junto a Taiwán",
-                "description": "China realizó pruebas de misiles en aguas cercanas a Taiwán.",
-                "source_name": "Reuters",
-                "link": "https://www.reuters.com/world/china-missile",
-            },
-        ]
-
-        self.assertEqual(len(update_news._group_feed_items(reports)), 2)
-
-    def test_groups_same_event_reports_with_shared_wire_origin(self):
-        reports = [
-            {
-                "title": "China inicia ejercicios militares cerca de Taiwán",
-                "description": "China despliega ejercicios militares en aguas próximas a Taiwán.",
-                "source_name": "Reuters",
-                "link": "https://www.reuters.com/world/china-taiwan-drills-1",
-            },
-            {
-                "title": "Pekín despliega maniobras navales frente a Taiwán",
-                "description": "Reportes de Reuters describen ejercicios militares de China cerca de Taiwán.",
-                "source_name": "Medio asociado",
-                "link": "https://www.reuters.com/world/china-taiwan-drills-2",
-            },
-        ]
-
-        groups = update_news._group_feed_items(reports)
-
-        self.assertEqual(len(groups), 1)
-        self.assertEqual(len(groups[0]), 2)
-        self.assertEqual(update_news._shared_agency(reports[0]), "Reuters")
-        self.assertEqual(update_news._shared_agency(reports[1]), "Reuters")
-
-    def test_corroboration_requires_verified_independent_origins(self):
-        unknown_sources = [
-            {
-                "url": "https://bbc.example/story",
-                "medio": "BBC Mundo",
-                "tipo": "medio-secundario",
-                "agenciaCompartida": "",
-                "independiente": False,
-                "independenciaVerificada": False,
-            },
-            {
-                "url": "https://dw.example/story",
-                "medio": "DW Español",
-                "tipo": "medio-secundario",
-                "agenciaCompartida": "",
-                "independiente": False,
-                "independenciaVerificada": False,
-            },
-        ]
-        self.assertEqual(
-            update_news._corroboration_status(unknown_sources)[0],
-            "independencia_no_verificada",
-        )
-
-        independently_verified = [
-            {**source, "independiente": True, "independenciaVerificada": True}
-            for source in unknown_sources
-        ]
-        self.assertEqual(
-            update_news._corroboration_status(independently_verified)[0],
-            "independiente",
-        )
-
-    def test_records_distinct_source_headlines_as_attributed_encodings(self):
-        group = [
-            {
-                "title": "China inicia ejercicios militares cerca de Taiwán",
-                "description": "China anuncia maniobras navales.",
-                "source_name": "Medio A",
-                "link": "https://a.example/story",
-            },
-            {
-                "title": "Taiwán alerta tras maniobras navales de Pekín",
-                "description": "Taiwán informa de ejercicios militares chinos.",
-                "source_name": "Medio B",
-                "link": "https://b.example/story",
-            },
-        ]
-
-        perspectives = update_news._distinct_perspectives(group)
-
-        self.assertEqual([item["label"] for item in perspectives], ["Perspectiva A", "Perspectiva B"])
-        self.assertEqual([item["medio"] for item in perspectives], ["Medio A", "Medio B"])
-
     def test_fetches_all_feeds_before_limiting_new_articles(self):
-        publication_date = format_datetime(datetime.now(timezone.utc))
-
         def fake_urlopen(request, timeout):
             source_index = next(
                 index for index, (_, url) in enumerate(update_news.RSS_FEEDS)
@@ -343,7 +89,6 @@ class NewsAggregationTests(unittest.TestCase):
               <title>China inicia ejercicios militares cerca de Taiwán</title>
               <description>Las maniobras se realizan en aguas próximas a la isla.</description>
               <link>https://source{source_index}.example/noticia</link>
-              <pubDate>{publication_date}</pubDate>
             </item></channel></rss>"""
             return BytesIO(xml.encode("utf-8"))
 
@@ -353,154 +98,6 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertEqual(urlopen.call_count, len(update_news.RSS_FEEDS))
         self.assertEqual(len(articles), 1)
         self.assertEqual(len(articles[0]["sources"]), len(update_news.RSS_FEEDS))
-        self.assertEqual(articles[0]["nivel_triangulacion"], "Alto")
-        self.assertEqual(articles[0]["editorial_schema_version"], 2)
-
-    def test_requires_dates_and_independent_geographies_for_feed_corroboration(self):
-        reports = [
-            {
-                "title": "China inicia ejercicios militares cerca de Taiwán",
-                "description": "Las maniobras se realizan en aguas próximas a la isla.",
-                "source_name": "BBC Mundo",
-                "link": "https://bbc.example/noticia",
-                "source_country": "GB",
-                "publisher_id": "bbc",
-                "published_at": update_news._parse_published_at("Wed, 11 Feb 2026 10:00:00 +0000"),
-                "source_type": "medio-secundario",
-            },
-            {
-                "title": "Taiwán alerta por maniobras militares de China",
-                "description": "Los ejercicios comenzaron cerca de la isla.",
-                "source_name": "DW Español",
-                "link": "https://dw.example/noticia",
-                "source_country": "DE",
-                "publisher_id": "dw",
-                "published_at": update_news._parse_published_at("Wed, 11 Feb 2026 12:00:00 +0000"),
-                "source_type": "medio-secundario",
-            },
-        ]
-
-        approved, level, _ = update_news._assess_group_triangulation(reports)
-
-        self.assertTrue(approved)
-        self.assertEqual(level, "Alto")
-
-        reports[1]["published_at"] = None
-        approved, level, explanation = update_news._assess_group_triangulation(reports)
-
-        self.assertFalse(approved)
-        self.assertEqual(level, "Bajo")
-        self.assertIn("Faltan fechas", explanation)
-
-    def test_does_not_count_shared_news_agency_as_independent_corroboration(self):
-        reports = [
-            {
-                "title": "China inicia ejercicios militares cerca de Taiwán",
-                "description": "Las maniobras se realizan en aguas próximas a la isla.",
-                "source_name": "BBC Mundo",
-                "link": "https://bbc.example/noticia",
-                "source_country": "GB",
-                "publisher_id": "bbc",
-                "published_at": update_news._parse_published_at("Wed, 11 Feb 2026 10:00:00 +0000"),
-                "agenciaCompartida": "Reuters",
-                "source_type": "medio-secundario",
-            },
-            {
-                "title": "Taiwán alerta por maniobras militares de China",
-                "description": "Los ejercicios comenzaron cerca de la isla.",
-                "source_name": "DW Español",
-                "link": "https://dw.example/noticia",
-                "source_country": "DE",
-                "publisher_id": "dw",
-                "published_at": update_news._parse_published_at("Wed, 11 Feb 2026 12:00:00 +0000"),
-                "agenciaCompartida": "Reuters",
-                "source_type": "medio-secundario",
-            },
-        ]
-
-        approved, _, explanation = update_news._assess_group_triangulation(reports)
-
-        self.assertFalse(approved)
-        self.assertIn("origen", explanation)
-
-    def test_triangulation_requires_a_different_country_and_maximum_48_hours(self):
-        publication_date = update_news._parse_published_at(
-            "Wed, 11 Feb 2026 10:00:00 +0000"
-        )
-        reports = [
-            {
-                "title": "China inicia ejercicios militares cerca de Taiwán",
-                "description": "Las maniobras se realizan en aguas próximas a la isla.",
-                "source_name": "BBC Mundo",
-                "link": "https://bbc.example/noticia",
-                "source_country": "GB",
-                "publisher_id": "bbc",
-                "published_at": publication_date,
-                "source_type": "medio-secundario",
-            },
-            {
-                "title": "Taiwán alerta por maniobras militares de China",
-                "description": "Los ejercicios comenzaron cerca de la isla.",
-                "source_name": "DW Español",
-                "link": "https://dw.example/noticia",
-                "source_country": "DE",
-                "publisher_id": "dw",
-                "published_at": publication_date + timedelta(hours=48),
-                "source_type": "medio-secundario",
-            },
-        ]
-
-        approved, _, _ = update_news._assess_group_triangulation(reports)
-        self.assertTrue(approved)
-
-        reports[1]["source_country"] = "GB"
-        approved, level, explanation = update_news._assess_group_triangulation(reports)
-        self.assertTrue(approved)
-        self.assertEqual(level, "Medio")
-        self.assertIn("revisión editorial", explanation)
-
-        reports[1]["source_country"] = None
-        approved, _, _ = update_news._assess_group_triangulation(reports)
-        self.assertFalse(approved)
-
-        reports[1]["source_country"] = "DE"
-        reports[1]["published_at"] = publication_date + timedelta(hours=48, seconds=1)
-        approved, _, explanation = update_news._assess_group_triangulation(reports)
-        self.assertFalse(approved)
-        self.assertIn("48 horas", explanation)
-
-    def test_primary_source_must_match_the_same_story_and_time_window(self):
-        media = {
-            "title": "ONU anuncia acuerdo de cese al fuego en Ucrania tras negociaciones con Rusia",
-            "description": "El acuerdo fue anunciado tras negociaciones entre Rusia y Ucrania.",
-            "source_name": "BBC Mundo",
-            "link": "https://bbc.example/ceasefire",
-            "source_country": "GB",
-            "publisher_id": "bbc",
-            "published_at": update_news._parse_published_at(
-                "Wed, 11 Feb 2026 10:00:00 +0000"
-            ),
-            "source_type": "medio-secundario",
-        }
-        official = {
-            "title": "Comunicado de la ONU sobre el acuerdo de cese al fuego en Ucrania",
-            "description": "La ONU informa sobre el acuerdo entre Rusia y Ucrania.",
-            "source_name": "ONU Comunicados",
-            "link": "https://press.un.org/ceasefire",
-            "publisher_id": "un-press",
-            "published_at": update_news._parse_published_at(
-                "Wed, 11 Feb 2026 12:00:00 +0000"
-            ),
-            "source_type": "comunicado-oficial",
-        }
-
-        approved, _, _ = update_news._assess_group_triangulation([media, official])
-        self.assertTrue(approved)
-
-        official["title"] = "La ONU publica un informe de derechos humanos en Ucrania"
-        official["description"] = "El informe describe observaciones sobre derechos humanos."
-        approved, _, _ = update_news._assess_group_triangulation([media, official])
-        self.assertFalse(approved)
 
     def test_does_not_publish_a_story_found_in_only_one_feed(self):
         first_feed_url = update_news.RSS_FEEDS[0][1]
@@ -515,41 +112,10 @@ class NewsAggregationTests(unittest.TestCase):
             </item></channel></rss>"""
             return BytesIO(xml.encode("utf-8"))
 
-        report = {}
         with patch("scripts.update_news.urllib.request.urlopen", side_effect=fake_urlopen):
-            articles = update_news.fetch_rss_news([], max_new=1, report=report)
+            articles = update_news.fetch_rss_news([], max_new=1)
 
         self.assertEqual(articles, [])
-        self.assertEqual(len(report["single_source_groups"]), 1)
-
-    def test_does_not_republish_an_event_already_in_the_archive(self):
-        existing = [{
-            "slug": "existing-taiwan-event",
-            "title": "China inicia ejercicios militares cerca de Taiwán",
-            "excerpt": "China despliega ejercicios militares en aguas próximas a Taiwán.",
-        }]
-
-        def fake_urlopen(request, timeout):
-            source_index = next(
-                index for index, (_, url) in enumerate(update_news.RSS_FEEDS)
-                if request.full_url == url
-            )
-            xml = f"""<rss><channel><item>
-              <title>Pekín despliega maniobras navales frente a Taiwán</title>
-              <description>China despliega ejercicios militares en aguas próximas a Taiwán; el Ministerio de Defensa taiwanés alerta.</description>
-              <link>https://source{source_index}.example/noticia</link>
-            </item></channel></rss>"""
-            return BytesIO(xml.encode("utf-8"))
-
-        report = {}
-        with patch("scripts.update_news.urllib.request.urlopen", side_effect=fake_urlopen):
-            articles = update_news.fetch_rss_news(existing, max_new=1, report=report)
-
-        self.assertEqual(articles, [])
-        self.assertTrue(any(
-            "China inicia ejercicios militares" in item["motivo"]
-            for item in report["duplicates_existing"]
-        ))
 
     def test_article_includes_sources_analysis_and_rendered_links(self):
         reports = [
@@ -568,20 +134,9 @@ class NewsAggregationTests(unittest.TestCase):
         ]
         article = update_news._build_story_article(reports, "2026-01-01")
 
-        self.assertEqual([source["medio"] for source in article["sources"]], ["BBC Mundo", "DW Español"])
-        self.assertEqual(article["editorial_schema_version"], 2)
-        self.assertTrue(article["id"])
-        self.assertEqual(article["region_principal"], article["region_label"])
-        self.assertIn("China", article["actores_clave"])
-        self.assertEqual(article["corroboration_status"], "multiples_enlaces_mismo_origen")
-        self.assertTrue({
-            "url", "medio", "tipo", "agenciaCompartida", "independiente"
-        }.issubset(article["sources"][0]))
-        self.assertIn("Corroboración:", article["body"][1])
-        self.assertIn("Triangulación:", article["body"][2])
-        self.assertIn("Relevancia geopolítica", article["body"][3])
-        self.assertIn("Sin evidencia suficiente para esta lente", article["analysis_lenses"]["liberal"])
-        self.assertIn("sintesis", article["analysis_lenses"])
+        self.assertEqual([source["name"] for source in article["sources"]], ["BBC Mundo", "DW Español"])
+        self.assertIn("Contraste de cobertura", article["body"][1])
+        self.assertIn("Relevancia geopolítica", article["body"][2])
 
         with tempfile.TemporaryDirectory() as output_dir:
             with patch.object(update_news, "ARTICLES_DIR", Path(output_dir)):
@@ -590,29 +145,7 @@ class NewsAggregationTests(unittest.TestCase):
 
         self.assertIn('href="https://example.com/bbc"', page)
         self.assertIn('href="https://example.com/dw"', page)
-        self.assertIn("Dos lentes de análisis", page)
-        self.assertIn("Razón de selección", page)
-        self.assertIn("Guía editorial", page)
         self.assertIn("Relevancia geopolítica", page)
-
-    def test_preserves_existing_article_html_during_daily_build(self):
-        article = {
-            "slug": "existing-article",
-            "title": "Artículo archivado",
-            "excerpt": "Texto existente",
-            "region": "europa-eurasia",
-            "region_label": "Europa y Eurasia",
-            "date": "2026-01-01",
-            "read_time": "3 min",
-            "body": ["No modificar"],
-        }
-
-        with tempfile.TemporaryDirectory() as output_dir:
-            article_path = Path(output_dir) / "existing-article.html"
-            article_path.write_text("página histórica sin cambios", encoding="utf-8")
-            with patch.object(update_news, "ARTICLES_DIR", Path(output_dir)):
-                update_news.build_article_pages([article])
-            self.assertEqual(article_path.read_text(encoding="utf-8"), "página histórica sin cambios")
 
 
 if __name__ == "__main__":

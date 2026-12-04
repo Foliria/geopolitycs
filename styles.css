@@ -671,63 +671,12 @@ a {
   color: var(--accent);
 }
 
-/* ---------------- Guía editorial ---------------- */
-.editorial-policy {
-  max-width: 900px;
-}
-
-.policy-section {
-  padding: 1.5rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.policy-section h2 {
-  margin-bottom: 0.8rem;
-}
-
-.policy-section p,
-.policy-section li,
-.policy-note {
-  line-height: 1.75;
-}
-
-.policy-section li + li {
-  margin-top: 0.45rem;
-}
-
-.policy-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin: 1.25rem 0;
-}
-
-.policy-card,
-.policy-note {
-  padding: 1rem 1.2rem;
-  background: var(--bg-alt);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-
-.policy-card h3 {
-  margin-top: 0;
-}
-
-.policy-note {
-  margin: 1.5rem 0 0;
-}
-
 /* ---------------- Responsive ---------------- */
 @media (max-width: 960px) {
   .lead-grid,
   .article-layout,
   .chokepoints-grid,
   .newsletter-box {
-    grid-template-columns: 1fr;
-  }
-
-  .policy-grid {
     grid-template-columns: 1fr;
   }
 

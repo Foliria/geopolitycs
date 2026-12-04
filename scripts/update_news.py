@@ -4,7 +4,6 @@ EJE GLOBAL — Generador multipágina SEO + Actualizador diario de noticias RSS.
 Uso:
   python scripts/update_news.py              # Descarga noticias RSS y reconstruye el sitio
   python scripts/update_news.py --build-only # Solo reconstruye las páginas HTML desde data/articles.json
-  python scripts/update_news.py --refresh-analysis # Actualiza el análisis de artículos ya publicados
 """
 
 from __future__ import annotations
@@ -14,14 +13,11 @@ import html
 import json
 import re
 import unicodedata
-import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urlparse
-from uuid import NAMESPACE_URL, uuid5
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "articles.json"
@@ -56,16 +52,6 @@ REGIONS = {
         "title": "Oriente Medio — Energía, Mar Rojo y Equilibrio Regional",
         "description": "Seguimiento estratégico del Golfo Pérsico, Estrecho de Ormuz, Mar Rojo, Bab el-Mandeb y diplomacia regional.",
     },
-    "africa": {
-        "label": "África",
-        "title": "África — Seguridad, Recursos y Gobernanza Regional",
-        "description": "Cobertura de seguridad, diplomacia, recursos, integración regional y relaciones internacionales en África.",
-    },
-    "global": {
-        "label": "Agenda global",
-        "title": "Agenda global — Orden Internacional y Gobernanza",
-        "description": "Temas transregionales sobre orden internacional, instituciones, multipolaridad y desafíos globales.",
-    },
 }
 
 RSS_FEEDS = [
@@ -73,32 +59,9 @@ RSS_FEEDS = [
     ("DW Español", "https://rss.dw.com/xml/rss-sp-all"),
     ("France 24 Español", "https://www.france24.com/es/rss"),
     ("ONU Noticias", "https://news.un.org/feed/subscribe/es/news/all/rss.xml"),
-    ("ONU Comunicados", "https://press.un.org/en/rss.xml"),
     ("EL PAÍS Internacional", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"),
     ("ABC Internacional", "https://www.abc.es/rss/feeds/abc_Internacional.xml"),
-    ("The Guardian World", "https://www.theguardian.com/world/rss"),
-    ("New York Times World", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
-    ("Euronews", "https://www.euronews.com/rss?level=theme&name=news"),
-    ("Defense One", "https://www.defenseone.com/rss/all/"),
-    ("The Moscow Times", "https://www.themoscowtimes.com/rss/news"),
-    ("Meduza", "https://meduza.io/rss/en/all"),
 ]
-
-FEED_PROFILES = {
-    "BBC Mundo": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario"},
-    "DW Español": {"country": "DE", "region": "Europa", "publisher": "dw", "type": "medio-secundario"},
-    "France 24 Español": {"country": "FR", "region": "Europa", "publisher": "france24", "type": "medio-secundario"},
-    "ONU Noticias": {"country": None, "region": "Internacional", "publisher": "un-news", "type": "medio-secundario"},
-    "ONU Comunicados": {"country": None, "region": "Internacional", "publisher": "un-press", "type": "comunicado-oficial"},
-    "EL PAÍS Internacional": {"country": "ES", "region": "Europa", "publisher": "elpais", "type": "medio-secundario"},
-    "ABC Internacional": {"country": "ES", "region": "Europa", "publisher": "abc", "type": "medio-secundario"},
-    "The Guardian World": {"country": "GB", "region": "Europa", "publisher": "guardian", "type": "medio-secundario"},
-    "New York Times World": {"country": "US", "region": "América del Norte", "publisher": "nyt", "type": "medio-secundario"},
-    "Euronews": {"country": "FR", "region": "Europa", "publisher": "euronews", "type": "medio-secundario"},
-    "Defense One": {"country": "US", "region": "América del Norte", "publisher": "defense-one", "type": "medio-secundario"},
-    "The Moscow Times": {"country": "NL", "region": "Europa", "publisher": "moscow-times", "type": "medio-secundario"},
-    "Meduza": {"country": "LV", "region": "Europa", "publisher": "meduza", "type": "medio-secundario"},
-}
 
 MATCH_STOP_WORDS = {
     "acerca", "ademas", "ahora", "algunos", "ante", "cada", "como", "con", "contra",
@@ -115,105 +78,39 @@ ANALYSIS_LENSES = [
         "Los cambios en los compromisos de disuasión pueden redefinir las garantías de seguridad entre aliados y el equilibrio estratégico europeo; habrá que comprobar qué compromisos concretos se acuerdan.",
     ),
     (
-        ("conflicto armado", "guerra", "invasion", "ataque militar", "misil", "ocupado", "tropas"),
-        "El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales.",
-    ),
-    (
-        (
-            "militar", "ataque", "guerra", "defensa", "otan", "misil", "armada",
-            "ejercicios", "maniobras", "frontera", "seguridad", "patrulla",
-            "avion de combate", "cazas", "aguas disputadas", "provocacion",
-        ),
+        ("militar", "ataque", "guerra", "defensa", "otan", "misil", "armada", "ejercicios", "maniobras", "frontera", "seguridad"),
         "Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo.",
-    ),
-    (
-        (
-            "mar de china meridional", "mar del sur de china", "mar de china oriental",
-            "estrecho de taiwan", "disputa maritima", "zona economica exclusiva",
-            "libertad de navegacion", "guardacostas", "zona gris",
-        ),
-        "Las disputas marítimas pueden afectar soberanía, control de rutas y libertad de navegación; su alcance jurídico y de seguridad requiere confirmar la ubicación, las acciones y las reglas aplicables.",
     ),
     (
         ("energia", "petroleo", "gas", "nuclear", "electricidad", "oleoducto", "ormuz"),
         "Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación.",
     ),
     (
-        (
-            "arancel", "comercio", "export", "import", "sancion", "inversion",
-            "mercado", "moneda", "deuda", "tierras raras", "mineral critico",
-            "minerales criticos", "control de exportacion", "controles de exportacion",
-            "politica industrial", "coercion economica", "desacoplamiento",
-        ),
-        "Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios.",
+        ("arancel", "comercio", "export", "import", "sancion", "inversion", "mercado", "moneda", "deuda"),
+        "La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios.",
     ),
     (
-        (
-            "tecnologia", "inteligencia artificial", "semiconductor", "chip", "datos",
-            "ciber", "telecomunic", "restriccion tecnologica", "control de exportacion",
-        ),
+        ("tecnologia", "inteligencia artificial", "semiconductor", "chip", "datos", "ciber", "telecomunic"),
         "El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten.",
     ),
     (
         ("cumbre", "negocia", "diplomacia", "tratado", "acuerdo", "embajador", "presidente", "ministro", "onu"),
         "La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables.",
     ),
-    (
-        ("diplomacia cultural", "intercambio cultural", "patrimonio cultural", "unesco", "poder blando", "soft power"),
-        "La cultura puede proyectar identidad e influencia y abrir espacios de diplomacia pública; el artículo no demuestra por sí solo un cambio de alineamientos, por lo que conviene observar la recepción y los acuerdos concretos.",
-    ),
-    (
-        ("ceo", "consejero delegado", "multinacional", "transnacional", "nvidia", "tsmc", "spacex", "tesla", "magnate"),
-        "La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria.",
-    ),
-    (
-        ("salud global", "cooperacion sanitaria", "pandemia", "oms", "hambruna", "crisis humanitaria", "refugiados"),
-        "La dimensión humanitaria o sanitaria puede exigir coordinación transfronteriza y afectar la estabilidad regional; el texto disponible no permite atribuir resultados sin datos sobre la respuesta y los actores involucrados.",
-    ),
-    (
-        ("modelo de seguridad", "regimen de excepcion", "replica fuera", "replica enfrenta", "exportar el modelo"),
-        "El debate sobre la posible réplica de un modelo de seguridad convierte una política doméstica en referencia regional; su influencia dependerá de límites legales, resultados verificables y decisiones de otros gobiernos.",
-    ),
 ]
 
 INTERNATIONAL_GEO_KEYWORDS = [
-    "geopolitic", "orden internacional", "multipolaridad", "multipolar",
-    "gobernanza global", "otan", "nato", "brics", "politica exterior", "relaciones exteriores",
+    "geopolitic", "otan", "nato", "brics", "politica exterior", "relaciones exteriores",
     "relaciones internacionales", "diplomaci", "cumbre", "tratado", "sancion", "arancel",
     "comercio internacional", "frontera", "disputa territorial", "ocupacion", "mar rojo",
     "ormuz", "malaca", "ruta maritima", "estrecho", "exportacion", "importacion",
-    "visado", "exencion de visado", "patrimonio cultural", "unesco",
-    "intercambio cultural", "poder blando", "soft power", "acuerdo de paz",
-    "replica fuera", "replica enfrenta", "exportar el modelo",
-    "seguridad climatica", "carrera armamentista", "control de armamento",
 ]
 
 STRATEGIC_GEO_KEYWORDS = [
     "guerra", "conflicto armado", "invasion", "ataque transfronterizo", "ataque militar",
     "ofensiva", "misil", "ejercicios militares", "maniobras militares", "operacion militar",
-    "ataque", "ocupado", "tropas", "patrulla", "avion de combate", "cazas",
     "seguridad regional", "seguridad internacional", "defensa regional", "energia", "petroleo",
-    "gas", "nuclear", "semiconductor", "chip", "litio", "mineral critico", "cadena de suministro",
-    "tecnologia espacial", "estacion espacial", "programa espacial", "espacial",
-    "mar de china meridional", "mar del sur de china", "mar de china oriental",
-    "estrecho de taiwan", "disputa maritima", "zona economica exclusiva",
-    "libertad de navegacion", "guardacostas", "zona gris",
-    "control de exportacion", "controles de exportacion", "restricciones de exportacion",
-    "restriccion tecnologica", "coercion economica", "presion economica",
-    "represalia comercial", "politica industrial", "subsidios industriales",
-    "tierras raras", "minerales criticos", "minerales estrategicos",
-    "desacoplamiento", "reduccion de riesgos", "derisking",
-    "belt and road", "franja y la ruta", "nueva ruta de la seda",
-    "corredor estrategico", "puerto estrategico", "inversion en infraestructura",
-    "carrera armamentista", "competencia armamentista", "control de armamento",
-    "arms race", "arms control", "exportacion de armas", "transferencia de armas",
-    "venta de armas", "gasto militar",
-    "hambruna", "famine", "inseguridad alimentaria", "crisis alimentaria",
-    "crisis humanitaria", "ayuda humanitaria", "refugiados", "desplazamiento transfronterizo",
-    "medicamentos esenciales", "acceso a medicamentos", "suministro de medicamentos",
-    "diplomacia de vacunas", "embargo de medicamentos", "restricciones a medicamentos",
-    "seguridad climatica", "transicion energetica", "agua transfronteriza",
-    "derechos humanos", "derecho internacional", "migracion transfronteriza",
+    "gas", "nuclear", "semiconductor", "litio", "mineral critico", "cadena de suministro",
 ]
 
 POLITICAL_CHANGE_KEYWORDS = [
@@ -228,204 +125,10 @@ GOVERNMENT_FORMATION_KEYWORDS = [
 
 REGION_KEYWORDS = {
     "norteamerica": ["estados unidos", "ee. uu.", "washington", "canadá", "canada", "ottawa", "norad", "pentágono", "casa blanca", "reserva federal"],
-    "indo-pacifico": [
-        "china", "republica popular china", "gobierno chino", "chino", "pekin", "beijing",
-        "xi jinping", "taiwán", "taiwan", "taipei", "estrecho de taiwan",
-        "mar de china meridional", "mar del sur de china", "mar de china oriental",
-        "japón", "japon", "corea", "india", "pacífico", "pacifico", "malaca",
-        "filipinas", "australia", "asean", "hong kong",
-    ],
+    "indo-pacifico": ["china", "taiwán", "taiwan", "japón", "japon", "corea", "india", "pacífico", "pacifico", "malaca", "filipinas", "australia", "asean"],
     "europa-eurasia": ["europa", "ucrania", "rusia", "otan", "bruselas", "alemania", "francia", "reino unido", "ártico", "artico", "cáucaso", "kazajistán", "turquía"],
-    "america-latina": ["américa latina", "latinoamérica", "méxico", "brasil", "argentina", "chile", "colombia", "perú", "venezuela", "panamá", "panama", "guatemala", "esquipulas", "mayas", "bolivia", "litio", "mercosur"],
+    "america-latina": ["américa latina", "latinoamérica", "méxico", "brasil", "argentina", "chile", "colombia", "perú", "venezuela", "panamá", "bolivia", "litio", "mercosur"],
     "oriente-medio": ["oriente medio", "medio oriente", "israel", "gaza", "irán", "iran", "siria", "líbano", "arabia saudita", "yemen", "mar rojo", "ormuz", "qatar", "catar"],
-    "africa": [
-        "africa", "africano", "africana", "sudafrica", "sudafricano", "nigeria",
-        "etiopia", "kenia", "somalia", "sudan", "sudan del sur", "sahel", "mali",
-        "niger", "burkina faso", "senegal", "ghana", "republica democratica del congo",
-        "congo", "cuerno de africa", "union africana", "ecowas", "sadc",
-    ],
-}
-
-GLOBAL_REGION_SIGNALS = (
-    "multipolaridad", "multipolar", "orden internacional", "orden mundial",
-    "gobernanza global", "g20", "brics", "sur global", "global south",
-    "reforma del consejo de seguridad", "gobernanza multilateral",
-)
-
-GEO_CATEGORIES = {
-    "Poder y orden internacional": (
-        "geopolitic", "orden internacional", "orden mundial", "multipolaridad",
-        "multipolar", "hegemonia", "equilibrio de poder", "balance of power",
-        "sur global", "global south", "brics", "g20",
-    ),
-    "Conflicto y seguridad": (
-        "seguridad nacional", "conflicto armado", "guerra hibrida", "ciberataque",
-        "cyberattack", "terrorismo", "terrorism", "insurgencia", "insurgency",
-        "guerra", "invasion", "ataque militar", "misil", "seguridad regional",
-    ),
-    "Diplomacia y estrategia": (
-        "diplomacia", "diplomacy", "estrategia", "strategy", "disuasion",
-        "deterrence", "sancion", "sanction", "negociacion", "negotiation",
-        "tratado", "cumbre", "alianza", "politica exterior",
-    ),
-    "Economía política internacional": (
-        "geoeconomia", "comercio internacional", "arancel", "tariff", "deuda",
-        "energia", "recursos naturales", "natural resources", "tierras raras",
-        "minerales criticos", "politica industrial", "control de exportacion",
-        "cadena de suministro", "coercion economica",
-    ),
-    "Tecnología y soberanía": (
-        "soberania tecnologica", "technological sovereignty", "semiconductor",
-        "inteligencia artificial", "artificial intelligence", "5g", "ciberseguridad",
-        "cybersecurity", "control de chips", "control tecnologico",
-    ),
-    "Medio ambiente y recursos": (
-        "seguridad climatica", "climate security", "transicion energetica",
-        "energy transition", "mineral critico", "arctic", "artico",
-        "seguridad alimentaria", "inseguridad alimentaria", "agua transfronteriza",
-    ),
-    "Derechos humanos y gobernanza": (
-        "derechos humanos", "human rights", "gobernanza global", "global governance",
-        "derecho internacional", "derecho humanitario",
-    ),
-    "Migración y crisis humanitarias": (
-        "migracion", "migration", "refugiados", "refugees", "desplazados",
-        "hambruna", "famine", "crisis humanitaria", "ayuda humanitaria",
-    ),
-    "Salud y medicamentos": (
-        "salud global", "pandemia", "medicamentos esenciales", "acceso a medicamentos",
-        "suministro de medicamentos", "vacunas", "oms", "who",
-    ),
-    "Armamentos y control de armas": (
-        "carrera armamentista", "arms race", "control de armamento", "arms control",
-        "exportacion de armas", "arms transfers", "gasto militar", "armamento",
-    ),
-    "Rutas e infraestructura estratégica": (
-        "ruta maritima", "estrecho", "libertad de navegacion", "corredor estrategico",
-        "puerto estrategico", "mar de china meridional", "estrecho de taiwan",
-        "belt and road", "nueva ruta de la seda",
-    ),
-}
-
-SOURCE_TYPES = {
-    "agencia",
-    "cable",
-    "medio-primario",
-    "medio-secundario",
-    "comunicado-oficial",
-    "otro",
-}
-
-KNOWN_AGENCIES = {
-    "reuters": ("Reuters", ("reuters.com", "reuters")),
-    "associated press": ("AP", ("apnews.com", "associated press")),
-    "afp": ("AFP", ("afp.com", "agence france-presse", "afp")),
-    "efe": ("EFE", ("efe.com", "agencia efe")),
-    "dpa": ("DPA", ("dpa.com", "dpa international")),
-    "xinhua": ("Xinhua", ("xinhuanet.com", "xinhua")),
-    "tass": ("TASS", ("tass.com", "tass")),
-}
-
-EVENT_ENTITY_ALIASES = {
-    "china": (
-        "china", "pekín", "pekin", "beijing", "chino", "china's",
-        "republica popular china", "xi jinping",
-    ),
-    "taiwán": ("taiwán", "taiwan", "taipéi", "taipei"),
-    "estados unidos": ("estados unidos", "ee. uu.", "eeuu", "washington", "casa blanca"),
-    "rusia": ("rusia", "ruso", "moscú", "moscu", "kremlin"),
-    "ucrania": ("ucrania", "ucraniano", "kyiv", "kiev"),
-    "israel": ("israel", "israelí", "israeli", "tel aviv"),
-    "nvidia": ("nvidia", "jensen huang", "huang"),
-    "francia": ("francia", "francés", "frances", "parís", "paris"),
-    "dinamarca": ("dinamarca", "danés", "danes", "copenhague"),
-    "guatemala": ("guatemala", "guatemalteco", "esquipulas"),
-    "panamá": ("panamá", "panama", "panameño", "panameno"),
-    "japón": ("japón", "japon", "japonés", "japones", "tokio"),
-    "india": ("india", "indio", "nueva delhi"),
-    "brasil": ("brasil", "brasileño", "brasileña", "brasilia"),
-    "sudafrica": ("sudafrica", "sudafricano", "sudafricana", "pretoria"),
-    "nigeria": ("nigeria", "nigeriano", "nigeriana", "abuja"),
-    "etiopia": ("etiopia", "etiope", "addis abeba"),
-    "kenia": ("kenia", "keniano", "keniana", "nairobi"),
-    "union europea": ("union europea", "union europe", "comision europea"),
-    "iran": ("irán", "iran", "teherán", "teheran"),
-    "onu": ("onu", "naciones unidas"),
-    "unesco": ("unesco",),
-    "otan": ("otan", "nato"),
-    "gaza": ("gaza", "gazatí", "gazati"),
-    "sudan": ("sudán", "sudan", "sudanés", "sudanes"),
-    "nasa": ("nasa",),
-    "elon musk": ("elon musk", "musk"),
-    "warren buffett": ("warren buffett", "buffett"),
-}
-
-ACTOR_DISPLAY_NAMES = {
-    "china": "China",
-    "taiwán": "Taiwán",
-    "estados unidos": "Estados Unidos",
-    "rusia": "Rusia",
-    "ucrania": "Ucrania",
-    "israel": "Israel",
-    "francia": "Francia",
-    "dinamarca": "Dinamarca",
-    "guatemala": "Guatemala",
-    "panamá": "Panamá",
-    "japón": "Japón",
-    "india": "India",
-    "iran": "Irán",
-    "onu": "ONU",
-    "unesco": "UNESCO",
-    "otan": "OTAN",
-    "gaza": "Gaza",
-    "sudan": "Sudán",
-    "brasil": "Brasil",
-    "sudafrica": "Sudáfrica",
-    "nigeria": "Nigeria",
-    "etiopia": "Etiopía",
-    "kenia": "Kenia",
-    "union europea": "Unión Europea",
-    "nvidia": "Nvidia",
-    "nasa": "NASA",
-}
-
-REALIST_SIGNAL_GROUPS = {
-    "seguridad, defensa o conflicto": (
-        "guerra", "conflicto armado", "militar", "defensa", "misil", "seguridad",
-        "disuasion", "patrulla", "ejercicios militares", "ataque",
-    ),
-    "poder, alianzas o soberanía": (
-        "alianza", "soberania", "equilibrio de poder", "influencia", "frontera",
-        "disputa territorial", "control estrategico", "disputa maritima",
-        "mar de china meridional", "mar de china oriental", "estrecho de taiwan",
-        "zona economica exclusiva", "guardacostas",
-    ),
-    "recursos o dependencias estratégicas": (
-        "energia", "petroleo", "gas", "minerales criticos", "litio",
-        "tierras raras", "cadena de suministro", "semiconductor", "chip",
-        "control de exportaciones", "coercion economica", "politica industrial",
-        "desacoplamiento",
-    ),
-}
-
-LIBERAL_SIGNAL_GROUPS = {
-    "instituciones, normas o acuerdos": (
-        "onu", "unesco", "tratado", "acuerdo", "derecho internacional",
-        "organizacion internacional", "institucion", "norma", "derecho del mar",
-        "libertad de navegacion", "arbitraje maritimo", "convencion del mar",
-    ),
-    "cooperación o diplomacia": (
-        "cooperacion", "diplomacia", "negociacion", "cumbre", "dialogo",
-        "multilateral", "alianza",
-    ),
-    "comercio o interdependencia": (
-        "comercio", "exportacion", "importacion", "interdependencia",
-        "inversion", "cadena de suministro", "restricciones comerciales",
-        "acuerdo comercial",
-    ),
-    "actores no estatales o derechos": (
-        "empresa", "multinacional", "opinion publica", "derechos", "organizacion civil",
-    ),
 }
 
 
@@ -445,48 +148,16 @@ def _normalize_text(text: str) -> str:
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
 
 
-def _geopolitical_categories(text: str) -> list[str]:
-    normalized = _normalize_text(text)
-    return [
-        category
-        for category, keywords in GEO_CATEGORIES.items()
-        if any(_normalize_text(keyword) in normalized for keyword in keywords)
-    ]
-
-
 def classify_region(text: str) -> tuple[str, str]:
-    region, _, is_clear = _region_confidence(text)
-    if region and is_clear:
-        return region, REGIONS[region]["label"]
-
-    normalized = _normalize_text(text)
-    normalized = re.sub(r"\b(?:cocina|comida|gastronomia) china\b", " ", normalized)
+    lower = text.lower()
     best_region = "europa-eurasia"
     best_score = 0
     for region, keywords in REGION_KEYWORDS.items():
-        score = sum(1 for kw in keywords if _normalize_text(kw) in normalized)
+        score = sum(1 for kw in keywords if kw in lower)
         if score > best_score:
             best_score = score
             best_region = region
     return best_region, REGIONS[best_region]["label"]
-
-
-def _region_confidence(text: str) -> tuple[str | None, int, bool]:
-    normalized = _normalize_text(text)
-    normalized = re.sub(r"\b(?:cocina|comida|gastronomia) china\b", " ", normalized)
-    scores = {
-        region: sum(1 for keyword in keywords if _normalize_text(keyword) in normalized)
-        for region, keywords in REGION_KEYWORDS.items()
-    }
-    ranked = sorted(scores.items(), key=lambda item: item[1], reverse=True)
-    if not ranked or ranked[0][1] == 0:
-        if any(_normalize_text(keyword) in normalized for keyword in GLOBAL_REGION_SIGNALS):
-            return "global", 1, True
-        return None, 0, False
-    clear = ranked[0][1] > ranked[1][1]
-    if not clear:
-        return "global", ranked[0][1], True
-    return ranked[0][0], ranked[0][1], clear
 
 
 def is_geopolitical(text: str) -> bool:
@@ -502,30 +173,7 @@ def is_geopolitical(text: str) -> bool:
     )
     has_strategic_issue = any(keyword in normalized for keyword in STRATEGIC_GEO_KEYWORDS)
     has_political_change = any(keyword in normalized for keyword in POLITICAL_CHANGE_KEYWORDS)
-    has_business_actor = any(
-        keyword in normalized
-        for keyword in (
-            "ceo", "consejero delegado", "multinacional", "nvidia", "tsmc", "spacex",
-            "tesla",
-        )
-    )
-    has_cross_border_business_signal = any(
-        keyword in normalized
-        for keyword in (
-            "export", "import", "comercio", "sancion", "control de chips", "contrabando",
-            "cadena de suministro", "regulacion", "senado", "estrategic", "internacional",
-            "china", "taiwan", "mercado global",
-        )
-    )
-    has_business_influence = has_business_actor and has_cross_border_business_signal
-    return has_regional_actor and (
-        has_strategic_issue or has_political_change or has_business_influence
-    )
-
-
-def _story_text(story: dict) -> str:
-    description = story.get("description") or story.get("excerpt") or ""
-    return f"{story.get('title', '')} {description}"
+    return has_regional_actor and (has_strategic_issue or has_political_change)
 
 
 def _story_tokens(text: str) -> set[str]:
@@ -536,111 +184,18 @@ def _story_tokens(text: str) -> set[str]:
     }
 
 
-def _extract_event_entities(text: str) -> set[str]:
-    normalized = _normalize_text(text)
-    normalized = re.sub(r"\b(?:cocina|comida|gastronomia) china\b", " ", normalized)
-    entities = set()
-    for canonical, aliases in EVENT_ENTITY_ALIASES.items():
-        if any(
-            re.search(rf"(?<![a-z0-9]){re.escape(_normalize_text(alias))}(?![a-z0-9])", normalized)
-            for alias in aliases
-        ):
-            entities.add(canonical)
-    entities.update(f"year:{year}" for year in re.findall(r"\b(?:19|20)\d{2}\b", normalized))
-    return entities
-
-
-def _extract_key_actors(text: str) -> list[str]:
-    actors = {
-        ACTOR_DISPLAY_NAMES.get(entity, entity.title())
-        for entity in _extract_event_entities(text)
-        if not entity.startswith("year:")
-    }
-    return sorted(actors)
-
-
-def _parse_published_at(value: str | None) -> datetime | None:
-    if not value:
-        return None
-    try:
-        parsed = parsedate_to_datetime(value)
-    except (TypeError, ValueError, OverflowError):
-        try:
-            parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        except (TypeError, ValueError, OverflowError):
-            return None
-    if parsed.tzinfo is None:
-        parsed = parsed.replace(tzinfo=timezone.utc)
-    return parsed.astimezone(timezone.utc)
-
-
-def _datetime_string(value: datetime | None) -> str | None:
-    return value.astimezone(timezone.utc).isoformat().replace("+00:00", "Z") if value else None
-
-
-def _shared_agency(story: dict) -> str:
-    explicit = story.get("agenciaCompartida") or story.get("agency_shared")
-    if explicit:
-        return str(explicit)
-    host = (urlparse(story.get("url") or story.get("link") or "").hostname or "").lower()
-    material = _normalize_text(
-        " ".join(
-            str(story.get(field) or "")
-            for field in ("source_name", "medio", "name", "title", "description", "link", "url")
-        )
-    )
-    for key, (label, indicators) in KNOWN_AGENCIES.items():
-        if any(indicator in host or indicator in material for indicator in indicators):
-            return label
-    return ""
-
-
-def _source_origin(story: dict) -> str:
-    agency = _shared_agency(story)
-    if agency:
-        return f"agency:{_normalize_text(agency)}"
-    explicit_origin = story.get("origen_informativo") or story.get("origin_id")
-    if explicit_origin:
-        return str(explicit_origin)
-    publisher_id = story.get("publisher_id") or story.get("id_publicador")
-    if publisher_id:
-        return f"publisher:{publisher_id}"
-    url = story.get("url") or story.get("link") or ""
-    host = (urlparse(url).hostname or "").lower()
-    return f"publisher:{host}" if host else ""
-
-
 def _same_story(first: dict, second: dict) -> bool:
-    first_text = _story_text(first)
-    second_text = _story_text(second)
-    first_dates = {entity for entity in _extract_event_entities(first_text) if entity.startswith("year:")}
-    second_dates = {entity for entity in _extract_event_entities(second_text) if entity.startswith("year:")}
-    if first_dates and second_dates and not first_dates.intersection(second_dates):
-        return False
-
-    first_title = _story_tokens(first.get("title", ""))
-    second_title = _story_tokens(second.get("title", ""))
+    first_title = _story_tokens(first["title"])
+    second_title = _story_tokens(second["title"])
     shared_title = first_title & second_title
     title_overlap = len(shared_title) / max(1, min(len(first_title), len(second_title)))
     if len(shared_title) >= 2 and title_overlap >= 0.6:
         return True
 
-    first_entities = _extract_event_entities(first_text)
-    second_entities = _extract_event_entities(second_text)
-    shared_entities = first_entities & second_entities
-    shared_entities = {entity for entity in shared_entities if not entity.startswith("year:")}
-
-    first_terms = _story_tokens(first_text)
-    second_terms = _story_tokens(second_text)
+    first_terms = _story_tokens(f"{first['title']} {first['description']}")
+    second_terms = _story_tokens(f"{second['title']} {second['description']}")
     shared_terms = first_terms & second_terms
     content_overlap = len(shared_terms) / max(1, min(len(first_terms), len(second_terms)))
-    if len(shared_entities) >= 2 and len(shared_terms) >= 3 and content_overlap >= 0.22:
-        return True
-
-    same_origin = _source_origin(first) and _source_origin(first) == _source_origin(second)
-    if same_origin and shared_entities and len(shared_terms) >= 3 and content_overlap >= 0.18:
-        return True
-
     return len(shared_title) >= 1 and len(shared_terms) >= 4 and content_overlap >= 0.35
 
 
@@ -658,295 +213,7 @@ def _group_feed_items(items: list[dict]) -> list[list[dict]]:
     return groups
 
 
-def _source_record(report: dict) -> dict:
-    url = report.get("url") or report.get("link") or ""
-    host = (urlparse(url).hostname or "").lower()
-    agency = _shared_agency(report)
-    source_type = report.get("source_type")
-    if not source_type:
-        if agency:
-            source_type = "agencia" if host else "cable"
-        elif host.endswith((".gov", ".gov.uk", ".un.org")) or host in {
-            "europa.eu", "www.europa.eu",
-        }:
-            source_type = "comunicado-oficial"
-        else:
-            source_type = "medio-secundario"
-    return {
-        "url": url,
-        "medio": report.get("source_name") or report.get("medio") or report.get("name") or "Medio no identificado",
-        "pais_fuente": report.get("source_country"),
-        "region_fuente": report.get("source_region"),
-        "id_publicador": report.get("publisher_id") or "",
-        "fecha_publicacion": _datetime_string(report.get("published_at")),
-        "titular": report.get("title", ""),
-        "tipo": source_type,
-        "agenciaCompartida": agency or "",
-        "origen_informativo": _source_origin(report),
-        "independiente": False,
-        "independenciaVerificada": False,
-    }
-
-
-def _article_sources(article: dict) -> list[dict]:
-    sources = []
-    for source in article.get("sources", []):
-        if not isinstance(source, dict):
-            continue
-        url = source.get("url", "")
-        name = source.get("medio") or source.get("name") or "Medio no identificado"
-        sources.append({
-            "url": url,
-            "medio": name,
-            "pais_fuente": source.get("pais_fuente"),
-            "region_fuente": source.get("region_fuente"),
-            "id_publicador": source.get("id_publicador") or "",
-            "fecha_publicacion": source.get("fecha_publicacion"),
-            "titular": source.get("titular") or source.get("title") or "",
-            "tipo": source.get("tipo") or "medio-secundario",
-            "agenciaCompartida": source.get("agenciaCompartida") or "",
-            "origen_informativo": source.get("origen_informativo") or "",
-            "independiente": source.get("independiente") is True,
-            "independenciaVerificada": source.get("independenciaVerificada") is True,
-        })
-    if not any(source.get("url") for source in sources) and article.get("source_url"):
-        sources.append({
-            "url": article["source_url"],
-            "medio": article.get("source_name") or "Medio no identificado",
-            "pais_fuente": None,
-            "region_fuente": None,
-            "id_publicador": "",
-            "fecha_publicacion": None,
-            "titular": article.get("title", ""),
-            "tipo": "medio-secundario",
-            "agenciaCompartida": "",
-            "origen_informativo": "",
-            "independiente": False,
-            "independenciaVerificada": False,
-        })
-    return sources
-
-
-def _corroboration_status(sources: list[dict]) -> tuple[str, str]:
-    linked = [source for source in sources if source.get("url")]
-    if not linked:
-        return "sin_fuente_enlazada", "Sin fuente enlazada verificable."
-    if len(linked) == 1:
-        return "fuente_unica", "Fuente única; no hay corroboración independiente registrada."
-
-    origins = {
-        _source_origin({
-            "url": source.get("url", ""),
-            "medio": source.get("medio", ""),
-            "agenciaCompartida": source.get("agenciaCompartida", ""),
-            "id_publicador": source.get("id_publicador", ""),
-            "origen_informativo": source.get("origen_informativo", ""),
-        })
-        for source in linked
-    }
-    origins.discard("")
-    agencies = {source.get("agenciaCompartida") for source in linked if source.get("agenciaCompartida")}
-    if len(origins) == 1:
-        return (
-            "multiples_enlaces_mismo_origen",
-            "Múltiples enlaces del mismo medio u origen identificado; no cuentan como corroboración independiente.",
-        )
-    if all(
-        source.get("independiente") is True
-        and source.get("independenciaVerificada") is True
-        for source in linked
-    ) and len(origins) == len(linked):
-        return "independiente", "Corroboración independiente registrada por revisión editorial."
-    return (
-        "independencia_no_verificada",
-        "Hay varios enlaces, pero su independencia editorial no está verificada.",
-    )
-
-
-def _assess_group_triangulation(group: list[dict]) -> tuple[bool, str, str]:
-    unique_reports = {}
-    for report in group:
-        publisher_id = report.get("publisher_id") or _source_origin(report)
-        if publisher_id:
-            unique_reports.setdefault(publisher_id, report)
-    reports = list(unique_reports.values())
-    if len(reports) < 2:
-        return False, "Bajo", "No hay dos publicadores identificables."
-
-    missing_dates = any(not report.get("published_at") for report in reports)
-    saw_close_pair = False
-    for index, first in enumerate(reports):
-        first_date = first.get("published_at")
-        if not isinstance(first_date, datetime):
-            first_date = _parse_published_at(first_date)
-        if not first_date:
-            continue
-        for second in reports[index + 1:]:
-            second_date = second.get("published_at")
-            if not isinstance(second_date, datetime):
-                second_date = _parse_published_at(second_date)
-            if not second_date:
-                continue
-            if abs((first_date - second_date).total_seconds()) > 48 * 60 * 60:
-                continue
-            saw_close_pair = True
-
-            first_entities = _extract_event_entities(_story_text(first))
-            second_entities = _extract_event_entities(_story_text(second))
-            shared_entities = {
-                entity for entity in first_entities & second_entities
-                if not entity.startswith("year:")
-            }
-            types = {first.get("source_type"), second.get("source_type")}
-            if (
-                "comunicado-oficial" in types
-                and "medio-secundario" in types
-                and shared_entities
-                and _source_origin(first) != _source_origin(second)
-                and _same_story(first, second)
-            ):
-                return (
-                    True,
-                    "Alto",
-                    "Un medio y una fuente oficial pertinente informaron el mismo asunto dentro de 48 horas.",
-                )
-
-            first_country = first.get("source_country")
-            second_country = second.get("source_country")
-            first_origin = _source_origin(first)
-            second_origin = _source_origin(second)
-            if (
-                first_country
-                and second_country
-                and first_country != second_country
-                and first.get("publisher_id") != second.get("publisher_id")
-                and first_origin
-                and second_origin
-                and first_origin != second_origin
-            ):
-                return (
-                    True,
-                    "Alto",
-                    "Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-                )
-
-            if (
-                first_country
-                and first_country == second_country
-                and first.get("publisher_id")
-                and second.get("publisher_id")
-                and first.get("publisher_id") != second.get("publisher_id")
-                and first_origin
-                and second_origin
-                and first_origin != second_origin
-            ):
-                return (
-                    True,
-                    "Medio",
-                    "Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-                )
-
-    if missing_dates and not saw_close_pair:
-        return False, "Bajo", "Faltan fechas verificables; no se puede comprobar la ventana de 48 horas."
-    if not saw_close_pair:
-        return False, "Bajo", "Las fechas de publicación no coinciden dentro de la ventana de 48 horas."
-    return (
-        False,
-        "Bajo",
-        "La cobertura comparte país, publicador u origen, o no se identificó una fuente primaria pertinente.",
-    )
-
-
-def _analysis_lenses(text: str) -> dict[str, str]:
-    normalized = _normalize_text(text)
-
-    def matching_topics(groups: dict[str, tuple[str, ...]]) -> list[str]:
-        return [
-            label
-            for label, keywords in groups.items()
-            if any(_normalize_text(keyword) in normalized for keyword in keywords)
-        ]
-
-    realist_topics = matching_topics(REALIST_SIGNAL_GROUPS)
-    liberal_topics = matching_topics(LIBERAL_SIGNAL_GROUPS)
-    if realist_topics:
-        realist = (
-            f"Los metadatos RSS contienen señales sobre {', '.join(realist_topics)}. "
-            "Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? "
-            "¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? "
-            "Estas preguntas no prueban por sí solas que haya ocurrido tal cambio."
-        )
-    else:
-        realist = "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles."
-
-    if liberal_topics:
-        liberal = (
-            f"Los metadatos RSS contienen señales sobre {', '.join(liberal_topics)}. "
-            "Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? "
-            "¿Qué papel tienen los actores no estatales y los marcos legales? "
-            "La mención de estos temas no demuestra por sí sola sus efectos."
-        )
-    else:
-        liberal = "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles."
-
-    if not realist_topics and not liberal_topics:
-        synthesis = (
-            "La información RSS disponible no permite contrastar de forma responsable ambas lentes. "
-            "No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
-        )
-    else:
-        topics = sorted(set(realist_topics + liberal_topics))
-        synthesis = (
-            f"Los metadatos RSS apuntan a {', '.join(topics)}. Las lentes plantean preguntas distintas, "
-            "pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus "
-            "consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
-        )
-    return {"realista": realist, "liberal": liberal, "sintesis": synthesis}
-
-
-def _selection_reason(text: str) -> str:
-    normalized = _normalize_text(text)
-    categories = []
-    selection_groups = (
-        ("seguridad y conflictos", ("guerra", "conflicto armado", "militar", "defensa", "misil")),
-        ("diplomacia e instituciones", ("diplomacia", "tratado", "onu", "unesco", "cumbre", "acuerdo")),
-        (
-            "economía y dependencias estratégicas",
-            (
-                "comercio", "energia", "petroleo", "gas", "chip", "semiconductor",
-                "cadena de suministro", "tierras raras", "minerales criticos",
-                "control de exportacion", "politica industrial", "coercion economica",
-                "belt and road", "franja y la ruta",
-            ),
-        ),
-        (
-            "rutas y disputas marítimas",
-            (
-                "mar de china meridional", "mar de china oriental", "estrecho de taiwan",
-                "disputa maritima", "zona economica exclusiva", "libertad de navegacion",
-            ),
-        ),
-        ("influencia transnacional", ("poder blando", "patrimonio cultural", "empresa multinacional", "control de chips")),
-        ("impacto humanitario transfronterizo", ("refugiados", "crisis humanitaria", "hambruna", "pandemia")),
-    )
-    for label, keywords in selection_groups:
-        if any(_normalize_text(keyword) in normalized for keyword in keywords):
-            categories.append(label)
-    reason = ", ".join(categories) if categories else "relaciones internacionales"
-    return (
-        f"Se propone para revisión por su posible vínculo con {reason}. "
-        "La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla."
-    )
-
-
 def _geopolitical_analysis(text: str) -> str:
-    if not is_geopolitical(text):
-        return (
-            "Con la información archivada no se identifica una conexión directa con relaciones "
-            "internacionales, diplomacia, influencia transnacional o seguridad; por ello no se "
-            "formula una conclusión geopolítica."
-        )
-
     normalized = _normalize_text(text)
     has_government_formation = any(
         keyword in normalized for keyword in GOVERNMENT_FORMATION_KEYWORDS
@@ -970,67 +237,10 @@ def _geopolitical_analysis(text: str) -> str:
     )
     if not relevant_lenses:
         return (
-            "El contenido apunta a una dimensión internacional, pero los datos archivados no bastan "
-            "para establecer su efecto; habrá que observar decisiones y consecuencias verificables."
+            "La consecuencia geopolítica aún no puede establecerse con los titulares y resúmenes disponibles; "
+            "habrá que observar las decisiones posteriores de los actores implicados."
         )
     return " ".join(analysis for _, analysis in relevant_lenses[:2])
-
-
-def _article_source_contrast(article: dict) -> str:
-    sources = _article_sources(article)
-    status, explanation = _corroboration_status(sources)
-    return f"Corroboración: {status.replace('_', ' ')}. {explanation}"
-
-
-def _refresh_article_analysis(article: dict) -> dict:
-    generated_prefixes = (
-        "Contraste de cobertura:",
-        "Relevancia geopolítica:",
-        "Lectura geopolítica provisional:",
-    )
-    body = [
-        paragraph for paragraph in article.get("body", [])
-        if not paragraph.startswith(generated_prefixes)
-    ]
-    source_text = " ".join(
-        [article.get("title", ""), article.get("excerpt", ""), *body]
-    )
-    article["body"] = body + [
-        _article_source_contrast(article),
-        (
-            f"Relevancia geopolítica: {_geopolitical_analysis(source_text)} "
-            "Es una lectura editorial basada en el contenido archivado, no una verificación "
-            "independiente de los hechos."
-        ),
-    ]
-    return article
-
-
-def _distinct_perspectives(group: list[dict]) -> list[dict]:
-    unique_reports = []
-    seen_sources = set()
-    for report in group:
-        if report["source_name"] in seen_sources:
-            continue
-        unique_reports.append(report)
-        seen_sources.add(report["source_name"])
-    if len(unique_reports) < 2:
-        return []
-
-    titles = [_story_tokens(report["title"]) for report in unique_reports[:2]]
-    shared = titles[0] & titles[1]
-    similarity = len(shared) / max(1, min(len(titles[0]), len(titles[1])))
-    if similarity >= 0.6:
-        return []
-    return [
-        {
-            "label": f"Perspectiva {chr(ord('A') + index)}",
-            "medio": report["source_name"],
-            "titular": report["title"],
-            "url": report["link"],
-        }
-        for index, report in enumerate(unique_reports[:2])
-    ]
 
 
 def _build_story_article(group: list[dict], today_str: str) -> dict:
@@ -1045,89 +255,48 @@ def _build_story_article(group: list[dict], today_str: str) -> dict:
     seen_sources = set()
     for report in group:
         if report["source_name"] not in seen_sources:
-            sources.append(_source_record(report))
+            sources.append({"name": report["source_name"], "url": report["link"]})
             seen_sources.add(report["source_name"])
 
-    coverage = (
-        f"Los titulares RSS enlazados de {', '.join(source['medio'] for source in sources)} "
-        "se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus "
-        "descripciones RSS; consulta las fuentes originales para leer el desarrollo completo."
+    description = primary["description"]
+    excerpt = description[:220].rsplit(" ", 1)[0] + "..." if len(description) > 220 else (description or title)
+    if description:
+        coverage = f"Resumen de la reseña RSS de {primary['source_name']}: {description[:420]}"
+        if len(description) > 420:
+            coverage = coverage.rsplit(" ", 1)[0] + "..."
+    else:
+        coverage = f"El reporte de {primary['source_name']} informa sobre: {title}."
+
+    source_names = ", ".join(source["name"] for source in sources)
+    contrast = (
+        f"Contraste de cobertura: se encontraron reportes en {source_names}. "
+        "La agrupación es automática y se basa en similitudes entre titulares y resúmenes; "
+        "consulta cada enlace para comprobar el contexto y los detalles."
     )
-    source_status, source_explanation = _corroboration_status(sources)
-    _, triangulation_level, triangulation_explanation = _assess_group_triangulation(group)
-    analysis = _analysis_lenses(combined_text)
-    published_dates = [
-        report["published_at"]
-        for report in group
-        if isinstance(report.get("published_at"), datetime)
-    ]
 
     body = [
         coverage,
-        f"Corroboración: {source_status.replace('_', ' ')}. {source_explanation}",
-        f"Triangulación: {triangulation_level}. {triangulation_explanation}",
+        contrast,
         f"Relevancia geopolítica: {_geopolitical_analysis(combined_text)} "
-        "Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos.",
+        "Es una interpretación preliminar basada en información RSS, no una verificación independiente de los hechos.",
     ]
-    slug = f"{today_str}-{slugify(title)}"
     return {
-        "id": str(uuid5(NAMESPACE_URL, f"{SITE_URL}/articulos/{slug}")),
-        "slug": slug,
+        "slug": f"{today_str}-{slugify(title)}",
         "title": title,
-        "excerpt": (
-            "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, "
-            "el análisis geopolítico y los límites de corroboración."
-        ),
+        "excerpt": excerpt,
         "region": region,
         "region_label": region_label,
-        "region_principal": region_label,
         "date": today_str,
-        "fecha_publicacion": _datetime_string(min(published_dates)) if published_dates else None,
-        "resumen_neutral": None,
         "read_time": "3 min",
-        "source_name": f"EJE GLOBAL · {' / '.join(source['medio'] for source in sources)}",
+        "source_name": f"EJE GLOBAL · {' / '.join(source['name'] for source in sources)}",
         "source_url": sources[0]["url"] if sources else "",
         "sources": sources,
-        "coverage_reports": [
-            {
-                "medio": report["source_name"],
-                "titular": report["title"],
-                "url": report["link"],
-            }
-            for report in group
-        ],
-        "perspectives": _distinct_perspectives(group),
-        "corroboration_status": source_status,
-        "nivel_triangulacion": triangulation_level,
-        "categoria_geopolitica": _geopolitical_categories(combined_text),
-        "actores_clave": _extract_key_actors(combined_text),
-        "selection_reason": _selection_reason(combined_text),
-        "analysis_lenses": analysis,
-        "editorial_schema_version": 2,
-        "editorial_review_required": True,
         "is_dossier": False,
         "body": body,
     }
 
 
-def fetch_rss_news(
-    existing_articles: list[dict],
-    max_new: int = 4,
-    report: dict | None = None,
-) -> list[dict]:
-    run_report = report if report is not None else {}
-    run_report.update({
-        "feeds_read": [],
-        "feed_failures": [],
-        "ingested": 0,
-        "single_source_groups": [],
-        "pending_corroboration": [],
-        "excluded_non_geopolitical": [],
-        "excluded_region_unclear": [],
-        "duplicates_existing": [],
-        "duplicate_groups": [],
-        "added": [],
-    })
+def fetch_rss_news(existing_articles: list[dict], max_new: int = 4) -> list[dict]:
     existing_titles = {a["title"].strip().lower() for a in existing_articles}
     existing_slugs = {a["slug"] for a in existing_articles}
     today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -1142,11 +311,9 @@ def fetch_rss_news(
             with urllib.request.urlopen(req, timeout=12) as resp:
                 xml_bytes = resp.read()
             root = ET.fromstring(xml_bytes)
-        except (urllib.error.URLError, TimeoutError, OSError, ET.ParseError) as exc:
+        except Exception as exc:
             print(f"[WARN] No se pudo leer {source_name} ({feed_url}): {exc}")
-            run_report["feed_failures"].append({"medio": source_name, "error": str(exc)})
             continue
-        run_report["feeds_read"].append(source_name)
 
         items = root.findall(".//item")
         for item in items:
@@ -1157,33 +324,13 @@ def fetch_rss_news(
             parsed_link = urlparse(link)
             if (
                 not title
+                or title.lower() in existing_titles
                 or parsed_link.scheme not in {"http", "https"}
                 or not parsed_link.netloc
             ):
                 continue
-            run_report["ingested"] += 1
-            if title.lower() in existing_titles:
-                run_report["duplicates_existing"].append({
-                    "titular": title,
-                    "medio": source_name,
-                    "motivo": "El titular ya existe en el archivo.",
-                })
-                continue
             combined = f"{title} {desc}"
             if not is_geopolitical(combined):
-                run_report["excluded_non_geopolitical"].append({
-                    "titular": title,
-                    "medio": source_name,
-                    "motivo": "No se encontró una señal geopolítica suficiente.",
-                })
-                continue
-            region_key, _, region_is_clear = _region_confidence(combined)
-            if not region_key or not region_is_clear:
-                run_report["excluded_region_unclear"].append({
-                    "titular": title,
-                    "medio": source_name,
-                    "motivo": "No se pudo asignar una región con suficiente claridad.",
-                })
                 continue
 
             feed_items.append({
@@ -1191,277 +338,23 @@ def fetch_rss_news(
                 "description": desc,
                 "link": link,
                 "source_name": source_name,
-                "published_at": _parse_published_at(
-                    item.findtext("pubDate")
-                    or item.findtext("{http://purl.org/dc/elements/1.1/}date")
-                ),
-                "source_country": FEED_PROFILES.get(source_name, {}).get("country"),
-                "source_region": FEED_PROFILES.get(source_name, {}).get("region"),
-                "publisher_id": FEED_PROFILES.get(source_name, {}).get(
-                    "publisher", slugify(source_name)
-                ),
-                "source_type": FEED_PROFILES.get(source_name, {}).get(
-                    "type", "medio-secundario"
-                ),
             })
 
     groups = _group_feed_items(feed_items)
-    run_report["duplicate_groups"] = [
-        {
-            "titular": group[0]["title"],
-            "medios": [item["source_name"] for item in group],
-            "eventos_fusionados": len(group),
-        }
-        for group in groups
-        if len(group) > 1
-    ]
     groups.sort(key=lambda group: len({report["source_name"] for report in group}), reverse=True)
 
     added: list[dict] = []
     for group in groups:
         if len(added) >= max_new:
-            run_report["pending_corroboration"].append({
-                "titular": group[0]["title"],
-                "medios": [report["source_name"] for report in group],
-                "motivo": f"Se alcanzó el máximo de {max_new} fichas para este ciclo; queda para revisión posterior.",
-            })
-            continue
-        duplicate = next(
-            (
-                previous
-                for previous in existing_articles + added
-                if any(_same_story(report, previous) for report in group)
-            ),
-            None,
-        )
-        if duplicate:
-            run_report["duplicates_existing"].append({
-                "titular": group[0]["title"],
-                "medio": ", ".join(sorted({item["source_name"] for item in group})),
-                "motivo": f"El evento coincide con la ficha existente «{duplicate['title']}».",
-            })
-            continue
+            break
         if len({report["source_name"] for report in group}) < 2:
-            run_report["single_source_groups"].append({
-                "titular": group[0]["title"],
-                "medio": group[0]["source_name"],
-                "motivo": "No se encontró un segundo medio; no se propone para publicación.",
-            })
-            run_report["pending_corroboration"].append({
-                "titular": group[0]["title"],
-                "medios": [report["source_name"] for report in group],
-                "motivo": "Fuente única; se conserva como candidato para revisión humana y no se publica.",
-            })
-            continue
-        corroborated, level, explanation = _assess_group_triangulation(group)
-        if not corroborated:
-            run_report["pending_corroboration"].append({
-                "titular": group[0]["title"],
-                "medios": [report["source_name"] for report in group],
-                "nivel_triangulacion": level,
-                "motivo": explanation,
-            })
             continue
         article = _build_story_article(group, today_str)
-        region_key, _, region_is_clear = _region_confidence(
-            " ".join(f"{item['title']} {item['description']}" for item in group)
-        )
-        if not region_key or not region_is_clear:
-            run_report["excluded_region_unclear"].append({
-                "titular": article["title"],
-                "medio": article["source_name"],
-                "motivo": "La región del grupo no se pudo resolver con claridad.",
-            })
-            continue
-        article["region"] = region_key
-        article["region_label"] = REGIONS[region_key]["label"]
-
         if article["slug"] in existing_slugs:
-            base_slug = article["slug"]
-            suffix = article["region"]
-            article["slug"] = f"{base_slug}-{suffix}"
-            index = 2
-            while article["slug"] in existing_slugs:
-                article["slug"] = f"{base_slug}-{suffix}-{index}"
-                index += 1
-            article["id"] = str(uuid5(NAMESPACE_URL, f"{SITE_URL}/articulos/{article['slug']}"))
+            continue
         added.append(article)
         existing_slugs.add(article["slug"])
-        run_report["added"].append({
-            "titular": article["title"],
-            "region": article["region_label"],
-            "corroboracion": article["corroboration_status"],
-            "nivel_triangulacion": article["nivel_triangulacion"],
-            "categorias": article["categoria_geopolitica"],
-        })
-    run_report["accepted"] = len(added)
-    added_regions = {article["region"] for article in added}
-    added_categories = {
-        category
-        for article in added
-        for category in article.get("categoria_geopolitica", [])
-    }
-    run_report["coverage_gaps"] = {
-        "regions": [
-            region["label"]
-            for key, region in REGIONS.items()
-            if key not in added_regions
-        ],
-        "categories": [
-            category
-            for category in GEO_CATEGORIES
-            if category not in added_categories
-        ],
-    }
-    run_report["key_candidates"] = [
-        {
-            "titular": article["title"],
-            "region": article["region_label"],
-            "categorias": article["categoria_geopolitica"],
-            "justificacion": article["selection_reason"],
-        }
-        for article in added[:5]
-    ]
     return added
-
-
-def _correct_legacy_regions(articles: list[dict]) -> list[dict]:
-    corrections = []
-    for article in articles:
-        region_key, score, is_clear = _region_confidence(
-            f"{article.get('title', '')} {article.get('excerpt', '')}"
-        )
-        if (
-            article.get("region") == "indo-pacifico"
-            and region_key == "america-latina"
-            and score >= 2
-            and is_clear
-        ):
-            previous = article["region_label"]
-            article["region"] = region_key
-            article["region_label"] = REGIONS[region_key]["label"]
-            article["body"] = [
-                paragraph.replace(
-                    "sobre acontecimientos estratégicos en Indo-Pacífico",
-                    "sobre acontecimientos estratégicos en América Latina",
-                )
-                for paragraph in article.get("body", [])
-            ]
-            corrections.append({
-                "slug": article["slug"],
-                "titular": article["title"],
-                "antes": previous,
-                "despues": article["region_label"],
-                "motivo": (
-                    "El titular y el resumen identifican Guatemala y Panamá; "
-                    "la mención culinaria a China no es un actor geopolítico."
-                ),
-            })
-    return corrections
-
-
-def _write_daily_review(today: str, report: dict, corrections: list[dict]) -> Path:
-    report_path = ROOT / "borradores" / f"{today}-revision.md"
-    report_path.parent.mkdir(parents=True, exist_ok=True)
-
-    def item_reason(item: dict) -> str:
-        if item.get("motivo"):
-            return str(item["motivo"])
-        if item.get("justificacion"):
-            return str(item["justificacion"])
-        if item.get("eventos_fusionados"):
-            return (
-                f"{item['eventos_fusionados']} reportes agrupados: "
-                f"{', '.join(item.get('medios', []))}."
-            )
-        if item.get("error"):
-            return str(item["error"])
-        if item.get("corroboracion"):
-            level = item.get("nivel_triangulacion", "sin asignar")
-            return (
-                f"Región: {item.get('region', 'sin asignar')}; triangulación: {level}; "
-                f"corroboración: {item['corroboracion']}."
-            )
-        if item.get("antes") and item.get("despues"):
-            return f"Región corregida: {item['antes']} → {item['despues']}."
-        return "Requiere revisión editorial."
-
-    def render_items(items: list[dict], empty: str) -> str:
-        if not items:
-            return f"- {empty}"
-        return "\n".join(
-            f"- **{item.get('titular', 'Sin titular')}** — {item_reason(item)}"
-            for item in items
-        )
-
-    content = f"""# Revisión editorial diaria — {today}
-
-## Resumen
-
-- Feeds consultados correctamente: {len(report.get('feeds_read', []))}/{len(RSS_FEEDS)}.
-- Feeds con error: {len(report.get('feed_failures', []))}.
-- Artículos RSS válidos ingeridos: {report.get('ingested', 0)}.
-- Noticias nuevas propuestas: {len(report.get('added', []))}.
-- Candidatos pendientes por falta de corroboración: {len(report.get('pending_corroboration', []))}.
-- Grupos de reportes del mismo evento: {len(report.get('duplicate_groups', []))}.
-- Grupos con una sola fuente descartados: {len(report.get('single_source_groups', []))}.
-- Candidatos sin vínculo geopolítico suficiente: {len(report.get('excluded_non_geopolitical', []))}.
-- Candidatos sin región clara: {len(report.get('excluded_region_unclear', []))}.
-- Duplicados detectados frente al archivo: {len(report.get('duplicates_existing', []))}.
-- Correcciones objetivas de región en fichas existentes: {len(corrections)}.
-
-Los titulares y metadatos RSS se usan para seleccionar candidatos; no se presentan como verificación independiente. Las páginas HTML existentes se conservan, salvo las correcciones objetivas registradas abajo.
-
-## Cobertura y brechas
-
-Regiones sin una noticia aceptada en este ciclo: {', '.join(report.get('coverage_gaps', {}).get('regions', [])) or 'ninguna'}.
-
-Temas sin una noticia aceptada en este ciclo: {', '.join(report.get('coverage_gaps', {}).get('categories', [])) or 'ninguno'}.
-La ausencia indica falta de candidatos que superaran los filtros, no ausencia de acontecimientos en esas regiones o temas.
-
-## Cinco notas clave
-
-{render_items(report.get('key_candidates', []), 'No hubo candidatos aceptados para destacar.')}
-
-## Noticias propuestas
-
-{render_items(report.get('added', []), 'No se propusieron noticias nuevas.')}
-
-## Duplicados de evento fusionados entre feeds
-
-{render_items(report.get('duplicate_groups', []), 'No se detectaron grupos repetidos entre feeds.')}
-
-## Candidatos descartados o enviados a revisión
-
-### Fuente única
-{render_items(report.get('single_source_groups', []), 'No hubo candidatos de fuente única.')}
-
-### Corroboración pendiente
-{render_items(report.get('pending_corroboration', []), 'No hay candidatos pendientes de corroboración.')}
-
-### Sin vínculo geopolítico suficiente
-{render_items(report.get('excluded_non_geopolitical', []), 'No se descartaron candidatos por este motivo.')}
-
-### Región no resuelta
-{render_items(report.get('excluded_region_unclear', []), 'No hubo candidatos con región ambigua.')}
-
-### Duplicados frente a fichas existentes
-{render_items(report.get('duplicates_existing', []), 'No se detectaron duplicados frente al archivo.')}
-
-## Correcciones objetivas de región
-
-{render_items(corrections, 'No se hicieron correcciones objetivas.')}
-
-## Feeds con errores
-
-{render_items(report.get('feed_failures', []), 'Todos los feeds respondieron.')}
-
-## Enlaces de fuentes
-
-El estado HTTP de los enlaces se añade en la validación del workflow. Los enlaces inaccesibles se reportan para revisión y no invalidan por sí solos el build.
-"""
-    report_path.write_text(content, encoding="utf-8")
-    return report_path
 
 
 def layout_head(
@@ -1486,13 +379,10 @@ def layout_head(
   <meta name="description" content="{html.escape(description)}" />
   <link rel="canonical" href="{SITE_URL}/{canonical_path.lstrip('/')}" />
   <meta property="og:type" content="{og_type}" />
-  <meta property="og:url" content="{SITE_URL}/{canonical_path.lstrip('/')}" />
   <meta property="og:title" content="{html.escape(title)}" />
   <meta property="og:description" content="{html.escape(description)}" />
   <meta property="og:site_name" content="EJE GLOBAL" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="{html.escape(title)}" />
-  <meta name="twitter:description" content="{html.escape(description)}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -1509,8 +399,6 @@ def layout_header(rel_root: str, active: str = "") -> str:
         ("europa-eurasia", f"{rel_root}regiones/europa-eurasia.html", "Europa y Eurasia"),
         ("america-latina", f"{rel_root}regiones/america-latina.html", "América Latina"),
         ("oriente-medio", f"{rel_root}regiones/oriente-medio.html", "Oriente Medio"),
-        ("africa", f"{rel_root}regiones/africa.html", "África"),
-        ("global", f"{rel_root}regiones/global.html", "Agenda global"),
         ("puntos-criticos", f"{rel_root}puntos-criticos.html", "Puntos Críticos"),
         ("dossiers", f"{rel_root}dossiers.html", "Dossiers"),
     ]
@@ -1557,8 +445,6 @@ def layout_footer(rel_root: str) -> str:
         <a href="{rel_root}index.html">Portada</a>
         <a href="{rel_root}puntos-criticos.html">Puntos Críticos</a>
         <a href="{rel_root}dossiers.html">Dossiers</a>
-        <a href="{rel_root}guia-editorial.html">Guía editorial</a>
-        <a href="{rel_root}guia-editorial.html#correcciones">Correcciones</a>
         <a href="{rel_root}sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
@@ -1719,105 +605,32 @@ def build_region_pages(articles: list[dict]) -> None:
         (REGIONS_DIR / f"{region_key}.html").write_text(content, encoding="utf-8")
 
 
-def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = None) -> None:
+def build_article_pages(articles: list[dict]) -> None:
     ARTICLES_DIR.mkdir(parents=True, exist_ok=True)
-    refresh_slugs = refresh_slugs or set()
-    for article in articles:
-        page_path = ARTICLES_DIR / f"{article['slug']}.html"
-        if page_path.exists() and article["slug"] not in refresh_slugs:
-            continue
-
+    for idx, article in enumerate(articles):
         paragraphs = "\n          ".join(f"<p>{html.escape(p)}</p>" for p in article["body"])
-        sources = _article_sources(article)
-        source_items = []
-        for source in sources:
-            name = html.escape(source["medio"])
-            if source.get("url"):
-                name = (
-                    f'<a href="{html.escape(source["url"], quote=True)}" target="_blank" '
-                    f'rel="noopener noreferrer">{name}</a>'
-                )
-            details = [html.escape(source["tipo"])]
-            if source.get("agenciaCompartida"):
-                details.append(f"cable/origen: {html.escape(source['agenciaCompartida'])}")
-            source_items.append(f"<li>{name} <span>({'; '.join(details)})</span></li>")
-
-        if source_items:
-            source_status, source_explanation = _corroboration_status(sources)
+        source_html = ""
+        if article.get("sources"):
+            lis = "".join(
+                f'<li><a href="{html.escape(s["url"])}" target="_blank" rel="noopener noreferrer">{html.escape(s["name"])}</a></li>'
+                if s.get("url") else f'<li>{html.escape(s["name"])}</li>'
+                for s in article["sources"]
+            )
             source_html = f"""
           <aside class="source-box" aria-label="Fuentes y agencias consultadas">
-            <h2>Fuentes enlazadas</h2>
-            <ul>{''.join(source_items)}</ul>
-            <p><strong>Corroboración:</strong> {html.escape(source_status.replace('_', ' '))}. {html.escape(source_explanation)}</p>
+            <strong>Fuentes y agencias de referencia:</strong>
+            <ul>{lis}</ul>
           </aside>"""
-        else:
-            source_html = """
+        elif article.get("source_name"):
+            link_part = (
+                f' — <a href="{html.escape(article["source_url"])}" target="_blank" rel="noopener noreferrer">Consultar despacho original</a>'
+                if article.get("source_url") else ""
+            )
+            source_html = f"""
           <aside class="source-box" aria-label="Fuentes y agencias consultadas">
-            <strong>Sin fuente enlazada verificable en el archivo.</strong>
+            <strong>Fuentes y agencias de referencia:</strong> {html.escape(article['source_name'])}{link_part}
           </aside>"""
 
-        reports = article.get("coverage_reports", [])
-        reports_html = ""
-        if reports:
-            report_items = "".join(
-                f'<li><strong>{html.escape(report["medio"])}</strong>: '
-                f'<a href="{html.escape(report["url"], quote=True)}" target="_blank" '
-                f'rel="noopener noreferrer">{html.escape(report["titular"])}</a></li>'
-                for report in reports
-            )
-            reports_html = f"""
-          <section class="coverage-reports" aria-labelledby="coverage-title">
-            <h2 id="coverage-title">Qué reportan las fuentes</h2>
-            <p>Se muestran los titulares RSS atribuidos a cada medio; no se reproducen sus descripciones ni se presentan como verificación independiente.</p>
-            <ul>{report_items}</ul>
-          </section>"""
-
-        perspective_html = ""
-        perspectives = article.get("perspectives", [])
-        if perspectives:
-            perspective_cards = "".join(
-                f"""<div class="policy-card">
-              <h3>{html.escape(item["label"])} · {html.escape(item["medio"])}</h3>
-              <p><a href="{html.escape(item["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(item["titular"])}</a></p>
-            </div>"""
-                for item in perspectives
-            )
-            perspective_html = f"""
-          <section class="policy-section" aria-labelledby="perspectives-title">
-            <h2 id="perspectives-title">Encuadres en los titulares</h2>
-            <div class="policy-grid">{perspective_cards}</div>
-            <p>Los titulares permiten comparar encuadres; no bastan para afirmar que los medios sostienen perspectivas editoriales distintas.</p>
-          </section>"""
-
-        analysis_html = ""
-        lenses = article.get("analysis_lenses")
-        if lenses:
-            analysis_html = f"""
-          <section class="analysis-lenses" aria-labelledby="analysis-lenses-title">
-            <h2 id="analysis-lenses-title">Dos lentes de análisis</h2>
-            <div class="policy-grid">
-              <div class="policy-card"><h3>Lente realista</h3><p>{html.escape(lenses.get("realista", "Sin evidencia suficiente para esta lente."))}</p></div>
-              <div class="policy-card"><h3>Lente liberal</h3><p>{html.escape(lenses.get("liberal", "Sin evidencia suficiente para esta lente."))}</p></div>
-            </div>
-            <div class="policy-note">
-              <h3>Síntesis basada en evidencia</h3>
-              <p>{html.escape(lenses.get("sintesis", "Sin evidencia suficiente para sintetizar ambas lentes."))}</p>
-              <p><strong>Interpretación editorial; no es un hecho verificado.</strong></p>
-            </div>
-          </section>"""
-
-        selection_reason = ""
-        if article.get("selection_reason"):
-            selection_reason = (
-                f'<p class="selection-reason"><strong>Razón de selección:</strong> '
-                f'{html.escape(article["selection_reason"])}</p>'
-            )
-
-        citation_sources = [
-            {"@type": "CreativeWork", "name": source["medio"], "url": source["url"]}
-            for source in sources
-            if source.get("url")
-        ]
         related = [a for a in articles if a["slug"] != article["slug"]][:3]
         related_html = "\n".join(
             f"""          <article class="brief-item">
@@ -1837,8 +650,6 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
             "author": {"@type": "Organization", "name": article.get("source_name", "EJE GLOBAL")},
             "publisher": {"@type": "Organization", "name": "EJE GLOBAL"},
             "mainEntityOfPage": f"{SITE_URL}/articulos/{article['slug']}.html",
-            "citation": citation_sources,
-            "isBasedOn": [source["url"] for source in sources if source.get("url")],
         }
 
         content = (
@@ -1872,13 +683,7 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
         </header>
 
         <div class="article-prose">
-          <p class="editorial-label"><strong>Reporte e interpretación:</strong> el contenido automatizado parte de titulares y metadatos RSS; no sustituye la lectura y verificación de las fuentes completas.</p>
-          {paragraphs}
-          {selection_reason}
-          {reports_html}
-          {perspective_html}
-          {analysis_html}
-          {source_html}
+          {paragraphs}{source_html}
         </div>
       </article>
 
@@ -1891,7 +696,7 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
 """
             + layout_footer("../")
         )
-        page_path.write_text(content, encoding="utf-8")
+        (ARTICLES_DIR / f"{article['slug']}.html").write_text(content, encoding="utf-8")
 
 
 def build_chokepoints_page() -> None:
@@ -1993,7 +798,6 @@ def build_sitemap(articles: list[dict]) -> None:
         ("index.html", today, "1.0"),
         ("puntos-criticos.html", today, "0.8"),
         ("dossiers.html", today, "0.8"),
-        ("guia-editorial.html", today, "0.8"),
     ]
     for region in REGIONS:
         urls.append((f"regiones/{region}.html", today, "0.8"))
@@ -2019,51 +823,27 @@ def build_sitemap(articles: list[dict]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--build-only", action="store_true", help="Reconstruye HTML sin consultar RSS")
-    parser.add_argument(
-        "--refresh-analysis",
-        action="store_true",
-        help="Actualiza el análisis editorial de artículos existentes sin consultar RSS",
-    )
     args = parser.parse_args()
 
     articles = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    report: dict = {}
-    region_corrections = []
-    refresh_slugs = set()
 
-    if args.refresh_analysis:
-        articles = [_refresh_article_analysis(article) for article in articles]
-        refresh_slugs = {article["slug"] for article in articles}
-        DATA_FILE.write_text(
-            json.dumps(articles, ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
-        print(f"[OK] Se actualizó el análisis de {len(articles)} artículos.")
-    elif not args.build_only:
-        region_corrections = _correct_legacy_regions(articles)
-        refresh_slugs = {item["slug"] for item in region_corrections}
-        new_items = fetch_rss_news(articles, max_new=30, report=report)
-        if new_items or region_corrections:
+    if not args.build_only:
+        new_items = fetch_rss_news(articles, max_new=30)
+        if new_items:
             articles = new_items + articles
             # Mantiene hasta 300 artículos para cubrir múltiples ediciones diarias
             articles = articles[:300]
             DATA_FILE.write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(
-                f"[OK] Se agregaron {len(new_items)} noticias nuevas y "
-                f"se corrigieron {len(region_corrections)} regiones."
-            )
+            print(f"[OK] Se agregaron {len(new_items)} noticias nuevas.")
         else:
             print("[INFO] No se encontraron noticias nuevas con contraste multifuente o los feeds no respondieron.")
 
     build_index(articles)
     build_region_pages(articles)
-    build_article_pages(articles, refresh_slugs=refresh_slugs)
+    build_article_pages(articles)
     build_chokepoints_page()
     build_dossiers_page(articles)
     build_sitemap(articles)
-    if not args.build_only and not args.refresh_analysis:
-        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-        _write_daily_review(today, report, region_corrections)
     print(f"[OK] Sitio generado: {len(articles)} artículos + regiones + sitemap.xml")
 
 
