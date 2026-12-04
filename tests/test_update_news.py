@@ -637,6 +637,123 @@ class NewsAggregationTests(unittest.TestCase):
         for expected_region in ("Europa", "América del Norte", "América Latina", "Asia-Pacífico", "Oriente Medio", "África"):
             self.assertIn(expected_region, regions)
 
+    def test_word_boundaries_prevent_false_middle_east_match_on_spanish_verbs(self):
+        for verb_sentence in (
+            "Los votantes decidiran en noviembre sobre la reforma tributaria local.",
+            "Las autoridades retiran un proyecto municipal de transporte.",
+            "Los gastos municipales aumentaron por obras locales en Chipre.",
+        ):
+            with self.subTest(sentence=verb_sentence):
+                region, score, clear = update_news._region_confidence(verb_sentence)
+                self.assertIsNone(region)
+                self.assertEqual(score, 0)
+                self.assertFalse(clear)
+
+    def test_region_tie_without_global_signals_does_not_force_global(self):
+        tied_story = "Israel negocia con Estados Unidos una reunión bilateral sobre seguridad."
+        region, _, clear = update_news._region_confidence(tied_story)
+        self.assertIsNone(region)
+        self.assertFalse(clear)
+
+        global_tied_story = (
+            "Israel y Estados Unidos debaten la reforma del orden internacional y la gobernanza global."
+        )
+        region, _, clear = update_news._region_confidence(global_tied_story)
+        self.assertEqual(region, "global")
+        self.assertTrue(clear)
+
+    def test_daily_review_prints_failed_feed_name_instead_of_sin_titular(self):
+        report = {
+            "feeds_read": ["BBC Mundo"],
+            "feed_failures": [{"medio": "CNN World", "error": "HTTP Error 404: Not Found"}],
+            "ingested": 10,
+            "added": [],
+            "pending_corroboration": [],
+            "duplicate_groups": [],
+            "single_source_groups": [],
+            "excluded_non_geopolitical": [],
+            "excluded_region_unclear": [],
+            "duplicates_existing": [],
+            "coverage_gaps": {"regions": [], "categories": []},
+            "key_candidates": [],
+        }
+        with tempfile.TemporaryDirectory() as tmpdir:
+            with patch.object(update_news, "ROOT", Path(tmpdir)):
+                path = update_news._write_daily_review("2026-12-04", report, [])
+                content = path.read_text(encoding="utf-8")
+
+        self.assertIn("**CNN World** — HTTP Error 404: Not Found", content)
+        self.assertNotIn("**Sin titular** — HTTP Error 404", content)
+
+    def test_fetch_rss_rejects_oversized_feed_payload(self):
+        first_feed_name, first_feed_url = update_news.RSS_FEEDS[0]
+        oversized = b"<rss>" + (b"a" * (update_news.MAX_FEED_BYTES + 100)) + b"</rss>"
+
+        def fake_urlopen(request, timeout):
+            if request.full_url == first_feed_url:
+                return BytesIO(oversized)
+            return BytesIO(b"<rss><channel /></rss>")
+
+        report = {}
+        with patch("scripts.update_news.urllib.request.urlopen", side_effect=fake_urlopen):
+            articles = update_news.fetch_rss_news([], max_new=1, report=report)
+
+        self.assertEqual(articles, [])
+        self.assertTrue(any(
+            failure["medio"] == first_feed_name and "límite" in failure["error"]
+            for failure in report["feed_failures"]
+        ))
+
+    def test_build_index_does_not_duplicate_briefs_in_recent_grid(self):
+        sample_articles = [
+            {
+                "slug": f"article-{i}",
+                "title": f"Titular {i}",
+                "excerpt": f"Resumen {i}",
+                "region": "europa-eurasia",
+                "region_label": "Europa y Eurasia",
+                "date": "2026-12-04",
+                "read_time": "3 min",
+                "source_name": "EJE GLOBAL",
+            }
+            for i in range(12)
+        ]
+        with tempfile.TemporaryDirectory() as tmpdir:
+            with patch.object(update_news, "ROOT", Path(tmpdir)):
+                update_news.build_index(sample_articles)
+                html_out = (Path(tmpdir) / "index.html").read_text(encoding="utf-8")
+
+        briefs_section = html_out.split("Últimos despachos", 1)[1].split("Cobertura reciente", 1)[0]
+        grid_section = html_out.split("Cobertura reciente", 1)[1]
+        self.assertIn("article-1.html", briefs_section)
+        self.assertNotIn("article-1.html", grid_section)
+        self.assertIn("article-5.html", grid_section)
+
+    def test_sync_navigation_chrome_updates_only_nav_preserving_body(self):
+        article = {
+            "slug": "legacy-nav-article",
+            "region": "europa-eurasia",
+        }
+        old_html = (
+            '<!DOCTYPE html><html><body>'
+            '<nav class="nav-bar" id="main-nav" aria-label="Secciones principales">'
+            '<a href="../index.html">Portada</a>'
+            '</nav>'
+            '<main><article><p>Contenido histórico intacto.</p></article></main>'
+            '</body></html>'
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            art_path = Path(tmpdir) / "legacy-nav-article.html"
+            art_path.write_text(old_html, encoding="utf-8")
+            with patch.object(update_news, "ARTICLES_DIR", Path(tmpdir)):
+                updated = update_news.sync_navigation_chrome([article])
+            new_html = art_path.read_text(encoding="utf-8")
+
+        self.assertEqual(updated, 1)
+        self.assertIn("../regiones/africa.html", new_html)
+        self.assertIn("../regiones/global.html", new_html)
+        self.assertIn("<p>Contenido histórico intacto.</p>", new_html)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -718,6 +718,61 @@ a {
   margin: 1.5rem 0 0;
 }
 
+/* ---------------- Capas Epistémicas (Ficha Editorial v3) ---------------- */
+.badge-meta {
+  padding: 0.12rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-alt);
+  font-size: 0.68rem;
+}
+
+.epistemic-band {
+  margin: 1.8rem 0;
+  padding: 1.35rem 1.45rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--border-strong);
+  border-radius: var(--radius);
+}
+
+.band-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+  color: var(--text-muted);
+}
+
+.band-journalism {
+  border-left-color: #4b5563;
+}
+
+.band-analysis {
+  border-left-color: #1d4ed8;
+}
+
+.band-theory {
+  border-left-color: var(--accent);
+}
+
+.band-prospective {
+  border-left: 4px dashed var(--gold);
+  background: var(--bg-alt);
+}
+
+.timeline-list {
+  padding-left: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.timeline-list li + li {
+  margin-top: 0.45rem;
+}
+
 /* ---------------- Responsive ---------------- */
 @media (max-width: 960px) {
   .lead-grid,

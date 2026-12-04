@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block content %}
+  <main>
+    {%- if lead %}
+    <section class="lead-section">
+      <div class="container lead-grid">
+        <article class="lead-story">
+          <div class="meta-line">
+            <span class="kicker">PORTADA · {{ lead.region_label }}</span>
+            <span>{{ lead.event_date }} · {{ lead.read_time }} lectura</span>
+          </div>
+          <h1><a href="articulos/{{ lead.slug }}.html">{{ lead.headline }}</a></h1>
+          <p class="lead-excerpt">{{ lead.event_summary }}</p>
+          <a class="btn btn-primary" href="articulos/{{ lead.slug }}.html">Leer análisis principal →</a>
+          <a class="btn btn-outline" href="puntos-criticos.html">Explorar puntos críticos</a>
+        </article>
+
+        <aside class="sidebar-briefs" aria-label="Últimos despachos">
+          <h2>Últimos despachos</h2>
+          {%- for a in briefs %}
+          <article class="brief-item">
+            <span class="kicker">{{ a.region_label }}</span>
+            <h3><a href="articulos/{{ a.slug }}.html">{{ a.headline }}</a></h3>
+            <p>{{ a.event_date }} · {{ a.source_name }}</p>
+          </article>
+          {%- endfor %}
+        </aside>
+      </div>
+    </section>
+    {%- endif %}
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Cobertura reciente</h2>
+          <a class="section-link" href="regiones/indo-pacifico.html">Explorar por regiones →</a>
+        </div>
+        <div class="articles-grid">
+          {%- for a in latest %}
+          <article class="editorial-card">
+            <div>
+              <div class="meta-line">
+                <span class="kicker">{{ a.region_label }}</span>
+                <span>{{ a.event_date }} · {{ a.read_time }}</span>
+              </div>
+              <h3><a href="articulos/{{ a.slug }}.html">{{ a.headline }}</a></h3>
+              <p>{{ a.event_summary }}</p>
+            </div>
+            <a class="card-read" href="articulos/{{ a.slug }}.html">Leer artículo completo →</a>
+          </article>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container newsletter-box">
+        <div>
+          <span class="kicker">OBSERVATORIO GEOPOLÍTICO</span>
+          <h2>Seguimiento contrastado y archivo acumulativo</h2>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="email-input" class="sr-only">Correo electrónico</label>
+          <input type="email" id="email-input" placeholder="tu@correo.com" required />
+          <button type="submit" class="btn btn-primary">Suscribirse</button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+{% endblock %}

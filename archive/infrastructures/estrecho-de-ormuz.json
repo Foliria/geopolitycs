@@ -1,0 +1,27 @@
+{
+  "infrastructure_id": "infra_ormuz",
+  "slug": "estrecho-de-ormuz",
+  "name": "Estrecho de Ormuz",
+  "code": "NODO 02 · GOLFO PÉRSICO",
+  "category": "estrecho_maritimo",
+  "region": "oriente-medio",
+  "summary": "Conecta el golfo Pérsico con el golfo de Omán. En su punto más estrecho mide apenas unos 39 kilómetros.",
+  "strategic_importance": "Principal arteria mundial de exportación marítima de petróleo crudo y gas natural licuado.",
+  "flows_and_resources": "~20% del petróleo mundial y gran parte del GNL catarí",
+  "risks_and_uncertainties": "Cierres parciales, minas navales y escaladas regionales",
+  "key_actors": [
+    "Irán",
+    "Omán",
+    "Arabia Saudita",
+    "Emiratos Árabes Unidos",
+    "Catar"
+  ],
+  "geojson": {
+    "type": "Point",
+    "coordinates": [
+      56.25,
+      26.56
+    ]
+  },
+  "baseline_timeline": []
+}

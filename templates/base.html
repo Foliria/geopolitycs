@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description }}" />
+  <link rel="canonical" href="{{ site_url }}/{{ canonical_path.lstrip('/') }}" />
+  <meta property="og:type" content="{{ og_type | default('website') }}" />
+  <meta property="og:url" content="{{ site_url }}/{{ canonical_path.lstrip('/') }}" />
+  <meta property="og:title" content="{{ page_title }}" />
+  <meta property="og:description" content="{{ page_description }}" />
+  <meta property="og:site_name" content="EJE GLOBAL" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="{{ page_title }}" />
+  <meta name="twitter:description" content="{{ page_description }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ rel_root }}styles.css" />
+  {%- if json_ld %}
+  <script type="application/ld+json">
+{{ json_ld | safe }}
+  </script>
+  {%- endif %}
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="ticker-wrap">
+        <span class="ticker-badge">{{ utility_badge | default('RADAR GLOBAL') }}</span>
+      </div>
+      <span class="utility-meta">{{ today_label }}</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead">
+        <a href="{{ rel_root }}index.html" class="brand">
+          <span class="brand-title">EJE GLOBAL</span>
+          <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
+        </a>
+        <div class="header-controls">
+          <button class="theme-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro">☾ Modo Oscuro</button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
+        {%- for key, href, label in nav_items %}
+        <a href="{{ rel_root }}{{ href }}" class="{{ 'active' if key == active_nav else '' }}">{{ label }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
+  </header>
+
+{% block content %}{% endblock %}
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-links">
+        <a href="{{ rel_root }}index.html">Portada</a>
+        <a href="{{ rel_root }}puntos-criticos.html">Puntos Críticos</a>
+        <a href="{{ rel_root }}dossiers.html">Dossiers</a>
+        <a href="{{ rel_root }}guia-editorial.html">Guía editorial</a>
+        <a href="{{ rel_root }}guia-editorial.html#correcciones">Correcciones</a>
+        <a href="{{ rel_root }}sitemap.xml">Sitemap SEO</a>
+      </div>
+    </div>
+  </footer>
+  <script src="{{ rel_root }}app.js"></script>
+</body>
+</html>

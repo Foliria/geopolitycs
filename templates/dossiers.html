@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+  <main class="section">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Portada</a> / <span>Dossiers</span>
+      </div>
+      <div class="section-head">
+        <div>
+          <span class="kicker">SERIES ESPECIALES</span>
+          <h1>Dossiers de lectura profunda</h1>
+          <p>Investigaciones temáticas de largo plazo sobre recursos, infraestructura digital y cambios geográficos.</p>
+        </div>
+      </div>
+      <div class="articles-grid">
+        {%- for a in dossier_events %}
+        <article class="editorial-card">
+          <div>
+            <div class="meta-line">
+              <span class="kicker">{{ a.region_label }}</span>
+              <span>{{ a.event_date }} · {{ a.read_time }}</span>
+            </div>
+            <h3><a href="articulos/{{ a.slug }}.html">{{ a.headline }}</a></h3>
+            <p>{{ a.event_summary }}</p>
+          </div>
+          <a class="card-read" href="articulos/{{ a.slug }}.html">Leer artículo completo →</a>
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
+  </main>
+{% endblock %}
