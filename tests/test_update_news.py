@@ -614,6 +614,29 @@ class NewsAggregationTests(unittest.TestCase):
                 update_news.build_article_pages([article])
             self.assertEqual(article_path.read_text(encoding="utf-8"), "página histórica sin cambios")
 
+    def test_rss_feeds_cover_at_least_thirty_regional_and_major_outlets(self):
+        self.assertGreaterEqual(len(update_news.RSS_FEEDS), 30)
+        names = [name for name, _ in update_news.RSS_FEEDS]
+        urls = [url for _, url in update_news.RSS_FEEDS]
+        self.assertEqual(len(names), len(set(names)))
+        self.assertEqual(len(urls), len(set(urls)))
+
+        joined = " ".join(names).lower()
+        for required in ("reuters", "cnn", "el tiempo", "afp", "efe", "new york times", "el espectador"):
+            self.assertIn(required, joined)
+
+        regions = set()
+        for name, url in update_news.RSS_FEEDS:
+            self.assertTrue(url.startswith("http"))
+            self.assertIn(name, update_news.FEED_PROFILES)
+            profile = update_news.FEED_PROFILES[name]
+            self.assertIn("region", profile)
+            self.assertIn("publisher", profile)
+            regions.add(profile["region"])
+
+        for expected_region in ("Europa", "América del Norte", "América Latina", "Asia-Pacífico", "Oriente Medio", "África"):
+            self.assertIn(expected_region, regions)
+
 
 if __name__ == "__main__":
     unittest.main()
