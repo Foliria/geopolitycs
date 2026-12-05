@@ -41,6 +41,7 @@ FORBIDDEN_ENTRIES = (
     "config",
     "eje_global",
     "templates",
+    "prompts",
     "build",
     "requirements.txt",
     ".github",
