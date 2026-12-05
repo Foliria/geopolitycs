@@ -34,7 +34,11 @@ CREATE TABLE IF NOT EXISTS events (
     countries_json TEXT NOT NULL,
     sectors_json TEXT NOT NULL,
     tags_json TEXT NOT NULL,
-    actors_json TEXT NOT NULL
+    actors_json TEXT NOT NULL,
+    original_language TEXT NOT NULL DEFAULT 'es',
+    route_to_global INTEGER NOT NULL DEFAULT 0,
+    original_headline TEXT,
+    original_summary TEXT
 );
 
 CREATE TABLE IF NOT EXISTS source_documents (
@@ -187,8 +191,34 @@ CREATE VIRTUAL TABLE IF NOT EXISTS events_fts USING fts5(
 CREATE INDEX IF NOT EXISTS idx_events_date ON events(event_date DESC);
 CREATE INDEX IF NOT EXISTS idx_events_region ON events(primary_region, event_date DESC);
 CREATE INDEX IF NOT EXISTS idx_events_status ON events(editorial_status);
+CREATE INDEX IF NOT EXISTS idx_events_lang_global ON events(original_language, route_to_global);
 CREATE INDEX IF NOT EXISTS idx_relations_event ON actor_relations(event_id);
 """
+
+ADDITIVE_EVENT_COLUMNS: tuple[tuple[str, str], ...] = (
+    ("original_language", "TEXT NOT NULL DEFAULT 'es'"),
+    ("route_to_global", "INTEGER NOT NULL DEFAULT 0"),
+    ("original_headline", "TEXT"),
+    ("original_summary", "TEXT"),
+)
+
+
+def migrate_sqlite_schema(db_path: Path) -> list[str]:
+    """Aplica migración aditiva (ALTER TABLE) sin pérdida de datos sobre bases SQLite existentes."""
+    added: list[str] = []
+    with sqlite3.connect(db_path) as conn:
+        existing = {row[1] for row in conn.execute("PRAGMA table_info(events)").fetchall()}
+        if not existing:
+            return added
+        for col_name, col_def in ADDITIVE_EVENT_COLUMNS:
+            if col_name not in existing:
+                conn.execute(f"ALTER TABLE events ADD COLUMN {col_name} {col_def}")
+                added.append(col_name)
+        conn.execute(
+            "CREATE INDEX IF NOT EXISTS idx_events_lang_global "
+            "ON events(original_language, route_to_global)"
+        )
+    return added
 
 
 class SQLiteArchiveIndex:
@@ -274,8 +304,9 @@ class SQLiteArchiveIndex:
                         published_at, updated_at, primary_region, region_label,
                         relevance_level, corroboration_level, triangulation_level,
                         current_analysis_version, is_dossier, countries_json,
-                        sectors_json, tags_json, actors_json
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        sectors_json, tags_json, actors_json,
+                        original_language, route_to_global, original_headline, original_summary
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         event.event_id,
@@ -300,6 +331,10 @@ class SQLiteArchiveIndex:
                         json.dumps(event.strategic_sectors, ensure_ascii=False),
                         json.dumps(event.tags, ensure_ascii=False),
                         json.dumps(event.actor_names, ensure_ascii=False),
+                        event.original_language,
+                        1 if event.is_routed_to_global() else 0,
+                        event.original_headline,
+                        event.original_summary,
                     ),
                 )
 

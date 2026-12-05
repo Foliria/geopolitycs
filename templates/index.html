@@ -12,7 +12,7 @@
           <h1><a href="articulos/{{ lead.slug }}.html">{{ lead.headline }}</a></h1>
           <p class="lead-excerpt">{{ lead.event_summary }}</p>
           <a class="btn btn-primary" href="articulos/{{ lead.slug }}.html">Leer análisis principal →</a>
-          <a class="btn btn-outline" href="puntos-criticos.html">Explorar puntos críticos</a>
+          <a class="btn btn-outline" href="puntos-criticos.html?v={{ build_version }}">Explorar puntos críticos</a>
         </article>
 
         <aside class="sidebar-briefs" aria-label="Últimos despachos">
@@ -33,7 +33,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Cobertura reciente</h2>
-          <a class="section-link" href="regiones/indo-pacifico.html">Explorar por regiones →</a>
+          <a class="section-link" href="regiones/indo-pacifico.html?v={{ build_version }}">Explorar por regiones →</a>
         </div>
         <div class="articles-grid">
           {%- for a in latest %}

@@ -33,3 +33,6 @@ jobs:
 
       - name: Verificar índice SQLite, renderizado Jinja2 y ensamblaje dist/
         run: python scripts/build_site.py --dist
+
+      - name: Verificar cache busting de navegación y ruteo de idioma a Agenda Global
+        run: python scripts/validate_navigation_and_routing.py --root dist

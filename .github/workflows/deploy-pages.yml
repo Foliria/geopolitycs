@@ -36,7 +36,9 @@ jobs:
           python scripts/validate_editorial.py
 
       - name: Compilar sitio desde archive/ y ensamblar dist/
-        run: python scripts/build_site.py --dist
+        run: |
+          python scripts/build_site.py --dist
+          python scripts/validate_navigation_and_routing.py --root dist
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5

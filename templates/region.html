@@ -3,7 +3,7 @@
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="../index.html">Portada</a> / <span>{{ region_info.label }}</span>
+        <a href="../index.html?v={{ build_version }}">Portada</a> / <span>{{ region_info.label }}</span>
       </div>
       <div class="section-head">
         <div>
@@ -15,10 +15,17 @@
       <div class="articles-grid">
         {%- if region_events %}
         {%- for a in region_events %}
+        {%- set card_lang = event_languages.get(a.slug, a.original_language or 'es') if event_languages is defined else (a.original_language or 'es') %}
         <article class="editorial-card">
           <div>
             <div class="meta-line">
               <span class="kicker">{{ a.region_label }}</span>
+              {%- if card_lang != 'es' %}
+              <span class="badge-meta">{{ card_lang | upper }}</span>
+              {%- endif %}
+              {%- if a.strategic_sectors %}
+              <span class="badge-meta">{{ a.strategic_sectors[0] }}</span>
+              {%- endif %}
               <span>{{ a.event_date }} · {{ a.read_time }}</span>
             </div>
             <h3><a href="../articulos/{{ a.slug }}.html">{{ a.headline }}</a></h3>

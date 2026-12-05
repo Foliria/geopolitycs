@@ -3,13 +3,16 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from eje_global import CONFIG_DIR, ROOT, SITE_URL, TEMPLATES_DIR
+from eje_global.ai.language import detect_item_language, should_route_to_global
 from eje_global.archive.store import ArchiveStore
+from eje_global.build.version import resolve_build_version
 from eje_global.schemas.models import EventRecord
 
 SPANISH_MONTHS = {
@@ -43,6 +46,18 @@ def _format_spanish_date(dt: datetime | None = None) -> str:
     return f"{now.day:02d} {SPANISH_MONTHS[now.month]} {now.year}"
 
 
+def _event_language(event: EventRecord) -> str:
+    if event.original_language and event.original_language.lower() != "es":
+        return event.original_language.lower().split("-")[0]
+    if event.route_to_global:
+        return detect_item_language(event.headline, event.event_summary)
+    return detect_item_language(event.headline, event.event_summary)
+
+
+def _event_routed_to_global(event: EventRecord) -> bool:
+    return event.is_routed_to_global() or should_route_to_global(_event_language(event))
+
+
 class SiteRenderer:
     """Compila todas las vistas HTML estáticas de EJE GLOBAL usando plantillas Jinja2."""
 
@@ -51,6 +66,7 @@ class SiteRenderer:
         root: Path = ROOT,
         templates_dir: Path = TEMPLATES_DIR,
         config_dir: Path = CONFIG_DIR,
+        build_version: str | None = None,
     ) -> None:
         self.root = Path(root)
         self.env = Environment(
@@ -60,6 +76,7 @@ class SiteRenderer:
         )
         taxonomy = json.loads((Path(config_dir) / "taxonomy.json").read_text(encoding="utf-8"))
         self.regions: dict[str, dict[str, str]] = taxonomy["regions"]
+        self.build_version = build_version or resolve_build_version(self.root)
 
     def _base_context(
         self,
@@ -85,12 +102,15 @@ class SiteRenderer:
             "today_label": _format_spanish_date(),
             "nav_items": NAV_ITEMS,
             "utility_badge": utility_badge,
+            "build_version": self.build_version,
         }
 
     def render_index(self, events: list[EventRecord]) -> Path:
-        lead = events[0] if events else None
-        briefs = events[1:5]
-        latest = events[5:11] or events[1:7]
+        # La portada prioriza artículos en castellano; las notas no-españolas van exclusivamente a Agenda Global
+        spanish_events = [e for e in events if not _event_routed_to_global(e)]
+        lead = spanish_events[0] if spanish_events else None
+        briefs = spanish_events[1:5]
+        latest = spanish_events[5:11] or spanish_events[1:7]
         json_ld = {
             "@context": "https://schema.org",
             "@type": "WebSite",
@@ -118,10 +138,21 @@ class SiteRenderer:
         template = self.env.get_template("region.html")
 
         for region_key, info in self.regions.items():
-            region_events = [
-                e for e in events
-                if e.primary_region == region_key or region_key in e.regions
-            ]
+            if region_key == "global":
+                # Agenda Global recibe notas globales en español + 100% de notas en otros idiomas (priorizando castellano)
+                es_global = [
+                    e for e in events
+                    if not _event_routed_to_global(e) and e.primary_region == "global"
+                ]
+                es_global.sort(key=lambda e: (e.event_date, e.published_at or "", e.slug), reverse=True)
+                non_es_global = [e for e in events if _event_routed_to_global(e)]
+                non_es_global.sort(key=lambda e: (e.event_date, e.published_at or "", e.slug), reverse=True)
+                region_events = es_global + non_es_global
+            else:
+                region_events = [
+                    e for e in events
+                    if not _event_routed_to_global(e) and e.primary_region == region_key
+                ]
             json_ld = {
                 "@context": "https://schema.org",
                 "@type": "CollectionPage",
@@ -137,7 +168,12 @@ class SiteRenderer:
                 active_nav=region_key,
                 json_ld=json_ld,
             )
-            ctx.update({"region_info": info, "region_events": region_events})
+            ctx.update({
+                "region_info": info,
+                "region_events": region_events,
+                "region_key": region_key,
+                "event_languages": {e.slug: _event_language(e) for e in region_events},
+            })
             target = regions_dir / f"{region_key}.html"
             target.write_text(template.render(**ctx), encoding="utf-8")
             written.append(target)
@@ -146,7 +182,7 @@ class SiteRenderer:
     def render_article(self, event: EventRecord, all_events: list[EventRecord]) -> Path:
         articles_dir = self.root / "articulos"
         articles_dir.mkdir(parents=True, exist_ok=True)
-        related = [e for e in all_events if e.slug != event.slug][:3]
+        related = [e for e in all_events if e.slug != event.slug and not _event_routed_to_global(e)][:3]
         citation_sources = [
             {"@type": "CreativeWork", "name": src.publisher_name, "url": src.url}
             for src in event.sources
@@ -285,6 +321,50 @@ class SiteRenderer:
         out.write_text(xml, encoding="utf-8")
         return out
 
+    def sync_article_navigation(self, events: list[EventRecord]) -> int:
+        """Actualiza únicamente enlaces internos de navegación y assets (?v=) en articulos/*.html existentes."""
+        articles_dir = self.root / "articulos"
+        if not articles_dir.exists():
+            return 0
+        ver = self.build_version
+        nav_pattern = re.compile(
+            r'<nav class="nav-bar" id="main-nav" aria-label="Secciones principales">.*?</nav>',
+            re.DOTALL,
+        )
+        href_patterns = [
+            (re.compile(r'href="\.\./index\.html(?:\?v=[^"]*)?"'), f'href="../index.html?v={ver}"'),
+            (re.compile(r'href="\.\./puntos-criticos\.html(?:\?v=[^"]*)?"'), f'href="../puntos-criticos.html?v={ver}"'),
+            (re.compile(r'href="\.\./dossiers\.html(?:\?v=[^"]*)?"'), f'href="../dossiers.html?v={ver}"'),
+            (re.compile(r'href="\.\./styles\.css(?:\?v=[^"]*)?"'), f'href="../styles.css?v={ver}"'),
+            (re.compile(r'src="\.\./app\.js(?:\?v=[^"]*)?"'), f'src="../app.js?v={ver}"'),
+            (
+                re.compile(r'href="\.\./regiones/([a-z-]+)\.html(?:\?v=[^"]*)?"'),
+                rf'href="../regiones/\1.html?v={ver}"',
+            ),
+        ]
+        updated = 0
+        for event in events:
+            page_path = articles_dir / f"{event.slug}.html"
+            if not page_path.is_file():
+                continue
+            original = page_path.read_text(encoding="utf-8")
+            active_nav = "global" if _event_routed_to_global(event) else event.primary_region
+            nav_links = "\n        ".join(
+                f'<a href="../{href}?v={ver}" class="{"active" if key == active_nav else ""}">{label}</a>'
+                for key, href, label in NAV_ITEMS
+            )
+            new_nav = (
+                '<nav class="nav-bar" id="main-nav" aria-label="Secciones principales">\n        '
+                f"{nav_links}\n      </nav>"
+            )
+            new_content = nav_pattern.sub(new_nav, original, count=1)
+            for pattern, repl in href_patterns:
+                new_content = pattern.sub(repl, new_content)
+            if new_content != original:
+                page_path.write_text(new_content, encoding="utf-8")
+                updated += 1
+        return updated
+
     def render_all(
         self,
         store: ArchiveStore,
@@ -300,6 +380,7 @@ class SiteRenderer:
             rebuild_existing=rebuild_articles,
             refresh_slugs=refresh_slugs,
         )
+        synced_nav = self.sync_article_navigation(events)
         self.render_chokepoints()
         self.render_dossiers(events)
         self.render_editorial_guide()
@@ -308,4 +389,6 @@ class SiteRenderer:
             "total_events": len(events),
             "regions_rendered": len(regions),
             "articles_rendered": rendered_articles,
+            "articles_nav_synced": synced_nav,
+            "build_version": self.build_version,
         }

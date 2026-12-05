@@ -13,6 +13,7 @@ import argparse
 import html
 import json
 import re
+import sys
 import unicodedata
 import urllib.error
 import urllib.request
@@ -25,6 +26,12 @@ from urllib.parse import urlparse
 from uuid import NAMESPACE_URL, uuid5
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from eje_global.ai.language import detect_item_language, should_route_to_global
+from eje_global.build.version import resolve_build_version
+
 DATA_FILE = ROOT / "data" / "articles.json"
 TAXONOMY_FILE = ROOT / "config" / "taxonomy.json"
 ARTICLES_DIR = ROOT / "articulos"
@@ -71,7 +78,7 @@ REGIONS = {
     "global": {
         "label": "Agenda global",
         "title": "Agenda global — Orden Internacional y Gobernanza",
-        "description": "Temas transregionales sobre orden internacional, instituciones, multipolaridad y desafíos globales.",
+        "description": "Temas transregionales sobre orden internacional, instituciones, multipolaridad, desafíos globales y cobertura internacional en otros idiomas.",
     },
 }
 
@@ -127,48 +134,48 @@ RSS_FEEDS = [
 ]
 
 FEED_PROFILES = {
-    "Reuters World": {"country": "GB", "region": "Europa", "publisher": "reuters", "type": "agencia"},
-    "AFP Internacional": {"country": "FR", "region": "Europa", "publisher": "afp", "type": "agencia"},
-    "Agencia EFE": {"country": "ES", "region": "Europa", "publisher": "efe", "type": "agencia"},
-    "Associated Press World": {"country": "US", "region": "América del Norte", "publisher": "ap", "type": "agencia"},
-    "CNN World": {"country": "US", "region": "América del Norte", "publisher": "cnn", "type": "medio-secundario"},
-    "CNN en Español": {"country": "US", "region": "América del Norte", "publisher": "cnn-es", "type": "medio-secundario"},
-    "New York Times World": {"country": "US", "region": "América del Norte", "publisher": "nyt", "type": "medio-secundario"},
-    "New York Times Americas": {"country": "US", "region": "América del Norte", "publisher": "nyt", "type": "medio-secundario"},
-    "BBC Mundo": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario"},
-    "BBC World": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario"},
-    "DW Español": {"country": "DE", "region": "Europa", "publisher": "dw", "type": "medio-secundario"},
-    "France 24 Español": {"country": "FR", "region": "Europa", "publisher": "france24", "type": "medio-secundario"},
-    "France 24 English": {"country": "FR", "region": "Europa", "publisher": "france24", "type": "medio-secundario"},
-    "ONU Noticias": {"country": None, "region": "Internacional", "publisher": "un-news", "type": "medio-secundario"},
-    "ONU Comunicados": {"country": None, "region": "Internacional", "publisher": "un-press", "type": "comunicado-oficial"},
-    "OMS Noticias": {"country": None, "region": "Internacional", "publisher": "who", "type": "comunicado-oficial"},
-    "El Tiempo Mundo": {"country": "CO", "region": "América Latina", "publisher": "eltiempo", "type": "medio-secundario"},
-    "El Espectador Mundo": {"country": "CO", "region": "América Latina", "publisher": "elespectador", "type": "medio-secundario"},
-    "Infobae América": {"country": "AR", "region": "América Latina", "publisher": "infobae", "type": "medio-secundario"},
-    "EL PAÍS América": {"country": "ES", "region": "Europa", "publisher": "elpais", "type": "medio-secundario"},
-    "MercoPress": {"country": "UY", "region": "América Latina", "publisher": "mercopress", "type": "medio-secundario"},
-    "CBC World": {"country": "CA", "region": "América del Norte", "publisher": "cbc", "type": "medio-secundario"},
-    "NPR World": {"country": "US", "region": "América del Norte", "publisher": "npr", "type": "medio-secundario"},
-    "Defense One": {"country": "US", "region": "América del Norte", "publisher": "defense-one", "type": "medio-secundario"},
-    "Foreign Affairs": {"country": "US", "region": "América del Norte", "publisher": "foreign-affairs", "type": "medio-secundario"},
-    "Foreign Policy": {"country": "US", "region": "América del Norte", "publisher": "foreign-policy", "type": "medio-secundario"},
-    "CSIS Analysis": {"country": "US", "region": "América del Norte", "publisher": "csis", "type": "medio-secundario"},
-    "EL PAÍS Internacional": {"country": "ES", "region": "Europa", "publisher": "elpais", "type": "medio-secundario"},
-    "ABC Internacional": {"country": "ES", "region": "Europa", "publisher": "abc", "type": "medio-secundario"},
-    "The Guardian World": {"country": "GB", "region": "Europa", "publisher": "guardian", "type": "medio-secundario"},
-    "Euronews": {"country": "FR", "region": "Europa", "publisher": "euronews", "type": "medio-secundario"},
-    "Politico Europe": {"country": "BE", "region": "Europa", "publisher": "politico-eu", "type": "medio-secundario"},
-    "The Moscow Times": {"country": "NL", "region": "Europa", "publisher": "moscow-times", "type": "medio-secundario"},
-    "Meduza": {"country": "LV", "region": "Europa", "publisher": "meduza", "type": "medio-secundario"},
-    "Kyiv Independent": {"country": "UA", "region": "Europa", "publisher": "kyiv-independent", "type": "medio-secundario"},
-    "The Diplomat": {"country": "US", "region": "Asia-Pacífico", "publisher": "the-diplomat", "type": "medio-secundario"},
-    "SCMP Asia": {"country": "HK", "region": "Asia-Pacífico", "publisher": "scmp", "type": "medio-secundario"},
-    "The Japan Times": {"country": "JP", "region": "Asia-Pacífico", "publisher": "japan-times", "type": "medio-secundario"},
-    "The Hindu International": {"country": "IN", "region": "Asia-Pacífico", "publisher": "the-hindu", "type": "medio-secundario"},
-    "Al Jazeera": {"country": "QA", "region": "Oriente Medio", "publisher": "aljazeera", "type": "medio-secundario"},
-    "Middle East Eye": {"country": "GB", "region": "Oriente Medio", "publisher": "middle-east-eye", "type": "medio-secundario"},
-    "Africanews": {"country": "CG", "region": "África", "publisher": "africanews", "type": "medio-secundario"},
+    "Reuters World": {"country": "GB", "region": "Europa", "publisher": "reuters", "type": "agencia", "language": "en"},
+    "AFP Internacional": {"country": "FR", "region": "Europa", "publisher": "afp", "type": "agencia", "language": "en"},
+    "Agencia EFE": {"country": "ES", "region": "Europa", "publisher": "efe", "type": "agencia", "language": "es"},
+    "Associated Press World": {"country": "US", "region": "América del Norte", "publisher": "ap", "type": "agencia", "language": "en"},
+    "CNN World": {"country": "US", "region": "América del Norte", "publisher": "cnn", "type": "medio-secundario", "language": "en"},
+    "CNN en Español": {"country": "US", "region": "América del Norte", "publisher": "cnn-es", "type": "medio-secundario", "language": "es"},
+    "New York Times World": {"country": "US", "region": "América del Norte", "publisher": "nyt", "type": "medio-secundario", "language": "en"},
+    "New York Times Americas": {"country": "US", "region": "América del Norte", "publisher": "nyt", "type": "medio-secundario", "language": "en"},
+    "BBC Mundo": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario", "language": "es"},
+    "BBC World": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario", "language": "en"},
+    "DW Español": {"country": "DE", "region": "Europa", "publisher": "dw", "type": "medio-secundario", "language": "es"},
+    "France 24 Español": {"country": "FR", "region": "Europa", "publisher": "france24", "type": "medio-secundario", "language": "es"},
+    "France 24 English": {"country": "FR", "region": "Europa", "publisher": "france24", "type": "medio-secundario", "language": "en"},
+    "ONU Noticias": {"country": None, "region": "Internacional", "publisher": "un-news", "type": "medio-secundario", "language": "es"},
+    "ONU Comunicados": {"country": None, "region": "Internacional", "publisher": "un-press", "type": "comunicado-oficial", "language": "en"},
+    "OMS Noticias": {"country": None, "region": "Internacional", "publisher": "who", "type": "comunicado-oficial", "language": "en"},
+    "El Tiempo Mundo": {"country": "CO", "region": "América Latina", "publisher": "eltiempo", "type": "medio-secundario", "language": "es"},
+    "El Espectador Mundo": {"country": "CO", "region": "América Latina", "publisher": "elespectador", "type": "medio-secundario", "language": "es"},
+    "Infobae América": {"country": "AR", "region": "América Latina", "publisher": "infobae", "type": "medio-secundario", "language": "es"},
+    "EL PAÍS América": {"country": "ES", "region": "Europa", "publisher": "elpais", "type": "medio-secundario", "language": "es"},
+    "MercoPress": {"country": "UY", "region": "América Latina", "publisher": "mercopress", "type": "medio-secundario", "language": "en"},
+    "CBC World": {"country": "CA", "region": "América del Norte", "publisher": "cbc", "type": "medio-secundario", "language": "en"},
+    "NPR World": {"country": "US", "region": "América del Norte", "publisher": "npr", "type": "medio-secundario", "language": "en"},
+    "Defense One": {"country": "US", "region": "América del Norte", "publisher": "defense-one", "type": "medio-secundario", "language": "en"},
+    "Foreign Affairs": {"country": "US", "region": "América del Norte", "publisher": "foreign-affairs", "type": "medio-secundario", "language": "en"},
+    "Foreign Policy": {"country": "US", "region": "América del Norte", "publisher": "foreign-policy", "type": "medio-secundario", "language": "en"},
+    "CSIS Analysis": {"country": "US", "region": "América del Norte", "publisher": "csis", "type": "medio-secundario", "language": "en"},
+    "EL PAÍS Internacional": {"country": "ES", "region": "Europa", "publisher": "elpais", "type": "medio-secundario", "language": "es"},
+    "ABC Internacional": {"country": "ES", "region": "Europa", "publisher": "abc", "type": "medio-secundario", "language": "es"},
+    "The Guardian World": {"country": "GB", "region": "Europa", "publisher": "guardian", "type": "medio-secundario", "language": "en"},
+    "Euronews": {"country": "FR", "region": "Europa", "publisher": "euronews", "type": "medio-secundario", "language": "en"},
+    "Politico Europe": {"country": "BE", "region": "Europa", "publisher": "politico-eu", "type": "medio-secundario", "language": "en"},
+    "The Moscow Times": {"country": "NL", "region": "Europa", "publisher": "moscow-times", "type": "medio-secundario", "language": "en"},
+    "Meduza": {"country": "LV", "region": "Europa", "publisher": "meduza", "type": "medio-secundario", "language": "en"},
+    "Kyiv Independent": {"country": "UA", "region": "Europa", "publisher": "kyiv-independent", "type": "medio-secundario", "language": "en"},
+    "The Diplomat": {"country": "US", "region": "Asia-Pacífico", "publisher": "the-diplomat", "type": "medio-secundario", "language": "en"},
+    "SCMP Asia": {"country": "HK", "region": "Asia-Pacífico", "publisher": "scmp", "type": "medio-secundario", "language": "en"},
+    "The Japan Times": {"country": "JP", "region": "Asia-Pacífico", "publisher": "japan-times", "type": "medio-secundario", "language": "en"},
+    "The Hindu International": {"country": "IN", "region": "Asia-Pacífico", "publisher": "the-hindu", "type": "medio-secundario", "language": "en"},
+    "Al Jazeera": {"country": "QA", "region": "Oriente Medio", "publisher": "aljazeera", "type": "medio-secundario", "language": "en"},
+    "Middle East Eye": {"country": "GB", "region": "Oriente Medio", "publisher": "middle-east-eye", "type": "medio-secundario", "language": "en"},
+    "Africanews": {"country": "CG", "region": "África", "publisher": "africanews", "type": "medio-secundario", "language": "en"},
 }
 
 MATCH_STOP_WORDS = {
@@ -261,6 +268,8 @@ INTERNATIONAL_GEO_KEYWORDS = [
     "seguridad climatica", "carrera armamentista", "control de armamento",
     "espacio aereo", "violacion del espacio aereo", "incursion aerea",
     "sobrevuelo no autorizado", "airspace", "soberania territorial", "soberania nacional",
+    "geopolitics", "foreign policy", "diplomacy", "sanction", "tariff",
+    "treaty", "summit", "ceasefire", "sovereignty", "border dispute",
 ]
 
 STRATEGIC_GEO_KEYWORDS = [
@@ -268,6 +277,8 @@ STRATEGIC_GEO_KEYWORDS = [
     "ofensiva", "misil", "ejercicios militares", "maniobras militares", "operacion militar",
     "ataque", "ocupado", "tropas", "patrulla", "avion de combate", "cazas", "fighter jet",
     "espacio aereo", "incursion aerea", "sobrevuelo no autorizado", "airspace",
+    "war", "missile", "troops", "military", "defense", "defence", "conflict",
+    "trade", "oil", "energy", "security", "naval", "airstrike", "drone",
     "seguridad regional", "seguridad internacional", "seguridad maritima",
     "acuerdo de seguridad", "cooperacion regional", "defensa regional", "energia", "petroleo",
     "gas", "nuclear", "semiconductor", "chip", "litio", "mineral critico", "cadena de suministro",
@@ -1229,9 +1240,42 @@ def _distinct_perspectives(group: list[dict]) -> list[dict]:
     ]
 
 
+def _article_language(article: dict) -> str:
+    explicit = article.get("original_language") or article.get("language")
+    if explicit:
+        return str(explicit).strip().lower().split("-")[0]
+    return detect_item_language(
+        str(article.get("title") or ""),
+        str(article.get("excerpt") or article.get("description") or ""),
+    )
+
+
+def _article_routed_to_global(article: dict) -> bool:
+    return bool(article.get("route_to_global")) or should_route_to_global(_article_language(article))
+
+
 def _build_story_article(group: list[dict], today_str: str) -> dict:
-    primary = max(group, key=lambda report: len(report["description"]))
+    # Priorizar reportes en castellano como base de la ficha cuando existan en el grupo
+    spanish_reports = [
+        report
+        for report in group
+        if not should_route_to_global(
+            report.get("language")
+            or detect_item_language(report["title"], report.get("description", ""))
+        )
+    ]
+    primary_pool = spanish_reports or group
+    primary = max(primary_pool, key=lambda report: len(report["description"]))
     title = primary["title"]
+    primary_lang = (
+        primary.get("language")
+        or detect_item_language(
+            primary["title"],
+            primary.get("description", ""),
+            feed_hint=FEED_PROFILES.get(primary.get("source_name", ""), {}).get("language"),
+        )
+    )
+    route_to_global = should_route_to_global(primary_lang)
     combined_text = " ".join(
         f"{report['title']} {report['description']}" for report in group
     )
@@ -1270,6 +1314,10 @@ def _build_story_article(group: list[dict], today_str: str) -> dict:
         "id": str(uuid5(NAMESPACE_URL, f"{SITE_URL}/articulos/{slug}")),
         "slug": slug,
         "title": title,
+        "original_language": primary_lang,
+        "original_title": primary.get("original_title") or title,
+        "original_excerpt": primary.get("description") or "",
+        "route_to_global": route_to_global,
         "excerpt": (
             "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, "
             "el análisis geopolítico y los límites de corroboración."
@@ -1323,6 +1371,7 @@ def fetch_rss_news(
         "duplicates_existing": [],
         "duplicate_groups": [],
         "added": [],
+        "routed_to_global_non_spanish": [],
     })
     existing_titles = {a["title"].strip().lower() for a in existing_articles}
     existing_slugs = {a["slug"] for a in existing_articles}
@@ -1367,11 +1416,22 @@ def fetch_rss_news(
                     "motivo": "El titular ya existe en el archivo.",
                 })
                 continue
+
+            # Detección de idioma DESPUÉS de ingesta y ANTES de clasificación temática/regional
+            feed_profile = FEED_PROFILES.get(source_name, {})
+            detected_lang = detect_item_language(
+                title,
+                desc,
+                feed_hint=feed_profile.get("language"),
+            )
+            route_to_global = should_route_to_global(detected_lang)
+
             combined = f"{title} {desc}"
             if not is_geopolitical(combined):
                 run_report["excluded_non_geopolitical"].append({
                     "titular": title,
                     "medio": source_name,
+                    "idioma": detected_lang,
                     "motivo": "No se encontró una señal geopolítica suficiente.",
                 })
                 continue
@@ -1379,30 +1439,32 @@ def fetch_rss_news(
             if not region_key or not region_is_clear:
                 region_key, _, region_is_clear = _region_confidence(combined)
             if not region_key or not region_is_clear:
-                run_report["excluded_region_unclear"].append({
-                    "titular": title,
-                    "medio": source_name,
-                    "motivo": "No se pudo asignar una región con suficiente claridad.",
-                })
-                continue
+                if route_to_global:
+                    region_key = "global"
+                else:
+                    run_report["excluded_region_unclear"].append({
+                        "titular": title,
+                        "medio": source_name,
+                        "motivo": "No se pudo asignar una región con suficiente claridad.",
+                    })
+                    continue
 
             feed_items.append({
                 "title": title,
+                "original_title": title,
                 "description": desc,
                 "link": link,
                 "source_name": source_name,
+                "language": detected_lang,
+                "route_to_global": route_to_global,
                 "published_at": _parse_published_at(
                     item.findtext("pubDate")
                     or item.findtext("{http://purl.org/dc/elements/1.1/}date")
                 ),
-                "source_country": FEED_PROFILES.get(source_name, {}).get("country"),
-                "source_region": FEED_PROFILES.get(source_name, {}).get("region"),
-                "publisher_id": FEED_PROFILES.get(source_name, {}).get(
-                    "publisher", slugify(source_name)
-                ),
-                "source_type": FEED_PROFILES.get(source_name, {}).get(
-                    "type", "medio-secundario"
-                ),
+                "source_country": feed_profile.get("country"),
+                "source_region": feed_profile.get("region"),
+                "publisher_id": feed_profile.get("publisher", slugify(source_name)),
+                "source_type": feed_profile.get("type", "medio-secundario"),
             })
 
     groups = _group_feed_items(feed_items)
@@ -1415,7 +1477,14 @@ def fetch_rss_news(
         for group in groups
         if len(group) > 1
     ]
-    groups.sort(key=lambda group: len({report["source_name"] for report in group}), reverse=True)
+    # Prioridad editorial al castellano: primero grupos con fuentes en español, luego mayor número de medios
+    groups.sort(
+        key=lambda group: (
+            1 if any(not should_route_to_global(r.get("language")) for r in group) else 0,
+            len({report["source_name"] for report in group}),
+        ),
+        reverse=True,
+    )
 
     added: list[dict] = []
     for group in groups:
@@ -1426,11 +1495,16 @@ def fetch_rss_news(
                 "motivo": f"Se alcanzó el máximo de {max_new} fichas para este ciclo; queda para revisión posterior.",
             })
             continue
+        group_is_non_spanish = all(
+            should_route_to_global(r.get("language")) for r in group
+        )
+        # Se permite coexistencia temática entre notas en español y notas en otros idiomas (en Agenda Global)
         duplicate = next(
             (
                 previous
                 for previous in existing_articles + added
-                if any(_same_story(report, previous) for report in group)
+                if _article_routed_to_global(previous) == group_is_non_spanish
+                and any(_same_story(report, previous) for report in group)
             ),
             None,
         )
@@ -1470,12 +1544,16 @@ def fetch_rss_news(
                 " ".join(f"{item['title']} {item['description']}" for item in group)
             )
         if not region_key or not region_is_clear:
-            run_report["excluded_region_unclear"].append({
-                "titular": article["title"],
-                "medio": article["source_name"],
-                "motivo": "La región del grupo no se pudo resolver con claridad.",
-            })
-            continue
+            if article.get("route_to_global"):
+                region_key = "global"
+            else:
+                run_report["excluded_region_unclear"].append({
+                    "titular": article["title"],
+                    "medio": article["source_name"],
+                    "motivo": "La región del grupo no se pudo resolver con claridad.",
+                })
+                continue
+        # Conserva la etiqueta de región original aunque la nota se enrute a Agenda Global
         article["region"] = region_key
         article["region_label"] = REGIONS[region_key]["label"]
         article["region_principal"] = REGIONS[region_key]["label"]
@@ -1491,13 +1569,18 @@ def fetch_rss_news(
             article["id"] = str(uuid5(NAMESPACE_URL, f"{SITE_URL}/articulos/{article['slug']}"))
         added.append(article)
         existing_slugs.add(article["slug"])
-        run_report["added"].append({
+        entry_summary = {
             "titular": article["title"],
             "region": article["region_label"],
+            "idioma": article["original_language"],
+            "enrutado_agenda_global": article["route_to_global"],
             "corroboracion": article["corroboration_status"],
             "nivel_triangulacion": article["nivel_triangulacion"],
             "categorias": article["categoria_geopolitica"],
-        })
+        }
+        run_report["added"].append(entry_summary)
+        if article["route_to_global"]:
+            run_report["routed_to_global_non_spanish"].append(entry_summary)
     run_report["accepted"] = len(added)
     added_regions = {article["region"] for article in added}
     added_categories = {
@@ -1521,6 +1604,7 @@ def fetch_rss_news(
         {
             "titular": article["title"],
             "region": article["region_label"],
+            "idioma": article["original_language"],
             "categorias": article["categoria_geopolitica"],
             "justificacion": article["selection_reason"],
         }
@@ -1582,9 +1666,11 @@ def _write_daily_review(today: str, report: dict, corrections: list[dict]) -> Pa
             return str(item["error"])
         if item.get("corroboracion"):
             level = item.get("nivel_triangulacion", "sin asignar")
+            lang = item.get("idioma", "es")
+            dest = "Agenda global (idioma != es)" if item.get("enrutado_agenda_global") else item.get("region", "sin asignar")
             return (
-                f"Región: {item.get('region', 'sin asignar')}; triangulación: {level}; "
-                f"corroboración: {item['corroboracion']}."
+                f"Destino: {dest}; región temática: {item.get('region', 'sin asignar')}; "
+                f"idioma: {lang}; triangulación: {level}; corroboración: {item['corroboracion']}."
             )
         if item.get("antes") and item.get("despues"):
             return f"Región corregida: {item['antes']} → {item['despues']}."
@@ -1668,6 +1754,10 @@ El estado HTTP de los enlaces se añade en la validación del workflow. Los enla
     return report_path
 
 
+def _build_version() -> str:
+    return resolve_build_version(ROOT)
+
+
 def layout_head(
     title: str,
     description: str,
@@ -1676,6 +1766,7 @@ def layout_head(
     og_type: str = "website",
     json_ld: dict | None = None,
 ) -> str:
+    ver = _build_version()
     ld_block = ""
     if json_ld:
         ld_json = json.dumps(json_ld, ensure_ascii=False, indent=2)
@@ -1700,7 +1791,7 @@ def layout_head(
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="{rel_root}styles.css" />{ld_block}
+  <link rel="stylesheet" href="{rel_root}styles.css?v={ver}" />{ld_block}
 </head>"""
 
 
@@ -1711,17 +1802,18 @@ def _format_spanish_date(dt: datetime | None = None) -> str:
 
 def layout_header(rel_root: str, active: str = "") -> str:
     today_label = _format_spanish_date()
+    ver = _build_version()
     nav_items = [
-        ("inicio", f"{rel_root}index.html", "Portada"),
-        ("norteamerica", f"{rel_root}regiones/norteamerica.html", "Norteamérica"),
-        ("indo-pacifico", f"{rel_root}regiones/indo-pacifico.html", "Indo-Pacífico"),
-        ("europa-eurasia", f"{rel_root}regiones/europa-eurasia.html", "Europa y Eurasia"),
-        ("america-latina", f"{rel_root}regiones/america-latina.html", "América Latina"),
-        ("oriente-medio", f"{rel_root}regiones/oriente-medio.html", "Oriente Medio"),
-        ("africa", f"{rel_root}regiones/africa.html", "África"),
-        ("global", f"{rel_root}regiones/global.html", "Agenda global"),
-        ("puntos-criticos", f"{rel_root}puntos-criticos.html", "Puntos Críticos"),
-        ("dossiers", f"{rel_root}dossiers.html", "Dossiers"),
+        ("inicio", f"{rel_root}index.html?v={ver}", "Portada"),
+        ("norteamerica", f"{rel_root}regiones/norteamerica.html?v={ver}", "Norteamérica"),
+        ("indo-pacifico", f"{rel_root}regiones/indo-pacifico.html?v={ver}", "Indo-Pacífico"),
+        ("europa-eurasia", f"{rel_root}regiones/europa-eurasia.html?v={ver}", "Europa y Eurasia"),
+        ("america-latina", f"{rel_root}regiones/america-latina.html?v={ver}", "América Latina"),
+        ("oriente-medio", f"{rel_root}regiones/oriente-medio.html?v={ver}", "Oriente Medio"),
+        ("africa", f"{rel_root}regiones/africa.html?v={ver}", "África"),
+        ("global", f"{rel_root}regiones/global.html?v={ver}", "Agenda global"),
+        ("puntos-criticos", f"{rel_root}puntos-criticos.html?v={ver}", "Puntos Críticos"),
+        ("dossiers", f"{rel_root}dossiers.html?v={ver}", "Dossiers"),
     ]
     links_html = "\n        ".join(
         f'<a href="{href}" class="{"active" if key == active else ""}">{label}</a>'
@@ -1741,7 +1833,7 @@ def layout_header(rel_root: str, active: str = "") -> str:
   <header class="site-header">
     <div class="container">
       <div class="masthead">
-        <a href="{rel_root}index.html" class="brand">
+        <a href="{rel_root}index.html?v={ver}" class="brand">
           <span class="brand-title">EJE GLOBAL</span>
           <span class="brand-sub">Observatorio de Geopolítica y Estrategia</span>
         </a>
@@ -1760,29 +1852,34 @@ def layout_header(rel_root: str, active: str = "") -> str:
 
 
 def layout_footer(rel_root: str) -> str:
+    ver = _build_version()
     return f"""  <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-links">
-        <a href="{rel_root}index.html">Portada</a>
-        <a href="{rel_root}puntos-criticos.html">Puntos Críticos</a>
-        <a href="{rel_root}dossiers.html">Dossiers</a>
+        <a href="{rel_root}index.html?v={ver}">Portada</a>
+        <a href="{rel_root}puntos-criticos.html?v={ver}">Puntos Críticos</a>
+        <a href="{rel_root}dossiers.html?v={ver}">Dossiers</a>
         <a href="{rel_root}guia-editorial.html">Guía editorial</a>
         <a href="{rel_root}guia-editorial.html#correcciones">Correcciones</a>
         <a href="{rel_root}sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
   </footer>
-  <script src="{rel_root}app.js"></script>
+  <script src="{rel_root}app.js?v={ver}"></script>
 </body>
 </html>"""
 
 
 def render_card(article: dict, rel_root: str) -> str:
     href = f"{rel_root}articulos/{article['slug']}.html"
+    lang = _article_language(article)
+    lang_badge = f'\n              <span class="badge-meta">{html.escape(lang.upper())}</span>' if lang != "es" else ""
+    categories = article.get("categoria_geopolitica") or []
+    topic_badge = f'\n              <span class="badge-meta">{html.escape(categories[0])}</span>' if categories else ""
     return f"""        <article class="editorial-card">
           <div>
             <div class="meta-line">
-              <span class="kicker">{html.escape(article['region_label'])}</span>
+              <span class="kicker">{html.escape(article['region_label'])}</span>{lang_badge}{topic_badge}
               <span>{html.escape(article['date'])} · {html.escape(article['read_time'])}</span>
             </div>
             <h3><a href="{href}">{html.escape(article['title'])}</a></h3>
@@ -1793,9 +1890,11 @@ def render_card(article: dict, rel_root: str) -> str:
 
 
 def build_index(articles: list[dict]) -> None:
-    lead = articles[0]
-    briefs = articles[1:5]
-    latest = articles[5:11] or articles[1:7]
+    ver = _build_version()
+    spanish_articles = [a for a in articles if not _article_routed_to_global(a)] or articles
+    lead = spanish_articles[0]
+    briefs = spanish_articles[1:5]
+    latest = spanish_articles[5:11] or spanish_articles[1:7]
 
     briefs_html = "\n".join(
         f"""          <article class="brief-item">
@@ -1838,7 +1937,7 @@ def build_index(articles: list[dict]) -> None:
           <h1><a href="articulos/{lead['slug']}.html">{html.escape(lead['title'])}</a></h1>
           <p class="lead-excerpt">{html.escape(lead['excerpt'])}</p>
           <a class="btn btn-primary" href="articulos/{lead['slug']}.html">Leer análisis principal →</a>
-          <a class="btn btn-outline" href="puntos-criticos.html">Explorar puntos críticos</a>
+          <a class="btn btn-outline" href="puntos-criticos.html?v={ver}">Explorar puntos críticos</a>
         </article>
 
         <aside class="sidebar-briefs" aria-label="Últimos despachos">
@@ -1852,7 +1951,7 @@ def build_index(articles: list[dict]) -> None:
       <div class="container">
         <div class="section-head">
           <h2>Cobertura reciente</h2>
-          <a class="section-link" href="regiones/indo-pacifico.html">Explorar por regiones →</a>
+          <a class="section-link" href="regiones/indo-pacifico.html?v={ver}">Explorar por regiones →</a>
         </div>
         <div class="articles-grid">
 {cards_html}
@@ -1882,9 +1981,18 @@ def build_index(articles: list[dict]) -> None:
 
 
 def build_region_pages(articles: list[dict]) -> None:
+    ver = _build_version()
     REGIONS_DIR.mkdir(parents=True, exist_ok=True)
     for region_key, info in REGIONS.items():
-        region_articles = [a for a in articles if a["region"] == region_key]
+        if region_key == "global":
+            es_global = [a for a in articles if not _article_routed_to_global(a) and a["region"] == "global"]
+            non_es_global = [a for a in articles if _article_routed_to_global(a)]
+            region_articles = es_global + non_es_global
+        else:
+            region_articles = [
+                a for a in articles
+                if not _article_routed_to_global(a) and a["region"] == region_key
+            ]
         cards_html = "\n".join(render_card(a, "../") for a in region_articles) or "<p>No hay artículos publicados aún en esta región.</p>"
         json_ld = {
             "@context": "https://schema.org",
@@ -1908,7 +2016,7 @@ def build_region_pages(articles: list[dict]) -> None:
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="../index.html">Portada</a> / <span>{html.escape(info['label'])}</span>
+        <a href="../index.html?v={ver}">Portada</a> / <span>{html.escape(info['label'])}</span>
       </div>
       <div class="section-head">
         <div>
@@ -2064,6 +2172,10 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
                 "la lectura y verificación de las fuentes completas.</p>"
             )
 
+        ver = _build_version()
+        routed_global = _article_routed_to_global(article)
+        crumb_region_key = "global" if routed_global else article["region"]
+        crumb_region_label = REGIONS["global"]["label"] if routed_global else article["region_label"]
         content = (
             layout_head(
                 f"{article['title']} | EJE GLOBAL",
@@ -2074,12 +2186,12 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
                 json_ld,
             )
             + "\n"
-            + layout_header("../", article["region"])
+            + layout_header("../", crumb_region_key)
             + f"""
   <main class="container">
     <nav class="breadcrumbs" aria-label="Ruta de navegación">
-      <a href="../index.html">Portada</a> /
-      <a href="../regiones/{article['region']}.html">{html.escape(article['region_label'])}</a> /
+      <a href="../index.html?v={ver}">Portada</a> /
+      <a href="../regiones/{crumb_region_key}.html?v={ver}">{html.escape(crumb_region_label)}</a> /
       <span>Artículo</span>
     </nav>
 
@@ -2118,6 +2230,7 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
 
 
 def build_chokepoints_page() -> None:
+    ver = _build_version()
     content = (
         layout_head(
             "Puntos Críticos del Comercio y la Energía | EJE GLOBAL",
@@ -2127,11 +2240,11 @@ def build_chokepoints_page() -> None:
         )
         + "\n"
         + layout_header("", "puntos-criticos")
-        + """
+        + f"""
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="index.html">Portada</a> / <span>Puntos Críticos</span>
+        <a href="index.html?v={ver}">Portada</a> / <span>Puntos Críticos</span>
       </div>
       <div class="section-head">
         <div>
@@ -2175,6 +2288,7 @@ def build_chokepoints_page() -> None:
 
 
 def build_dossiers_page(articles: list[dict]) -> None:
+    ver = _build_version()
     dossiers = [a for a in articles if a.get("is_dossier")]
     cards_html = "\n".join(render_card(a, "") for a in dossiers)
     content = (
@@ -2190,7 +2304,7 @@ def build_dossiers_page(articles: list[dict]) -> None:
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="index.html">Portada</a> / <span>Dossiers</span>
+        <a href="index.html?v={ver}">Portada</a> / <span>Dossiers</span>
       </div>
       <div class="section-head">
         <div>
@@ -2240,22 +2354,26 @@ def build_sitemap(articles: list[dict]) -> None:
 
 
 def sync_navigation_chrome(articles: list[dict]) -> int:
-    """Sincroniza únicamente el bloque <nav class="nav-bar"> en páginas HTML existentes sin tocar su contenido."""
+    """Sincroniza el bloque <nav class="nav-bar"> y enlaces de Portada/assets en páginas HTML existentes sin tocar su contenido."""
     nav_pattern = re.compile(
         r'<nav class="nav-bar" id="main-nav" aria-label="Secciones principales">.*?</nav>',
         re.DOTALL,
     )
+    brand_pattern = re.compile(r'href="\.\./index\.html(?:\?v=[^"]*)?" class="brand"')
+    ver = _build_version()
     updated = 0
     for article in articles:
         page_path = ARTICLES_DIR / f"{article['slug']}.html"
         if not page_path.is_file():
             continue
         original = page_path.read_text(encoding="utf-8")
-        header_html = layout_header("../", article.get("region", ""))
+        active_key = "global" if _article_routed_to_global(article) else article.get("region", "")
+        header_html = layout_header("../", active_key)
         nav_match = nav_pattern.search(header_html)
         if not nav_match:
             continue
         new_content = nav_pattern.sub(nav_match.group(0), original, count=1)
+        new_content = brand_pattern.sub(f'href="../index.html?v={ver}" class="brand"', new_content, count=1)
         if new_content != original:
             page_path.write_text(new_content, encoding="utf-8")
             updated += 1
