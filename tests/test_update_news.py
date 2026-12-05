@@ -641,13 +641,99 @@ class NewsAggregationTests(unittest.TestCase):
         for verb_sentence in (
             "Los votantes decidiran en noviembre sobre la reforma tributaria local.",
             "Las autoridades retiran un proyecto municipal de transporte.",
-            "Los gastos municipales aumentaron por obras locales en Chipre.",
+            "Los gastos municipales aumentaron por obras locales en la alcaldía.",
+            "La asunción de mando busca una economía sana y una victoria electoral en los lagos locales.",
         ):
             with self.subTest(sentence=verb_sentence):
                 region, score, clear = update_news._region_confidence(verb_sentence)
                 self.assertIsNone(region)
                 self.assertEqual(score, 0)
                 self.assertFalse(clear)
+
+    def test_classifies_cuba_airspace_incursion_in_latin_america_and_extracts_cuba(self):
+        headlines = [
+            "Cuba denuncia una violación de su espacio aéreo tras el sobrevuelo de una avioneta sobre La Habana",
+            "Cuba denuncia una incursión aérea sobre La Habana y advierte que no dejará impune la provocación",
+            "Reportan sobrevuelo de avión en inmediaciones de La Habana, Cuba: presidente Miguel Díaz-Canel lo calificó como una 'violación del espacio aéreo'",
+            "Jet drops leaflets over Havana that call for free elections in Cuba",
+        ]
+        for headline in headlines:
+            with self.subTest(headline=headline):
+                self.assertTrue(update_news.is_geopolitical(headline))
+                region, score, clear = update_news._region_confidence(headline)
+                self.assertEqual(region, "america-latina")
+                self.assertGreaterEqual(score, 2)
+                self.assertTrue(clear)
+                self.assertIn("Cuba", update_news._extract_key_actors(headline))
+
+        reports = [
+            {
+                "title": headlines[0],
+                "description": "Autoridades cubanas informaron del sobrevuelo no autorizado sobre La Habana.",
+                "source_name": "Agencia EFE",
+                "link": "https://efe.example/cuba-espacio-aereo",
+            },
+            {
+                "title": headlines[2],
+                "description": "El gobierno de Cuba denunció la violación del espacio aéreo sobre La Habana.",
+                "source_name": "CNN en Español",
+                "link": "https://cnnespanol.example/cuba-la-habana",
+            },
+        ]
+        groups = update_news._group_feed_items(reports)
+        self.assertEqual(len(groups), 1)
+        self.assertEqual(len(groups[0]), 2)
+
+    def test_includes_all_oceania_sovereign_states_in_indo_pacifico(self):
+        oceania_countries = [
+            "Australia",
+            "Nueva Zelanda",
+            "Papúa Nueva Guinea",
+            "Fiyi",
+            "Islas Salomón",
+            "Vanuatu",
+            "Samoa",
+            "Tonga",
+            "Kiribati",
+            "Estados Federados de Micronesia",
+            "Islas Marshall",
+            "Palaos",
+            "Nauru",
+            "Tuvalu",
+            "Nueva Caledonia",
+            "Polinesia Francesa",
+            "Guam",
+        ]
+        for country in oceania_countries:
+            story = f"{country} firma un acuerdo de seguridad marítima y cooperación regional."
+            with self.subTest(country=country):
+                self.assertTrue(update_news.is_geopolitical(story))
+                region, score, clear = update_news._region_confidence(story)
+                self.assertEqual(region, "indo-pacifico")
+                self.assertGreaterEqual(score, 1)
+                self.assertTrue(clear)
+
+    def test_taxonomy_countries_classify_cleanly_across_all_six_regions(self):
+        samples = [
+            ("Canadá anuncia una nueva estrategia de defensa aérea con NORAD.", "norteamerica", "Canadá"),
+            ("Haití y Jamaica coordinan seguridad fronteriza en el Caribe.", "america-latina", "Haití"),
+            ("Chipre refuerza la seguridad energética y las alianzas marítimas.", "europa-eurasia", "Chipre"),
+            (
+                "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
+                "europa-eurasia",
+                "Polonia",
+            ),
+            ("Omán y Jordania impulsan una negociación diplomática regional.", "oriente-medio", "Omán"),
+            ("Marruecos, Egipto y Ruanda amplían acuerdos de defensa y comercio.", "africa", "Ruanda"),
+            ("Vietnam e Indonesia refuerzan patrullas navales y cadenas de suministro.", "indo-pacifico", "Vietnam"),
+        ]
+        for story, expected_region, expected_actor in samples:
+            with self.subTest(story=story):
+                region, score, clear = update_news._region_confidence(story)
+                self.assertEqual(region, expected_region)
+                self.assertGreaterEqual(score, 1)
+                self.assertTrue(clear)
+                self.assertIn(expected_actor, update_news._extract_key_actors(story))
 
     def test_region_tie_without_global_signals_does_not_force_global(self):
         tied_story = "Israel negocia con Estados Unidos una reunión bilateral sobre seguridad."
