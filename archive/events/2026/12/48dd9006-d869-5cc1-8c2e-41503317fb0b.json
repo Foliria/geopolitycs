@@ -1,0 +1,231 @@
+{
+  "event_id": "48dd9006-d869-5cc1-8c2e-41503317fb0b",
+  "slug": "2026-12-05-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "En directo: un piloto estadounidense es rescatado tras estrellarse un avión de combate en Ormuz",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
+  "event_date": "2026-12-05",
+  "captured_at": "2026-12-04T23:26:32Z",
+  "published_at": "2026-12-04T23:26:32Z",
+  "updated_at": "2026-12-04T23:26:32Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Rutas e infraestructura estratégica"
+  ],
+  "event_type": "",
+  "tags": [
+    "Rutas e infraestructura estratégica"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Español / France 24 Español / El Tiempo Mundo / EL PAÍS Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_5f2f28710071",
+      "url": "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Español",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Irán atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T10:04:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a3b37a728633",
+      "url": "https://www.france24.com/es/medio-oriente/20261205-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi%C3%B3n-de-combate-en-ormuz",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "En directo: un piloto estadounidense es rescatado tras estrellarse un avión de combate en Ormuz",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T13:20:04Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ced2d6f27635",
+      "url": "https://www.eltiempo.com/mundo/medio-oriente/piloto-estadounidense-de-un-f-16-es-rescatado-tras-emergencia-en-el-estrecho-de-ormuz-cerca-de-iran-habria-sido-impactado-por-fuego-amigo-3607236",
+      "publisher_id": "eltiempo",
+      "publisher_name": "El Tiempo Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:eltiempo",
+      "original_title": "Piloto estadounidense de un F-16 es rescatado tras emergencia en el estrecho de Ormuz, cerca de Irán: habría sido impactado por fuego amigo",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T13:28:05Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_9d698c4763f2",
+      "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T23:26:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_5f2f28710071",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a3b37a728633",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ced2d6f27635",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_9d698c4763f2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Irán",
+    "Omán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Español, France 24 Español, El Tiempo Mundo, EL PAÍS Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Español",
+      "titular": "Irán atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
+      "url": "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "DW Español",
+      "titular": "EEUU rescata a piloto de avión estrellado cerca del estrecho de Ormuz",
+      "url": "https://www.dw.com/es/eeuu-rescata-a-piloto-de-avión-estrellado-cerca-del-estrecho-de-ormuz/a-80147500?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "France 24 Español",
+      "titular": "En directo: un piloto estadounidense es rescatado tras estrellarse un avión de combate en Ormuz",
+      "url": "https://www.france24.com/es/medio-oriente/20261205-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi%C3%B3n-de-combate-en-ormuz"
+    },
+    {
+      "medio": "El Tiempo Mundo",
+      "titular": "Piloto estadounidense de un F-16 es rescatado tras emergencia en el estrecho de Ormuz, cerca de Irán: habría sido impactado por fuego amigo",
+      "url": "https://www.eltiempo.com/mundo/medio-oriente/piloto-estadounidense-de-un-f-16-es-rescatado-tras-emergencia-en-el-estrecho-de-ormuz-cerca-de-iran-habria-sido-impactado-por-fuego-amigo-3607236"
+    },
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+      "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Español",
+      "titular": "Irán atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
+      "url": "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "France 24 Español",
+      "titular": "En directo: un piloto estadounidense es rescatado tras estrellarse un avión de combate en Ormuz",
+      "url": "https://www.france24.com/es/medio-oriente/20261205-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi%C3%B3n-de-combate-en-ormuz"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

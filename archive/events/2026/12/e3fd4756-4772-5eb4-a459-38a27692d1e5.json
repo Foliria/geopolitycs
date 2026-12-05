@@ -1,0 +1,144 @@
+{
+  "event_id": "e3fd4756-4772-5eb4-a459-38a27692d1e5",
+  "slug": "2026-12-05-francia-rinde-homenaje-a-las-victimas-del-atentado-racista-del-23-de-oct",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
+  "event_date": "2026-12-05",
+  "captured_at": "2026-12-04T04:45:01Z",
+  "published_at": "2026-12-04T04:45:01Z",
+  "updated_at": "2026-12-04T04:45:01Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / EL PAÍS Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_91875c0df1b9",
+      "url": "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T02:44:04Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a17057fed7c0",
+      "url": "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T18:07:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_91875c0df1b9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a17057fed7c0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Francia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Español, EL PAÍS Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
+      "url": "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes"
+    },
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
+      "url": "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html"
+    },
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "Ley del silencio y del miedo en Trappes: “Nunca pensamos que podríamos ser el foco de un ataque racista”",
+      "url": "https://elpais.com/internacional/2026-12-04/ley-del-silencio-y-del-miedo-en-trappes-nunca-pensamos-que-podriamos-ser-el-foco-de-un-ataque-racista.html"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

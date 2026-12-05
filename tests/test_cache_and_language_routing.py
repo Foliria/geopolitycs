@@ -51,6 +51,21 @@ class CacheBustingAndLanguageRoutingTests(unittest.TestCase):
             ),
             "en",
         )
+        # Titulares en inglés con múltiples nombres propios hispanos no deben confundirse con castellano ni noruego
+        self.assertEqual(
+            detect_item_language(
+                "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+                "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes.",
+            ),
+            "en",
+        )
+        self.assertEqual(
+            detect_item_language(
+                "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+                "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes.",
+            ),
+            "en",
+        )
 
     def test_sqlite_additive_migration_preserves_existing_rows_without_data_loss(self):
         with tempfile.TemporaryDirectory() as tmpdir:

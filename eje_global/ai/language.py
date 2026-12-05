@@ -5,11 +5,12 @@ from __future__ import annotations
 import re
 
 try:
-    from langdetect import DetectorFactory, LangDetectException, detect
+    from langdetect import DetectorFactory, LangDetectException, detect, detect_langs
 
     DetectorFactory.seed = 0
 except ImportError:  # pragma: no cover - fallback defensivo
     detect = None
+    detect_langs = None
     LangDetectException = Exception
 
 _ES_STOPWORDS = {
@@ -20,7 +21,8 @@ _ES_STOPWORDS = {
 _EN_STOPWORDS = {
     "the", "and", "for", "with", "from", "that", "after", "over", "into",
     "says", "will", "are", "amid", "this", "their", "have", "has", "was",
-    "were", "about", "against", "under", "talks", "deal", "warns",
+    "were", "about", "against", "under", "talks", "deal", "warns", "by",
+    "its", "out", "may", "back", "new", "could", "would", "should",
 }
 _FR_STOPWORDS = {
     "le", "les", "des", "une", "dans", "pour", "avec", "sur", "aux", "est",
@@ -39,6 +41,7 @@ _ES_UNIQUE_CHARS_RE = re.compile(r"[ñ¿¡]", re.IGNORECASE)
 _ES_DIACRITICS_RE = re.compile(r"[áéíóúüñ¿¡]", re.IGNORECASE)
 _FR_DIACRITICS_RE = re.compile(r"[àâçèêëîïôùûœ]", re.IGNORECASE)
 _PT_DIACRITICS_RE = re.compile(r"[ãõçêô]", re.IGNORECASE)
+_EN_GERUND_RE = re.compile(r"\b[a-z]{4,}ing\b")
 
 
 def _normalize_code(code: str | None) -> str:
@@ -76,16 +79,31 @@ def detect_language(text: str, *, feed_hint: str | None = None) -> str:
         return _normalize_code(feed_hint)
     if len(cleaned) < 25 or detect is None:
         return _heuristic_language(cleaned, feed_hint=feed_hint)
+    probs: dict[str, float] = {}
     try:
-        lang = _normalize_code(str(detect(cleaned)))
+        if detect_langs is not None:
+            candidates = detect_langs(cleaned)
+            probs = {_normalize_code(item.lang): float(item.prob) for item in candidates}
+            lang = _normalize_code(candidates[0].lang) if candidates else _normalize_code(str(detect(cleaned)))
+        else:
+            lang = _normalize_code(str(detect(cleaned)))
     except LangDetectException:
         return _heuristic_language(cleaned, feed_hint=feed_hint)
 
+    tokens = set(re.findall(r"[a-zA-Z]{2,}", cleaned.lower()))
+    has_non_es_diacritics = bool(_FR_DIACRITICS_RE.search(cleaned) or _PT_DIACRITICS_RE.search(cleaned))
+
+    # Protección contra titulares en inglés con varios nombres propios hispanos (p. ej. Venezuela/González/Havana)
+    if lang != "en" and probs.get("en", 0.0) >= 0.15 and not has_non_es_diacritics and not _ES_UNIQUE_CHARS_RE.search(cleaned):
+        es_hits = len(tokens & _ES_STOPWORDS)
+        en_hits = len(tokens & _EN_STOPWORDS)
+        has_en_gerund = bool(_EN_GERUND_RE.search(cleaned.lower()))
+        if es_hits == 0 and (en_hits >= 2 or (en_hits >= 1 and has_en_gerund)):
+            return "en"
+
     # Protección contra falsos positivos en titulares cortos en castellano con siglas extranjeras
     if lang != "es":
-        tokens = set(re.findall(r"[a-zA-Z]{2,}", cleaned.lower()))
         es_exclusive_hits = len(tokens & _ES_EXCLUSIVE_STOPWORDS)
-        has_non_es_diacritics = bool(_FR_DIACRITICS_RE.search(cleaned) or _PT_DIACRITICS_RE.search(cleaned))
         if not has_non_es_diacritics and (
             _ES_UNIQUE_CHARS_RE.search(cleaned)
             or (_ES_DIACRITICS_RE.search(cleaned) and es_exclusive_hits >= 2)
