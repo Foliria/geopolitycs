@@ -6,10 +6,14 @@
   "headline": "El eje Atlántico entre la Unión Europea y América Latina: comercio, seguridad alimentaria y cláusulas ambientales",
   "event_summary": "Bruselas y los bloques sudamericanos buscan cerrar acuerdos comerciales que diversifiquen cadenas agrícolas y minerales frente a la competencia asiática.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_23854c28-7a3",
+      "event_id": "23854c28-7a3c-5a23-b1d5-f9c13ecada84",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "En un momento de fragmentación comercial global, la relación entre la Unión Europea y América Latina vuelve a cobrar impulso estratégico como contrapeso a la concentración de cadenas de suministro en Asia y a las presiones arancelarias globales.",
@@ -50,9 +67,7 @@
     "Para las economías sudamericanas, el mercado europeo representa una oportunidad para diversificar exportaciones y atraer inversión bajo estándares tecnológicos elevados, reduciendo la exposición frente a un único comprador externo.",
     "El principal punto de fricción continúa centrado en las normativas europeas sobre deforestación y trazabilidad ambiental, que sectores agrícolas sudamericanos consideran barreras no arancelarias si no van acompañadas de cooperación financiera.",
     "A su vez, los agricultores europeos mantienen reservas sobre la competencia de importaciones agropecuarias, exigiendo cláusulas de salvaguardia y reciprocidad regulatoria.",
-    "Superar estas diferencias técnicas determinará si el espacio atlántico logra consolidar una asociación económica duradera en el siglo XXI.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · DW / Financial Times, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Superar estas diferencias técnicas determinará si el espacio atlántico logra consolidar una asociación económica duradera en el siglo XXI."
   ],
   "selection_reason": "",
   "coverage_reports": [],

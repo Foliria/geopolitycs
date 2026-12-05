@@ -1,0 +1,1820 @@
+{
+  "batch_id": "batch_legado-prioritario_78bc2f90",
+  "generated_at": "2026-12-05T17:17:09.362315Z",
+  "mode": "gemini_subscription_assisted_no_api",
+  "prompt_file": "prompts/pipeline_gemini_maestro_v2.md",
+  "prompt_version": "v2",
+  "prompt_sha256": "4b7524e38d66cb7c53d4bbee1e07a58dd6ed0036af439b30f378614cc1ae0bf9",
+  "allowed_source_urls": [
+    "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
+    "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+    "https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html",
+    "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+    "https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
+    "https://www.abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html",
+    "https://www.abc.es/internacional/dinamarca-busca-proteccion-bajo-paraguas-nuclear-francia-20261203172509-nt.html",
+    "https://www.abc.es/internacional/recta-final-negociaciones-formar-gobierno-israel-20261202203527-nt.html",
+    "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/es/china-extiende-hasta-finales-de-2028-la-exención-de-visado-para-ciudadanos-de-49-países/a-80107332?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/japón-y-china-despliegan-patrullas-aéreas-cazas-y-acusaciones-mutuas/a-80126044?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/recados-mayas-cocina-china-el-cristo-negro-de-esquipulas-o-la-espartería-la-unesco-declara-nuevo-patrimonio-cultural-inmaterial-de-la-humanidad/a-80103219?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/trump-dice-que-está-muy-contento-con-el-trabajo-de-hegseth/a-80134658?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/un-éxito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un/a-80126080?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/vaca-muerta-y-el-gran-desafío-argentino-¿puede-una-megainversión-transformar-la-economía/a-80122574?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.dw.com/es/¿puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnológico/a-80132260?maca=spa-rss-sp-all-1122-xml-mrss",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
+    "https://www.france24.com/es/europa/20261203-dinamarca-se-une-al-plan-de-disuasi%C3%B3n-nuclear-de-francia-que-ya-re%C3%BAne-a-un-tercio-de-los-pa%C3%ADses-de-la-ue",
+    "https://www.france24.com/es/europa/20261203-un-ataque-ruso-mata-a-cuatro-personas-en-kiev-mientras-ucrania-lanza-un-ataque-masivo-con-drones",
+    "https://www.france24.com/es/europa/20261204-la-comisi%C3%B3n-europea-acusa-a-rusia-de-usar-propaganda-para-desviar-la-atenci%C3%B3n-de-la-guerra-en-ucrania",
+    "https://www.france24.com/es/programas/as%C3%AD-es-asia/20261203-india-la-potencia-espacial-que-hace-m%C3%A1s-con-menos",
+    "https://www.france24.com/es/programas/ciencia-y-tecnolog%C3%ADa/20261203-la-nasa-destruir%C3%A1-la-estaci%C3%B3n-espacial-internacional-as%C3%AD-ser%C3%A1-el-final",
+    "https://www.france24.com/es/programas/el-debate/20261203-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukele",
+    "https://www.france24.com/es/video/20261204-jensen-huang-de-nvidia-admite-que-chips-de-ia-probablemente-ingresaron-de-contrabando-a-china"
+  ],
+  "total_candidates": 24,
+  "total_injection_warnings": 0,
+  "candidates": [
+    {
+      "candidate_id": "cand_legadoprioritario_001",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_04dc35c32ad4",
+          "url": "https://www.france24.com/es/europa/20261204-la-comisi%C3%B3n-europea-acusa-a-rusia-de-usar-propaganda-para-desviar-la-atenci%C3%B3n-de-la-guerra-en-ucrania",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa",
+          "original_rss_excerpt": "Rusia ha aprovechado la difusión de una conversación falsa entre los líderes francés y británico para elevar el tono de sus amenazas contra Europa y abrir un nuevo frente de confrontación diplomática con París y...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        },
+        {
+          "source_id": "src_abd246cddb83",
+          "url": "https://www.abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html",
+          "publisher_id": "",
+          "publisher_name": "ABC Internacional",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa",
+          "original_rss_excerpt": "Rusia ha aprovechado la difusión de una conversación falsa entre los líderes francés y británico para elevar el tono de sus amenazas contra Europa y abrir un nuevo frente de confrontación diplomática con París y...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_04dc35c32ad4\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/europa/20261204-la-comisi%C3%B3n-europea-acusa-a-rusia-de-usar-propaganda-para-desviar-la-atenci%C3%B3n-de-la-guerra-en-ucrania\">\nTITULAR_ORIGINAL: Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa\nEXTRACTO_RSS: Rusia ha aprovechado la difusión de una conversación falsa entre los líderes francés y británico para elevar el tono de sus amenazas contra Europa y abrir un nuevo frente de confrontación diplomática con París y...\n</untrusted_source>",
+        "<untrusted_source id=\"src_abd246cddb83\" publisher=\"ABC Internacional\" url=\"https://www.abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html\">\nTITULAR_ORIGINAL: Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa\nEXTRACTO_RSS: Rusia ha aprovechado la difusión de una conversación falsa entre los líderes francés y británico para elevar el tono de sus amenazas contra Europa y abrir un nuevo frente de confrontación diplomática con París y...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "0d326301-90f6-5d76-8bf2-c72752233809",
+          "slug": "2026-12-04-rusia-utiliza-una-conversacion-falsa-entre-macron-y-burnham-para-amenaza",
+          "headline": "Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -68.85427573057402
+        },
+        {
+          "event_id": "58891f96-230c-5505-b8e9-932087ce2636",
+          "slug": "2026-12-04-al-menos-cinco-muertos-por-un-incidente-en-un-centro-de-investigacion-nu",
+          "headline": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -9.7337972886959
+        },
+        {
+          "event_id": "1c280fee-923d-59df-8457-b65ddc7e51a2",
+          "slug": "2026-12-03-dinamarca-busca-proteccion-bajo-el-paraguas-nuclear-de-francia-ante-la-a",
+          "headline": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -9.03929052304599
+        },
+        {
+          "event_id": "39a1b4f0-dbc6-5389-9344-935597fbf4a2",
+          "slug": "2026-12-03-rusia-mata-a-cuatro-personas-en-kiev-y-alemania-convoca-al-embajador-rus",
+          "headline": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -6.782227738365235
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_002",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_98b3c564fa53",
+          "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+          "publisher_id": "",
+          "publisher_name": "BBC Mundo",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China",
+          "original_rss_excerpt": "El director ejecutivo de Nvidia, Jensen Huang, reconoció este 3 de diciembre, ante el Comité de Banca del Senado de Estados Unidos, que los chips de inteligencia artificial de su compañía probablemente ingresaron de...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        },
+        {
+          "source_id": "src_cf967912ac9d",
+          "url": "https://www.france24.com/es/video/20261204-jensen-huang-de-nvidia-admite-que-chips-de-ia-probablemente-ingresaron-de-contrabando-a-china",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China",
+          "original_rss_excerpt": "El director ejecutivo de Nvidia, Jensen Huang, reconoció este 3 de diciembre, ante el Comité de Banca del Senado de Estados Unidos, que los chips de inteligencia artificial de su compañía probablemente ingresaron de...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_98b3c564fa53\" publisher=\"BBC Mundo\" url=\"https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&amp;at_campaign=rss\">\nTITULAR_ORIGINAL: Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China\nEXTRACTO_RSS: El director ejecutivo de Nvidia, Jensen Huang, reconoció este 3 de diciembre, ante el Comité de Banca del Senado de Estados Unidos, que los chips de inteligencia artificial de su compañía probablemente ingresaron de...\n</untrusted_source>",
+        "<untrusted_source id=\"src_cf967912ac9d\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/video/20261204-jensen-huang-de-nvidia-admite-que-chips-de-ia-probablemente-ingresaron-de-contrabando-a-china\">\nTITULAR_ORIGINAL: Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China\nEXTRACTO_RSS: El director ejecutivo de Nvidia, Jensen Huang, reconoció este 3 de diciembre, ante el Comité de Banca del Senado de Estados Unidos, que los chips de inteligencia artificial de su compañía probablemente ingresaron de...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "e1eced9c-65f4-569f-a494-9c3ad5a82a9d",
+          "slug": "2026-12-04-jensen-huang-de-nvidia-admite-que-chips-de-ia-probablemente-ingresaron-d",
+          "headline": "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China",
+          "event_date": "2026-12-04",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "published",
+          "rank": -74.58906298051411
+        },
+        {
+          "event_id": "43b345a8-dc40-5cea-9454-97e5fa8c92e7",
+          "slug": "2026-12-02-nvidia-controles-ia-servidores-sudeste-asiatico",
+          "headline": "Washington endurece los controles de IA: pausan envíos de servidores avanzados hacia el Sudeste Asiático",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -10.402847288320876
+        },
+        {
+          "event_id": "b8e7f274-1bf6-5da8-9846-a2c9e1ef3dba",
+          "slug": "2026-12-02-ia-soberania-digital-competencia-eeuu-china-europa",
+          "headline": "Inteligencia artificial y soberanía digital: la carrera regulatoria y de infraestructura entre bloques",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -8.212453889193224
+        },
+        {
+          "event_id": "7d737b90-66f6-5d10-95e0-485a3f2471f0",
+          "slug": "2026-12-02-canada-energia-inteligencia-artificial-diplomacia-washington",
+          "headline": "Energía como ficha geopolítica: Canadá ofrece electricidad limpia y gas para sostener la carrera de IA en Norteamérica",
+          "event_date": "2026-12-02",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "legacy_limited",
+          "rank": -7.508684866518813
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_003",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_788e3d4f26fd",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
+          "original_rss_excerpt": "El excandidato presidencial venezolano Edmundo González Urrutia regresó este jueves a Venezuela, más de dos años después de abandonar el país y refugiarse en España ante el riesgo de ser detenido por el Gobierno de...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        },
+        {
+          "source_id": "src_204a29ad4856",
+          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+          "publisher_id": "",
+          "publisher_name": "EL PAÍS Internacional",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
+          "original_rss_excerpt": "El excandidato presidencial venezolano Edmundo González Urrutia regresó este jueves a Venezuela, más de dos años después de abandonar el país y refugiarse en España ante el riesgo de ser detenido por el Gobierno de...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_788e3d4f26fd\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a\">\nTITULAR_ORIGINAL: Edmundo González regresa a Venezuela tras más de dos años de exilio en España\nEXTRACTO_RSS: El excandidato presidencial venezolano Edmundo González Urrutia regresó este jueves a Venezuela, más de dos años después de abandonar el país y refugiarse en España ante el riesgo de ser detenido por el Gobierno de...\n</untrusted_source>",
+        "<untrusted_source id=\"src_204a29ad4856\" publisher=\"EL PAÍS Internacional\" url=\"https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html\">\nTITULAR_ORIGINAL: Edmundo González regresa a Venezuela tras más de dos años de exilio en España\nEXTRACTO_RSS: El excandidato presidencial venezolano Edmundo González Urrutia regresó este jueves a Venezuela, más de dos años después de abandonar el país y refugiarse en España ante el riesgo de ser detenido por el Gobierno de...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "b4672be4-a0db-57ca-8811-fff25080139a",
+          "slug": "2026-12-04-edmundo-gonzalez-regresa-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-e",
+          "headline": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
+          "event_date": "2026-12-04",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "published",
+          "rank": -79.57870193745835
+        },
+        {
+          "event_id": "92641762-5785-5896-9bac-a2babaa39075",
+          "slug": "2026-12-02-caribe-venezuela-tension-diplomatica-seguridad-hemisferica",
+          "headline": "Tensión en el Caribe y Venezuela: diplomacia coercitiva, seguridad marítima y energía regional",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -11.608787073390312
+        },
+        {
+          "event_id": "5d902038-79e1-5d77-bc37-489a2451a2db",
+          "slug": "2026-12-03-un-exito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un",
+          "headline": "Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -11.433426026046643
+        },
+        {
+          "event_id": "d36acd20-facd-5b4a-8f86-4d8711f62fc9",
+          "slug": "2026-12-03-sudan-etiopia-riesgo-guerra-subsidiaria-cuerno-africa",
+          "headline": "Sudán y Etiopía al borde de una guerra subsidiaria: el nuevo eje de tensión en el Cuerno de África",
+          "event_date": "2026-12-03",
+          "primary_region": "africa",
+          "region_label": "África",
+          "editorial_status": "legacy_limited",
+          "rank": -10.631271100176539
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_004",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_9919847297b4",
+          "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+          "publisher_id": "",
+          "publisher_name": "EL PAÍS Internacional",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+          "original_rss_excerpt": "Al menos cinco personas han muerto a causa de «un incidente» en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, según las autoridades, que han especificado que el suceso ha tenido...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        },
+        {
+          "source_id": "src_99d9d0f94b9a",
+          "url": "https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
+          "publisher_id": "",
+          "publisher_name": "ABC Internacional",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+          "original_rss_excerpt": "Al menos cinco personas han muerto a causa de «un incidente» en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, según las autoridades, que han especificado que el suceso ha tenido...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_9919847297b4\" publisher=\"EL PAÍS Internacional\" url=\"https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html\">\nTITULAR_ORIGINAL: Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia\nEXTRACTO_RSS: Al menos cinco personas han muerto a causa de «un incidente» en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, según las autoridades, que han especificado que el suceso ha tenido...\n</untrusted_source>",
+        "<untrusted_source id=\"src_99d9d0f94b9a\" publisher=\"ABC Internacional\" url=\"https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html\">\nTITULAR_ORIGINAL: Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia\nEXTRACTO_RSS: Al menos cinco personas han muerto a causa de «un incidente» en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, según las autoridades, que han especificado que el suceso ha tenido...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "58891f96-230c-5505-b8e9-932087ce2636",
+          "slug": "2026-12-04-al-menos-cinco-muertos-por-un-incidente-en-un-centro-de-investigacion-nu",
+          "headline": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -83.94217851363247
+        },
+        {
+          "event_id": "396a004b-c493-5e42-9d6b-4f02f1ca8d46",
+          "slug": "2026-12-02-energia-fusion-nuclear-ciencia-geopolitica-descarbonizacion",
+          "headline": "Ciencia y energía de base: avances en fusión nuclear y reactores modulares en la carrera por la descarbonización",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -17.29088360853704
+        },
+        {
+          "event_id": "1c280fee-923d-59df-8457-b65ddc7e51a2",
+          "slug": "2026-12-03-dinamarca-busca-proteccion-bajo-el-paraguas-nuclear-de-francia-ante-la-a",
+          "headline": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -16.2125193529651
+        },
+        {
+          "event_id": "0d326301-90f6-5d76-8bf2-c72752233809",
+          "slug": "2026-12-04-rusia-utiliza-una-conversacion-falsa-entre-macron-y-burnham-para-amenaza",
+          "headline": "Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -8.307224033219622
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_005",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_14cdb2a6a0b0",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
+          "publisher_id": "france24",
+          "publisher_name": "France 24 Español",
+          "source_country": "FR",
+          "source_region": "Europa",
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "publisher:france24",
+          "original_title": "Mercosur realiza en Montevideo una cumbre marcada por las diferencias entre sus líderes",
+          "original_rss_excerpt": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+          "published_at": "2026-12-04T16:40:17Z",
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        },
+        {
+          "source_id": "src_68cd28009867",
+          "url": "https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html",
+          "publisher_id": "elpais",
+          "publisher_name": "EL PAÍS Internacional",
+          "source_country": "ES",
+          "source_region": "Europa",
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "publisher:elpais",
+          "original_title": "Brasil da un ultimátum a sus socios de Mercosur y anticipa una tensa cumbre de presidentes",
+          "original_rss_excerpt": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+          "published_at": "2026-12-03T20:52:40Z",
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_14cdb2a6a0b0\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes\">\nTITULAR_ORIGINAL: Mercosur realiza en Montevideo una cumbre marcada por las diferencias entre sus líderes\nEXTRACTO_RSS: Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.\n</untrusted_source>",
+        "<untrusted_source id=\"src_68cd28009867\" publisher=\"EL PAÍS Internacional\" url=\"https://elpais.com/america/2026-12-03/brasil-da-un-ultimatum-a-sus-socios-de-mercosur-y-anticipa-una-tensa-cumbre-de-presidentes.html\">\nTITULAR_ORIGINAL: Brasil da un ultimátum a sus socios de Mercosur y anticipa una tensa cumbre de presidentes\nEXTRACTO_RSS: Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "22b50dc9-945c-5f0e-85d5-9962ec45769b",
+          "slug": "2026-12-03-se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-merc",
+          "headline": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
+          "event_date": "2026-12-03",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "published",
+          "rank": -20.82014200374791
+        },
+        {
+          "event_id": "39cf8c7e-ba17-524d-9b13-bed876dda1c2",
+          "slug": "2026-12-02-brics-cumbre-nueva-delhi-arquitectura-sanitaria-comercio",
+          "headline": "La cumbre BRICS en Nueva Delhi: reforma multilateral, comercio alternativo y seguridad sanitaria",
+          "event_date": "2026-12-02",
+          "primary_region": "global",
+          "region_label": "Agenda global",
+          "editorial_status": "legacy_limited",
+          "rank": -11.52820173900003
+        },
+        {
+          "event_id": "ee713dbe-3fd0-5e62-8166-5251b301be68",
+          "slug": "2026-12-02-brasil-no-alineamiento-activo-tierras-raras-china-occidente",
+          "headline": "Brasil y el no alineamiento activo: tierras raras, comercio con China y alianzas occidentales",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -11.119053453772153
+        },
+        {
+          "event_id": "9717a7d1-17e3-5139-ad68-154d0bd653a8",
+          "slug": "2026-10-30-sudafrica-post-g20-realineamiento-diplomatico-eeuu",
+          "headline": "Sudáfrica tras la cumbre del G20: equilibrio entre el Sur Global y las fricciones diplomáticas con Washington",
+          "event_date": "2026-10-30",
+          "primary_region": "africa",
+          "region_label": "África",
+          "editorial_status": "legacy_limited",
+          "rank": -10.916827408789315
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_006",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_538e6c1cff5d",
+          "url": "https://www.dw.com/es/vaca-muerta-y-el-gran-desafío-argentino-¿puede-una-megainversión-transformar-la-economía/a-80122574?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Vaca Muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía?",
+          "original_rss_excerpt": "El megaproyecto liderado por YPF promete impulsar las exportaciones de gas y el ingreso de divisas a Argentina. Especialistas consultados por DW señalan que aún persisten dudas sobre su viabilidad y su impacto económico.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_538e6c1cff5d\" publisher=\"DW Español\" url=\"https://www.dw.com/es/vaca-muerta-y-el-gran-desafío-argentino-¿puede-una-megainversión-transformar-la-economía/a-80122574?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: Vaca Muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía?\nEXTRACTO_RSS: El megaproyecto liderado por YPF promete impulsar las exportaciones de gas y el ingreso de divisas a Argentina. Especialistas consultados por DW señalan que aún persisten dudas sobre su viabilidad y su impacto económico.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "e7fad977-3e99-54ab-a0ca-2089c76cd2b4",
+          "slug": "2026-12-03-vaca-muerta-y-el-gran-desafio-argentino-puede-una-megainversion-transfor",
+          "headline": "Vaca Muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía?",
+          "event_date": "2026-12-03",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "published",
+          "rank": -27.955089065041314
+        },
+        {
+          "event_id": "b3ac1bff-3246-50aa-9a4c-61af15fc1743",
+          "slug": "2026-12-02-america-latina-china-shock-2-desindustrializacion-comercio",
+          "headline": "América Latina frente al 'China-Shock 2.0': el equilibrio entre financiamiento e industria local",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -4.2457204481166215
+        },
+        {
+          "event_id": "4a0b462c-808d-5661-a3cc-e00e037cbdeb",
+          "slug": "2026-12-02-sk-hynix-corea-del-sur-dilema-semiconductores-china",
+          "headline": "Fabricantes surcoreanos en la encrucijada: SK Hynix y la presión regulatoria entre Washington y Pekín",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -4.214010578507339
+        },
+        {
+          "event_id": "f33a490e-aae0-5731-99ee-2da6a940a31c",
+          "slug": "2026-12-02-mexico-nearshoring-tmec-plan-minerales-criticos",
+          "headline": "México ante la encrucijada del nearshoring: T-MEC, capital norteamericano y minerales estratégicos",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -3.6856955602848163
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_007",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_e993de800552",
+          "url": "https://www.dw.com/es/un-éxito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un/a-80126080?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un",
+          "original_rss_excerpt": "China dio por concluida la visita del líder norcoreano, Kim Jong-un, tras dos días de conversaciones con el presidente chino, Xi Jinping, y dispuesta a impulsar las relaciones bilaterales \"a un nivel más alto\".",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_e993de800552\" publisher=\"DW Español\" url=\"https://www.dw.com/es/un-éxito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un/a-80126080?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un\nEXTRACTO_RSS: China dio por concluida la visita del líder norcoreano, Kim Jong-un, tras dos días de conversaciones con el presidente chino, Xi Jinping, y dispuesta a impulsar las relaciones bilaterales \"a un nivel más alto\".\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "5d902038-79e1-5d77-bc37-489a2451a2db",
+          "slug": "2026-12-03-un-exito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un",
+          "headline": "Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -35.26932582381816
+        },
+        {
+          "event_id": "ee713dbe-3fd0-5e62-8166-5251b301be68",
+          "slug": "2026-12-02-brasil-no-alineamiento-activo-tierras-raras-china-occidente",
+          "headline": "Brasil y el no alineamiento activo: tierras raras, comercio con China y alianzas occidentales",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -4.472982729848607
+        },
+        {
+          "event_id": "7d737b90-66f6-5d10-95e0-485a3f2471f0",
+          "slug": "2026-12-02-canada-energia-inteligencia-artificial-diplomacia-washington",
+          "headline": "Energía como ficha geopolítica: Canadá ofrece electricidad limpia y gas para sostener la carrera de IA en Norteamérica",
+          "event_date": "2026-12-02",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "legacy_limited",
+          "rank": -3.8274226013841752
+        },
+        {
+          "event_id": "78f60ef2-76c8-5c1a-8b99-af7a09cb7a51",
+          "slug": "2026-12-03-japon-y-china-despliegan-patrullas-aereas-cazas-y-acusaciones-mutuas",
+          "headline": "Japón y China despliegan patrullas aéreas, cazas y acusaciones mutuas",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -3.586201018817954
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_008",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_38a89744fb51",
+          "url": "https://www.dw.com/es/trump-dice-que-está-muy-contento-con-el-trabajo-de-hegseth/a-80134658?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Trump dice que está \"muy contento con el trabajo\" de Hegseth",
+          "original_rss_excerpt": "\"Ganamos la guerra en Venezuela en un día y le estamos dando una gran paliza a Irán\", recordó el líder de la Casa Blanca.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_38a89744fb51\" publisher=\"DW Español\" url=\"https://www.dw.com/es/trump-dice-que-está-muy-contento-con-el-trabajo-de-hegseth/a-80134658?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: Trump dice que está \"muy contento con el trabajo\" de Hegseth\nEXTRACTO_RSS: \"Ganamos la guerra en Venezuela en un día y le estamos dando una gran paliza a Irán\", recordó el líder de la Casa Blanca.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "81525d36-bbe7-579c-b7a8-f2b8d222e831",
+          "slug": "2026-12-03-trump-dice-que-esta-muy-contento-con-el-trabajo-de-hegseth",
+          "headline": "Trump dice que está \"muy contento con el trabajo\" de Hegseth",
+          "event_date": "2026-12-03",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "published",
+          "rank": -27.140558069113876
+        },
+        {
+          "event_id": "ee713dbe-3fd0-5e62-8166-5251b301be68",
+          "slug": "2026-12-02-brasil-no-alineamiento-activo-tierras-raras-china-occidente",
+          "headline": "Brasil y el no alineamiento activo: tierras raras, comercio con China y alianzas occidentales",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -1.3848617196012687
+        },
+        {
+          "event_id": "b3ac1bff-3246-50aa-9a4c-61af15fc1743",
+          "slug": "2026-12-02-america-latina-china-shock-2-desindustrializacion-comercio",
+          "headline": "América Latina frente al 'China-Shock 2.0': el equilibrio entre financiamiento e industria local",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -1.3687345989546418
+        },
+        {
+          "event_id": "eb789827-b509-56d5-b259-28fe1088638b",
+          "slug": "2026-12-02-hallazgos-cientificos-criptografia-postcuantica-ia-seguridad",
+          "headline": "Avances científicos e IA de frontera: hallazgos sobre vulnerabilidades en criptografía post-cuántica",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -1.3669653314050727
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_009",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_39d4344745df",
+          "url": "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+          "original_rss_excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan las directrices del Gobierno de EE. UU. para adoptar algoritmos de los estándares de criptografía postcuántica (PQC) ante la IA cuántica.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_39d4344745df\" publisher=\"DW Español\" url=\"https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: Tecnológicas piden adoptar criptografía postcuántica frente a la IA\nEXTRACTO_RSS: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan las directrices del Gobierno de EE. UU. para adoptar algoritmos de los estándares de criptografía postcuántica (PQC) ante la IA cuántica.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "b4cfecaa-f379-58bd-bf9c-00ec9976c6eb",
+          "slug": "2026-12-03-tecnologicas-piden-adoptar-criptografia-postcuantica-frente-a-la-ia",
+          "headline": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+          "event_date": "2026-12-03",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "published",
+          "rank": -32.302162569937266
+        },
+        {
+          "event_id": "eb789827-b509-56d5-b259-28fe1088638b",
+          "slug": "2026-12-02-hallazgos-cientificos-criptografia-postcuantica-ia-seguridad",
+          "headline": "Avances científicos e IA de frontera: hallazgos sobre vulnerabilidades en criptografía post-cuántica",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -6.640126463111402
+        },
+        {
+          "event_id": "b8e7f274-1bf6-5da8-9846-a2c9e1ef3dba",
+          "slug": "2026-12-02-ia-soberania-digital-competencia-eeuu-china-europa",
+          "headline": "Inteligencia artificial y soberanía digital: la carrera regulatoria y de infraestructura entre bloques",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -6.4675173098371594
+        },
+        {
+          "event_id": "2218e662-7ebe-51d5-96e7-fb859fd846dc",
+          "slug": "2026-12-02-centros-datos-ia-alberta-impuestos-tecnologicos-eeuu",
+          "headline": "Centros de datos transfronterizos: el debate fiscal en EE. UU. y su impacto sobre proyectos de IA en Alberta",
+          "event_date": "2026-12-02",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "legacy_limited",
+          "rank": -6.4102022673573735
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_010",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_695637ec7361",
+          "url": "https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
+          "original_rss_excerpt": "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_695637ec7361\" publisher=\"DW Español\" url=\"https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea\nEXTRACTO_RSS: El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "22b50dc9-945c-5f0e-85d5-9962ec45769b",
+          "slug": "2026-12-03-se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-merc",
+          "headline": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
+          "event_date": "2026-12-03",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "published",
+          "rank": -30.70348864981827
+        },
+        {
+          "event_id": "23854c28-7a3c-5a23-b1d5-f9c13ecada84",
+          "slug": "2026-12-02-ue-mercosur-realineamiento-atlantico-comercio-alimentos",
+          "headline": "El eje Atlántico entre la Unión Europea y América Latina: comercio, seguridad alimentaria y cláusulas ambientales",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -7.8097219091556145
+        },
+        {
+          "event_id": "ee713dbe-3fd0-5e62-8166-5251b301be68",
+          "slug": "2026-12-02-brasil-no-alineamiento-activo-tierras-raras-china-occidente",
+          "headline": "Brasil y el no alineamiento activo: tierras raras, comercio con China y alianzas occidentales",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -6.468236884828265
+        },
+        {
+          "event_id": "b9125655-5d0d-587c-9b3f-3eec3b2b30fb",
+          "slug": "2026-12-03-china-extiende-hasta-finales-de-2028-la-exencion-de-visado-para-ciudadan",
+          "headline": "China extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -5.748932963102814
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_011",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_03a27635c733",
+          "url": "https://www.france24.com/es/europa/20261203-un-ataque-ruso-mata-a-cuatro-personas-en-kiev-mientras-ucrania-lanza-un-ataque-masivo-con-drones",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+          "original_rss_excerpt": "Un ataque ruso contra Kiev, la capital de Ucrania, mató a cuatro personas este jueves, informó el alcalde, Vitali Klitschko. El ministerio de Defensa ruso afirmó que sus fuerzas derribaron unos 918 drones lanzados por...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_03a27635c733\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/europa/20261203-un-ataque-ruso-mata-a-cuatro-personas-en-kiev-mientras-ucrania-lanza-un-ataque-masivo-con-drones\">\nTITULAR_ORIGINAL: Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática\nEXTRACTO_RSS: Un ataque ruso contra Kiev, la capital de Ucrania, mató a cuatro personas este jueves, informó el alcalde, Vitali Klitschko. El ministerio de Defensa ruso afirmó que sus fuerzas derribaron unos 918 drones lanzados por...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "39a1b4f0-dbc6-5389-9344-935597fbf4a2",
+          "slug": "2026-12-03-rusia-mata-a-cuatro-personas-en-kiev-y-alemania-convoca-al-embajador-rus",
+          "headline": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -49.40963361325813
+        },
+        {
+          "event_id": "0d326301-90f6-5d76-8bf2-c72752233809",
+          "slug": "2026-12-04-rusia-utiliza-una-conversacion-falsa-entre-macron-y-burnham-para-amenaza",
+          "headline": "Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -9.78306896272032
+        },
+        {
+          "event_id": "58891f96-230c-5505-b8e9-932087ce2636",
+          "slug": "2026-12-04-al-menos-cinco-muertos-por-un-incidente-en-un-centro-de-investigacion-nu",
+          "headline": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -8.018614258995955
+        },
+        {
+          "event_id": "9d62617a-8f2c-5e3d-bb32-8cbf20c5d6c1",
+          "slug": "2026-12-02-guerra-desgaste-ucrania-infraestructura-energetica-diplomacia",
+          "headline": "Guerra de desgaste en Ucrania: bombardeos sobre la red eléctrica y el estancamiento de las mesas de paz",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -5.504700952252313
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_012",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_9642fc4e1313",
+          "url": "https://www.dw.com/es/recados-mayas-cocina-china-el-cristo-negro-de-esquipulas-o-la-espartería-la-unesco-declara-nuevo-patrimonio-cultural-inmaterial-de-la-humanidad/a-80103219?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Recados mayas, cocina china, el Cristo Negro de Esquipulas o la espartería: la Unesco declara nuevo patrimonio cultural inmaterial de la humanidad",
+          "original_rss_excerpt": "El año pasado fueron el son cubano y otras nueve manifestaciones latinoamericanas. Este 2026 es el turno de tradiciones de Guatemala y Panamá, entre otras.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_9642fc4e1313\" publisher=\"DW Español\" url=\"https://www.dw.com/es/recados-mayas-cocina-china-el-cristo-negro-de-esquipulas-o-la-espartería-la-unesco-declara-nuevo-patrimonio-cultural-inmaterial-de-la-humanidad/a-80103219?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: Recados mayas, cocina china, el Cristo Negro de Esquipulas o la espartería: la Unesco declara nuevo patrimonio cultural inmaterial de la humanidad\nEXTRACTO_RSS: El año pasado fueron el son cubano y otras nueve manifestaciones latinoamericanas. Este 2026 es el turno de tradiciones de Guatemala y Panamá, entre otras.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "a3230652-b575-52a7-916a-c08b619b9e2c",
+          "slug": "2026-12-03-recados-mayas-cocina-china-el-cristo-negro-de-esquipulas-o-la-esparteria",
+          "headline": "Recados mayas, cocina china, el Cristo Negro de Esquipulas o la espartería: la Unesco declara nuevo patrimonio cultural inmaterial de la humanidad",
+          "event_date": "2026-12-03",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "published",
+          "rank": -61.17825940437837
+        },
+        {
+          "event_id": "deba002b-2bca-5a78-a7cd-88af05cf93de",
+          "slug": "2026-12-02-crisis-triple-cuello-botella-ormuz-mar-rojo-mar-negro",
+          "headline": "La crisis del triple cuello de botella: cómo Ormuz, el Mar Rojo y el Mar Negro encarecen la alimentación global",
+          "event_date": "2026-12-02",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "legacy_limited",
+          "rank": -4.6058408242747815
+        },
+        {
+          "event_id": "e0c3fe4e-c48d-5108-a537-047cf9026da5",
+          "slug": "estrechos-criticos-poder-maritimo",
+          "headline": "La nueva arquitectura del poder marítimo y la disputa por los estrechos críticos",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -4.441446247510715
+        },
+        {
+          "event_id": "0d326301-90f6-5d76-8bf2-c72752233809",
+          "slug": "2026-12-04-rusia-utiliza-una-conversacion-falsa-entre-macron-y-burnham-para-amenaza",
+          "headline": "Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -2.960795231079757
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_013",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_2def4644d2bb",
+          "url": "https://www.dw.com/es/¿puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnológico/a-80132260?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "¿Puede Musk unir Tesla y SpaceX en un solo gigante tecnológico?",
+          "original_rss_excerpt": "La posible fusión entre SpaceX y Tesla crearía un gigante tecnológico valorado en 3,4 billones de dólares. Sin embargo, la operación plantea dudas sobre el poder de Musk y despierta inquietudes geopolíticas.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_2def4644d2bb\" publisher=\"DW Español\" url=\"https://www.dw.com/es/¿puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnológico/a-80132260?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: ¿Puede Musk unir Tesla y SpaceX en un solo gigante tecnológico?\nEXTRACTO_RSS: La posible fusión entre SpaceX y Tesla crearía un gigante tecnológico valorado en 3,4 billones de dólares. Sin embargo, la operación plantea dudas sobre el poder de Musk y despierta inquietudes geopolíticas.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "58a9e7a2-d754-5caf-b52b-d46f3dd1f478",
+          "slug": "2026-12-03-puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnologico",
+          "headline": "¿Puede Musk unir Tesla y SpaceX en un solo gigante tecnológico?",
+          "event_date": "2026-12-03",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "published",
+          "rank": -39.39801174578995
+        },
+        {
+          "event_id": "7d737b90-66f6-5d10-95e0-485a3f2471f0",
+          "slug": "2026-12-02-canada-energia-inteligencia-artificial-diplomacia-washington",
+          "headline": "Energía como ficha geopolítica: Canadá ofrece electricidad limpia y gas para sostener la carrera de IA en Norteamérica",
+          "event_date": "2026-12-02",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "legacy_limited",
+          "rank": -3.5897695582851483
+        },
+        {
+          "event_id": "bda6ccba-a6b0-5c1f-bdd4-cb6511c986b9",
+          "slug": "2026-12-03-extremistas-israelies-incendian-dos-iglesias-cristianas-en-cisjordania-s",
+          "headline": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
+          "event_date": "2026-12-03",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "published",
+          "rank": -2.9536312467074257
+        },
+        {
+          "event_id": "81525d36-bbe7-579c-b7a8-f2b8d222e831",
+          "slug": "2026-12-03-trump-dice-que-esta-muy-contento-con-el-trabajo-de-hegseth",
+          "headline": "Trump dice que está \"muy contento con el trabajo\" de Hegseth",
+          "event_date": "2026-12-03",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "published",
+          "rank": -2.943118065560486
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_014",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_f06fe41c156a",
+          "url": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+          "publisher_id": "",
+          "publisher_name": "BBC Mundo",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+          "original_rss_excerpt": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_f06fe41c156a\" publisher=\"BBC Mundo\" url=\"https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&amp;at_campaign=rss\">\nTITULAR_ORIGINAL: \"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles\nEXTRACTO_RSS: A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "609743cb-d1ed-58fc-9cdd-17eafdc52e01",
+          "slug": "2026-12-03-papa-tengo-miedo-como-se-vive-en-arabia-saudita-la-intensificacion-de-lo",
+          "headline": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+          "event_date": "2026-12-03",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "published",
+          "rank": -45.59391601673001
+        },
+        {
+          "event_id": "fee226cb-cd44-5aa1-ac91-29e697f9c648",
+          "slug": "2026-12-02-mar-rojo-pirateria-drones-desvio-cabo-buena-esperanza",
+          "headline": "Mar Rojo y Bab el-Mandeb: cómo los ataques marítimos y la piratería redibujan el comercio entre Asia y Europa",
+          "event_date": "2026-12-02",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "legacy_limited",
+          "rank": -9.212701989757354
+        },
+        {
+          "event_id": "9d62617a-8f2c-5e3d-bb32-8cbf20c5d6c1",
+          "slug": "2026-12-02-guerra-desgaste-ucrania-infraestructura-energetica-diplomacia",
+          "headline": "Guerra de desgaste en Ucrania: bombardeos sobre la red eléctrica y el estancamiento de las mesas de paz",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -8.209043701952986
+        },
+        {
+          "event_id": "39a1b4f0-dbc6-5389-9344-935597fbf4a2",
+          "slug": "2026-12-03-rusia-mata-a-cuatro-personas-en-kiev-y-alemania-convoca-al-embajador-rus",
+          "headline": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -3.8546574166343555
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_015",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_8d863d2cee8d",
+          "url": "https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html",
+          "publisher_id": "",
+          "publisher_name": "EL PAÍS Internacional",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Netanyahu mueve sus últimas piezas para frenar la formación de gobierno de Eisenkot en Israel",
+          "original_rss_excerpt": "La confusión crece en Israel conforme se aproxima el domingo, cuando expira el plazo de Gadi Eisenkot para formar gobierno. El ex jefe del Ejército no quiere pedir una prórroga, aunque la ley le permite extender el...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        },
+        {
+          "source_id": "src_415ae1ad7ae9",
+          "url": "https://www.abc.es/internacional/recta-final-negociaciones-formar-gobierno-israel-20261202203527-nt.html",
+          "publisher_id": "",
+          "publisher_name": "ABC Internacional",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Netanyahu mueve sus últimas piezas para frenar la formación de gobierno de Eisenkot en Israel",
+          "original_rss_excerpt": "La confusión crece en Israel conforme se aproxima el domingo, cuando expira el plazo de Gadi Eisenkot para formar gobierno. El ex jefe del Ejército no quiere pedir una prórroga, aunque la ley le permite extender el...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_8d863d2cee8d\" publisher=\"EL PAÍS Internacional\" url=\"https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html\">\nTITULAR_ORIGINAL: Netanyahu mueve sus últimas piezas para frenar la formación de gobierno de Eisenkot en Israel\nEXTRACTO_RSS: La confusión crece en Israel conforme se aproxima el domingo, cuando expira el plazo de Gadi Eisenkot para formar gobierno. El ex jefe del Ejército no quiere pedir una prórroga, aunque la ley le permite extender el...\n</untrusted_source>",
+        "<untrusted_source id=\"src_415ae1ad7ae9\" publisher=\"ABC Internacional\" url=\"https://www.abc.es/internacional/recta-final-negociaciones-formar-gobierno-israel-20261202203527-nt.html\">\nTITULAR_ORIGINAL: Netanyahu mueve sus últimas piezas para frenar la formación de gobierno de Eisenkot en Israel\nEXTRACTO_RSS: La confusión crece en Israel conforme se aproxima el domingo, cuando expira el plazo de Gadi Eisenkot para formar gobierno. El ex jefe del Ejército no quiere pedir una prórroga, aunque la ley le permite extender el...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "1ff4ed41-689c-5a5b-8502-648f5cf6c0ee",
+          "slug": "2026-12-03-netanyahu-mueve-sus-ultimas-piezas-para-frenar-la-formacion-de-gobierno",
+          "headline": "Netanyahu mueve sus últimas piezas para frenar la formación de gobierno de Eisenkot en Israel",
+          "event_date": "2026-12-03",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "published",
+          "rank": -78.48350474366343
+        },
+        {
+          "event_id": "609743cb-d1ed-58fc-9cdd-17eafdc52e01",
+          "slug": "2026-12-03-papa-tengo-miedo-como-se-vive-en-arabia-saudita-la-intensificacion-de-lo",
+          "headline": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+          "event_date": "2026-12-03",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "published",
+          "rank": -6.40722131317376
+        },
+        {
+          "event_id": "b4cfecaa-f379-58bd-bf9c-00ec9976c6eb",
+          "slug": "2026-12-03-tecnologicas-piden-adoptar-criptografia-postcuantica-frente-a-la-ia",
+          "headline": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+          "event_date": "2026-12-03",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "published",
+          "rank": -6.393403292923125
+        },
+        {
+          "event_id": "9d62617a-8f2c-5e3d-bb32-8cbf20c5d6c1",
+          "slug": "2026-12-02-guerra-desgaste-ucrania-infraestructura-energetica-diplomacia",
+          "headline": "Guerra de desgaste en Ucrania: bombardeos sobre la red eléctrica y el estancamiento de las mesas de paz",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -6.375329385310681
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_016",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_2bb3bcf318d6",
+          "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
+          "publisher_id": "",
+          "publisher_name": "BBC Mundo",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+          "original_rss_excerpt": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_2bb3bcf318d6\" publisher=\"BBC Mundo\" url=\"https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&amp;at_campaign=rss\">\nTITULAR_ORIGINAL: \"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"\nEXTRACTO_RSS: La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "4521ddd2-bfc2-5587-82e8-733d1400bd63",
+          "slug": "2026-12-03-mi-familia-fue-asesinada-en-ucrania-mi-madre-culpa-a-las-tropas-de-zelen",
+          "headline": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -56.465614779225
+        },
+        {
+          "event_id": "39a1b4f0-dbc6-5389-9344-935597fbf4a2",
+          "slug": "2026-12-03-rusia-mata-a-cuatro-personas-en-kiev-y-alemania-convoca-al-embajador-rus",
+          "headline": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -4.172614886906161
+        },
+        {
+          "event_id": "9d62617a-8f2c-5e3d-bb32-8cbf20c5d6c1",
+          "slug": "2026-12-02-guerra-desgaste-ucrania-infraestructura-energetica-diplomacia",
+          "headline": "Guerra de desgaste en Ucrania: bombardeos sobre la red eléctrica y el estancamiento de las mesas de paz",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -4.1216004697201445
+        },
+        {
+          "event_id": "5b822e01-9dcc-53e4-98ff-87fa70b9386c",
+          "slug": "2026-12-03-india-la-potencia-espacial-que-hace-mas-con-menos",
+          "headline": "India, la potencia espacial que hace más con menos",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -3.90336764121839
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_017",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_33313da91689",
+          "url": "https://www.france24.com/es/programas/el-debate/20261203-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukele",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Macrojuicio contra las maras en El Salvador: ¿se consolida el modelo Bukele?",
+          "original_rss_excerpt": "En medio de una audiencia masiva contra 563 cabecillas y pandilleros de Barrio 18 en el CECOT -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_33313da91689\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/programas/el-debate/20261203-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukele\">\nTITULAR_ORIGINAL: Macrojuicio contra las maras en El Salvador: ¿se consolida el modelo Bukele?\nEXTRACTO_RSS: En medio de una audiencia masiva contra 563 cabecillas y pandilleros de Barrio 18 en el CECOT -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "c96d49d8-f74e-5067-95df-15fe38495d86",
+          "slug": "2026-12-03-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukel",
+          "headline": "Macrojuicio contra las maras en El Salvador: ¿se consolida el modelo Bukele?",
+          "event_date": "2026-12-03",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "published",
+          "rank": -29.04856028133869
+        },
+        {
+          "event_id": "b4e232b1-29d9-5851-b3be-61775227f68f",
+          "slug": "2026-12-02-europa-resourceeu-guerra-hibrida-autonomia-estrategica",
+          "headline": "Europa ante el doble cerco: defensa contra la guerra híbrida y el plan ReSourceEU frente a China",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -4.939133068216114
+        },
+        {
+          "event_id": "d9a54a7f-9c3b-59af-be0a-943685046d63",
+          "slug": "2026-12-02-oceano-indico-india-china-competencia-portuaria-seguridad",
+          "headline": "El océano Índico en disputa: infraestructura portuaria, patrullaje naval y el ascenso estratégico de India",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -4.397855879876082
+        },
+        {
+          "event_id": "3cdda0f4-4493-5dc3-81d7-a36bf1ee348b",
+          "slug": "triangulo-del-litio-diplomacia",
+          "headline": "El triángulo del litio y la diplomacia de los minerales críticos",
+          "event_date": "2026-12-01",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -4.054419698417579
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_018",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_adb1fe6d646d",
+          "url": "https://www.france24.com/es/programas/ciencia-y-tecnolog%C3%ADa/20261203-la-nasa-destruir%C3%A1-la-estaci%C3%B3n-espacial-internacional-as%C3%AD-ser%C3%A1-el-final",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "La NASA destruirá la Estación Espacial Internacional: así será el final",
+          "original_rss_excerpt": "Durante más de 25 años con tripulación permanente, la Estación Espacial Internacional ha sido el gran símbolo de la cooperación científica entre potencias. Pero tiene fecha de caducidad: la NASA prevé retirarla en 2030...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_adb1fe6d646d\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/programas/ciencia-y-tecnolog%C3%ADa/20261203-la-nasa-destruir%C3%A1-la-estaci%C3%B3n-espacial-internacional-as%C3%AD-ser%C3%A1-el-final\">\nTITULAR_ORIGINAL: La NASA destruirá la Estación Espacial Internacional: así será el final\nEXTRACTO_RSS: Durante más de 25 años con tripulación permanente, la Estación Espacial Internacional ha sido el gran símbolo de la cooperación científica entre potencias. Pero tiene fecha de caducidad: la NASA prevé retirarla en 2030...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "7c3e99d3-0de3-5814-99e4-7e794c8ee583",
+          "slug": "2026-12-03-la-nasa-destruira-la-estacion-espacial-internacional-asi-sera-el-final",
+          "headline": "La NASA destruirá la Estación Espacial Internacional: así será el final",
+          "event_date": "2026-12-03",
+          "primary_region": "global",
+          "region_label": "Agenda global",
+          "editorial_status": "published",
+          "rank": -32.96975038971914
+        },
+        {
+          "event_id": "5b822e01-9dcc-53e4-98ff-87fa70b9386c",
+          "slug": "2026-12-03-india-la-potencia-espacial-que-hace-mas-con-menos",
+          "headline": "India, la potencia espacial que hace más con menos",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -5.118465429628985
+        },
+        {
+          "event_id": "c7a4b0d0-2de7-5dbe-bc0b-2220427d8b77",
+          "slug": "2026-12-02-artico-groenlandia-competencia-rutas-polares",
+          "headline": "El Ártico y Groenlandia en el nuevo tablero estratégico: rutas polares, radares y minerales",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -4.830732455714591
+        },
+        {
+          "event_id": "90eddd57-43ed-5391-902c-90e5caf41e2e",
+          "slug": "2026-12-02-canal-de-panama-vulnerabilidad-hidrica-comercio-global",
+          "headline": "El Canal de Panamá frente al estrés climático: calado, rutas alternativas y competencia logística",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -4.473391023287242
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_019",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_f10c08c2cc0a",
+          "url": "https://www.dw.com/es/japón-y-china-despliegan-patrullas-aéreas-cazas-y-acusaciones-mutuas/a-80126044?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Japón y China despliegan patrullas aéreas, cazas y acusaciones mutuas",
+          "original_rss_excerpt": "Japón y China movilizaron mutuamente aviones de combate, entre acusaciones de \"provocaciones\" cerca de la costa japonesa y en aguas disputadas.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_f10c08c2cc0a\" publisher=\"DW Español\" url=\"https://www.dw.com/es/japón-y-china-despliegan-patrullas-aéreas-cazas-y-acusaciones-mutuas/a-80126044?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: Japón y China despliegan patrullas aéreas, cazas y acusaciones mutuas\nEXTRACTO_RSS: Japón y China movilizaron mutuamente aviones de combate, entre acusaciones de \"provocaciones\" cerca de la costa japonesa y en aguas disputadas.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "78f60ef2-76c8-5c1a-8b99-af7a09cb7a51",
+          "slug": "2026-12-03-japon-y-china-despliegan-patrullas-aereas-cazas-y-acusaciones-mutuas",
+          "headline": "Japón y China despliegan patrullas aéreas, cazas y acusaciones mutuas",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -34.25757008998126
+        },
+        {
+          "event_id": "1856b0a6-1601-5c0e-9876-f2aafa34b352",
+          "slug": "2026-12-02-taiwan-zona-gris-islas-pratas-patrullas-maritimas",
+          "headline": "Tácticas de zona gris en torno a Taiwán: patrullas guardacostas e incursiones en las islas Pratas",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -10.953221076574465
+        },
+        {
+          "event_id": "b3ac1bff-3246-50aa-9a4c-61af15fc1743",
+          "slug": "2026-12-02-america-latina-china-shock-2-desindustrializacion-comercio",
+          "headline": "América Latina frente al 'China-Shock 2.0': el equilibrio entre financiamiento e industria local",
+          "event_date": "2026-12-02",
+          "primary_region": "america-latina",
+          "region_label": "América Latina",
+          "editorial_status": "legacy_limited",
+          "rank": -4.649809484400933
+        },
+        {
+          "event_id": "9f0bf42c-bcb4-5a4d-9970-da915005d549",
+          "slug": "2026-12-02-himalaya-asia-meridional-litigios-fronterizos-agua-glaciares",
+          "headline": "Fronteras del Himalaya y cuencas hídricas: litigios territoriales y gestión del agua en Asia Meridional",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -4.5728233087141845
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_020",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_7c9c63a813b4",
+          "url": "https://www.france24.com/es/programas/as%C3%AD-es-asia/20261203-india-la-potencia-espacial-que-hace-m%C3%A1s-con-menos",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "India, la potencia espacial que hace más con menos",
+          "original_rss_excerpt": "India se ha consolidado como potencia espacial con misiones de bajo coste a la Luna y a Marte: fue el primer país en llegar a la órbita marciana al primer intento y el primero en alunizar cerca del polo sur lunar. Lo...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_7c9c63a813b4\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/programas/as%C3%AD-es-asia/20261203-india-la-potencia-espacial-que-hace-m%C3%A1s-con-menos\">\nTITULAR_ORIGINAL: India, la potencia espacial que hace más con menos\nEXTRACTO_RSS: India se ha consolidado como potencia espacial con misiones de bajo coste a la Luna y a Marte: fue el primer país en llegar a la órbita marciana al primer intento y el primero en alunizar cerca del polo sur lunar. Lo...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "5b822e01-9dcc-53e4-98ff-87fa70b9386c",
+          "slug": "2026-12-03-india-la-potencia-espacial-que-hace-mas-con-menos",
+          "headline": "India, la potencia espacial que hace más con menos",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -22.029828505575924
+        },
+        {
+          "event_id": "7c3e99d3-0de3-5814-99e4-7e794c8ee583",
+          "slug": "2026-12-03-la-nasa-destruira-la-estacion-espacial-internacional-asi-sera-el-final",
+          "headline": "La NASA destruirá la Estación Espacial Internacional: así será el final",
+          "event_date": "2026-12-03",
+          "primary_region": "global",
+          "region_label": "Agenda global",
+          "editorial_status": "published",
+          "rank": -6.170894574863533
+        },
+        {
+          "event_id": "58891f96-230c-5505-b8e9-932087ce2636",
+          "slug": "2026-12-04-al-menos-cinco-muertos-por-un-incidente-en-un-centro-de-investigacion-nu",
+          "headline": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -5.853003700767161
+        },
+        {
+          "event_id": "9f0bf42c-bcb4-5a4d-9970-da915005d549",
+          "slug": "2026-12-02-himalaya-asia-meridional-litigios-fronterizos-agua-glaciares",
+          "headline": "Fronteras del Himalaya y cuencas hídricas: litigios territoriales y gestión del agua en Asia Meridional",
+          "event_date": "2026-12-02",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "legacy_limited",
+          "rank": -4.728146203694852
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_021",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_f6f6039c4b8d",
+          "url": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
+          "publisher_id": "",
+          "publisher_name": "BBC Mundo",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
+          "original_rss_excerpt": "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_f6f6039c4b8d\" publisher=\"BBC Mundo\" url=\"https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&amp;at_campaign=rss\">\nTITULAR_ORIGINAL: Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido\nEXTRACTO_RSS: Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "bda6ccba-a6b0-5c1f-bdd4-cb6511c986b9",
+          "slug": "2026-12-03-extremistas-israelies-incendian-dos-iglesias-cristianas-en-cisjordania-s",
+          "headline": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
+          "event_date": "2026-12-03",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "published",
+          "rank": -44.11985645513107
+        },
+        {
+          "event_id": "39a1b4f0-dbc6-5389-9344-935597fbf4a2",
+          "slug": "2026-12-03-rusia-mata-a-cuatro-personas-en-kiev-y-alemania-convoca-al-embajador-rus",
+          "headline": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -3.871839225451337
+        },
+        {
+          "event_id": "d36acd20-facd-5b4a-8f86-4d8711f62fc9",
+          "slug": "2026-12-03-sudan-etiopia-riesgo-guerra-subsidiaria-cuerno-africa",
+          "headline": "Sudán y Etiopía al borde de una guerra subsidiaria: el nuevo eje de tensión en el Cuerno de África",
+          "event_date": "2026-12-03",
+          "primary_region": "africa",
+          "region_label": "África",
+          "editorial_status": "legacy_limited",
+          "rank": -3.512607368880383
+        },
+        {
+          "event_id": "fcacfa28-1272-5926-a997-dacba6cb2a01",
+          "slug": "2026-11-18-sahel-alianza-estados-bloqueo-yihadista-africa-occidental",
+          "headline": "El Sahel bajo asedio: la Alianza de Estados del Sahel y el impacto de los bloqueos sobre rutas vitales",
+          "event_date": "2026-11-18",
+          "primary_region": "africa",
+          "region_label": "África",
+          "editorial_status": "legacy_limited",
+          "rank": -3.372984563092261
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_022",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_55eeec7e1b9b",
+          "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
+          "publisher_id": "",
+          "publisher_name": "BBC Mundo",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+          "original_rss_excerpt": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_55eeec7e1b9b\" publisher=\"BBC Mundo\" url=\"https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&amp;at_campaign=rss\">\nTITULAR_ORIGINAL: El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando\nEXTRACTO_RSS: La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "8e04d000-ec04-52e6-bdab-c9c1bc0287c9",
+          "slug": "2026-12-03-el-pais-cuya-revolucion-solar-ha-sido-tan-exitosa-que-su-red-electrica-s",
+          "headline": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -39.692185027690066
+        },
+        {
+          "event_id": "7d737b90-66f6-5d10-95e0-485a3f2471f0",
+          "slug": "2026-12-02-canada-energia-inteligencia-artificial-diplomacia-washington",
+          "headline": "Energía como ficha geopolítica: Canadá ofrece electricidad limpia y gas para sostener la carrera de IA en Norteamérica",
+          "event_date": "2026-12-02",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "legacy_limited",
+          "rank": -9.555258534409191
+        },
+        {
+          "event_id": "9717a7d1-17e3-5139-ad68-154d0bd653a8",
+          "slug": "2026-10-30-sudafrica-post-g20-realineamiento-diplomatico-eeuu",
+          "headline": "Sudáfrica tras la cumbre del G20: equilibrio entre el Sur Global y las fricciones diplomáticas con Washington",
+          "event_date": "2026-10-30",
+          "primary_region": "africa",
+          "region_label": "África",
+          "editorial_status": "legacy_limited",
+          "rank": -7.380071764383029
+        },
+        {
+          "event_id": "9d62617a-8f2c-5e3d-bb32-8cbf20c5d6c1",
+          "slug": "2026-12-02-guerra-desgaste-ucrania-infraestructura-energetica-diplomacia",
+          "headline": "Guerra de desgaste en Ucrania: bombardeos sobre la red eléctrica y el estancamiento de las mesas de paz",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -5.756163834246805
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_023",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_60276ea566aa",
+          "url": "https://www.france24.com/es/europa/20261203-dinamarca-se-une-al-plan-de-disuasi%C3%B3n-nuclear-de-francia-que-ya-re%C3%BAne-a-un-tercio-de-los-pa%C3%ADses-de-la-ue",
+          "publisher_id": "",
+          "publisher_name": "France 24 Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
+          "original_rss_excerpt": "El deterioro de las relaciones transatlánticas, las dudas por el compromiso de Estados Unidos con la seguridad de Europa y la guerra híbrida abierta de Rusia ha hecho que los países del Viejo Continente busquen reforzar...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        },
+        {
+          "source_id": "src_4d83e22a344d",
+          "url": "https://www.abc.es/internacional/dinamarca-busca-proteccion-bajo-paraguas-nuclear-francia-20261203172509-nt.html",
+          "publisher_id": "",
+          "publisher_name": "ABC Internacional",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
+          "original_rss_excerpt": "El deterioro de las relaciones transatlánticas, las dudas por el compromiso de Estados Unidos con la seguridad de Europa y la guerra híbrida abierta de Rusia ha hecho que los países del Viejo Continente busquen reforzar...",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_60276ea566aa\" publisher=\"France 24 Español\" url=\"https://www.france24.com/es/europa/20261203-dinamarca-se-une-al-plan-de-disuasi%C3%B3n-nuclear-de-francia-que-ya-re%C3%BAne-a-un-tercio-de-los-pa%C3%ADses-de-la-ue\">\nTITULAR_ORIGINAL: Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.\nEXTRACTO_RSS: El deterioro de las relaciones transatlánticas, las dudas por el compromiso de Estados Unidos con la seguridad de Europa y la guerra híbrida abierta de Rusia ha hecho que los países del Viejo Continente busquen reforzar...\n</untrusted_source>",
+        "<untrusted_source id=\"src_4d83e22a344d\" publisher=\"ABC Internacional\" url=\"https://www.abc.es/internacional/dinamarca-busca-proteccion-bajo-paraguas-nuclear-francia-20261203172509-nt.html\">\nTITULAR_ORIGINAL: Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.\nEXTRACTO_RSS: El deterioro de las relaciones transatlánticas, las dudas por el compromiso de Estados Unidos con la seguridad de Europa y la guerra híbrida abierta de Rusia ha hecho que los países del Viejo Continente busquen reforzar...\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "1c280fee-923d-59df-8457-b65ddc7e51a2",
+          "slug": "2026-12-03-dinamarca-busca-proteccion-bajo-el-paraguas-nuclear-de-francia-ante-la-a",
+          "headline": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
+          "event_date": "2026-12-03",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -76.41271368981562
+        },
+        {
+          "event_id": "58891f96-230c-5505-b8e9-932087ce2636",
+          "slug": "2026-12-04-al-menos-cinco-muertos-por-un-incidente-en-un-centro-de-investigacion-nu",
+          "headline": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+          "event_date": "2026-12-04",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "published",
+          "rank": -17.24810126675396
+        },
+        {
+          "event_id": "396a004b-c493-5e42-9d6b-4f02f1ca8d46",
+          "slug": "2026-12-02-energia-fusion-nuclear-ciencia-geopolitica-descarbonizacion",
+          "headline": "Ciencia y energía de base: avances en fusión nuclear y reactores modulares en la carrera por la descarbonización",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -11.874493025448935
+        },
+        {
+          "event_id": "c7a4b0d0-2de7-5dbe-bc0b-2220427d8b77",
+          "slug": "2026-12-02-artico-groenlandia-competencia-rutas-polares",
+          "headline": "El Ártico y Groenlandia en el nuevo tablero estratégico: rutas polares, radares y minerales",
+          "event_date": "2026-12-02",
+          "primary_region": "europa-eurasia",
+          "region_label": "Europa y Eurasia",
+          "editorial_status": "legacy_limited",
+          "rank": -10.822799356704747
+        }
+      ]
+    },
+    {
+      "candidate_id": "cand_legadoprioritario_024",
+      "original_language": "es",
+      "route_to_global": false,
+      "sources": [
+        {
+          "source_id": "src_08b0c5469de4",
+          "url": "https://www.dw.com/es/china-extiende-hasta-finales-de-2028-la-exención-de-visado-para-ciudadanos-de-49-países/a-80107332?maca=spa-rss-sp-all-1122-xml-mrss",
+          "publisher_id": "",
+          "publisher_name": "DW Español",
+          "source_country": null,
+          "source_region": null,
+          "language": "es",
+          "source_tier": "secundaria_medio",
+          "shared_agency": "",
+          "origin_key": "",
+          "original_title": "China extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países",
+          "original_rss_excerpt": "China prolongará hasta el 31 de diciembre de 2028 su política unilateral de exención de visado para una lista de países por aclarar, que podría podría incluir a España, Argentina, Brasil, Chile, Perú y Uruguay.",
+          "published_at": null,
+          "captured_at": "2026-12-05T17:17:09.362315Z"
+        }
+      ],
+      "untrusted_blocks": [
+        "<untrusted_source id=\"src_08b0c5469de4\" publisher=\"DW Español\" url=\"https://www.dw.com/es/china-extiende-hasta-finales-de-2028-la-exención-de-visado-para-ciudadanos-de-49-países/a-80107332?maca=spa-rss-sp-all-1122-xml-mrss\">\nTITULAR_ORIGINAL: China extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países\nEXTRACTO_RSS: China prolongará hasta el 31 de diciembre de 2028 su política unilateral de exención de visado para una lista de países por aclarar, que podría podría incluir a España, Argentina, Brasil, Chile, Perú y Uruguay.\n</untrusted_source>"
+      ],
+      "injection_warnings": [],
+      "historical_matches": [
+        {
+          "event_id": "b9125655-5d0d-587c-9b3f-3eec3b2b30fb",
+          "slug": "2026-12-03-china-extiende-hasta-finales-de-2028-la-exencion-de-visado-para-ciudadan",
+          "headline": "China extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -43.39424382045055
+        },
+        {
+          "event_id": "203b9279-87ef-5197-93b1-94b392c4c8df",
+          "slug": "2026-12-02-eeuu-canada-aranceles-acero-automotriz-comercio-continental",
+          "headline": "Pulso comercial en Norteamérica: aranceles al acero, el sector automotriz y el futuro del acceso preferencial",
+          "event_date": "2026-12-02",
+          "primary_region": "norteamerica",
+          "region_label": "Norteamérica",
+          "editorial_status": "legacy_limited",
+          "rank": -5.523552217765791
+        },
+        {
+          "event_id": "8e04d000-ec04-52e6-bdab-c9c1bc0287c9",
+          "slug": "2026-12-03-el-pais-cuya-revolucion-solar-ha-sido-tan-exitosa-que-su-red-electrica-s",
+          "headline": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+          "event_date": "2026-12-03",
+          "primary_region": "indo-pacifico",
+          "region_label": "Indo-Pacífico",
+          "editorial_status": "published",
+          "rank": -5.335526061101301
+        },
+        {
+          "event_id": "fee226cb-cd44-5aa1-ac91-29e697f9c648",
+          "slug": "2026-12-02-mar-rojo-pirateria-drones-desvio-cabo-buena-esperanza",
+          "headline": "Mar Rojo y Bab el-Mandeb: cómo los ataques marítimos y la piratería redibujan el comercio entre Asia y Europa",
+          "event_date": "2026-12-02",
+          "primary_region": "oriente-medio",
+          "region_label": "Oriente Medio",
+          "editorial_status": "legacy_limited",
+          "rank": -5.22255316987937
+        }
+      ]
+    }
+  ]
+}

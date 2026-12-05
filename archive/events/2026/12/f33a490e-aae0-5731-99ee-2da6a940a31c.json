@@ -6,10 +6,14 @@
   "headline": "México ante la encrucijada del nearshoring: T-MEC, capital norteamericano y minerales estratégicos",
   "event_summary": "La integración manufacturera con Estados Unidos convive con cautela inversora, revisiones comerciales y coordinación bilateral en cadenas de suministro.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_f33a490e-aae",
+      "event_id": "f33a490e-aae0-5731-99ee-2da6a940a31c",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "La economía mexicana se mantiene estrechamente ligada al ciclo industrial de América del Norte a través del tratado comercial T-MEC. Aunque la relocalización de cadenas productivas sigue ofreciendo oportunidades históricas, el ritmo de inversión privada refleja cautela ante debates regulatorios internos y tensiones arancelarias externas.",
@@ -50,9 +67,7 @@
     "El debate sobre la participación estatal en recursos como el litio ilustra la tensión constante entre objetivos de soberanía nacional y la necesidad de atraer capital y tecnología especializada a gran escala.",
     "Al mismo tiempo, las autoridades estadounidenses vigilan que la inversión asiática en territorio mexicano no sea utilizada para eludir aranceles en el mercado norteamericano, colocando a México ante un delicado ejercicio de equilibrio comercial.",
     "Infraestructura eléctrica, seguridad logística y disponibilidad hídrica en los corredores industriales del norte continúan siendo los factores decisivos para convertir el potencial del nearshoring en crecimiento sostenido.",
-    "La próxima etapa de la relación bilateral definirá el grado de integración tecnológica de América del Norte frente a la competencia asiática.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / S&P Global, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "La próxima etapa de la relación bilateral definirá el grado de integración tecnológica de América del Norte frente a la competencia asiática."
   ],
   "selection_reason": "",
   "coverage_reports": [],

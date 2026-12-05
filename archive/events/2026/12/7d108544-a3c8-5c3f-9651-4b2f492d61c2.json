@@ -6,10 +6,14 @@
   "headline": "Desinformación estatal e IA generativa: el nuevo frente de seguridad informativa en democracias",
   "event_summary": "Agencias de inteligencia y medios internacionales adoptan herramientas computacionales para detectar campañas coordinadas de manipulación extranjera.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_7d108544-a3c",
+      "event_id": "7d108544-a3c8-5c3f-9651-4b2f492d61c2",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "La proliferación de modelos generativos ha reducido drásticamente el costo de producir campañas de desinformación multilingües a escala industrial, convirtiendo el espacio informativo en un campo de disputa geopolítica cotidiana.",
@@ -50,9 +67,7 @@
     "Ante la magnitud del volumen de datos, grandes agencias informativas como Reuters y la BBC, junto con observatorios independientes, han comenzado a implementar sistemas analíticos automatizados para rastrear patrones de amplificación estatal y verificar autenticidad documental.",
     "No obstante, la respuesta regulatoria plantea equilibrios delicados entre la protección de la seguridad nacional y la preservación de la libertad de expresión y el pluralismo informativo.",
     "Los expertos subrayan que la alfabetización mediática, la transparencia algorítmica de las plataformas y el fortalecimiento del periodismo de investigación independiente siguen siendo las defensas más duraderas.",
-    "En la geopolítica contemporánea, la credibilidad informativa constituye un activo estratégico tan relevante como la capacidad diplomática o económica.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / Oxford, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "En la geopolítica contemporánea, la credibilidad informativa constituye un activo estratégico tan relevante como la capacidad diplomática o económica."
   ],
   "selection_reason": "",
   "coverage_reports": [],

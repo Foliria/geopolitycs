@@ -6,10 +6,14 @@
   "headline": "Tensión en el Caribe y Venezuela: diplomacia coercitiva, seguridad marítima y energía regional",
   "event_summary": "El endurecimiento de acciones de control y presión diplomática en el hemisferio occidental reconfigura los equilibrios energéticos y migratorios del Caribe.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_92641762-578",
+      "event_id": "92641762-5785-5896-9bac-a2babaa39075",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "El Caribe y la cuenca norte de Sudamérica experimentan un repunte de tensión diplomática y operativa tras el incremento de medidas de presión y control marítimo impulsadas por Estados Unidos en torno a Venezuela.",
@@ -50,9 +67,7 @@
     "Para los países vecinos —en particular Colombia, Brasil y los Estados insulares del Caribe— la prioridad radica en evitar que el deterioro político o económico reactive flujos migratorios masivos o incidentes fronterizos.",
     "Al mismo tiempo, el desarrollo energético de Guyana en aguas del Atlántico ha añadido una dimensión territorial y comercial de gran peso, atrayendo inversión internacional y elevando la sensibilidad en torno a límites marítimos.",
     "Los esfuerzos de mediación regional buscan preservar canales diplomáticos abiertos que permitan gestionar la crisis sin recurrir a escaladas militares que desestabilicen el tráfico comercial caribeño.",
-    "En un hemisferio donde las potencias extrarregionales también mantienen presencia económica, el Caribe vuelve a cobrar valor estratégico.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Crisis Group / Reuters, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "En un hemisferio donde las potencias extrarregionales también mantienen presencia económica, el Caribe vuelve a cobrar valor estratégico."
   ],
   "selection_reason": "",
   "coverage_reports": [],

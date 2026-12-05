@@ -6,15 +6,19 @@
   "headline": "La NASA destruirá la Estación Espacial Internacional: así será el final",
   "event_summary": "Durante más de 25 años con tripulación permanente, la Estación Espacial Internacional ha sido el gran símbolo de la cooperación científica entre potencias. Pero tiene fecha de caducidad: la NASA prevé retirarla en 2030...",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-03",
   "captured_at": "2026-12-03T00:00:00Z",
   "published_at": "2026-12-03T00:00:00Z",
-  "updated_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "3 min",
-  "primary_region": "indo-pacifico",
-  "region_label": "Indo-Pacífico",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "indo-pacifico"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -73,7 +77,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_reg_7c3e99d3-0de",
+      "event_id": "7c3e99d3-0de3-5814-99e4-7e794c8ee583",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "clasificacion",
+      "field_changed": "primary_region",
+      "before_summary": "indo-pacifico (Indo-Pacífico)",
+      "after_summary": "global (Agenda global)",
+      "reason": "Gobernanza espacial internacional de la Estación Espacial Internacional (estaba en Indo-Pacífico).",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Durante más de 25 años con tripulación permanente, la Estación Espacial Internacional ha sido el gran símbolo de la cooperación científica entre potencias. Pero tiene fecha de caducidad: la NASA prevé retirarla en 2030 y guiarla hacia el océano Pacífico a principios de 2031. Mientras tanto, China opera su propia estación, la Tiangong, que acaba de recibir a su primer astronauta extranjero. ¿Qué deja la EEI y qué viene después? Lo analizamos con Pablo de León, ingeniero aeroespacial de la Universidad de Dakota del Norte.",

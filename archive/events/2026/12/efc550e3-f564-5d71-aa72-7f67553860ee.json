@@ -6,10 +6,14 @@
   "headline": "RESourceEU: la estrategia europea para pasar de la crisis del gas a la seguridad de minerales críticos",
   "event_summary": "Inspirado en el plan energético tras 2022, Bruselas activa compras conjuntas, reservas estratégicas y alianzas mineras con Ucrania, Canadá y Australia.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_efc550e3-f56",
+      "event_id": "efc550e3-f564-5d71-aa72-7f67553860ee",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Tras haber reducido drásticamente su dependencia del gas ruso mediante el plan REPowerEU, la Unión Europea aplica ahora una lógica similar a las materias primas industriales a través de la iniciativa RESourceEU.",
@@ -50,9 +67,7 @@
     "El plan de acción busca acelerar la Ley de Materias Primas Críticas mediante compras conjuntas, creación de reservas estratégicas comunitarias, agilización de permisos mineros internos y ampliación de la capacidad de reciclaje industrial.",
     "En el plano exterior, la Unión Europea negocia asociaciones de suministro con socios considerados confiables como Canadá, Australia, Kazajistán y Ucrania, integrando los yacimientos ucranianos en la visión de seguridad económica europea.",
     "No obstante, la implementación enfrenta tensiones internas entre la urgencia industrial, los estándares ambientales europeos y el financiamiento necesario para competir con proyectos subsidiados en otras regiones.",
-    "Con RESourceEU, Bruselas consolida una doctrina en la que la dependencia comercial extrema frente a un solo proveedor pasa a tratarse como un riesgo directo de seguridad nacional.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · DW / Comisión Europea, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Con RESourceEU, Bruselas consolida una doctrina en la que la dependencia comercial extrema frente a un solo proveedor pasa a tratarse como un riesgo directo de seguridad nacional."
   ],
   "selection_reason": "",
   "coverage_reports": [],

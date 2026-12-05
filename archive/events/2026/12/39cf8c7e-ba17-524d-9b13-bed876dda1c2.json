@@ -6,15 +6,19 @@
   "headline": "La cumbre BRICS en Nueva Delhi: reforma multilateral, comercio alternativo y seguridad sanitaria",
   "event_summary": "El bloque ampliado impulsa sistemas conjuntos de alerta temprana ante epidemias y mecanismos financieros paralelos para reducir vulnerabilidades externas.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
-  "primary_region": "oriente-medio",
-  "region_label": "Oriente Medio",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "oriente-medio"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -42,7 +46,32 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_39cf8c7e-ba1",
+      "event_id": "39cf8c7e-ba17-524d-9b13-bed876dda1c2",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    },
+    {
+      "correction_id": "cor_f3_reg_39cf8c7e-ba1",
+      "event_id": "39cf8c7e-ba17-524d-9b13-bed876dda1c2",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "clasificacion",
+      "field_changed": "primary_region",
+      "before_summary": "oriente-medio (Oriente Medio)",
+      "after_summary": "global (Agenda global)",
+      "reason": "Cumbre multilateral BRICS con agenda sanitaria y comercial transregional (estaba en Oriente Medio).",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "La 18.ª Cumbre del grupo BRICS celebrada en Nueva Delhi reflejó el peso creciente de las economías emergentes en la reconfiguración del orden internacional. Con la participación de miembros históricos y nuevos socios de Oriente Medio y África, la agenda combinó comercio, reforma de la gobernanza global y cooperación sanitaria.",
@@ -50,9 +79,7 @@
     "En el ámbito económico, los participantes debatieron fórmulas para ampliar la liquidación comercial en monedas locales y fortalecer el Nuevo Banco de Desarrollo, buscando mayor resiliencia frente a sanciones financieras y volatilidad cambiaria.",
     "No obstante, los analistas subrayan que dentro del propio bloque coexisten prioridades divergentes. India mantiene una relación estratégica estrecha con potencias occidentales y equilibra su pertenencia al BRICS con su participación en el diálogo Quad.",
     "Por su parte, los países exportadores de energía de Oriente Medio integrados al grupo buscan diversificar sus alianzas económicas sin romper sus vínculos tradicionales de seguridad y comercio con Estados Unidos y Europa.",
-    "En conjunto, la cumbre confirmó que el sistema internacional avanza hacia un multipolarismo pragmático, donde los bloques emergentes actúan como plataformas de negociación paralelas más que como alianzas militares homogéneas.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / OMS, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "En conjunto, la cumbre confirmó que el sistema internacional avanza hacia un multipolarismo pragmático, donde los bloques emergentes actúan como plataformas de negociación paralelas más que como alianzas militares homogéneas."
   ],
   "selection_reason": "",
   "coverage_reports": [],

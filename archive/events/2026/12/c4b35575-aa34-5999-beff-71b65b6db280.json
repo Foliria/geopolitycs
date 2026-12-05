@@ -6,10 +6,14 @@
   "headline": "América Latina entre el 'China-Shock 2.0' y la carrera global por los minerales críticos",
   "event_summary": "La región enfrenta el desafío de equilibrar el peso comercial y financiero de Pekín con nuevas alianzas de diversificación industrial junto a Japón, Europa y Washington.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_c4b35575-aa3",
+      "event_id": "c4b35575-aa34-5999-beff-71b65b6db280",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "9 párrafos (incluye 2 de sistema)",
+      "after_summary": "7 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "En un sistema internacional marcado por la rivalidad entre Estados Unidos y China, América Latina ha pasado de ser considerada una periferia diplomática a ocupar un lugar central en la disputa por recursos estratégicos, alimentos y rutas comerciales. No obstante, este renovado protagonismo viene acompañado de una tensión económica profunda que los analistas ya denominan el 'China-Shock 2.0'.",
@@ -51,9 +68,7 @@
     "Frente a este escenario, varios gobiernos de la región buscan practicar un pragmatismo activo. En lugar de alinearse automáticamente con un solo bloque, intentan diversificar sus socios comerciales y financieros mediante acuerdos con la Unión Europea, Japón y organismos multilaterales de desarrollo interesados en cadenas de suministro resilientes.",
     "El eje de esta negociación gira en torno a los minerales críticos y la seguridad alimentaria. Con reservas decisivas de litio, cobre, tierras raras y una capacidad agroexportadora insustituible, América Latina cuenta con una ventaja negociadora poco habitual: tanto Washington como Bruselas y Tokio necesitan asegurar el acceso a estos insumos para sus propias transiciones energéticas.",
     "El verdadero reto para los Estados latinoamericanos radica en convertir esa demanda externa en desarrollo local sostenible. Exigir transferencia tecnológica, procesamiento mineral en origen y reglas claras de inversión determinará si la región logra escalar en la cadena de valor global o si repite ciclos históricos de dependencia.",
-    "A medida que avanzan las reconfiguraciones políticas internas hacia posturas más pragmáticas en distintos países del continente, la diplomacia económica latinoamericana se perfila como un laboratorio clave de no alineamiento estratégico en el siglo XXI.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Síntesis Internacional, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "A medida que avanzan las reconfiguraciones políticas internas hacia posturas más pragmáticas en distintos países del continente, la diplomacia económica latinoamericana se perfila como un laboratorio clave de no alineamiento estratégico en el siglo XXI."
   ],
   "selection_reason": "",
   "coverage_reports": [],

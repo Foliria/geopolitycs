@@ -6,10 +6,14 @@
   "headline": "Reserva Federal, deuda y geopolítica del dólar: el impacto de las tasas estadounidenses en los mercados globales",
   "event_summary": "La trayectoria de la política monetaria en Washington condiciona el financiamiento de economías emergentes y el costo de las cadenas de transición energética.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_e6b7f591-f2b",
+      "event_id": "e6b7f591-f2b7-56e5-80a2-f1fe0d1e67e0",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Más allá de los acuerdos comerciales y las alianzas militares, la política monetaria y fiscal de Estados Unidos continúa siendo uno de los instrumentos de influencia geopolítica más determinantes del sistema internacional.",
@@ -50,9 +67,7 @@
     "Cuando el rendimiento de los bonos del Tesoro estadounidense permanece alto, el costo de refinanciamiento de la deuda soberana en economías emergentes de América Latina, África y Asia se encarece, reduciendo su margen para invertir en infraestructura.",
     "Al mismo tiempo, el uso extendido de sanciones financieras basadas en el sistema de compensación en dólares ha incentivado a bloques como BRICS a explorar mecanismos de pago alternativos en monedas locales.",
     "Pese a estos esfuerzos de diversificación, los analistas financieros destacan que la profundidad de los mercados de capitales estadounidenses y la ausencia de un sustituto con liquidez equivalente mantienen al dólar como ancla dominante del comercio mundial.",
-    "La interacción entre estabilidad financiera doméstica en Estados Unidos y arquitectura monetaria internacional seguirá condicionando la geoeconomía de la próxima década.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Financial Times / S&P, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "La interacción entre estabilidad financiera doméstica en Estados Unidos y arquitectura monetaria internacional seguirá condicionando la geoeconomía de la próxima década."
   ],
   "selection_reason": "",
   "coverage_reports": [],

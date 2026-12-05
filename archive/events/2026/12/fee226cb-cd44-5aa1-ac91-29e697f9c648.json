@@ -6,10 +6,14 @@
   "headline": "Mar Rojo y Bab el-Mandeb: cómo los ataques marítimos y la piratería redibujan el comercio entre Asia y Europa",
   "event_summary": "El desvío sostenido de navieras alrededor de África añade hasta dos semanas de tránsito y reconfigura la economía logística internacional.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_fee226cb-cd4",
+      "event_id": "fee226cb-cd44-5aa1-ac91-29e697f9c648",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Lo que comenzó como una disrupción táctica en el estrecho de Bab el-Mandeb se ha transformado en una alteración estructural de las cadenas de suministro entre Asia y Europa. Los ataques con drones y misiles desde Yemen contra buques mercantes, sumados al resurgimiento de incidentes de piratería en el cuerno de África, mantienen restringido el tránsito por el canal de Suez.",
@@ -50,9 +67,7 @@
     "Para Egipto, la caída en los ingresos por peajes del canal de Suez representa una presión fiscal considerable en un momento de fragilidad macroeconómica, reduciendo una de sus principales fuentes de divisas.",
     "En el plano industrial europeo, los retrasos en la llegada de componentes electrónicos, textiles y autopartes han obligado a numerosas compañías a abandonar parcialmente los modelos de inventario mínimo para reconstituir reservas regionales.",
     "Las misiones navales internacionales desplegadas en el mar Rojo enfrentan el reto de proteger miles de kilómetros de costa frente a amenazas móviles, mientras las gestiones diplomáticas buscan vincular la seguridad marítima con un alto el fuego más amplio en la región.",
-    "Los expertos en logística marítima coinciden en que, aun si cesaran los ataques a corto plazo, la normalización plena del tráfico por Suez requerirá meses de verificación de seguridad antes de que las aseguradoras reduzcan sus tarifas.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / Financial Times, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Los expertos en logística marítima coinciden en que, aun si cesaran los ataques a corto plazo, la normalización plena del tráfico por Suez requerirá meses de verificación de seguridad antes de que las aseguradoras reduzcan sus tarifas."
   ],
   "selection_reason": "",
   "coverage_reports": [],

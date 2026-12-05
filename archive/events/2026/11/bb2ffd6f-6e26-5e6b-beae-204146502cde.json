@@ -6,10 +6,14 @@
   "headline": "Litografía y disuasión: la geopolítica de los semiconductores avanzados",
   "event_summary": "Por qué la fabricación de chips por debajo de los 3 nanómetros se ha convertido en el activo estratégico más sensible del planeta.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-11-28",
   "captured_at": "2026-11-28T00:00:00Z",
   "published_at": "2026-11-28T00:00:00Z",
-  "updated_at": "2026-11-28T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -42,14 +46,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_bb2ffd6f-6e2",
+      "event_id": "bb2ffd6f-6e26-5e6b-beae-204146502cde",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "5 párrafos (incluye 2 de sistema)",
+      "after_summary": "3 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "La industria de semiconductores combina una hiperespecialización global sin precedentes: diseño estadounidense, maquinaria litográfica europea, insumos químicos japoneses y manufactura concentrada en Asia Oriental.",
     "Los programas de relocalización industrial buscan reducir la exposición ante crisis regionales, pero replicar ecosistemas completos de proveedores toma años y multiplica los costos de capital.",
-    "Esta interdependencia actúa simultáneamente como factor de disuasión y como punto de fricción regulatoria mediante controles de exportación.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL Análisis, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Esta interdependencia actúa simultáneamente como factor de disuasión y como punto de fricción regulatoria mediante controles de exportación."
   ],
   "selection_reason": "",
   "coverage_reports": [],

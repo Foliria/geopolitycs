@@ -6,10 +6,14 @@
   "headline": "OTAN y economía de defensa: el debate europeo por los minerales entre rearme y transición ecológica",
   "event_summary": "La convergencia entre la lista de materiales críticos de defensa de la Alianza y la industria civil abre discusiones sobre prioridades presupuestarias.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_651fe66a-c63",
+      "event_id": "651fe66a-c637-50c1-af62-c109416ffa61",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "El aumento del gasto militar en Europa ha puesto en evidencia un cuello de botella compartido entre la industria de defensa y la transición energética: ambas compiten por los mismos minerales críticos y aleaciones especiales.",
@@ -50,9 +67,7 @@
     "Organizaciones de política pública y analistas industriales debaten cómo equilibrar las asignaciones cuando los suministros de galio, germanio o tierras raras enfrentan restricciones de exportación.",
     "Defensores de la convergencia argumentan que la inversión conjunta en refinerías y minería europea fortalece simultáneamente la autonomía militar y la descarbonización industrial.",
     "Sin embargo, sectores ambientalistas y fiscales advierten sobre el riesgo de relajar controles ecológicos o desviar fondos climáticos hacia contratos militares sin una planificación transparente.",
-    "En cualquier escenario, la política industrial europea ha entrado en una era en la que la planificación económica y la estrategia de defensa resultan inseparables.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Financial Times / IEA, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "En cualquier escenario, la política industrial europea ha entrado en una era en la que la planificación económica y la estrategia de defensa resultan inseparables."
   ],
   "selection_reason": "",
   "coverage_reports": [],

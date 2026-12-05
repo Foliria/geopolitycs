@@ -6,10 +6,14 @@
   "headline": "América Latina frente al 'China-Shock 2.0': el equilibrio entre financiamiento e industria local",
   "event_summary": "La llegada de manufacturas avanzadas chinas y la inversión en infraestructura obligan a la región a buscar acuerdos de diversificación con Japón y Europa.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_b3ac1bff-324",
+      "event_id": "b3ac1bff-3246-50aa-9a4c-61af15fc1743",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "América Latina experimenta una transformación profunda en su inserción económica internacional. Tras el auge exportador de materias primas de inicios de siglo, la región afronta lo que diversos economistas denominan el 'China-Shock 2.0'.",
@@ -50,9 +67,7 @@
     "Para los consumidores y sectores de servicios, esta oferta reduce costos y acelera la modernización energética; sin embargo, para las industrias manufactureras locales representa una competencia difícil de igualar, reavivando temores de desindustrialización.",
     "Ante este dilema, distintos gobiernos latinoamericanos exploran acuerdos de diversificación con Japón, la Unión Europea y bancos multilaterales para evitar una dependencia comercial unilateral.",
     "La región busca además capitalizar su papel como proveedora estable de alimentos y minerales críticos en un mundo fragmentado, exigiendo mejores condiciones de transferencia tecnológica.",
-    "El desafío estratégico consistirá en diseñar políticas industriales pragmáticas que integren inversión extranjera sin renunciar a capacidades productivas propias.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Política Exterior / S&P, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "El desafío estratégico consistirá en diseñar políticas industriales pragmáticas que integren inversión extranjera sin renunciar a capacidades productivas propias."
   ],
   "selection_reason": "",
   "coverage_reports": [],
