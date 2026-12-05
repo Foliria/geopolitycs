@@ -9,12 +9,13 @@
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T01:03:23.906810Z",
   "read_time": "7 min",
-  "primary_region": "oriente-medio",
-  "region_label": "Oriente Medio",
+  "primary_region": "africa",
+  "region_label": "África",
   "regions": [
-    "oriente-medio"
+    "africa",
+    "indo-pacifico"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -42,7 +43,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_africa_unify_2026-12-02-sahel-rdc",
+      "event_id": "fe914892-508e-5c16-a97c-ff19ce799951",
+      "date_utc": "2026-12-05T01:03:23.906810Z",
+      "correction_type": "clasificacion",
+      "field_changed": "primary_region,body",
+      "before_summary": "Clasificado en Oriente Medio con 2 párrafos de plantilla automática al final.",
+      "after_summary": "Unificado bajo la sección África y removidos los 2 párrafos automáticos de sistema.",
+      "reason": "Unificación editorial de la cobertura de África.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Mientras la atención mediática global se concentra en Europa Oriental y Oriente Medio, conflictos internos de alta intensidad continúan transformando regiones enteras del Sahel, África Central y el Sudeste Asiático.",
@@ -50,9 +64,7 @@
     "En la franja del Sahel, el repliegue de misiones de seguridad occidentales y la entrada de instructores externos no han logrado contener la expansión de insurgencias armadas, agravando el desplazamiento poblacional hacia las costas de África Occidental.",
     "Por su parte, en Myanmar, la guerra civil entre la junta militar y coaliciones de resistencia étnica ha fracturado el control sobre fronteras comerciales clave con China, India y Tailandia, generando economías ilícitas transfronterizas.",
     "Organismos como el International Crisis Group advierten que la falta de inversión diplomática preventiva convierte estas guerras civiles en focos crónicos de inestabilidad regional, tráfico ilícito y crisis humanitarias.",
-    "Sin acuerdos locales inclusivos y control efectivo sobre las cadenas de financiamiento mineral, estos conflictos seguirán erosionando la estabilidad de sus respectivos continentes.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Crisis Group / BBC, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Sin acuerdos locales inclusivos y control efectivo sobre las cadenas de financiamiento mineral, estos conflictos seguirán erosionando la estabilidad de sus respectivos continentes."
   ],
   "selection_reason": "",
   "coverage_reports": [],

@@ -230,6 +230,9 @@
               {%- endfor %}
             </ul>
             <p><strong>Corroboración:</strong> {{ event.corroboration_level | replace('_', ' ') }}.</p>
+            {%- elif event.source_name %}
+            <p><strong>Fuentes y agencias de referencia:</strong> {{ event.source_name }}</p>
+            <p><em>Archivo histórico con trazabilidad limitada: sin URL externa verificable registrada.</em></p>
             {%- else %}
             <strong>Archivo histórico con trazabilidad limitada:</strong> sin URL de fuente verificable registrada.
             {%- endif %}

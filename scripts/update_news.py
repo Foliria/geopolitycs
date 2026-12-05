@@ -1870,6 +1870,12 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
             <ul>{''.join(source_items)}</ul>
             <p><strong>Corroboración:</strong> {html.escape(source_status.replace('_', ' '))}. {html.escape(source_explanation)}</p>
           </aside>"""
+        elif article.get("source_name"):
+            source_html = f"""
+          <aside class="source-box" aria-label="Fuentes y agencias consultadas">
+            <p><strong>Fuentes y agencias de referencia:</strong> {html.escape(article['source_name'])}</p>
+            <p><em>Archivo histórico con trazabilidad limitada: sin URL externa verificable registrada.</em></p>
+          </aside>"""
         else:
             source_html = """
           <aside class="source-box" aria-label="Fuentes y agencias consultadas">
@@ -1961,6 +1967,14 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
             "isBasedOn": [source["url"] for source in sources if source.get("url")],
         }
 
+        editorial_label_html = ""
+        if article.get("editorial_schema_version") in {1, 2}:
+            editorial_label_html = (
+                '<p class="editorial-label"><strong>Reporte e interpretación:</strong> '
+                "el contenido automatizado parte de titulares y metadatos RSS; no sustituye "
+                "la lectura y verificación de las fuentes completas.</p>"
+            )
+
         content = (
             layout_head(
                 f"{article['title']} | EJE GLOBAL",
@@ -1992,7 +2006,7 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
         </header>
 
         <div class="article-prose">
-          <p class="editorial-label"><strong>Reporte e interpretación:</strong> el contenido automatizado parte de titulares y metadatos RSS; no sustituye la lectura y verificación de las fuentes completas.</p>
+          {editorial_label_html}
           {paragraphs}
           {selection_reason}
           {reports_html}
