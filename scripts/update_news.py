@@ -19,12 +19,14 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlparse
 from uuid import NAMESPACE_URL, uuid5
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "articles.json"
+TAXONOMY_FILE = ROOT / "config" / "taxonomy.json"
 ARTICLES_DIR = ROOT / "articulos"
 REGIONS_DIR = ROOT / "regiones"
 
@@ -43,18 +45,18 @@ REGIONS = {
     },
     "indo-pacifico": {
         "label": "Indo-Pacífico",
-        "title": "Indo-Pacífico — Geopolítica, Semiconductores y Rutas Marítimas",
-        "description": "Análisis sobre el Estrecho de Malaca, China, Taiwán, Japón, India, ASEAN y cadenas tecnológicas en el Indo-Pacífico.",
+        "title": "Indo-Pacífico y Oceanía — Geopolítica, Semiconductores y Rutas Marítimas",
+        "description": "Análisis sobre Asia Oriental, Sudeste Asiático, Asia Meridional y Oceanía (Australia, Nueva Zelanda y Estados insulares del Pacífico): Estrecho de Malaca, China, Taiwán, Japón, India, ASEAN y cadenas tecnológicas.",
     },
     "europa-eurasia": {
         "label": "Europa y Eurasia",
         "title": "Europa y Eurasia — Seguridad, Energía y Corredores Continentales",
-        "description": "Cobertura estratégica sobre la Unión Europea, OTAN, Ucrania, el Cáucaso, Asia Central y el Ártico.",
+        "description": "Cobertura estratégica sobre la Unión Europea, OTAN, Ucrania, Rusia, el Cáucaso, Asia Central, Turquía y el Ártico.",
     },
     "america-latina": {
         "label": "América Latina",
-        "title": "América Latina — Minerales Críticos, Comercio y Diplomacia",
-        "description": "Análisis geopolítico de América Latina: litio, Canal de Panamá, integración regional y relaciones con grandes potencias.",
+        "title": "América Latina y el Caribe — Minerales Críticos, Comercio y Diplomacia",
+        "description": "Análisis geopolítico de América Latina y el Caribe: litio, Canal de Panamá, integración regional, soberanía y relaciones con grandes potencias.",
     },
     "oriente-medio": {
         "label": "Oriente Medio",
@@ -64,7 +66,7 @@ REGIONS = {
     "africa": {
         "label": "África",
         "title": "África — Seguridad, Recursos y Gobernanza Regional",
-        "description": "Cobertura de seguridad, diplomacia, recursos, integración regional y relaciones internacionales en África.",
+        "description": "Cobertura de seguridad, diplomacia, recursos, integración regional y relaciones internacionales en los 54 Estados africanos.",
     },
     "global": {
         "label": "Agenda global",
@@ -192,6 +194,8 @@ ANALYSIS_LENSES = [
             "militar", "ataque", "guerra", "defensa", "otan", "misil", "armada",
             "ejercicios", "maniobras", "frontera", "seguridad", "patrulla",
             "avion de combate", "cazas", "aguas disputadas", "provocacion",
+            "espacio aereo", "incursion aerea", "sobrevuelo no autorizado",
+            "airspace", "fighter jet",
         ),
         "Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo.",
     ),
@@ -255,13 +259,17 @@ INTERNATIONAL_GEO_KEYWORDS = [
     "intercambio cultural", "poder blando", "soft power", "acuerdo de paz",
     "replica fuera", "replica enfrenta", "exportar el modelo",
     "seguridad climatica", "carrera armamentista", "control de armamento",
+    "espacio aereo", "violacion del espacio aereo", "incursion aerea",
+    "sobrevuelo no autorizado", "airspace", "soberania territorial", "soberania nacional",
 ]
 
 STRATEGIC_GEO_KEYWORDS = [
     "guerra", "conflicto armado", "invasion", "ataque transfronterizo", "ataque militar",
     "ofensiva", "misil", "ejercicios militares", "maniobras militares", "operacion militar",
-    "ataque", "ocupado", "tropas", "patrulla", "avion de combate", "cazas",
-    "seguridad regional", "seguridad internacional", "defensa regional", "energia", "petroleo",
+    "ataque", "ocupado", "tropas", "patrulla", "avion de combate", "cazas", "fighter jet",
+    "espacio aereo", "incursion aerea", "sobrevuelo no autorizado", "airspace",
+    "seguridad regional", "seguridad internacional", "seguridad maritima",
+    "acuerdo de seguridad", "cooperacion regional", "defensa regional", "energia", "petroleo",
     "gas", "nuclear", "semiconductor", "chip", "litio", "mineral critico", "cadena de suministro",
     "tecnologia espacial", "estacion espacial", "programa espacial", "espacial",
     "mar de china meridional", "mar del sur de china", "mar de china oriental",
@@ -287,7 +295,7 @@ STRATEGIC_GEO_KEYWORDS = [
 
 POLITICAL_CHANGE_KEYWORDS = [
     "gobierno", "coalicion", "eleccion", "presidente", "presidencia", "primer ministro",
-    "parlamento", "formar gobierno",
+    "parlamento", "formar gobierno", "election", "government", "prime minister", "parliament",
 ]
 
 GOVERNMENT_FORMATION_KEYWORDS = [
@@ -303,15 +311,34 @@ REGION_KEYWORDS = {
         "mar de china meridional", "mar del sur de china", "mar de china oriental",
         "japón", "japon", "corea", "india", "pacífico", "pacifico", "malaca",
         "filipinas", "australia", "asean", "hong kong",
+        "oceania", "indo-pacifico", "aukus", "quad", "islas del pacifico",
+        "pacifico sur", "estrecho de malaca", "mar de tasmania",
     ],
-    "europa-eurasia": ["europa", "ucrania", "rusia", "otan", "bruselas", "alemania", "francia", "reino unido", "ártico", "artico", "cáucaso", "kazajistán", "turquía"],
-    "america-latina": ["américa latina", "latinoamérica", "méxico", "brasil", "argentina", "chile", "colombia", "perú", "venezuela", "panamá", "panama", "guatemala", "esquipulas", "mayas", "bolivia", "litio", "mercosur"],
-    "oriente-medio": ["oriente medio", "medio oriente", "israel", "gaza", "irán", "iran", "siria", "líbano", "arabia saudita", "yemen", "mar rojo", "ormuz", "qatar", "catar"],
+    "europa-eurasia": [
+        "europa", "ucrania", "rusia", "otan", "bruselas", "alemania", "francia",
+        "reino unido", "ártico", "artico", "cáucaso", "kazajistán", "turquía",
+        "union europea", "mar negro", "mar baltico", "balcanes", "asia central",
+        "escandinavia",
+    ],
+    "america-latina": [
+        "américa latina", "latinoamérica", "méxico", "brasil", "argentina", "chile",
+        "colombia", "perú", "venezuela", "panamá", "panama", "guatemala", "esquipulas",
+        "mayas", "bolivia", "litio", "mercosur",
+        "caribe", "el caribe", "caribeno", "caribena", "celac", "oea",
+        "alianza del pacifico", "comunidad andina",
+    ],
+    "oriente-medio": [
+        "oriente medio", "medio oriente", "israel", "gaza", "irán", "iran", "siria",
+        "líbano", "arabia saudita", "yemen", "mar rojo", "ormuz", "qatar", "catar",
+        "golfo persico", "bab el-mandeb", "estrecho de ormuz", "hormuz", "levante",
+    ],
     "africa": [
         "africa", "africano", "africana", "sudafrica", "sudafricano", "nigeria",
         "etiopia", "kenia", "somalia", "sudan", "sudan del sur", "sahel", "mali",
         "niger", "burkina faso", "senegal", "ghana", "republica democratica del congo",
         "congo", "cuerno de africa", "union africana", "ecowas", "sadc",
+        "magreb", "africa subsahariana", "africa occidental", "africa oriental",
+        "africa austral", "golfo de guinea",
     ],
 }
 
@@ -331,6 +358,7 @@ GEO_CATEGORIES = {
         "seguridad nacional", "conflicto armado", "guerra hibrida", "ciberataque",
         "cyberattack", "terrorismo", "terrorism", "insurgencia", "insurgency",
         "guerra", "invasion", "ataque militar", "misil", "seguridad regional",
+        "espacio aereo", "incursion aerea", "airspace", "fighter jet",
     ),
     "Diplomacia y estrategia": (
         "diplomacia", "diplomacy", "estrategia", "strategy", "disuasion",
@@ -521,6 +549,62 @@ def _normalize_text(text: str) -> str:
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
 
 
+def _extend_geography_from_taxonomy(taxonomy_path: Path = TAXONOMY_FILE) -> None:
+    if not taxonomy_path.exists():
+        return
+    try:
+        taxonomy = json.loads(taxonomy_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+    countries_by_region = taxonomy.get("countries_by_region")
+    if not isinstance(countries_by_region, dict):
+        return
+
+    existing_entity_keys = {
+        _normalize_text(key): key for key in EVENT_ENTITY_ALIASES
+    }
+
+    for region_key, entries in countries_by_region.items():
+        if region_key not in REGION_KEYWORDS or not isinstance(entries, list):
+            continue
+        existing_region_norms = {
+            _normalize_text(kw) for kw in REGION_KEYWORDS[region_key]
+        }
+        for entry in entries:
+            if not isinstance(entry, dict):
+                continue
+            country_name = str(entry.get("name") or "").strip()
+            aliases = [
+                str(alias).strip()
+                for alias in (entry.get("aliases") or [])
+                if str(alias).strip()
+            ]
+            if not country_name or not aliases:
+                continue
+
+            for alias in aliases:
+                norm_alias = _normalize_text(alias)
+                if norm_alias and norm_alias not in existing_region_norms:
+                    REGION_KEYWORDS[region_key].append(alias)
+                    existing_region_norms.add(norm_alias)
+
+            norm_name = _normalize_text(country_name)
+            canonical_key = existing_entity_keys.get(norm_name, norm_name)
+            existing_aliases = list(EVENT_ENTITY_ALIASES.get(canonical_key, ()))
+            seen_entity_norms = {_normalize_text(a) for a in existing_aliases}
+            for alias in aliases:
+                norm_alias = _normalize_text(alias)
+                if norm_alias and norm_alias not in seen_entity_norms:
+                    existing_aliases.append(alias)
+                    seen_entity_norms.add(norm_alias)
+            EVENT_ENTITY_ALIASES[canonical_key] = tuple(existing_aliases)
+            existing_entity_keys[norm_name] = canonical_key
+            ACTOR_DISPLAY_NAMES.setdefault(canonical_key, country_name)
+
+
+_extend_geography_from_taxonomy()
+
+
 def _keyword_pattern(keyword: str, exact: bool = False) -> str:
     norm_kw = _normalize_text(keyword).strip()
     if not norm_kw:
@@ -533,12 +617,17 @@ def _keyword_pattern(keyword: str, exact: bool = False) -> str:
     return rf"(?<![a-z0-9]){escaped}(?:e?s)?(?![a-z0-9])"
 
 
+@lru_cache(maxsize=4096)
+def _compiled_keyword_pattern(keyword: str, exact: bool = False) -> re.Pattern[str]:
+    return re.compile(_keyword_pattern(keyword, exact=exact))
+
+
 def _contains_keyword(normalized_text: str, keyword: str, exact: bool = False) -> bool:
-    return re.search(_keyword_pattern(keyword, exact=exact), normalized_text) is not None
+    return _compiled_keyword_pattern(keyword, exact=exact).search(normalized_text) is not None
 
 
 def _count_keyword(normalized_text: str, keyword: str, exact: bool = False) -> int:
-    return len(re.findall(_keyword_pattern(keyword, exact=exact), normalized_text))
+    return len(_compiled_keyword_pattern(keyword, exact=exact).findall(normalized_text))
 
 
 def _geopolitical_categories(text: str) -> list[str]:
@@ -649,7 +738,7 @@ def _extract_event_entities(text: str) -> set[str]:
     entities = set()
     for canonical, aliases in EVENT_ENTITY_ALIASES.items():
         if any(
-            re.search(rf"(?<![a-z0-9]){re.escape(_normalize_text(alias))}(?![a-z0-9])", normalized)
+            _compiled_keyword_pattern(alias, exact=True).search(normalized)
             for alias in aliases
         ):
             entities.add(canonical)
@@ -1870,6 +1959,12 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
             <ul>{''.join(source_items)}</ul>
             <p><strong>Corroboración:</strong> {html.escape(source_status.replace('_', ' '))}. {html.escape(source_explanation)}</p>
           </aside>"""
+        elif article.get("source_name"):
+            source_html = f"""
+          <aside class="source-box" aria-label="Fuentes y agencias consultadas">
+            <p><strong>Fuentes y agencias de referencia:</strong> {html.escape(article['source_name'])}</p>
+            <p><em>Archivo histórico con trazabilidad limitada: sin URL externa verificable registrada.</em></p>
+          </aside>"""
         else:
             source_html = """
           <aside class="source-box" aria-label="Fuentes y agencias consultadas">
@@ -1961,6 +2056,14 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
             "isBasedOn": [source["url"] for source in sources if source.get("url")],
         }
 
+        editorial_label_html = ""
+        if article.get("editorial_schema_version") in {1, 2}:
+            editorial_label_html = (
+                '<p class="editorial-label"><strong>Reporte e interpretación:</strong> '
+                "el contenido automatizado parte de titulares y metadatos RSS; no sustituye "
+                "la lectura y verificación de las fuentes completas.</p>"
+            )
+
         content = (
             layout_head(
                 f"{article['title']} | EJE GLOBAL",
@@ -1992,7 +2095,7 @@ def build_article_pages(articles: list[dict], refresh_slugs: set[str] | None = N
         </header>
 
         <div class="article-prose">
-          <p class="editorial-label"><strong>Reporte e interpretación:</strong> el contenido automatizado parte de titulares y metadatos RSS; no sustituye la lectura y verificación de las fuentes completas.</p>
+          {editorial_label_html}
           {paragraphs}
           {selection_reason}
           {reports_html}
