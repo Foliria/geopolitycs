@@ -29,10 +29,14 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from eje_global import ARCHIVE_DIR
 from eje_global.ai.language import detect_item_language, should_route_to_global
+from eje_global.archive.store import ArchiveStore
+from eje_global.archive.writer import rebuild_articles_projection, upsert_event_from_article
 from eje_global.build.version import resolve_build_version
 
 DATA_FILE = ROOT / "data" / "articles.json"
+ARCHIVE_ROOT = ARCHIVE_DIR
 TAXONOMY_FILE = ROOT / "config" / "taxonomy.json"
 ARTICLES_DIR = ROOT / "articulos"
 REGIONS_DIR = ROOT / "regiones"
@@ -2380,9 +2384,51 @@ def sync_navigation_chrome(articles: list[dict]) -> int:
     return updated
 
 
+def persist_articles_to_archive(
+    articles_to_upsert: list[dict],
+    *,
+    archive_dir: Path | None = None,
+    data_file: Path | None = None,
+) -> tuple[list[dict], int]:
+    """Escribe artículos nuevos/corregidos en archive/events/ y regenera data/articles.json como proyección."""
+    store = ArchiveStore(archive_dir or ARCHIVE_ROOT)
+    saved = 0
+    for item in articles_to_upsert:
+        if upsert_event_from_article(item, store=store) is not None:
+            saved += 1
+    projected = rebuild_articles_projection(store=store, output_path=data_file or DATA_FILE)
+    return projected, saved
+
+
+def _archived_dedup_stubs(archive_dir: Path | None = None) -> list[dict]:
+    """Devuelve stubs mínimos de eventos archivados para evitar que RSS los vuelva a ingerir."""
+    store = ArchiveStore(archive_dir or ARCHIVE_ROOT)
+    if not store.events_dir.exists():
+        return []
+    stubs: list[dict] = []
+    for event in store.load_all_events():
+        if event.editorial_status != "archived":
+            continue
+        stubs.append(
+            {
+                "slug": event.slug,
+                "title": event.headline,
+                "date": event.event_date,
+                "source_url": next((s.url for s in event.sources if s.url), ""),
+                "sources": [{"url": s.url} for s in event.sources if s.url],
+            }
+        )
+    return stubs
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--build-only", action="store_true", help="Reconstruye HTML sin consultar RSS")
+    parser.add_argument(
+        "--local-preview",
+        action="store_true",
+        help="Regenera también index.html, regiones/*.html, puntos-criticos.html, dossiers.html y sitemap.xml en local",
+    )
     parser.add_argument(
         "--refresh-analysis",
         action="store_true",
@@ -2403,38 +2449,46 @@ def main() -> None:
     if args.refresh_analysis:
         articles = [_refresh_article_analysis(article) for article in articles]
         refresh_slugs = {article["slug"] for article in articles}
-        DATA_FILE.write_text(
-            json.dumps(articles, ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
-        print(f"[OK] Se actualizó el análisis de {len(articles)} artículos.")
+        articles, saved = persist_articles_to_archive(articles)
+        print(f"[OK] Se actualizó el análisis de {len(articles)} artículos ({saved} persistidos en archive/events/).")
     elif not args.build_only:
         region_corrections = _correct_legacy_regions(articles)
         refresh_slugs = {item["slug"] for item in region_corrections}
-        new_items = fetch_rss_news(articles, max_new=30, report=report)
+        dedup_corpus = articles + _archived_dedup_stubs()
+        new_items = fetch_rss_news(dedup_corpus, max_new=30, report=report)
         if new_items or region_corrections:
-            articles = new_items + articles
-            DATA_FILE.write_text(json.dumps(articles, ensure_ascii=False, indent=2), encoding="utf-8")
+            corrected_slugs = {item["slug"] for item in region_corrections}
+            corrected_articles = [a for a in articles if a["slug"] in corrected_slugs]
+            articles, saved = persist_articles_to_archive(new_items + corrected_articles)
             print(
                 f"[OK] Se agregaron {len(new_items)} noticias nuevas y "
-                f"se corrigieron {len(region_corrections)} regiones."
+                f"se corrigieron {len(region_corrections)} regiones "
+                f"({saved} actualizados en archive/events/, {len(articles)} públicos en data/articles.json)."
             )
         else:
             print("[INFO] No se encontraron noticias nuevas con contraste multifuente o los feeds no respondieron.")
 
-    build_index(articles)
-    build_region_pages(articles)
     build_article_pages(articles, refresh_slugs=refresh_slugs)
     if args.sync_nav:
         synced = sync_navigation_chrome(articles)
         print(f"[OK] Navegación sincronizada en {synced} artículos históricos.")
-    build_chokepoints_page()
-    build_dossiers_page(articles)
-    build_sitemap(articles)
+
+    if args.local_preview or args.build_only:
+        build_index(articles)
+        build_region_pages(articles)
+        build_chokepoints_page()
+        build_dossiers_page(articles)
+        build_sitemap(articles)
+        print(f"[OK] Vista local generada: {len(articles)} artículos + regiones + sitemap.xml")
+    else:
+        print(
+            f"[OK] Ingesta sincronizada con archive/events/: {len(articles)} artículos públicos "
+            "(ejecute scripts/build_site.py --dist para compilar el sitio completo)."
+        )
+
     if not args.build_only and not args.refresh_analysis:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         _write_daily_review(today, report, region_corrections)
-    print(f"[OK] Sitio generado: {len(articles)} artículos + regiones + sitemap.xml")
 
 
 if __name__ == "__main__":

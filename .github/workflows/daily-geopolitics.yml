@@ -28,12 +28,20 @@ jobs:
       - name: Ejecutar pruebas
         run: python -m unittest discover -s tests -v
 
-      - name: Recopilar noticias y regenerar en rama de borrador
+      - name: Recopilar noticias y sincronizar archive/events/
         run: python scripts/update_news.py
 
       - name: Validar fichas y comprobar enlaces de fuentes
         id: quality
         run: python scripts/validate_editorial.py --check-links
+
+      - name: Verificar compilación dist/, sincronización de archive/ y ruteo por idioma
+        run: |
+          python scripts/build_site.py --dist
+          python scripts/validate_archive_sync.py --dist-root dist
+          python scripts/validate_navigation_and_routing.py --root dist
+          git checkout -- index.html regiones puntos-criticos.html dossiers.html sitemap.xml
+          git diff --name-only --diff-filter=M articulos/ | xargs -r git checkout --
 
       - name: Crear Pull Request para revisión antes de publicar
         uses: peter-evans/create-pull-request@v6
@@ -41,8 +49,14 @@ jobs:
           commit-message: "draft: borrador diario de noticias geopolíticas"
           branch: borrador-diario
           title: "Revisión editorial diaria de geopolítica"
+          add-paths: |
+            archive/events
+            archive/dossiers
+            articulos
+            borradores
+            data/articles.json
           body: |
-            Este Pull Request contiene un borrador automatizado. No se fusiona ni se publica automáticamente.
+            Este Pull Request contiene un borrador automatizado sincronizado con `archive/events/`. No se fusiona ni se publica automáticamente.
 
             Antes de fusionar, revisa fuentes, corroboración, relevancia, región, duplicados y las dos lentes de análisis. El informe de control está en `borradores/`.
 

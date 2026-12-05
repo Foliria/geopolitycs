@@ -38,6 +38,7 @@ jobs:
       - name: Compilar sitio desde archive/ y ensamblar dist/
         run: |
           python scripts/build_site.py --dist
+          python scripts/validate_archive_sync.py --dist-root dist
           python scripts/validate_navigation_and_routing.py --root dist
 
       - name: Configurar GitHub Pages
