@@ -145,6 +145,10 @@ class ArchiveStore:
         )
         return events
 
+    def load_public_events(self) -> list[EventRecord]:
+        """Devuelve únicamente los eventos visibles públicamente (excluye editorial_status='archived')."""
+        return [e for e in self.load_all_events() if e.editorial_status != "archived"]
+
     def load_event_by_slug(self, slug: str) -> EventRecord | None:
         for event in self.load_all_events():
             if event.slug == slug:

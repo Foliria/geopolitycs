@@ -399,14 +399,32 @@ class SiteRenderer:
                 updated += 1
         return updated
 
+    def prune_archived_articles(self, archived_slugs: set[str]) -> int:
+        """Elimina páginas HTML públicas de eventos archivados sin tocar sus registros en archive/."""
+        articles_dir = self.root / "articulos"
+        if not articles_dir.exists() or not archived_slugs:
+            return 0
+        removed = 0
+        for slug in archived_slugs:
+            page_path = articles_dir / f"{slug}.html"
+            if page_path.is_file():
+                page_path.unlink()
+                removed += 1
+        return removed
+
     def render_all(
         self,
         store: ArchiveStore,
         *,
         rebuild_articles: bool = False,
         refresh_slugs: set[str] | None = None,
+        prune_archived: bool = True,
     ) -> dict[str, int]:
-        events = store.load_all_events()
+        all_events = store.load_all_events()
+        events = [e for e in all_events if e.editorial_status != "archived"]
+        archived_slugs = {e.slug for e in all_events if e.editorial_status == "archived"}
+
+        pruned = self.prune_archived_articles(archived_slugs) if prune_archived else 0
         self.render_index(events)
         regions = self.render_regions(events)
         rendered_articles = self.render_articles(
@@ -421,6 +439,8 @@ class SiteRenderer:
         self.render_sitemap(events)
         return {
             "total_events": len(events),
+            "archived_events": len(archived_slugs),
+            "archived_pruned": pruned,
             "regions_rendered": len(regions),
             "articles_rendered": rendered_articles,
             "articles_nav_synced": synced_nav,

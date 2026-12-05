@@ -540,7 +540,13 @@ class SQLiteArchiveIndex:
             "traces": len(traces),
         }
 
-    def search_events(self, query: str, limit: int = 10) -> list[dict]:
+    def search_events(
+        self,
+        query: str,
+        limit: int = 10,
+        *,
+        include_archived: bool = False,
+    ) -> list[dict]:
         """Búsqueda de texto completo sobre el archivo histórico vía SQLite FTS5."""
         if not query.strip() or not self.db_path.is_file():
             return []
@@ -548,15 +554,16 @@ class SQLiteArchiveIndex:
         if not safe_tokens:
             return []
         fts_query = " OR ".join(f'"{token}"' for token in safe_tokens)
+        archived_clause = "" if include_archived else "AND e.editorial_status != 'archived'"
         with sqlite3.connect(self.db_path) as conn:
             conn.row_factory = sqlite3.Row
             rows = conn.execute(
-                """
+                f"""
                 SELECT e.event_id, e.slug, e.headline, e.event_date, e.primary_region,
                        e.region_label, e.editorial_status, bm25(events_fts) AS rank
                 FROM events_fts
                 JOIN events e ON e.event_id = events_fts.event_id
-                WHERE events_fts MATCH ?
+                WHERE events_fts MATCH ? {archived_clause}
                 ORDER BY rank ASC, e.event_date DESC
                 LIMIT ?
                 """,
