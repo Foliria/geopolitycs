@@ -89,6 +89,7 @@ class SiteRenderer:
         og_type: str = "website",
         json_ld: dict | None = None,
         utility_badge: str = "RADAR GLOBAL",
+        ticker_text: str = "Seguimiento estratégico internacional · Archivo acumulativo y análisis multidimensional",
     ) -> dict:
         return {
             "site_url": SITE_URL,
@@ -102,6 +103,7 @@ class SiteRenderer:
             "today_label": _format_spanish_date(),
             "nav_items": NAV_ITEMS,
             "utility_badge": utility_badge,
+            "ticker_text": ticker_text,
             "build_version": self.build_version,
         }
 
@@ -111,6 +113,27 @@ class SiteRenderer:
         lead = spanish_events[0] if spanish_events else None
         briefs = spanish_events[1:5]
         latest = spanish_events[5:11] or spanish_events[1:7]
+
+        region_summaries = []
+        for region_key, info in self.regions.items():
+            if region_key == "global":
+                r_events = [
+                    e for e in events
+                    if _event_routed_to_global(e) or e.primary_region == "global"
+                ]
+            else:
+                r_events = [
+                    e for e in events
+                    if not _event_routed_to_global(e) and e.primary_region == region_key
+                ]
+            region_summaries.append({
+                "key": region_key,
+                "label": info["label"],
+                "description": info["description"],
+                "count": len(r_events),
+                "latest_headline": r_events[0].headline if r_events else "",
+            })
+
         json_ld = {
             "@context": "https://schema.org",
             "@type": "WebSite",
@@ -125,8 +148,15 @@ class SiteRenderer:
             canonical_path="index.html",
             active_nav="inicio",
             json_ld=json_ld,
+            ticker_text=lead.headline if lead else "Seguimiento estratégico internacional en castellano",
         )
-        ctx.update({"lead": lead, "briefs": briefs, "latest": latest})
+        ctx.update({
+            "lead": lead,
+            "briefs": briefs,
+            "latest": latest,
+            "region_summaries": region_summaries,
+            "total_public_events": len(events),
+        })
         out = self.root / "index.html"
         out.write_text(self.env.get_template("index.html").render(**ctx), encoding="utf-8")
         return out
@@ -160,6 +190,8 @@ class SiteRenderer:
                 "description": info["description"],
                 "url": f"{SITE_URL}/regiones/{region_key}.html",
             }
+            event_languages = {e.slug: _event_language(e) for e in region_events}
+            has_non_spanish = any(lang != "es" for lang in event_languages.values())
             ctx = self._base_context(
                 page_title=f"{info['title']} | EJE GLOBAL",
                 page_description=info["description"],
@@ -167,12 +199,14 @@ class SiteRenderer:
                 canonical_path=f"regiones/{region_key}.html",
                 active_nav=region_key,
                 json_ld=json_ld,
+                ticker_text=f"{info['label']} · {len(region_events)} análisis en archivo",
             )
             ctx.update({
                 "region_info": info,
                 "region_events": region_events,
                 "region_key": region_key,
-                "event_languages": {e.slug: _event_language(e) for e in region_events},
+                "event_languages": event_languages,
+                "has_non_spanish": has_non_spanish,
             })
             target = regions_dir / f"{region_key}.html"
             target.write_text(template.render(**ctx), encoding="utf-8")

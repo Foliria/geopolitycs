@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=be0b97cb" />
+  <link rel="stylesheet" href="../styles.css?v=5e5a9289" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,6 +33,7 @@
     <div class="container utility-inner">
       <div class="ticker-wrap">
         <span class="ticker-badge">RADAR GLOBAL</span>
+        <p class="ticker-text">América Latina · 19 análisis en archivo</p>
       </div>
       <span class="utility-meta">05 DIC 2026</span>
     </div>
@@ -41,7 +42,7 @@
   <header class="site-header">
     <div class="container">
       <div class="masthead">
-        <a href="../index.html?v=be0b97cb" class="brand">
+        <a href="../index.html?v=5e5a9289" class="brand">
           <span class="brand-title">EJE GLOBAL</span>
           <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
         </a>
@@ -53,16 +54,16 @@
         </div>
       </div>
       <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
-        <a href="../index.html?v=be0b97cb" class="">Portada</a>
-        <a href="../regiones/norteamerica.html?v=be0b97cb" class="">Norteamérica</a>
-        <a href="../regiones/indo-pacifico.html?v=be0b97cb" class="">Indo-Pacífico</a>
-        <a href="../regiones/europa-eurasia.html?v=be0b97cb" class="">Europa y Eurasia</a>
-        <a href="../regiones/america-latina.html?v=be0b97cb" class="active">América Latina</a>
-        <a href="../regiones/oriente-medio.html?v=be0b97cb" class="">Oriente Medio</a>
-        <a href="../regiones/africa.html?v=be0b97cb" class="">África</a>
-        <a href="../regiones/global.html?v=be0b97cb" class="">Agenda global</a>
-        <a href="../puntos-criticos.html?v=be0b97cb" class="">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb" class="">Dossiers</a>
+        <a href="../index.html?v=5e5a9289" class="">Portada</a>
+        <a href="../regiones/norteamerica.html?v=5e5a9289" class="">Norteamérica</a>
+        <a href="../regiones/indo-pacifico.html?v=5e5a9289" class="">Indo-Pacífico</a>
+        <a href="../regiones/europa-eurasia.html?v=5e5a9289" class="">Europa y Eurasia</a>
+        <a href="../regiones/america-latina.html?v=5e5a9289" class="active">América Latina</a>
+        <a href="../regiones/oriente-medio.html?v=5e5a9289" class="">Oriente Medio</a>
+        <a href="../regiones/africa.html?v=5e5a9289" class="">África</a>
+        <a href="../regiones/global.html?v=5e5a9289" class="">Agenda global</a>
+        <a href="../puntos-criticos.html?v=5e5a9289" class="">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289" class="">Dossiers</a>
       </nav>
     </div>
   </header>
@@ -71,7 +72,7 @@
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="../index.html?v=be0b97cb">Portada</a> / <span>América Latina</span>
+        <a href="../index.html?v=5e5a9289">Portada</a> / <span>América Latina</span>
       </div>
       <div class="section-head">
         <div>
@@ -79,9 +80,25 @@
           <h1>América Latina</h1>
           <p>Análisis geopolítico de América Latina y el Caribe: litio, Canal de Panamá, integración regional, soberanía y relaciones con grandes potencias.</p>
         </div>
+        <span class="utility-meta" id="region-count">19 análisis</span>
       </div>
-      <div class="articles-grid">
-        <article class="editorial-card">
+      <div class="region-filter-bar" role="search" aria-label="Filtrar artículos de la sección">
+        <label for="region-search" class="sr-only">Filtrar por país, tema o palabra clave</label>
+        <input
+          type="search"
+          id="region-search"
+          class="region-search-input"
+          placeholder="Filtrar por país, actor o tema..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="articles-grid" id="region-articles-grid">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="edmundo gonzález regresa a venezuela tras más de dos años de exilio en españa el excandidato presidencial venezolano edmundo gonzález urrutia regresó este jueves a venezuela, más de dos años después de abandonar el país y refugiarse en españa ante el riesgo de ser detenido por el gobierno de... américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -92,7 +109,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-04-edmundo-gonzalez-regresa-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-e.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="edmundo gonzález deja el exilio en españa y entra sin problemas en venezuela el presidente electo edmundo gonzález urrutia llegó a las 22:30 hora local venezolana (03:30 am en españa) de este jueves a la terminal provisional del aeropuerto internacional simón bolívar en maiquetía donde fue... américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -103,7 +124,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-04-edmundo-gonzalez-deja-el-exilio-en-espana-y-entra-sin-problemas-en-venez.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="mercosur realiza en montevideo una cumbre marcada por las diferencias entre sus líderes lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración. américa latina diplomacia y estrategia"
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -115,7 +140,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-04-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-en.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="ximena santaolalla busca justicia contra su expadrastro la escritora mexicana ximena santaolalla reiteró en ellas hoy su pedido de protección para que niñas y niños no sufran los años de abusos por los que denunció a su expadrastro, el empresario francisco aguirre. también... américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -126,7 +155,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-ximena-santaolalla-busca-justicia-contra-su-expadrastro.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="vaca muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía? el megaproyecto liderado por ypf promete impulsar las exportaciones de gas y el ingreso de divisas a argentina. especialistas consultados por dw señalan que aún persisten dudas sobre su viabilidad y su impacto económico. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -137,7 +170,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-vaca-muerta-y-el-gran-desafio-argentino-puede-una-megainversion-transfor.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="se celebra en punta del este, uruguay, el primer foro empresarial del mercosur y la unión europea el evento, que reúne a casi un millar de empresarios, busca &#34;hacer realidad&#34; el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en montevideo. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -148,7 +185,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-merc.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="recados mayas, cocina china, el cristo negro de esquipulas o la espartería: la unesco declara nuevo patrimonio cultural inmaterial de la humanidad el año pasado fueron el son cubano y otras nueve manifestaciones latinoamericanas. este 2026 es el turno de tradiciones de guatemala y panamá, entre otras. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -159,7 +200,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-recados-mayas-cocina-china-el-cristo-negro-de-esquipulas-o-la-esparteria.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="&#34;pensamos que el vih es una epidemia del pasado y por eso bajamos la guardia&#34;: por qué aumentan las nuevas infecciones del virus en américa latina para el día mundial del sida, bbc mundo conversó con dos personas que viven con vih y con expertos sobre la situación en américa latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -170,7 +215,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-pensamos-que-el-vih-es-una-epidemia-del-pasado-y-por-eso-bajamos-la-guar.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="china extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países china prolongará hasta el 31 de diciembre de 2028 su política unilateral de exención de visado para una lista de países por aclarar, que podría podría incluir a españa, argentina, brasil, chile, perú y uruguay. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -181,7 +230,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-china-extiende-hasta-finales-de-2028-la-exencion-de-visado-para-ciudadan.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el eje atlántico entre la unión europea y américa latina: comercio, seguridad alimentaria y cláusulas ambientales bruselas y los bloques sudamericanos buscan cerrar acuerdos comerciales que diversifiquen cadenas agrícolas y minerales frente a la competencia asiática. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -192,7 +245,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-ue-mercosur-realineamiento-atlantico-comercio-alimentos.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="méxico ante la encrucijada del nearshoring: t-mec, capital norteamericano y minerales estratégicos la integración manufacturera con estados unidos convive con cautela inversora, revisiones comerciales y coordinación bilateral en cadenas de suministro. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -203,7 +260,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-mexico-nearshoring-tmec-plan-minerales-criticos.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="diplomacia minera en los andes: coordinación regional para evitar la trampa de las materias primas chile, perú, argentina y bolivia debaten estándares compartidos de procesamiento, tecnología y sostenibilidad ante la demanda global de cobre y litio. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -214,7 +275,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-diplomacia-minera-andina-cooperacion-chile-peru-bolivia.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="tensión en el caribe y venezuela: diplomacia coercitiva, seguridad marítima y energía regional el endurecimiento de acciones de control y presión diplomática en el hemisferio occidental reconfigura los equilibrios energéticos y migratorios del caribe. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -225,7 +290,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-caribe-venezuela-tension-diplomatica-seguridad-hemisferica.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el canal de panamá frente al estrés climático: calado, rutas alternativas y competencia logística la gestión de las reservas de agua dulce en el istmo se consolida como un factor estratégico para el comercio entre estados unidos, asia y sudamérica. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -236,7 +305,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-canal-de-panama-vulnerabilidad-hidrica-comercio-global.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="brasil y el no alineamiento activo: tierras raras, comercio con china y alianzas occidentales brasilia busca posicionarse como polo industrial y de procesamiento mineral negociando simultáneamente con washington, bruselas y pekín. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -247,7 +320,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-brasil-no-alineamiento-activo-tierras-raras-china-occidente.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="argentina: giro macroeconómico, inversiones en litio y cobre, y debate sobre valor agregado los grandes proyectos en el triángulo del litio atraen capitales occidentales y asiáticos mientras el país discute salvaguardas ambientales y fiscales. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -258,7 +335,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-argentina-litio-cobre-ajuste-macroeconomico-inversion.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="américa latina entre el &#39;china-shock 2.0&#39; y la carrera global por los minerales críticos la región enfrenta el desafío de equilibrar el peso comercial y financiero de pekín con nuevas alianzas de diversificación industrial junto a japón, europa y washington. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -269,7 +350,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-america-latina-china-shock-diversificacion-minerales.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="américa latina frente al &#39;china-shock 2.0&#39;: el equilibrio entre financiamiento e industria local la llegada de manufacturas avanzadas chinas y la inversión en infraestructura obligan a la región a buscar acuerdos de diversificación con japón y europa. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -280,7 +365,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-america-latina-china-shock-2-desindustrializacion-comercio.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el triángulo del litio y la diplomacia de los minerales críticos argentina, bolivia y chile concentran reservas estratégicas mientras negocian transferencia tecnológica y valor agregado. américa latina "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">América Latina</span>
@@ -292,6 +381,7 @@
           <a class="card-read" href="../articulos/triangulo-del-litio-diplomacia.html">Leer artículo completo →</a>
         </article>
       </div>
+      <p class="filter-empty" id="region-filter-empty" hidden>No se encontraron análisis que coincidan con el filtro aplicado.</p>
     </div>
   </main>
 
@@ -299,15 +389,15 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-links">
-        <a href="../index.html?v=be0b97cb">Portada</a>
-        <a href="../puntos-criticos.html?v=be0b97cb">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb">Dossiers</a>
+        <a href="../index.html?v=5e5a9289">Portada</a>
+        <a href="../puntos-criticos.html?v=5e5a9289">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289">Dossiers</a>
         <a href="../guia-editorial.html">Guía editorial</a>
         <a href="../guia-editorial.html#correcciones">Correcciones</a>
         <a href="../sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
   </footer>
-  <script src="../app.js?v=be0b97cb"></script>
+  <script src="../app.js?v=5e5a9289"></script>
 </body>
 </html>

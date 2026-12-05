@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=be0b97cb" />
+  <link rel="stylesheet" href="../styles.css?v=5e5a9289" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,6 +33,7 @@
     <div class="container utility-inner">
       <div class="ticker-wrap">
         <span class="ticker-badge">RADAR GLOBAL</span>
+        <p class="ticker-text">Indo-Pacífico · 17 análisis en archivo</p>
       </div>
       <span class="utility-meta">05 DIC 2026</span>
     </div>
@@ -41,7 +42,7 @@
   <header class="site-header">
     <div class="container">
       <div class="masthead">
-        <a href="../index.html?v=be0b97cb" class="brand">
+        <a href="../index.html?v=5e5a9289" class="brand">
           <span class="brand-title">EJE GLOBAL</span>
           <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
         </a>
@@ -53,16 +54,16 @@
         </div>
       </div>
       <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
-        <a href="../index.html?v=be0b97cb" class="">Portada</a>
-        <a href="../regiones/norteamerica.html?v=be0b97cb" class="">Norteamérica</a>
-        <a href="../regiones/indo-pacifico.html?v=be0b97cb" class="active">Indo-Pacífico</a>
-        <a href="../regiones/europa-eurasia.html?v=be0b97cb" class="">Europa y Eurasia</a>
-        <a href="../regiones/america-latina.html?v=be0b97cb" class="">América Latina</a>
-        <a href="../regiones/oriente-medio.html?v=be0b97cb" class="">Oriente Medio</a>
-        <a href="../regiones/africa.html?v=be0b97cb" class="">África</a>
-        <a href="../regiones/global.html?v=be0b97cb" class="">Agenda global</a>
-        <a href="../puntos-criticos.html?v=be0b97cb" class="">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb" class="">Dossiers</a>
+        <a href="../index.html?v=5e5a9289" class="">Portada</a>
+        <a href="../regiones/norteamerica.html?v=5e5a9289" class="">Norteamérica</a>
+        <a href="../regiones/indo-pacifico.html?v=5e5a9289" class="active">Indo-Pacífico</a>
+        <a href="../regiones/europa-eurasia.html?v=5e5a9289" class="">Europa y Eurasia</a>
+        <a href="../regiones/america-latina.html?v=5e5a9289" class="">América Latina</a>
+        <a href="../regiones/oriente-medio.html?v=5e5a9289" class="">Oriente Medio</a>
+        <a href="../regiones/africa.html?v=5e5a9289" class="">África</a>
+        <a href="../regiones/global.html?v=5e5a9289" class="">Agenda global</a>
+        <a href="../puntos-criticos.html?v=5e5a9289" class="">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289" class="">Dossiers</a>
       </nav>
     </div>
   </header>
@@ -71,7 +72,7 @@
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="../index.html?v=be0b97cb">Portada</a> / <span>Indo-Pacífico</span>
+        <a href="../index.html?v=5e5a9289">Portada</a> / <span>Indo-Pacífico</span>
       </div>
       <div class="section-head">
         <div>
@@ -79,9 +80,25 @@
           <h1>Indo-Pacífico</h1>
           <p>Análisis sobre Asia Oriental, Sudeste Asiático, Asia Meridional y Oceanía (Australia, Nueva Zelanda y Estados insulares del Pacífico): Estrecho de Malaca, China, Taiwán, Japón, India, ASEAN y cadenas tecnológicas.</p>
         </div>
+        <span class="utility-meta" id="region-count">17 análisis</span>
       </div>
-      <div class="articles-grid">
-        <article class="editorial-card">
+      <div class="region-filter-bar" role="search" aria-label="Filtrar artículos de la sección">
+        <label for="region-search" class="sr-only">Filtrar por país, tema o palabra clave</label>
+        <input
+          type="search"
+          id="region-search"
+          class="region-search-input"
+          placeholder="Filtrar por país, actor o tema..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="articles-grid" id="region-articles-grid">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="un &#34;éxito rotundo&#34;: china confirma el fin de la visita de kim jong-un china dio por concluida la visita del líder norcoreano, kim jong-un, tras dos días de conversaciones con el presidente chino, xi jinping, y dispuesta a impulsar las relaciones bilaterales &#34;a un nivel más alto&#34;. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -92,7 +109,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-un-exito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="la nasa destruirá la estación espacial internacional: así será el final durante más de 25 años con tripulación permanente, la estación espacial internacional ha sido el gran símbolo de la cooperación científica entre potencias. pero tiene fecha de caducidad: la nasa prevé retirarla en 2030... indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -103,7 +124,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-la-nasa-destruira-la-estacion-espacial-internacional-asi-sera-el-final.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="jensen huang reconoce que chips de nvidia llegan de contrabando a china jensen huang reconoce que chips de nvidia llegan de contrabando a china indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -114,7 +139,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-jensen-huang-reconoce-que-chips-de-nvidia-llegan-de-contrabando-a-china.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="japón y china despliegan patrullas aéreas, cazas y acusaciones mutuas japón y china movilizaron mutuamente aviones de combate, entre acusaciones de &#34;provocaciones&#34; cerca de la costa japonesa y en aguas disputadas. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -125,7 +154,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-japon-y-china-despliegan-patrullas-aereas-cazas-y-acusaciones-mutuas.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="india, la potencia espacial que hace más con menos india se ha consolidado como potencia espacial con misiones de bajo coste a la luna y a marte: fue el primer país en llegar a la órbita marciana al primer intento y el primero en alunizar cerca del polo sur lunar. lo... indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -136,7 +169,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-india-la-potencia-espacial-que-hace-mas-con-menos.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="la nueva arquitectura del poder marítimo y la disputa por los estrechos críticos el control de unos pocos pasos marítimos define la seguridad energética, comercial y tecnológica del siglo xxi. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -147,7 +184,11 @@
           </div>
           <a class="card-read" href="../articulos/estrechos-criticos-poder-maritimo.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="tácticas de zona gris en torno a taiwán: patrullas guardacostas e incursiones en las islas pratas la presión constante debajo del umbral bélico convencional busca desgastar la capacidad de respuesta y normalizar la presencia naval alrededor de la isla. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -158,7 +199,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-taiwan-zona-gris-islas-pratas-patrullas-maritimas.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="fabricantes surcoreanos en la encrucijada: sk hynix y la presión regulatoria entre washington y pekín las restricciones del departamento de comercio estadounidense sobre plantas de memoria en china ponen a prueba la autonomía industrial de seúl. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -169,7 +214,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-sk-hynix-corea-del-sur-dilema-semiconductores-china.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el océano índico en disputa: infraestructura portuaria, patrullaje naval y el ascenso estratégico de india nueva delhi amplía su presencia marítima y acuerdos logísticos frente a la red portuaria y submarina de pekín desde el golfo de adén hasta malaca. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -180,7 +229,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-oceano-indico-india-china-competencia-portuaria-seguridad.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="washington endurece los controles de ia: pausan envíos de servidores avanzados hacia el sudeste asiático las restricciones estadounidenses para evitar desvíos tecnológicos hacia china congelan despachos de hardware y miles de millones en financiamiento de centros de datos. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -191,7 +244,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-nvidia-controles-ia-servidores-sudeste-asiatico.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="fricción en el mar de la china meridional: maniobras en loaita cay y el pulso por la libertad de navegación los incidentes entre milicias marítimas y guardacostas en archipiélagos disputados reactivan las alianzas de defensa en el sudeste asiático. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -202,7 +259,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-mar-china-meridional-loaita-cay-filipinas-navegacion.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="inteligencia artificial y soberanía digital: la carrera regulatoria y de infraestructura entre bloques mientras washington y pekín escalan capacidad de cómputo y modelos de frontera, la unión europea advierte sobre la urgencia de cerrar la brecha industrial. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -213,7 +274,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-ia-soberania-digital-competencia-eeuu-china-europa.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="fronteras del himalaya y cuencas hídricas: litigios territoriales y gestión del agua en asia meridional el deshielo glaciar y las obras de infraestructura en las nacientes de grandes ríos asiáticos añaden presión diplomática entre india, china y sus vecinos. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -224,7 +289,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-himalaya-asia-meridional-litigios-fronterizos-agua-glaciares.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="diplomacia en cumbres apec: treguas comerciales tácticas y gestión de rivalidades entre grandes potencias los encuentros bilaterales al margen de los foros de asia-pacífico buscan fijar pisos mínimos de estabilidad en comercio, ia y seguridad regional. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -235,7 +304,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-apec-diplomacia-trilateral-eeuu-china-rusia.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="ee. uu. y taiwán sellan pactos tecnológicos mientras tsmc navega el nuevo mapa arancelario los compromisos bilaterales en inteligencia artificial, energía y manufactura avanzada redefinen el equilibrio industrial entre taipéi y washington. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -246,7 +319,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-acuerdo-tecnologico-eeuu-taiwan-tsmc-aranceles.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="litografía y disuasión: la geopolítica de los semiconductores avanzados por qué la fabricación de chips por debajo de los 3 nanómetros se ha convertido en el activo estratégico más sensible del planeta. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -257,7 +334,11 @@
           </div>
           <a class="card-read" href="../articulos/semiconductores-litografia-disuasion.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="cables submarinos: la geopolítica invisible bajo el océano más del 95% del tráfico intercontinental de internet y transacciones financieras depende de delgadas líneas en el lecho marino. indo-pacífico "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Indo-Pacífico</span>
@@ -269,6 +350,7 @@
           <a class="card-read" href="../articulos/cables-submarinos-soberania-digital.html">Leer artículo completo →</a>
         </article>
       </div>
+      <p class="filter-empty" id="region-filter-empty" hidden>No se encontraron análisis que coincidan con el filtro aplicado.</p>
     </div>
   </main>
 
@@ -276,15 +358,15 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-links">
-        <a href="../index.html?v=be0b97cb">Portada</a>
-        <a href="../puntos-criticos.html?v=be0b97cb">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb">Dossiers</a>
+        <a href="../index.html?v=5e5a9289">Portada</a>
+        <a href="../puntos-criticos.html?v=5e5a9289">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289">Dossiers</a>
         <a href="../guia-editorial.html">Guía editorial</a>
         <a href="../guia-editorial.html#correcciones">Correcciones</a>
         <a href="../sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
   </footer>
-  <script src="../app.js?v=be0b97cb"></script>
+  <script src="../app.js?v=5e5a9289"></script>
 </body>
 </html>

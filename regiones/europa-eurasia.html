@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=be0b97cb" />
+  <link rel="stylesheet" href="../styles.css?v=5e5a9289" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,6 +33,7 @@
     <div class="container utility-inner">
       <div class="ticker-wrap">
         <span class="ticker-badge">RADAR GLOBAL</span>
+        <p class="ticker-text">Europa y Eurasia · 25 análisis en archivo</p>
       </div>
       <span class="utility-meta">05 DIC 2026</span>
     </div>
@@ -41,7 +42,7 @@
   <header class="site-header">
     <div class="container">
       <div class="masthead">
-        <a href="../index.html?v=be0b97cb" class="brand">
+        <a href="../index.html?v=5e5a9289" class="brand">
           <span class="brand-title">EJE GLOBAL</span>
           <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
         </a>
@@ -53,16 +54,16 @@
         </div>
       </div>
       <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
-        <a href="../index.html?v=be0b97cb" class="">Portada</a>
-        <a href="../regiones/norteamerica.html?v=be0b97cb" class="">Norteamérica</a>
-        <a href="../regiones/indo-pacifico.html?v=be0b97cb" class="">Indo-Pacífico</a>
-        <a href="../regiones/europa-eurasia.html?v=be0b97cb" class="active">Europa y Eurasia</a>
-        <a href="../regiones/america-latina.html?v=be0b97cb" class="">América Latina</a>
-        <a href="../regiones/oriente-medio.html?v=be0b97cb" class="">Oriente Medio</a>
-        <a href="../regiones/africa.html?v=be0b97cb" class="">África</a>
-        <a href="../regiones/global.html?v=be0b97cb" class="">Agenda global</a>
-        <a href="../puntos-criticos.html?v=be0b97cb" class="">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb" class="">Dossiers</a>
+        <a href="../index.html?v=5e5a9289" class="">Portada</a>
+        <a href="../regiones/norteamerica.html?v=5e5a9289" class="">Norteamérica</a>
+        <a href="../regiones/indo-pacifico.html?v=5e5a9289" class="">Indo-Pacífico</a>
+        <a href="../regiones/europa-eurasia.html?v=5e5a9289" class="active">Europa y Eurasia</a>
+        <a href="../regiones/america-latina.html?v=5e5a9289" class="">América Latina</a>
+        <a href="../regiones/oriente-medio.html?v=5e5a9289" class="">Oriente Medio</a>
+        <a href="../regiones/africa.html?v=5e5a9289" class="">África</a>
+        <a href="../regiones/global.html?v=5e5a9289" class="">Agenda global</a>
+        <a href="../puntos-criticos.html?v=5e5a9289" class="">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289" class="">Dossiers</a>
       </nav>
     </div>
   </header>
@@ -71,7 +72,7 @@
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="../index.html?v=be0b97cb">Portada</a> / <span>Europa y Eurasia</span>
+        <a href="../index.html?v=5e5a9289">Portada</a> / <span>Europa y Eurasia</span>
       </div>
       <div class="section-head">
         <div>
@@ -79,9 +80,25 @@
           <h1>Europa y Eurasia</h1>
           <p>Cobertura estratégica sobre la Unión Europea, OTAN, Ucrania, Rusia, el Cáucaso, Asia Central, Turquía y el Ártico.</p>
         </div>
+        <span class="utility-meta" id="region-count">25 análisis</span>
       </div>
-      <div class="articles-grid">
-        <article class="editorial-card">
+      <div class="region-filter-bar" role="search" aria-label="Filtrar artículos de la sección">
+        <label for="region-search" class="sr-only">Filtrar por país, tema o palabra clave</label>
+        <input
+          type="search"
+          id="region-search"
+          class="region-search-input"
+          placeholder="Filtrar por país, actor o tema..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="articles-grid" id="region-articles-grid">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="rusia utiliza una conversación falsa entre macron y burnham para amenazar a europa rusia ha aprovechado la difusión de una conversación falsa entre los líderes francés y británico para elevar el tono de sus amenazas contra europa y abrir un nuevo frente de confrontación diplomática con parís y... europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -92,7 +109,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-04-rusia-utiliza-una-conversacion-falsa-entre-macron-y-burnham-para-amenaza.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="al menos cinco muertos por un incidente en un centro de investigación nuclear en rusia al menos cinco personas han muerto a causa de «un incidente» en una instalación del centro federal nuclear de rusia en la región de nizhni nóvgorod, según las autoridades, que han especificado que el suceso ha tenido... europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -103,7 +124,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-04-al-menos-cinco-muertos-por-un-incidente-en-un-centro-de-investigacion-nu.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="rusia mata a cuatro personas en kiev y alemania convoca al embajador ruso tras los daños en su sede diplomática un ataque ruso contra kiev, la capital de ucrania, mató a cuatro personas este jueves, informó el alcalde, vitali klitschko. el ministerio de defensa ruso afirmó que sus fuerzas derribaron unos 918 drones lanzados por... europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -114,7 +139,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-rusia-mata-a-cuatro-personas-en-kiev-y-alemania-convoca-al-embajador-rus.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="¿puede musk unir tesla y spacex en un solo gigante tecnológico? la posible fusión entre spacex y tesla crearía un gigante tecnológico valorado en 3,4 billones de dólares. sin embargo, la operación plantea dudas sobre el poder de musk y despierta inquietudes geopolíticas. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -125,7 +154,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnologico.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="¿por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años? al parecer, la temperatura corporal promedio de los seres humanos solía ser más alta que ahora. los científicos aún investigan la razón exacta. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -136,7 +169,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-por-que-la-temperatura-corporal-de-los-humanos-se-ha-reducido-en-los-ult.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="&#34;mi familia fue asesinada en ucrania. mi madre culpa a las tropas de zelensky. la verdad es más complicada&#34; la periodista de la bbc, anastasiya gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -147,7 +184,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-mi-familia-fue-asesinada-en-ucrania-mi-madre-culpa-a-las-tropas-de-zelen.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="macrojuicio contra las maras en el salvador: ¿se consolida el modelo bukele? en medio de una audiencia masiva contra 563 cabecillas y pandilleros de barrio 18 en el cecot -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el... europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -158,7 +199,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukel.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="johan wadephul tras ataque frente a la embajada de alemania en kiev: &#34;no nos dejaremos intimidar&#34; el ministro alemán de exteriores dejó claro que seguirá apoyando a ucrania, después del ataque ruso que ha alcanzado parcialmente a la embajada de alemania en ucrania y aseguró que todo el personal está sano y salvo. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -169,7 +214,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-johan-wadephul-tras-ataque-frente-a-la-embajada-de-alemania-en-kiev-no-n.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando la instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de pakistán del 1% al 28%. pero también hay serios problemas. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -180,7 +229,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-el-pais-cuya-revolucion-solar-ha-sido-tan-exitosa-que-su-red-electrica-s.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el monje budista que entrenó a ratas &#34;superestrella&#34; para detectar minas terrestres su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -191,7 +244,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-el-monje-budista-que-entreno-a-ratas-superestrella-para-detectar-minas-t.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="dinamarca busca protección bajo el paraguas nuclear de francia ante la amenaza rusa y las dudas sobre ee.uu. el deterioro de las relaciones transatlánticas, las dudas por el compromiso de estados unidos con la seguridad de europa y la guerra híbrida abierta de rusia ha hecho que los países del viejo continente busquen reforzar... europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -202,7 +259,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-dinamarca-busca-proteccion-bajo-el-paraguas-nuclear-de-francia-ante-la-a.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="cómo el fallecido magnate warren buffett se convirtió en el &#34;inversor más exitoso del mundo&#34; el filántropo estadounidense apodado el &#34;sabio de omaha&#34;, por su perspicacia en las inversiones, instó a sus colegas multimillonarios a donar gran parte de su fortuna. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -213,7 +274,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-03-como-el-fallecido-magnate-warren-buffett-se-convirtio-en-el-inversor-mas.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="resourceeu: la estrategia europea para pasar de la crisis del gas a la seguridad de minerales críticos inspirado en el plan energético tras 2022, bruselas activa compras conjuntas, reservas estratégicas y alianzas mineras con ucrania, canadá y australia. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -224,7 +289,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-resourceeu-europa-minerales-criticos-desacople-china.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="otan y economía de defensa: el debate europeo por los minerales entre rearme y transición ecológica la convergencia entre la lista de materiales críticos de defensa de la alianza y la industria civil abre discusiones sobre prioridades presupuestarias. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -235,7 +304,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-otan-defensa-materias-primas-transicion-verde.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="desinformación estatal e ia generativa: el nuevo frente de seguridad informativa en democracias agencias de inteligencia y medios internacionales adoptan herramientas computacionales para detectar campañas coordinadas de manipulación extranjera. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -246,7 +319,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-ia-investigacion-periodistica-desinformacion-estatal.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="avances científicos e ia de frontera: hallazgos sobre vulnerabilidades en criptografía post-cuántica investigaciones recientes muestran que los modelos avanzados aceleran el análisis matemático de estándares de cifrado y obligan a adelantar planes de defensa digital. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -257,7 +334,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-hallazgos-cientificos-criptografia-postcuantica-ia-seguridad.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="alerta en europa por guerra híbrida: sabotajes, ciberataques y protección de infraestructuras críticas los estados miembros de la ue y la otan refuerzan la vigilancia sobre redes ferroviarias, cables submarinos y espacio aéreo ante incidentes crecientes. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -268,7 +349,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-guerra-hibrida-europa-sabotaje-ciberataques-infraestructura.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="guerra de desgaste en ucrania: bombardeos sobre la red eléctrica y el estancamiento de las mesas de paz los ataques intensificados contra infraestructura energética ponen a prueba la resiliencia civil ucraniana mientras las gestiones diplomáticas enfrentan obstáculos de fondo. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -279,7 +364,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-guerra-desgaste-ucrania-infraestructura-energetica-diplomacia.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="europa ante el doble cerco: defensa contra la guerra híbrida y el plan resourceeu frente a china bruselas acelera su inversión en seguridad ante incidentes de sabotaje y ciberataques mientras despliega instrumentos comerciales y fondos para reducir su dependencia de tierras raras. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -290,7 +379,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-europa-resourceeu-guerra-hibrida-autonomia-estrategica.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="ciencia y energía de base: avances en fusión nuclear y reactores modulares en la carrera por la descarbonización los progresos experimentales en confinamiento magnético y energía nuclear avanzada atraen capital estratégico de potencias que buscan electricidad limpia continua. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -301,7 +394,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-energia-fusion-nuclear-ciencia-geopolitica-descarbonizacion.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="davos y naciones unidas ante la fractura del orden liberal: ¿qué margen queda para la cooperación global? líderes políticos y económicos debaten cómo preservar bienes públicos globales —clima, comercio y salud— en una era de rivalidad geopolítica. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -312,7 +409,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-davos-orden-internacional-fragmentado-cooperacion-onu.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el ártico y groenlandia en el nuevo tablero estratégico: rutas polares, radares y minerales el retroceso del hielo y el interés por el extremo norte intensifican la competencia diplomática y militar entre potencias atlánticas y euroasiáticas. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -323,7 +424,11 @@
           </div>
           <a class="card-read" href="../articulos/2026-12-02-artico-groenlandia-competencia-rutas-polares.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el corredor medio y la reconfiguración ferroviaria entre asia y europa el cáucaso y asia central ganan peso diplomático como rutas alternativas de tránsito terrestre y exportación energética. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -334,7 +439,11 @@
           </div>
           <a class="card-read" href="../articulos/corredor-medio-eurasia.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="autonomía energética europea: del gas por ducto a la infraestructura de gnl la transición hacia terminales regasificadoras y redes eléctricas transfronterizas redefine la seguridad industrial del continente. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -345,7 +454,11 @@
           </div>
           <a class="card-read" href="../articulos/autonomia-energetica-europa-gnl.html">Leer artículo completo →</a>
         </article>
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="es"
+          data-search="el deshielo del ártico y la competencia por las rutas polares nuevos corredores estacionales acortan la distancia marítima entre asia oriental y el norte de europa, pero plantean desafíos ambientales y militares. europa y eurasia "
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Europa y Eurasia</span>
@@ -357,6 +470,7 @@
           <a class="card-read" href="../articulos/deshielo-artico-rutas-polares.html">Leer artículo completo →</a>
         </article>
       </div>
+      <p class="filter-empty" id="region-filter-empty" hidden>No se encontraron análisis que coincidan con el filtro aplicado.</p>
     </div>
   </main>
 
@@ -364,15 +478,15 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-links">
-        <a href="../index.html?v=be0b97cb">Portada</a>
-        <a href="../puntos-criticos.html?v=be0b97cb">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb">Dossiers</a>
+        <a href="../index.html?v=5e5a9289">Portada</a>
+        <a href="../puntos-criticos.html?v=5e5a9289">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289">Dossiers</a>
         <a href="../guia-editorial.html">Guía editorial</a>
         <a href="../guia-editorial.html#correcciones">Correcciones</a>
         <a href="../sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
   </footer>
-  <script src="../app.js?v=be0b97cb"></script>
+  <script src="../app.js?v=5e5a9289"></script>
 </body>
 </html>

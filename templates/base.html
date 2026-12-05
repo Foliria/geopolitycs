@@ -29,6 +29,9 @@
     <div class="container utility-inner">
       <div class="ticker-wrap">
         <span class="ticker-badge">{{ utility_badge | default('RADAR GLOBAL') }}</span>
+        {%- if ticker_text %}
+        <p class="ticker-text">{{ ticker_text }}</p>
+        {%- endif %}
       </div>
       <span class="utility-meta">{{ today_label }}</span>
     </div>

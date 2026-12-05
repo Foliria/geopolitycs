@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=be0b97cb" />
+  <link rel="stylesheet" href="../styles.css?v=5e5a9289" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,6 +33,7 @@
     <div class="container utility-inner">
       <div class="ticker-wrap">
         <span class="ticker-badge">RADAR GLOBAL</span>
+        <p class="ticker-text">Agenda global · 1 análisis en archivo</p>
       </div>
       <span class="utility-meta">05 DIC 2026</span>
     </div>
@@ -41,7 +42,7 @@
   <header class="site-header">
     <div class="container">
       <div class="masthead">
-        <a href="../index.html?v=be0b97cb" class="brand">
+        <a href="../index.html?v=5e5a9289" class="brand">
           <span class="brand-title">EJE GLOBAL</span>
           <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
         </a>
@@ -53,16 +54,16 @@
         </div>
       </div>
       <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
-        <a href="../index.html?v=be0b97cb" class="">Portada</a>
-        <a href="../regiones/norteamerica.html?v=be0b97cb" class="">Norteamérica</a>
-        <a href="../regiones/indo-pacifico.html?v=be0b97cb" class="">Indo-Pacífico</a>
-        <a href="../regiones/europa-eurasia.html?v=be0b97cb" class="">Europa y Eurasia</a>
-        <a href="../regiones/america-latina.html?v=be0b97cb" class="">América Latina</a>
-        <a href="../regiones/oriente-medio.html?v=be0b97cb" class="">Oriente Medio</a>
-        <a href="../regiones/africa.html?v=be0b97cb" class="">África</a>
-        <a href="../regiones/global.html?v=be0b97cb" class="active">Agenda global</a>
-        <a href="../puntos-criticos.html?v=be0b97cb" class="">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb" class="">Dossiers</a>
+        <a href="../index.html?v=5e5a9289" class="">Portada</a>
+        <a href="../regiones/norteamerica.html?v=5e5a9289" class="">Norteamérica</a>
+        <a href="../regiones/indo-pacifico.html?v=5e5a9289" class="">Indo-Pacífico</a>
+        <a href="../regiones/europa-eurasia.html?v=5e5a9289" class="">Europa y Eurasia</a>
+        <a href="../regiones/america-latina.html?v=5e5a9289" class="">América Latina</a>
+        <a href="../regiones/oriente-medio.html?v=5e5a9289" class="">Oriente Medio</a>
+        <a href="../regiones/africa.html?v=5e5a9289" class="">África</a>
+        <a href="../regiones/global.html?v=5e5a9289" class="active">Agenda global</a>
+        <a href="../puntos-criticos.html?v=5e5a9289" class="">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289" class="">Dossiers</a>
       </nav>
     </div>
   </header>
@@ -71,7 +72,7 @@
   <main class="section">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="../index.html?v=be0b97cb">Portada</a> / <span>Agenda global</span>
+        <a href="../index.html?v=5e5a9289">Portada</a> / <span>Agenda global</span>
       </div>
       <div class="section-head">
         <div>
@@ -79,13 +80,34 @@
           <h1>Agenda global</h1>
           <p>Temas transregionales sobre orden internacional, instituciones, multipolaridad y desafíos globales.</p>
         </div>
+        <span class="utility-meta" id="region-count">1 análisis</span>
       </div>
-      <div class="articles-grid">
-        <article class="editorial-card">
+      <div class="region-filter-bar" role="search" aria-label="Filtrar artículos de la sección">
+        <label for="region-search" class="sr-only">Filtrar por país, tema o palabra clave</label>
+        <input
+          type="search"
+          id="region-search"
+          class="region-search-input"
+          placeholder="Filtrar por país, actor o tema..."
+          autocomplete="off"
+        />
+        <div class="filter-pills" role="group" aria-label="Filtrar por idioma">
+          <button type="button" class="filter-pill active" data-lang-filter="all">Todos</button>
+          <button type="button" class="filter-pill" data-lang-filter="es">Castellano</button>
+          <button type="button" class="filter-pill" data-lang-filter="other">Otros idiomas</button>
+        </div>
+      </div>
+
+      <div class="articles-grid" id="region-articles-grid">
+        <article
+          class="editorial-card"
+          data-lang="other"
+          data-search="israel’s eisenkot races to form government before sunday deadline lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración. agenda global salud y medicamentos"
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">Agenda global</span>
-              <span class="badge-meta">EN</span>
+              <span class="badge-meta badge-lang">EN</span>
               <span class="badge-meta">Salud y medicamentos</span>
               <span>2026-12-04 · 3 min</span>
             </div>
@@ -95,6 +117,7 @@
           <a class="card-read" href="../articulos/2026-12-04-israels-eisenkot-races-to-form-government-before-sunday-deadline.html">Leer artículo completo →</a>
         </article>
       </div>
+      <p class="filter-empty" id="region-filter-empty" hidden>No se encontraron análisis que coincidan con el filtro aplicado.</p>
     </div>
   </main>
 
@@ -102,15 +125,15 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-links">
-        <a href="../index.html?v=be0b97cb">Portada</a>
-        <a href="../puntos-criticos.html?v=be0b97cb">Puntos Críticos</a>
-        <a href="../dossiers.html?v=be0b97cb">Dossiers</a>
+        <a href="../index.html?v=5e5a9289">Portada</a>
+        <a href="../puntos-criticos.html?v=5e5a9289">Puntos Críticos</a>
+        <a href="../dossiers.html?v=5e5a9289">Dossiers</a>
         <a href="../guia-editorial.html">Guía editorial</a>
         <a href="../guia-editorial.html#correcciones">Correcciones</a>
         <a href="../sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
   </footer>
-  <script src="../app.js?v=be0b97cb"></script>
+  <script src="../app.js?v=5e5a9289"></script>
 </body>
 </html>

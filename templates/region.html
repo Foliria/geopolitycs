@@ -11,17 +11,43 @@
           <h1>{{ region_info.label }}</h1>
           <p>{{ region_info.description }}</p>
         </div>
+        <span class="utility-meta" id="region-count">{{ region_events | length }} análisis</span>
       </div>
-      <div class="articles-grid">
+
+      {%- if region_events %}
+      <div class="region-filter-bar" role="search" aria-label="Filtrar artículos de la sección">
+        <label for="region-search" class="sr-only">Filtrar por país, tema o palabra clave</label>
+        <input
+          type="search"
+          id="region-search"
+          class="region-search-input"
+          placeholder="Filtrar por país, actor o tema..."
+          autocomplete="off"
+        />
+        {%- if has_non_spanish %}
+        <div class="filter-pills" role="group" aria-label="Filtrar por idioma">
+          <button type="button" class="filter-pill active" data-lang-filter="all">Todos</button>
+          <button type="button" class="filter-pill" data-lang-filter="es">Castellano</button>
+          <button type="button" class="filter-pill" data-lang-filter="other">Otros idiomas</button>
+        </div>
+        {%- endif %}
+      </div>
+      {%- endif %}
+
+      <div class="articles-grid" id="region-articles-grid">
         {%- if region_events %}
         {%- for a in region_events %}
         {%- set card_lang = event_languages.get(a.slug, a.original_language or 'es') if event_languages is defined else (a.original_language or 'es') %}
-        <article class="editorial-card">
+        <article
+          class="editorial-card"
+          data-lang="{{ 'es' if card_lang == 'es' else 'other' }}"
+          data-search="{{ (a.headline ~ ' ' ~ a.event_summary ~ ' ' ~ a.region_label ~ ' ' ~ (a.strategic_sectors | join(' '))) | lower }}"
+        >
           <div>
             <div class="meta-line">
               <span class="kicker">{{ a.region_label }}</span>
               {%- if card_lang != 'es' %}
-              <span class="badge-meta">{{ card_lang | upper }}</span>
+              <span class="badge-meta badge-lang">{{ card_lang | upper }}</span>
               {%- endif %}
               {%- if a.strategic_sectors %}
               <span class="badge-meta">{{ a.strategic_sectors[0] }}</span>
@@ -38,6 +64,7 @@
         <p>No hay artículos publicados aún en esta región.</p>
         {%- endif %}
       </div>
+      <p class="filter-empty" id="region-filter-empty" hidden>No se encontraron análisis que coincidan con el filtro aplicado.</p>
     </div>
   </main>
 {% endblock %}
