@@ -6,10 +6,14 @@
   "headline": "Europa ante el doble cerco: defensa contra la guerra híbrida y el plan ReSourceEU frente a China",
   "event_summary": "Bruselas acelera su inversión en seguridad ante incidentes de sabotaje y ciberataques mientras despliega instrumentos comerciales y fondos para reducir su dependencia de tierras raras.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "8 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_b4e232b1-29d",
+      "event_id": "b4e232b1-29d9-5851-b3be-61775227f68f",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "9 párrafos (incluye 2 de sistema)",
+      "after_summary": "7 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "La Unión Europea atraviesa uno de los momentos de mayor redefinición estratégica desde el fin de la Guerra Fría. En un tablero internacional cada vez más fragmentado, Bruselas y las capitales europeas se ven obligadas a responder simultáneamente en dos frentes que antes se trataban como compartimentos separados: la seguridad física y digital en sus fronteras orientales y la vulnerabilidad estructural de sus cadenas de suministro industriales.",
@@ -51,9 +68,7 @@
     "Al mismo tiempo, el flanco económico exige respuestas de igual calibre frente a China. Durante años, el modelo exportador europeo —especialmente el alemán— se benefició de energía asequible e insumos asiáticos baratos. Hoy, el avance chino en manufactura avanzada, vehículos eléctricos, tecnologías verdes y maquinaria de precisión plantea una competencia directa en sectores donde Europa mantenía liderazgo histórico.",
     "Para evitar que la transición ecológica sustituya una dependencia fósil por una dependencia mineral, la Unión Europea ha reforzado sus instrumentos de defensa comercial y ha puesto en marcha iniciativas como ReSourceEU. El objetivo es claro: financiar proyectos de extracción, refinación y reciclaje de tierras raras y materias primas críticas dentro del continente y en países socios confiables.",
     "Sin embargo, reducir la exposición frente a Pekín implica dilemas complejos. Endurecer aranceles o restringir transferencias tecnológicas puede desencadenar represalias comerciales sobre industrias europeas que aún dependen del mercado consumidor chino o de componentes intermedios procesados en Asia Oriental.",
-    "De cara a los próximos meses, la capacidad de Europa para consolidar una verdadera autonomía estratégica dependerá de si logra alinear la política industrial, la seguridad de sus infraestructuras críticas y la cohesión política entre los Veintisiete. El margen para la ambigüedad se ha cerrado: la economía y la geopolítica operan ya como un mismo sistema.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Síntesis Internacional, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "De cara a los próximos meses, la capacidad de Europa para consolidar una verdadera autonomía estratégica dependerá de si logra alinear la política industrial, la seguridad de sus infraestructuras críticas y la cohesión política entre los Veintisiete. El margen para la ambigüedad se ha cerrado: la economía y la geopolítica operan ya como un mismo sistema."
   ],
   "selection_reason": "",
   "coverage_reports": [],

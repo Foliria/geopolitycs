@@ -6,10 +6,14 @@
   "headline": "Davos y Naciones Unidas ante la fractura del orden liberal: ¿qué margen queda para la cooperación global?",
   "event_summary": "Líderes políticos y económicos debaten cómo preservar bienes públicos globales —clima, comercio y salud— en una era de rivalidad geopolítica.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_d2788b4a-1d9",
+      "event_id": "d2788b4a-1d9d-5070-8c95-217adfbf8866",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los debates recientes en el Foro Económico Mundial de Davos y en la Asamblea General de las Naciones Unidas han reflejado un diagnóstico compartido: la arquitectura multilateral surgida tras la Segunda Guerra Mundial y ampliada después de la Guerra Fría atraviesa su mayor crisis de eficacia.",
@@ -50,9 +67,7 @@
     "Para las corporaciones multinacionales y los bancos de desarrollo, el fin de la globalización sin fricciones obliga a gestionar cadenas de suministro regionalizadas, estándares tecnológicos divergentes y regímenes sancionatorios superpuestos.",
     "Sin embargo, los analistas destacan que la cooperación no desaparece por completo, sino que muta hacia formatos 'minilaterales' y coaliciones temáticas: acuerdos específicos sobre transición energética, vigilancia epidemiológica o estándares de inteligencia artificial.",
     "Potencias medianas de Europa, Asia, América Latina y África ganan margen de maniobra como puentes diplomáticos cuando las grandes potencias quedan bloqueadas en el Consejo de Seguridad.",
-    "El desafío de los próximos años será evitar que la competencia estratégica destruya por completo los mecanismos mínimos de coordinación financiera, humanitaria y científica.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · CFR / ONU, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "El desafío de los próximos años será evitar que la competencia estratégica destruya por completo los mecanismos mínimos de coordinación financiera, humanitaria y científica."
   ],
   "selection_reason": "",
   "coverage_reports": [],

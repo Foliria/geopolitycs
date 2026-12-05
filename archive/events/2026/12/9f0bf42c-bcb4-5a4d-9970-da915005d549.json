@@ -6,10 +6,14 @@
   "headline": "Fronteras del Himalaya y cuencas hídricas: litigios territoriales y gestión del agua en Asia Meridional",
   "event_summary": "El deshielo glaciar y las obras de infraestructura en las nacientes de grandes ríos asiáticos añaden presión diplomática entre India, China y sus vecinos.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_9f0bf42c-bcb",
+      "event_id": "9f0bf42c-bcb4-5a4d-9970-da915005d549",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Más allá de los mares asiáticos, los litigios territoriales de alta montaña en el Himalaya y la meseta tibetana constituyen un eje permanente de fricción entre potencias nucleares vecinas.",
@@ -50,9 +67,7 @@
     "La construcción de represas hidroeléctricas de gran escala, túneles viales y aeródromos de altura en zonas fronterizas convierte la ingeniería civil en un instrumento de proyección territorial.",
     "Aunque las rondas de diálogo militar y diplomático buscan desescalar incidentes locales y restablecer patrullas acordadas, la desconfianza estructural limita la transparencia sobre datos hidrológicos compartidos.",
     "El retroceso acelerado de los glaciares del Himalaya agrava la incertidumbre a largo plazo, alternando crecidas estacionales extremas con períodos de estrés hídrico agrícola.",
-    "La gestión cooperativa de las cuencas transfronterizas será una de las pruebas diplomáticas más exigentes de Asia durante las próximas décadas.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / Crisis Group, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "La gestión cooperativa de las cuencas transfronterizas será una de las pruebas diplomáticas más exigentes de Asia durante las próximas décadas."
   ],
   "selection_reason": "",
   "coverage_reports": [],

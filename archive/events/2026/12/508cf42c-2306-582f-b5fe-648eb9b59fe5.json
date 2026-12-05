@@ -6,15 +6,19 @@
   "headline": "El Acuerdo de Pandemias de la OMS y el debate global sobre el acceso equitativo a patógenos y vacunas",
   "event_summary": "Los Estados miembros negocian el sistema PABS para equilibrar la vigilancia epidemiológica temprana con la transferencia justa de contramedidas médicas.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
-  "primary_region": "oriente-medio",
-  "region_label": "Oriente Medio",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "oriente-medio"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -42,7 +46,32 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_508cf42c-230",
+      "event_id": "508cf42c-2306-582f-b5fe-648eb9b59fe5",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    },
+    {
+      "correction_id": "cor_f3_reg_508cf42c-230",
+      "event_id": "508cf42c-2306-582f-b5fe-648eb9b59fe5",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "clasificacion",
+      "field_changed": "primary_region",
+      "before_summary": "oriente-medio (Oriente Medio)",
+      "after_summary": "global (Agenda global)",
+      "reason": "Acuerdo multilateral de pandemias de la OMS de alcance global (estaba en Oriente Medio).",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Tras las lecciones dejadas por las crisis sanitarias globales de la última década, la Organización Mundial de la Salud continúa impulsando la consolidación del Acuerdo de Pandemias y de su Sistema de Acceso a Patógenos y Participación en los Beneficios (PABS).",
@@ -50,9 +79,7 @@
     "Por su lado, las economías con industrias farmacéuticas avanzadas defienden la protección de la propiedad intelectual como incentivo indispensable para financiar investigación biomédica de alto riesgo y respuesta rápida.",
     "La dimensión geopolítica de la bioseguridad ha cobrado relevancia tras el deterioro de la cooperación entre grandes potencias, lo que dificulta el intercambio transparente de datos epidemiológicos en etapas tempranas de un brote.",
     "Organismos multilaterales y foros como el G20 y Davos advierten que el cambio climático, la urbanización acelerada y los desplazamientos por conflictos elevan la probabilidad de nuevas zoonosis y epidemias transfronterizas.",
-    "El éxito o estancamiento del marco PABS definirá si la comunidad internacional logra institucionalizar una cooperación sanitaria predecible antes de la próxima emergencia global.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · OMS / AP, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. La dimensión humanitaria o sanitaria puede exigir coordinación transfronteriza y afectar la estabilidad regional; el texto disponible no permite atribuir resultados sin datos sobre la respuesta y los actores involucrados. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "El éxito o estancamiento del marco PABS definirá si la comunidad internacional logra institucionalizar una cooperación sanitaria predecible antes de la próxima emergencia global."
   ],
   "selection_reason": "",
   "coverage_reports": [],

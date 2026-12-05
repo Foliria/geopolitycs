@@ -6,10 +6,14 @@
   "headline": "Avances científicos e IA de frontera: hallazgos sobre vulnerabilidades en criptografía post-cuántica",
   "event_summary": "Investigaciones recientes muestran que los modelos avanzados aceleran el análisis matemático de estándares de cifrado y obligan a adelantar planes de defensa digital.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_eb789827-b50",
+      "event_id": "eb789827-b509-56d5-b259-28fe1088638b",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "La convergencia entre inteligencia artificial avanzada, ciencias computacionales y seguridad nacional ha dado lugar a un hallazgo de alto impacto: sistemas de IA de frontera demuestran una capacidad creciente para identificar debilidades matemáticas en protocolos de cifrado post-cuántico.",
@@ -50,9 +67,7 @@
     "Para bancos centrales, agencias de defensa y operadores de redes eléctricas, el descubrimiento implica que la protección de comunicaciones estatales y transacciones financieras requiere auditorías continuas y agilidad criptográfica.",
     "En el ámbito científico civil, la misma capacidad computacional está impulsando avances notables en descubrimiento de materiales para baterías, diseño de proteínas médicas y modelado climático de alta resolución.",
     "Esta naturaleza de doble uso —beneficio científico extraordinario acompañado de riesgo sistémico— ha llevado a laboratorios y agencias como el NCSC británico y el NIST estadounidense a estrechar la cooperación técnica.",
-    "La ciencia computacional de vanguardia se consolida así como un nuevo dominio de equilibrio estratégico internacional.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / Investigación Tecnológica, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "La ciencia computacional de vanguardia se consolida así como un nuevo dominio de equilibrio estratégico internacional."
   ],
   "selection_reason": "",
   "coverage_reports": [],

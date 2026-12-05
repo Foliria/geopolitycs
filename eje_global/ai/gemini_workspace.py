@@ -17,6 +17,7 @@ from pathlib import Path
 from uuid import uuid4
 
 from eje_global import ARCHIVE_DIR, BUILD_DIR, ROOT
+from eje_global.ai.language import detect_item_language, should_route_to_global
 from eje_global.ai.sanitizer import wrap_untrusted_source
 from eje_global.ai.validator_stage9 import validate_v3_event
 from eje_global.archive.sqlite_index import SQLiteArchiveIndex
@@ -24,7 +25,7 @@ from eje_global.archive.store import ArchiveStore
 from eje_global.build.renderer import SiteRenderer
 from eje_global.schemas.models import AITrace, EventRecord
 
-PROMPT_FILE = ROOT / "prompts" / "pipeline_gemini_maestro_v1.md"
+PROMPT_FILE = ROOT / "prompts" / "pipeline_gemini_maestro_v2.md"
 
 
 def prompt_sha256(prompt_path: Path = PROMPT_FILE) -> str:
@@ -35,6 +36,13 @@ def prompt_sha256(prompt_path: Path = PROMPT_FILE) -> str:
 def _source_id(url: str, publisher: str, index: int) -> str:
     seed = url.strip() or f"{publisher}:{index}"
     return f"src_{hashlib.sha256(seed.encode('utf-8')).hexdigest()[:12]}"
+
+
+def _infer_prompt_version(prompt_path: Path) -> str:
+    stem = prompt_path.stem.lower()
+    if "_v" in stem:
+        return f"v{stem.rsplit('_v', 1)[1]}"
+    return "v2"
 
 
 def prepare_gemini_batch(
@@ -51,6 +59,7 @@ def prepare_gemini_batch(
     date_label = today_str or now_utc.strftime("%Y-%m-%d")
     batch_id = f"batch_{date_label}_{uuid4().hex[:8]}"
     p_hash = prompt_sha256(prompt_path)
+    p_version = _infer_prompt_version(prompt_path)
 
     store = ArchiveStore(archive_dir)
     sqlite_idx = SQLiteArchiveIndex(db_path)
@@ -84,6 +93,7 @@ def prepare_gemini_batch(
                 allowed_urls.add(url)
             warnings.extend(san.injection_warnings)
             wrapped_blocks.append(san.wrapped_block)
+            detected_lang = item.get("language") or detect_item_language(san.clean_title, san.clean_excerpt)
             sanitized_sources.append({
                 "source_id": s_id,
                 "url": url,
@@ -91,7 +101,7 @@ def prepare_gemini_batch(
                 "publisher_name": publisher,
                 "source_country": item.get("source_country"),
                 "source_region": item.get("source_region"),
-                "language": item.get("language") or "es",
+                "language": detected_lang,
                 "source_tier": item.get("source_tier") or "secundaria_medio",
                 "shared_agency": str(item.get("agenciaCompartida") or item.get("shared_agency") or ""),
                 "origin_key": str(item.get("origen_informativo") or item.get("origin_key") or ""),
@@ -105,9 +115,13 @@ def prepare_gemini_batch(
         # Búsqueda de antecedentes en archivo histórico (Etapa 5)
         query_seed = " ".join(s["original_title"] for s in sanitized_sources[:2])
         historical_matches = sqlite_idx.search_events(query_seed, limit=4) if db_path.is_file() else []
+        candidate_languages = [s["language"] for s in sanitized_sources]
+        candidate_lang = "es" if "es" in candidate_languages else (candidate_languages[0] if candidate_languages else "es")
 
         candidates_payload.append({
             "candidate_id": candidate_id,
+            "original_language": candidate_lang,
+            "route_to_global": should_route_to_global(candidate_lang),
             "sources": sanitized_sources,
             "untrusted_blocks": wrapped_blocks,
             "injection_warnings": warnings,
@@ -119,7 +133,7 @@ def prepare_gemini_batch(
         "generated_at": now_utc.isoformat().replace("+00:00", "Z"),
         "mode": "gemini_subscription_assisted_no_api",
         "prompt_file": str(prompt_path.relative_to(ROOT)) if prompt_path.is_relative_to(ROOT) else prompt_path.name,
-        "prompt_version": "v1",
+        "prompt_version": p_version,
         "prompt_sha256": p_hash,
         "allowed_source_urls": sorted(allowed_urls),
         "total_candidates": len(candidates_payload),
@@ -143,7 +157,7 @@ def prepare_gemini_batch(
         f"- **Prompt maestro:** `{batch_data['prompt_file']}` (`sha256: {p_hash[:16]}...`)\n\n"
         "## Cómo ejecutarlo con tu suscripción de Gemini (sin API Key)\n\n"
         f"1. En tu sesión de Gemini / Antigravity, indícale:\n"
-        f"   > *Procesa `{batch_path.name}` siguiendo estrictamente `prompts/pipeline_gemini_maestro_v1.md` "
+        f"   > *Procesa `{batch_path.name}` siguiendo estrictamente `{batch_data['prompt_file']}` "
         f"y guarda el JSON resultante en `borradores/{date_label}-gemini-output.json`.*\n"
         f"2. Ejecuta la validación determinista (Etapa 9), archivo (Etapa 11) y compilación (Etapa 10):\n"
         f"   ```bash\n"

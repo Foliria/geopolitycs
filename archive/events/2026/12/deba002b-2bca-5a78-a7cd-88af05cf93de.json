@@ -6,10 +6,14 @@
   "headline": "La crisis del triple cuello de botella: cómo Ormuz, el Mar Rojo y el Mar Negro encarecen la alimentación global",
   "event_summary": "Naciones Unidas advierte que la convergencia de tensiones marítimas en tres arterias estratégicas está disparando los fletes, los fertilizantes y la inseguridad alimentaria mundial.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_deba002b-2bc",
+      "event_id": "deba002b-2bca-5a78-a7cd-88af05cf93de",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Altos funcionarios de las Naciones Unidas han descrito el actual escenario logístico internacional como una crisis de triple cuello de botella. La superposición de hostilidades en el estrecho de Ormuz, el mar Rojo y el mar Negro ha alterado simultáneamente las rutas de energía, granos y fertilizantes que sostienen el comercio mundial.",
@@ -50,9 +67,7 @@
     "En el plano energético, las restricciones sobre el tránsito por Ormuz afectan tanto a cargamentos de crudo como de gas natural licuado, mientras que los ataques en Bab el-Mandeb obligan a gran parte de la flota portacontenedores entre Asia y Europa a rodear el Cabo de Buena Esperanza.",
     "El impacto más severo recae sobre los mercados agrícolas. El encarecimiento del combustible marítimo y de los fertilizantes nitrogenados —estrechamente ligados al precio del gas— se traslada directamente a las importaciones de alimentos en economías vulnerables de África Oriental y Oriente Medio.",
     "Para las potencias importadoras de Europa y Asia, esta situación acelera la búsqueda de reservas estratégicas, acuerdos bilaterales de suministro y rutas terrestres alternativas, aunque ninguna de estas soluciones ofrece a corto plazo la escala del transporte marítimo convencional.",
-    "Los organismos multilaterales advierten que, sin mecanismos de desescalada naval y corredores humanitarios garantizados, la presión sobre los precios básicos podría consolidar focos prolongados de hambruna durante el próximo año.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / ONU, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Los organismos multilaterales advierten que, sin mecanismos de desescalada naval y corredores humanitarios garantizados, la presión sobre los precios básicos podría consolidar focos prolongados de hambruna durante el próximo año."
   ],
   "selection_reason": "",
   "coverage_reports": [],

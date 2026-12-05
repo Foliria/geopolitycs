@@ -124,3 +124,46 @@
     form.reset();
   });
 })();
+
+// 5. Filtro instantáneo por texto e idioma en secciones regionales y Agenda Global
+(function initRegionFilter() {
+  const grid = document.getElementById("region-articles-grid");
+  const input = document.getElementById("region-search");
+  if (!grid || !input) return;
+
+  const cards = Array.from(grid.querySelectorAll(".editorial-card"));
+  const pills = Array.from(document.querySelectorAll(".filter-pill"));
+  const counter = document.getElementById("region-count");
+  const emptyMsg = document.getElementById("region-filter-empty");
+  let activeLang = "all";
+
+  const applyFilter = () => {
+    const q = input.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach((card) => {
+      const text = card.dataset.search || "";
+      const lang = card.dataset.lang || "es";
+      const matchText = !q || text.includes(q);
+      const matchLang = activeLang === "all" || lang === activeLang;
+      const show = matchText && matchLang;
+      card.hidden = !show;
+      if (show) visible += 1;
+    });
+    if (counter) {
+      counter.textContent = `${visible} ${visible === 1 ? "análisis" : "análisis"}`;
+    }
+    if (emptyMsg) {
+      emptyMsg.hidden = visible > 0;
+    }
+  };
+
+  input.addEventListener("input", applyFilter);
+  pills.forEach((pill) => {
+    pill.addEventListener("click", () => {
+      pills.forEach((p) => p.classList.remove("active"));
+      pill.classList.add("active");
+      activeLang = pill.dataset.langFilter || "all";
+      applyFilter();
+    });
+  });
+})();

@@ -12,7 +12,7 @@
           <h1><a href="articulos/{{ lead.slug }}.html">{{ lead.headline }}</a></h1>
           <p class="lead-excerpt">{{ lead.event_summary }}</p>
           <a class="btn btn-primary" href="articulos/{{ lead.slug }}.html">Leer análisis principal →</a>
-          <a class="btn btn-outline" href="puntos-criticos.html">Explorar puntos críticos</a>
+          <a class="btn btn-outline" href="puntos-criticos.html?v={{ build_version }}">Explorar puntos críticos</a>
         </article>
 
         <aside class="sidebar-briefs" aria-label="Últimos despachos">
@@ -33,7 +33,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Cobertura reciente</h2>
-          <a class="section-link" href="regiones/indo-pacifico.html">Explorar por regiones →</a>
+          <a class="section-link" href="regiones/indo-pacifico.html?v={{ build_version }}">Explorar por regiones →</a>
         </div>
         <div class="articles-grid">
           {%- for a in latest %}
@@ -53,18 +53,41 @@
       </div>
     </section>
 
+    {%- if region_summaries %}
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Panorama por regiones</h2>
+          <span class="utility-meta">{{ total_public_events }} fichas en archivo</span>
+        </div>
+        <div class="region-hub-grid">
+          {%- for r in region_summaries %}
+          <a class="region-hub-card" href="regiones/{{ r.key }}.html?v={{ build_version }}">
+            <div class="region-hub-top">
+              <span class="kicker">{{ r.label }}</span>
+              <span class="badge-meta">{{ r.count }} notas</span>
+            </div>
+            <p class="region-hub-desc">{{ r.latest_headline or r.description }}</p>
+            <span class="card-read">Explorar sección →</span>
+          </a>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+    {%- endif %}
+
     <section class="section section-alt">
-      <div class="container newsletter-box">
+      <div class="container observatory-pillars">
         <div>
           <span class="kicker">OBSERVATORIO GEOPOLÍTICO</span>
-          <h2>Seguimiento contrastado y archivo acumulativo</h2>
+          <h2>Seguimiento contrastado, 4 enfoques teóricos y archivo acumulativo</h2>
+          <p class="lead-excerpt">Prioridad editorial en castellano, separación estricta entre hechos corroborados e interpretación, y trazabilidad histórica permanente.</p>
         </div>
-        <form class="newsletter-form" id="newsletter-form">
-          <label for="email-input" class="sr-only">Correo electrónico</label>
-          <input type="email" id="email-input" placeholder="tu@correo.com" required />
-          <button type="submit" class="btn btn-primary">Suscribirse</button>
-          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
-        </form>
+        <div class="pillar-actions">
+          <a class="btn btn-primary" href="guia-editorial.html">Leer guía editorial →</a>
+          <a class="btn btn-outline" href="dossiers.html?v={{ build_version }}">Dossiers temáticos</a>
+          <a class="btn btn-outline" href="puntos-criticos.html?v={{ build_version }}">Puntos críticos</a>
+        </div>
       </div>
     </section>
   </main>

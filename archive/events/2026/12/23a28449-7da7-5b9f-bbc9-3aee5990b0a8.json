@@ -6,10 +6,14 @@
   "headline": "Gaza entre la crisis alimentaria y el riesgo de epidemias por el colapso de la infraestructura hídrica",
   "event_summary": "Organismos internacionales alertan sobre la interacción crítica entre desnutrición aguda, escasez de agua potable y propagación de enfermedades prevenibles.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_23a28449-7da",
+      "event_id": "23a28449-7da7-5b9f-bbc9-3aee5990b0a8",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "La situación humanitaria en la Franja de Gaza sigue marcada por la vulnerabilidad extrema de la población civil ante la escasez de alimentos, agua potable y suministros médicos. La Organización Mundial de la Salud ha reiterado que la desnutrición aguda debilita la respuesta inmunológica y multiplica el riesgo de brotes epidémicos.",
@@ -50,9 +67,7 @@
     "Las agencias de Naciones Unidas señalan que las restricciones de acceso, los daños en las vías de distribución y las condiciones de seguridad dificultan la entrega regular de ayuda humanitaria a escala suficiente.",
     "En el plano diplomático, las negociaciones para establecer treguas sostenibles, intercambio de rehenes y un marco de gobernanza de posguerra continúan enfrentando profundas divergencias entre las partes y los mediadores regionales.",
     "Países vecinos como Egipto y Jordania, junto con Estados del Golfo, la Unión Europea y Estados Unidos, debaten fórmulas de reconstrucción condicionadas a garantías de seguridad duraderas y a la reactivación de un horizonte político.",
-    "Mientras no se restablezca una cadena logística humanitaria estable y suministro eléctrico continuo para el sistema sanitario, los indicadores de salud pública seguirán bajo presión crítica.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · OMS / Reuters, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Mientras no se restablezca una cadena logística humanitaria estable y suministro eléctrico continuo para el sistema sanitario, los indicadores de salud pública seguirán bajo presión crítica."
   ],
   "selection_reason": "",
   "coverage_reports": [],

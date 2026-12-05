@@ -6,10 +6,14 @@
   "headline": "Diplomacia en cumbres APEC: treguas comerciales tácticas y gestión de rivalidades entre grandes potencias",
   "event_summary": "Los encuentros bilaterales al margen de los foros de Asia-Pacífico buscan fijar pisos mínimos de estabilidad en comercio, IA y seguridad regional.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_82387d40-988",
+      "event_id": "82387d40-9882-55c4-976e-1a50c7686e6d",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "En un entorno internacional marcado por la desconfianza estratégica, los márgenes de cumbres multilaterales como APEC se han convertido en espacios indispensables para la diplomacia directa entre Estados Unidos, China y otros actores de peso.",
@@ -50,9 +67,7 @@
     "Uno de los puntos más sensibles en estas mesas bilaterales es el establecimiento de salvaguardas básicas sobre el uso de inteligencia artificial en sistemas de mando y control militar, un ámbito donde aún no existen tratados de verificación.",
     "Para las economías medianas de Asia-Pacífico, la existencia de canales abiertos entre las dos mayores potencias reduce el temor a verse forzadas a elegir de forma excluyente entre seguridad estadounidense y comercio chino.",
     "Sin embargo, los observadores diplomáticos señalan que estas distensiones tácticas no resuelven las divergencias estructurales sobre Taiwán, los subsidios industriales ni la arquitectura de seguridad regional.",
-    "El resultado es una relación de competencia administrada, en la que el diálogo periódico sirve para contener crisis sin revertir el desacople selectivo.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Foreign Affairs / AP, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "El resultado es una relación de competencia administrada, en la que el diálogo periódico sirve para contener crisis sin revertir el desacople selectivo."
   ],
   "selection_reason": "",
   "coverage_reports": [],

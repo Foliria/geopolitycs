@@ -2,8 +2,8 @@
 {% block content %}
   <main class="container">
     <nav class="breadcrumbs" aria-label="Ruta de navegación">
-      <a href="../index.html">Portada</a> /
-      <a href="../regiones/{{ event.primary_region }}.html">{{ event.region_label }}</a> /
+      <a href="../index.html?v={{ build_version }}">Portada</a> /
+      <a href="../regiones/{{ 'global' if event.is_routed_to_global() else event.primary_region }}.html?v={{ build_version }}">{{ 'Agenda global' if event.is_routed_to_global() else event.region_label }}</a> /
       <span>{{ 'Ficha editorial' if event.schema_version == 3 else 'Artículo' }}</span>
     </nav>
 

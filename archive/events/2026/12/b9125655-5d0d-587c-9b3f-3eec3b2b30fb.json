@@ -6,15 +6,19 @@
   "headline": "China extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países",
   "event_summary": "China prolongará hasta el 31 de diciembre de 2028 su política unilateral de exención de visado para una lista de países por aclarar, que podría podría incluir a España, Argentina, Brasil, Chile, Perú y Uruguay.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-03",
   "captured_at": "2026-12-03T00:00:00Z",
   "published_at": "2026-12-03T00:00:00Z",
-  "updated_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "3 min",
-  "primary_region": "america-latina",
-  "region_label": "América Latina",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
   "regions": [
-    "america-latina"
+    "indo-pacifico"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -73,7 +77,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_reg_b9125655-5d0",
+      "event_id": "b9125655-5d0d-587c-9b3f-3eec3b2b30fb",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "clasificacion",
+      "field_changed": "primary_region",
+      "before_summary": "america-latina (América Latina)",
+      "after_summary": "indo-pacifico (Indo-Pacífico)",
+      "reason": "Política exterior y de visados de China para 49 países (estaba clasificada en América Latina).",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "China prolongará hasta el 31 de diciembre de 2028 su política unilateral de exención de visado para una lista de países por aclarar, que podría podría incluir a España, Argentina, Brasil, Chile, Perú y Uruguay.",

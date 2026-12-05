@@ -27,10 +27,55 @@ DETERMINISTIC_PREDICTION_RE = re.compile(
     re.IGNORECASE,
 )
 
+INTERNAL_LEAK_PHRASES = (
+    "la persona editora debe",
+    "se propone para revision",
+    "esta ficha no reproduce sus descripciones rss",
+    "resumen de la resena rss",
+    "monitoreo diario automatizado",
+    "puedes consultar la cobertura completa en la fuente original",
+    "contraste de cobertura:",
+    "la agrupacion es automatica",
+    "el contenido automatizado parte de titulares y metadatos rss",
+)
+
+LLM_CLICHE_PHRASES = (
+    "en el complejo tablero",
+    "en el tablero geopolitico",
+    "en un contexto marcado por",
+    "en un mundo cada vez mas",
+    "es importante destacar que",
+    "cabe senalar que",
+    "cabe destacar que",
+    "juega un papel crucial",
+    "desempena un papel fundamental",
+    "sin lugar a dudas",
+    "en ultima instancia",
+    "marca un antes y un despues",
+    "un hito historico",
+    "en conclusion,",
+    "en resumen,",
+    "en este sentido,",
+)
+
+TRUNCATED_ELLIPSIS_RE = re.compile(r"(?:\.\.\.|…)\s*$")
+
 
 def _norm_basic(text: str) -> str:
     import unicodedata
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
+
+
+def detect_internal_leaks(text: str) -> list[str]:
+    """Detecta frases de control editorial interno o trazas de bot RSS que nunca deben publicarse."""
+    norm = _norm_basic(text or "")
+    return [phrase for phrase in INTERNAL_LEAK_PHRASES if phrase in norm]
+
+
+def detect_llm_cliches(text: str) -> list[str]:
+    """Detecta muletillas y clichés robóticos de LLM en prosa editorial."""
+    norm = _norm_basic(text or "")
+    return [phrase for phrase in LLM_CLICHE_PHRASES if phrase in norm]
 
 
 def validate_v3_event(
@@ -142,6 +187,11 @@ def validate_v3_event(
                         f"epistemic_firewall_violation: {school} utiliza el claim no corroborado "
                         f"{ev_ref.claim_id!r} como base probatoria."
                     )
+            interp_len = len(persp.interpretacion.strip())
+            if interp_len > 1500 and "\n" not in persp.interpretacion:
+                warnings.append(
+                    f"theory_wall_of_text: {school} excede 1500 caracteres sin saltos de párrafo."
+                )
         if not any(
             b.startswith(("theory_unknown_claim", "epistemic_firewall_violation"))
             for b in blocking_issues
@@ -184,6 +234,55 @@ def validate_v3_event(
         blocking_issues.append(f"event_date inválido: {event.event_date!r} (esperado YYYY-MM-DD).")
     else:
         checks_passed.append("event_date_format_ok")
+
+    # 8. Blindaje contra fugas de control interno, recortes RSS (...) y clichés robóticos de LLM
+    public_text_blocks: list[tuple[str, str]] = [
+        ("headline", event.headline),
+        ("event_summary", event.event_summary),
+        ("informative_summary", event.informative_summary),
+    ]
+    for idx, paragraph in enumerate(event.body):
+        public_text_blocks.append((f"body[{idx}]", paragraph))
+    for claim in event.claims:
+        public_text_blocks.append((f"claim:{claim.claim_id}", claim.text))
+    if analysis is not None:
+        for school, persp in analysis.theoretical_perspectives.items():
+            if persp.evidencia_suficiente:
+                public_text_blocks.append((f"theory:{school}", persp.interpretacion))
+                public_text_blocks.append((f"theory:{school}:alt", persp.explicaciones_alternativas))
+
+    found_leaks: set[str] = set()
+    found_cliches: set[str] = set()
+    for field_name, block in public_text_blocks:
+        if not block:
+            continue
+        for leak in detect_internal_leaks(block):
+            found_leaks.add(f"{field_name}→'{leak}'")
+        for cliche in detect_llm_cliches(block):
+            found_cliches.add(cliche)
+        if field_name in {"event_summary", "informative_summary"} or field_name.startswith("body["):
+            if TRUNCATED_ELLIPSIS_RE.search(block.strip()):
+                blocking_issues.append(
+                    f"truncated_rss_excerpt_detected: {field_name} termina truncado con puntos suspensivos."
+                )
+
+    if found_leaks:
+        blocking_issues.append(
+            f"internal_leak_detected: se filtraron instrucciones o texto de bot en {', '.join(sorted(found_leaks))}."
+        )
+    else:
+        checks_passed.append("no_internal_editorial_leaks_ok")
+
+    if len(found_cliches) >= 3:
+        blocking_issues.append(
+            f"llm_cliche_excess: se detectaron {len(found_cliches)} clichés robóticos ({', '.join(sorted(found_cliches))})."
+        )
+    elif found_cliches:
+        warnings.append(
+            f"llm_cliche_warning: revisar estilo para retirar muletillas ({', '.join(sorted(found_cliches))})."
+        )
+    else:
+        checks_passed.append("editorial_style_anti_cliche_ok")
 
     status = "flagged_human_review" if (blocking_issues or warnings) else "ready_for_review"
     return ValidationReport(

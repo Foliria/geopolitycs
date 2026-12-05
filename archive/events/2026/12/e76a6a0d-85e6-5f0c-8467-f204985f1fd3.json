@@ -1,0 +1,196 @@
+{
+  "event_id": "e76a6a0d-85e6-5f0c-8467-f204985f1fd3",
+  "slug": "2026-12-05-israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coal",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": null,
+  "original_summary": null,
+  "event_date": "2026-12-05",
+  "captured_at": "2026-12-03T15:29:46Z",
+  "published_at": "2026-12-03T15:29:46Z",
+  "updated_at": "2026-12-03T15:29:46Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / New York Times World / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_218bb2352be9",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjk1bVdpVUFvM2U3bDBnQk5wUDVvYWZRUjFnZHloaGw5S1hGNlRmenlIVmFlcFpxMnloM2NaWWVWSUxXZUJkenk1cG5JTGN1eFVPUHpQcnV5TWxDQ1FNTTY5dlpnT1dsVDRSRUR5N0NObWJPWUNyVXBWeGVYSi1ZUERDa3dsaFpnTjJoX01haTl2WDMzUFEtZmJfTU9TOVZLRG9ST2E3UmN1Q3EyM2hlQVgyTlNEeW9TVWc?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T11:06:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b7a8a9efd332",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-03T21:02:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ea5613512e4b",
+      "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-03T16:56:50Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_218bb2352be9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b7a8a9efd332",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ea5613512e4b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Associated Press World, New York Times World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjk1bVdpVUFvM2U3bDBnQk5wUDVvYWZRUjFnZHloaGw5S1hGNlRmenlIVmFlcFpxMnloM2NaWWVWSUxXZUJkenk1cG5JTGN1eFVPUHpQcnV5TWxDQ1FNTTY5dlpnT1dsVDRSRUR5N0NObWJPWUNyVXBWeGVYSi1ZUERDa3dsaFpnTjJoX01haTl2WDMzUFEtZmJfTU9TOVZLRG9ST2E3UmN1Q3EyM2hlQVgyTlNEeW9TVWc?oc=5"
+    },
+    {
+      "medio": "Associated Press World",
+      "titular": "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjRvNl95TUdmS09acGtwbjdob0dlWkk2OG1qWGtfRzd6MFJhZm50bVBXNTZ3bk5xMUd3S1ZacWVpby1EYzNsVlVvV3B0VmNPTFQxc0VkdUk4SGUzUWdvMTFYYmtGU0c0TUtyUndsRFBpNVMtMWhGQTBjWGZXSHVhQmFyNUtqdS1qSDNxc1UzZTJGUzVEeXVRcmF4LUlueFNlbENJUWszT1htVjA?oc=5"
+    },
+    {
+      "medio": "New York Times World",
+      "titular": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+    },
+    {
+      "medio": "New York Times World",
+      "titular": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+      "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Associated Press World",
+      "titular": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjk1bVdpVUFvM2U3bDBnQk5wUDVvYWZRUjFnZHloaGw5S1hGNlRmenlIVmFlcFpxMnloM2NaWWVWSUxXZUJkenk1cG5JTGN1eFVPUHpQcnV5TWxDQ1FNTTY5dlpnT1dsVDRSRUR5N0NObWJPWUNyVXBWeGVYSi1ZUERDa3dsaFpnTjJoX01haTl2WDMzUFEtZmJfTU9TOVZLRG9ST2E3UmN1Q3EyM2hlQVgyTlNEeW9TVWc?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "New York Times World",
+      "titular": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="{{ rel_root }}styles.css" />
+  <link rel="stylesheet" href="{{ rel_root }}styles.css?v={{ build_version }}" />
   {%- if json_ld %}
   <script type="application/ld+json">
 {{ json_ld | safe }}
@@ -29,6 +29,9 @@
     <div class="container utility-inner">
       <div class="ticker-wrap">
         <span class="ticker-badge">{{ utility_badge | default('RADAR GLOBAL') }}</span>
+        {%- if ticker_text %}
+        <p class="ticker-text">{{ ticker_text }}</p>
+        {%- endif %}
       </div>
       <span class="utility-meta">{{ today_label }}</span>
     </div>
@@ -37,7 +40,7 @@
   <header class="site-header">
     <div class="container">
       <div class="masthead">
-        <a href="{{ rel_root }}index.html" class="brand">
+        <a href="{{ rel_root }}index.html?v={{ build_version }}" class="brand">
           <span class="brand-title">EJE GLOBAL</span>
           <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
         </a>
@@ -50,7 +53,7 @@
       </div>
       <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
         {%- for key, href, label in nav_items %}
-        <a href="{{ rel_root }}{{ href }}" class="{{ 'active' if key == active_nav else '' }}">{{ label }}</a>
+        <a href="{{ rel_root }}{{ href }}?v={{ build_version }}" class="{{ 'active' if key == active_nav else '' }}">{{ label }}</a>
         {%- endfor %}
       </nav>
     </div>
@@ -61,15 +64,15 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-links">
-        <a href="{{ rel_root }}index.html">Portada</a>
-        <a href="{{ rel_root }}puntos-criticos.html">Puntos Críticos</a>
-        <a href="{{ rel_root }}dossiers.html">Dossiers</a>
+        <a href="{{ rel_root }}index.html?v={{ build_version }}">Portada</a>
+        <a href="{{ rel_root }}puntos-criticos.html?v={{ build_version }}">Puntos Críticos</a>
+        <a href="{{ rel_root }}dossiers.html?v={{ build_version }}">Dossiers</a>
         <a href="{{ rel_root }}guia-editorial.html">Guía editorial</a>
         <a href="{{ rel_root }}guia-editorial.html#correcciones">Correcciones</a>
         <a href="{{ rel_root }}sitemap.xml">Sitemap SEO</a>
       </div>
     </div>
   </footer>
-  <script src="{{ rel_root }}app.js"></script>
+  <script src="{{ rel_root }}app.js?v={{ build_version }}"></script>
 </body>
 </html>

@@ -6,10 +6,14 @@
   "headline": "El Canal de Panamá frente al estrés climático: calado, rutas alternativas y competencia logística",
   "event_summary": "La gestión de las reservas de agua dulce en el istmo se consolida como un factor estratégico para el comercio entre Estados Unidos, Asia y Sudamérica.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-02",
   "captured_at": "2026-12-02T00:00:00Z",
   "published_at": "2026-12-02T00:00:00Z",
-  "updated_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "6 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -42,7 +46,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_90eddd57-43e",
+      "event_id": "90eddd57-43ed-5391-902c-90e5caf41e2e",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "8 párrafos (incluye 2 de sistema)",
+      "after_summary": "6 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "A diferencia de otros pasos marítimos a nivel del mar como Suez o Malaca, el Canal de Panamá depende directamente de cuencas de agua dulce para operar su sistema de esclusas, lo que lo hace singularmente sensible a la variabilidad climática.",
@@ -50,9 +67,7 @@
     "Para el comercio entre la costa este de Estados Unidos y Asia Oriental, así como para las exportaciones energéticas norteamericanas, cualquier limitación en Panamá altera costos y empuja cargas hacia puertos de la costa oeste o rutas más largas.",
     "La Autoridad del Canal de Panamá impulsa proyectos de infraestructura hídrica de largo plazo —como nuevos reservorios en la cuenca del río Indio— para garantizar la confiabilidad operativa de la vía.",
     "En paralelo, la competencia por terminales portuarias e infraestructura ferroviaria interoceánica en Centroamérica y Sudamérica refleja el interés de potencias globales por diversificar accesos entre el Atlántico y el Pacífico.",
-    "La adaptación hídrica de Panamá se ha convertido así en una cuestión de seguridad comercial para todo el hemisferio.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL · Reuters / OCDE, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "La adaptación hídrica de Panamá se ha convertido así en una cuestión de seguridad comercial para todo el hemisferio."
   ],
   "selection_reason": "",
   "coverage_reports": [],

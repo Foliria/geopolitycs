@@ -6,10 +6,14 @@
   "headline": "El triángulo del litio y la diplomacia de los minerales críticos",
   "event_summary": "Argentina, Bolivia y Chile concentran reservas estratégicas mientras negocian transferencia tecnológica y valor agregado.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-01",
   "captured_at": "2026-12-01T00:00:00Z",
   "published_at": "2026-12-01T00:00:00Z",
-  "updated_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "7 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -42,13 +46,24 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_3cdda0f4-449",
+      "event_id": "3cdda0f4-4493-5dc3-81d7-a36bf1ee348b",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "4 párrafos (incluye 2 de sistema)",
+      "after_summary": "2 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": true,
   "body": [
     "La electrificación del transporte y el almacenamiento estacionario han colocado a los salares andinos en el centro de las estrategias industriales de Estados Unidos, la Unión Europea y China.",
-    "El debate regional gira en torno a cómo superar el modelo puramente extractivo: desde cuotas de procesamiento local hasta acuerdos de asociación tecnológica que permitan capturar mayor valor en la cadena de baterías.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL Dossier, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "El debate regional gira en torno a cómo superar el modelo puramente extractivo: desde cuotas de procesamiento local hasta acuerdos de asociación tecnológica que permitan capturar mayor valor en la cadena de baterías."
   ],
   "selection_reason": "",
   "coverage_reports": [],

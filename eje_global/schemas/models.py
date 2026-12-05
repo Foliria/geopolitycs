@@ -366,6 +366,10 @@ class EventRecord(BaseModel):
     headline: str
     event_summary: str = ""
     informative_summary: str = ""
+    original_language: str = "es"
+    route_to_global: bool = False
+    original_headline: str | None = None
+    original_summary: str | None = None
     event_date: str  # YYYY-MM-DD
     captured_at: str | None = None
     published_at: str | None = None
@@ -436,3 +440,7 @@ class EventRecord(BaseModel):
             if version.version_number == self.current_analysis_version:
                 return version
         return self.analysis_versions[-1] if self.analysis_versions else None
+
+    def is_routed_to_global(self) -> bool:
+        lang = (self.original_language or "es").strip().lower().split("-")[0]
+        return self.route_to_global or (lang != "es")

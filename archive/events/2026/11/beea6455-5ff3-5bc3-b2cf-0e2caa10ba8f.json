@@ -6,10 +6,14 @@
   "headline": "El deshielo del Ártico y la competencia por las rutas polares",
   "event_summary": "Nuevos corredores estacionales acortan la distancia marítima entre Asia Oriental y el norte de Europa, pero plantean desafíos ambientales y militares.",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-11-10",
   "captured_at": "2026-11-10T00:00:00Z",
   "published_at": "2026-11-10T00:00:00Z",
-  "updated_at": "2026-11-10T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "5 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -42,13 +46,24 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_tail_beea6455-5ff",
+      "event_id": "beea6455-5ff3-5bc3-b2cf-0e2caa10ba8f",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "4 párrafos (incluye 2 de sistema)",
+      "after_summary": "2 párrafos de redacción propia limpios",
+      "reason": "Saneamiento Fase 3: se retiran los párrafos automáticos de cola ('Contraste de cobertura' y 'Relevancia geopolítica') manteniendo la nota de trazabilidad histórica únicamente en la caja de fuentes.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": true,
   "body": [
     "El retroceso del hielo marino en el Ártico abre ventanas de navegación más amplias durante el verano boreal, atrayendo interés por la Ruta Marítima del Norte y por recursos energéticos y pesqueros.",
-    "Sin embargo, las condiciones extremas, la escasez de infraestructura de rescate y las disputas sobre plataformas continentales mantienen al Ártico como un teatro complejo y altamente regulado.",
-    "Contraste de cobertura: la ficha menciona EJE GLOBAL Dossier, pero no conserva un enlace externo verificable ni una segunda fuente.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+    "Sin embargo, las condiciones extremas, la escasez de infraestructura de rescate y las disputas sobre plataformas continentales mantienen al Ártico como un teatro complejo y altamente regulado."
   ],
   "selection_reason": "",
   "coverage_reports": [],

@@ -6,15 +6,19 @@
   "headline": "Macrojuicio contra las maras en El Salvador: ¿se consolida el modelo Bukele?",
   "event_summary": "En medio de una audiencia masiva contra 563 cabecillas y pandilleros de Barrio 18 en el CECOT -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el...",
   "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
   "event_date": "2026-12-03",
   "captured_at": "2026-12-03T00:00:00Z",
   "published_at": "2026-12-03T00:00:00Z",
-  "updated_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-05T17:15:46.464236Z",
   "read_time": "3 min",
-  "primary_region": "europa-eurasia",
-  "region_label": "Europa y Eurasia",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
   "regions": [
-    "europa-eurasia"
+    "america-latina"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -73,7 +77,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_f3_reg_c96d49d8-f74",
+      "event_id": "c96d49d8-f74e-5067-95df-15fe38495d86",
+      "date_utc": "2026-12-05T17:15:46.464236Z",
+      "correction_type": "clasificacion",
+      "field_changed": "primary_region",
+      "before_summary": "europa-eurasia (Europa y Eurasia)",
+      "after_summary": "america-latina (América Latina)",
+      "reason": "Nota sobre El Salvador y el debate regional de seguridad (estaba en Europa y Eurasia).",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "En medio de una audiencia masiva contra 563 cabecillas y pandilleros de Barrio 18 en el CECOT -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el debate gira en torno a si se consolida el modelo de seguridad de Nayib Bukele, por qué su réplica enfrenta límites fuera de El Salvador y qué impacto tiene en el Estado de derecho y los derechos humanos ante el horizonte electoral de 2027. Lo analizamos en El Debate de France 24.",

@@ -178,6 +178,14 @@ def convert_legacy_article(raw: dict) -> EventRecord:
     date_str = raw["date"]
     published_at = raw.get("fecha_publicacion") or f"{date_str}T00:00:00Z"
 
+    from eje_global.ai.language import detect_item_language, should_route_to_global
+
+    original_lang = str(
+        raw.get("original_language")
+        or detect_item_language(raw["title"], raw.get("excerpt", ""))
+    )
+    route_to_global = bool(raw.get("route_to_global")) or should_route_to_global(original_lang)
+
     return EventRecord(
         event_id=event_id,
         slug=slug,
@@ -186,6 +194,10 @@ def convert_legacy_article(raw: dict) -> EventRecord:
         headline=raw["title"],
         event_summary=raw.get("excerpt", ""),
         informative_summary=raw.get("resumen_neutral") or "",
+        original_language=original_lang,
+        route_to_global=route_to_global,
+        original_headline=raw.get("original_title"),
+        original_summary=raw.get("original_excerpt"),
         event_date=date_str,
         captured_at=published_at,
         published_at=published_at,
