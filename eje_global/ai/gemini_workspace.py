@@ -274,7 +274,15 @@ def ingest_gemini_output(
         )
         store.save_trace(trace)
 
-    # Reconstruir índice SQLite + FTS5 y compilar páginas nuevas con Jinja2
+    # Reconstruir proyección derivada data/articles.json, índice SQLite + FTS5 y compilar páginas nuevas
+    if accepted or flagged:
+        from eje_global.archive.writer import rebuild_articles_projection
+
+        rebuild_articles_projection(
+            store=store,
+            output_path=site_root / "data" / "articles.json",
+        )
+
     sqlite_idx = SQLiteArchiveIndex(db_path)
     sqlite_idx.rebuild_from_store(store)
 

@@ -1,0 +1,137 @@
+{
+  "event_id": "62de347c-b45a-5eec-9483-cf1005edcaac",
+  "slug": "2026-12-05-trump-uses-reagan-library-speech-to-defend-foreign-policy-that-caused-hi",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Trump uses Reagan Library speech to defend foreign policy that caused him electoral headaches",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Trump uses Reagan Library speech to defend foreign policy that caused him electoral headaches",
+  "original_summary": "The U.S. President said he was guiding the country through an “even more dramatic and sweeping national revival” than Ronald Reagan, and called on Congress to pass a $1.5 trillion military investment",
+  "event_date": "2026-12-05",
+  "captured_at": "2026-12-05T04:25:21Z",
+  "published_at": "2026-12-05T04:25:21Z",
+  "updated_at": "2026-12-05T04:25:21Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_b5175417d7a5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T17:39:15Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c825dab2b4b0",
+      "url": "https://www.thehindu.com/news/international/trump-uses-reagan-library-speech-to-defend-foreign-policy-that-caused-him-electoral-headaches/article71779949.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Trump uses Reagan Library speech to defend foreign policy that caused him electoral headaches",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T04:25:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_b5175417d7a5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c825dab2b4b0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Trump uses Reagan Library speech to defend foreign policy that caused him electoral headaches",
+      "url": "https://www.thehindu.com/news/international/trump-uses-reagan-library-speech-to-defend-foreign-policy-that-caused-him-electoral-headaches/article71779949.ece"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
