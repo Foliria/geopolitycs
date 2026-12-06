@@ -1,0 +1,220 @@
+{
+  "event_id": "2ffb6c84-7029-5e8a-aeb8-83e9b5d693bf",
+  "slug": "2026-12-05-munitions-blast-kills-five-at-russian-nuclear-research-centre",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Munitions blast kills five at Russian nuclear research centre",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Munitions blast kills five at Russian nuclear research centre",
+  "original_summary": "The site in Sarov develops warheads for Moscow's strategic missiles, but officials there insist the incident poses no wider danger.",
+  "event_date": "2026-12-05",
+  "captured_at": "2026-12-04T09:16:00Z",
+  "published_at": "2026-12-04T09:16:00Z",
+  "updated_at": "2026-12-04T09:16:00Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · New York Times World / Euronews / Politico Europe / The Japan Times",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_cc32665ed60e",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T18:14:42Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_5025b21b8cef",
+      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Munitions blast kills five at Russian nuclear research centre",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T09:16:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3775d2f23494",
+      "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "publisher_id": "politico-eu",
+      "publisher_name": "Politico Europe",
+      "author": null,
+      "source_country": "BE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:politico-eu",
+      "original_title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T18:13:57Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7f2961c8547b",
+      "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+      "publisher_id": "japan-times",
+      "publisher_name": "The Japan Times",
+      "author": null,
+      "source_country": "JP",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:japan-times",
+      "original_title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T11:04:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_cc32665ed60e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_5025b21b8cef",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3775d2f23494",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7f2961c8547b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de New York Times World, Euronews, Politico Europe, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "New York Times World",
+      "titular": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Munitions blast kills five at Russian nuclear research centre",
+      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
+    },
+    {
+      "medio": "Politico Europe",
+      "titular": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+      "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "medio": "The Japan Times",
+      "titular": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+      "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "New York Times World",
+      "titular": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews",
+      "titular": "Munitions blast kills five at Russian nuclear research centre",
+      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

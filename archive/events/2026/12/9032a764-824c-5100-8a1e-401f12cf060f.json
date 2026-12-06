@@ -1,0 +1,255 @@
+{
+  "event_id": "9032a764-824c-5100-8a1e-401f12cf060f",
+  "slug": "2026-12-05-a-checkpoint-stop-explosives-and-street-protests-are-hezbollah-and-leban",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+  "original_summary": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full of hundreds of pounds of explosives. Its two drivers were arrested. Three months later, what was supposed to be a routine traffic stop has turned into a case that has rocked Lebanon. The explosives were destined for Hezbollah militants in the south of the country and, according to the group, were essential to the group’s ability to protect Lebanon from Israel. The Lebanese government disagreed, saying the state should be the sole owner of arms and the only party that could take the decision to go to war with Israel. Continue reading...",
+  "event_date": "2026-12-05",
+  "captured_at": "2026-12-03T19:22:03Z",
+  "published_at": "2026-12-03T19:22:03Z",
+  "updated_at": "2026-12-03T19:22:03Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Guardian World / Euronews / The Hindu International / Al Jazeera / Middle East Eye",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_e7ee78092768",
+      "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+      "publisher_id": "guardian",
+      "publisher_name": "The Guardian World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:guardian",
+      "original_title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-03T19:22:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_6a235af843ae",
+      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T20:24:09Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0faa3e8311d0",
+      "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Hezbollah leader vows more protests against Lebanese government",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T17:04:58Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_13719b3e7e9d",
+      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "publisher_id": "aljazeera",
+      "publisher_name": "Al Jazeera",
+      "author": null,
+      "source_country": "QA",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:aljazeera",
+      "original_title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T17:15:37Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_60c8bdd3708c",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-chief-vows-more-protests-against-lebanese-government",
+      "publisher_id": "middle-east-eye",
+      "publisher_name": "Middle East Eye",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "Reuters",
+      "origin_key": "agency:reuters",
+      "original_title": "Hezbollah chief vows more protests against Lebanese government",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-05T19:06:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e7ee78092768",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_6a235af843ae",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0faa3e8311d0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_13719b3e7e9d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_60c8bdd3708c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel",
+    "Líbano"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de The Guardian World, Euronews, The Hindu International, Al Jazeera, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Guardian World",
+      "titular": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Hezbollah leader vows more protests against Lebanese government",
+      "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece"
+    },
+    {
+      "medio": "Al Jazeera",
+      "titular": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
+    },
+    {
+      "medio": "Middle East Eye",
+      "titular": "Hezbollah chief vows more protests against Lebanese government",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-chief-vows-more-protests-against-lebanese-government"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "The Guardian World",
+      "titular": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews",
+      "titular": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

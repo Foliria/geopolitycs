@@ -9,12 +9,19 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: daily-draft
+  cancel-in-progress: true
+
 jobs:
   prepare-draft:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
-      - name: Descargar repositorio
+      - name: Descargar repositorio (última versión de main)
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
