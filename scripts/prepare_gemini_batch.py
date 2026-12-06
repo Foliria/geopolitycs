@@ -12,14 +12,25 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from eje_global import ARCHIVE_DIR
 from eje_global.ai.gemini_workspace import prepare_gemini_batch
+from eje_global.archive.store import ArchiveStore
 from scripts import update_news
 
 
 def _collect_live_groups(max_groups: int) -> list[list[dict]]:
     """Usa la Etapa 1 RSS existente (sin publicar) para extraer grupos candidatos frescos."""
-    report: dict = {}
-    existing = json.loads((ROOT / "data" / "articles.json").read_text(encoding="utf-8"))
+    store = ArchiveStore(ARCHIVE_DIR)
+    existing = [
+        {
+            "slug": event.slug,
+            "title": event.headline,
+            "date": event.event_date,
+            "source_url": next((s.url for s in event.sources if s.url), ""),
+            "sources": [{"url": s.url} for s in event.sources if s.url],
+        }
+        for event in store.load_all_events()
+    ]
     # Capturamos todos los ítems RSS mediante el mecanismo existente reutilizando la lista de feeds
     feed_items: list[dict] = []
     import urllib.error
