@@ -1,0 +1,337 @@
+{
+  "event_id": "5cd55cf4-40c0-5501-9069-910469029c21",
+  "slug": "2026-12-08-china-urges-poland-to-help-bridge-divide-with-eu-in-era-of-global-uncert",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "China urges Poland to help bridge divide with EU in era of global uncertainty",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "China urges Poland to help bridge divide with EU in era of global uncertainty",
+  "original_summary": "In talks with Polish Prime Minister Donald Tusk in Beijing on Tuesday, Chinese President Xi Jinping said that strengthening cooperation between Beijing and Brussels was “particularly important against the backdrop of rising global uncertainty”. “Many of the differences between China and Europe are temporary and can be resolved in the course of development,” Xi told Tusk, according to a Chinese foreign ministry statement. He also called for stronger communication between Beijing and Warsaw. “As...",
+  "event_date": "2026-12-08",
+  "captured_at": "2026-12-02T09:00:00Z",
+  "published_at": "2026-12-02T09:00:00Z",
+  "updated_at": "2026-12-02T09:00:00Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · New York Times World / Foreign Affairs / Euronews / Meduza / SCMP Asia / The Hindu International / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_bb1bffedab55",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T17:23:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2c9961ad68fa",
+      "url": "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro",
+      "publisher_id": "foreign-affairs",
+      "publisher_name": "Foreign Affairs",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:foreign-affairs",
+      "original_title": "Europe’s Path to Peace With Russia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-02T09:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_99c5a0ea0932",
+      "url": "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Russia attacked global security in Europe and Middle East, Ukrainian deputy FM tells Euronews",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-07T13:03:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1c3720e6952a",
+      "url": "https://meduza.io/en/news/2026/12/08/soccer-star-alexander-kerzhakov-left-for-dubai-and-spoke-out-against-the-war-in-ukraine-now-he-s-back-in-russia-and-has-been-nominated-as-sports-minister-for-the-st-petersburg-region",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "TASS",
+      "origin_key": "agency:tass",
+      "original_title": "Soccer star Alexander Kerzhakov left for Dubai and spoke out against the war in Ukraine. Now he’s back in Russia and has been nominated as sports minister for the St. Petersburg region.",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-07T23:36:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_29588c3b3525",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377321/china-urges-poland-help-bridge-divide-eu-era-global-uncertainty",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "China urges Poland to help bridge divide with EU in era of global uncertainty",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T13:00:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7724d3d17a8c",
+      "url": "https://www.thehindu.com/news/international/kremlin-queries-quality-of-ciaintelligence-on-ukraine-after-ratcliffe-questions-data-putin-gets/article71786796.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-07T11:49:17Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ca3a3e925e7f",
+      "url": "http://www.africanews.com/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "Ukraine: Facial prostheses help soldiers and civilians rebuild their lives",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-07T11:03:43Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_bb1bffedab55",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2c9961ad68fa",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_99c5a0ea0932",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1c3720e6952a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_29588c3b3525",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7724d3d17a8c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ca3a3e925e7f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Bélgica",
+    "Catar",
+    "China",
+    "Emiratos Árabes Unidos",
+    "Polonia",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de New York Times World, Foreign Affairs, Euronews, Meduza, SCMP Asia, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "New York Times World",
+      "titular": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
+    },
+    {
+      "medio": "Foreign Affairs",
+      "titular": "Europe’s Path to Peace With Russia",
+      "url": "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Russia attacked global security in Europe and Middle East, Ukrainian deputy FM tells Euronews",
+      "url": "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Ukraine: Facial prostheses help soldiers and civilians rebuild their lives",
+      "url": "https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives"
+    },
+    {
+      "medio": "Meduza",
+      "titular": "Soccer star Alexander Kerzhakov left for Dubai and spoke out against the war in Ukraine. Now he’s back in Russia and has been nominated as sports minister for the St. Petersburg region.",
+      "url": "https://meduza.io/en/news/2026/12/08/soccer-star-alexander-kerzhakov-left-for-dubai-and-spoke-out-against-the-war-in-ukraine-now-he-s-back-in-russia-and-has-been-nominated-as-sports-minister-for-the-st-petersburg-region"
+    },
+    {
+      "medio": "SCMP Asia",
+      "titular": "China urges Poland to help bridge divide with EU in era of global uncertainty",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377321/china-urges-poland-help-bridge-divide-eu-era-global-uncertainty"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets",
+      "url": "https://www.thehindu.com/news/international/kremlin-queries-quality-of-ciaintelligence-on-ukraine-after-ratcliffe-questions-data-putin-gets/article71786796.ece"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "Ukraine: Facial prostheses help soldiers and civilians rebuild their lives",
+      "url": "http://www.africanews.com/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "New York Times World",
+      "titular": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Foreign Affairs",
+      "titular": "Europe’s Path to Peace With Russia",
+      "url": "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
