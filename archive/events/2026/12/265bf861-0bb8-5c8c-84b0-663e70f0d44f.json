@@ -11,9 +11,9 @@
   "original_headline": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
   "original_summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
   "event_date": "2026-12-08",
-  "captured_at": "2016-10-22T07:00:00Z",
-  "published_at": "2016-10-22T07:00:00Z",
-  "updated_at": "2016-10-22T07:00:00Z",
+  "captured_at": "2026-12-03T22:08:05Z",
+  "published_at": "2026-12-03T22:08:05Z",
+  "updated_at": "2026-12-08T22:32:00Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -30,33 +30,10 @@
   ],
   "relevance_level": null,
   "relevance_justification": "",
-  "source_name": "EJE GLOBAL · AFP Internacional / France 24 English / Foreign Policy / The Guardian World / The Moscow Times / Meduza / The Japan Times / The Hindu International",
+  "source_name": "EJE GLOBAL · France 24 English / Foreign Policy / The Guardian World / The Moscow Times / Meduza / The Japan Times / The Hindu International",
   "corroboration_level": "independencia_no_verificada",
   "triangulation_level": "Alto",
   "sources": [
-    {
-      "source_id": "src_49cf828cbbae",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5",
-      "publisher_id": "afp",
-      "publisher_name": "AFP Internacional",
-      "author": null,
-      "source_country": "FR",
-      "source_region": "Europa",
-      "language": "es",
-      "source_tier": "agencia_cable",
-      "legacy_tipo": "agencia",
-      "shared_agency": "AFP",
-      "origin_key": "agency:afp",
-      "original_title": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
-      "original_rss_excerpt": "",
-      "published_at": "2016-10-22T07:00:00Z",
-      "captured_at": null,
-      "http_status": null,
-      "last_checked_at": null,
-      "content_fingerprint": null,
-      "independent": false,
-      "independence_verified": false
-    },
     {
       "source_id": "src_79340b2b3ea1",
       "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
@@ -221,12 +198,6 @@
   ],
   "event_sources": [
     {
-      "source_id": "src_49cf828cbbae",
-      "role": "referencia",
-      "independent_verified_by_human": false,
-      "corroboration_notes": ""
-    },
-    {
       "source_id": "src_79340b2b3ea1",
       "role": "referencia",
       "independent_verified_by_human": false,
@@ -294,21 +265,29 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "corr_20261208_remove_stale_2016_source",
+      "event_id": "265bf861-0bb8-5c8c-84b0-663e70f0d44f",
+      "date_utc": "2026-12-08T22:32:00Z",
+      "correction_type": "fuente",
+      "field_changed": "sources,published_at,perspectives",
+      "before_summary": "Incluía fuente AFP de 2016-10-22 (Russia deploys cultural diplomacy in France) que fijaba published_at en 2016-10-22T07:00:00Z",
+      "after_summary": "Fuente de 2016 retirada; 7 fuentes de diciembre 2026 conservadas y published_at actualizado a 2026-12-03T22:08:05Z",
+      "reason": "Depuración de fuente histórica de 2016 arrastrada por Google News RSS sin ventana temporal.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, France 24 English, Foreign Policy, The Guardian World, The Moscow Times, Meduza, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Los titulares RSS enlazados de France 24 English, Foreign Policy, The Guardian World, The Moscow Times, Meduza, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
     "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
     "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
     "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
-    {
-      "medio": "AFP Internacional",
-      "titular": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5"
-    },
     {
       "medio": "France 24 English",
       "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
@@ -368,9 +347,9 @@
   "perspectives": [
     {
       "label": "Perspectiva A",
-      "medio": "AFP Internacional",
-      "titular": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5"
+      "medio": "The Guardian World",
+      "titular": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
     },
     {
       "label": "Perspectiva B",

@@ -1050,6 +1050,227 @@
     "resumen_neutral": null
   },
   {
+    "slug": "2026-12-08-zelenskyy-urges-us-to-keep-troops-in-europe-after-trump-withdrawal-threa",
+    "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+    "excerpt": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+    "region": "europa-eurasia",
+    "region_label": "Europa y Eurasia",
+    "date": "2026-12-08",
+    "read_time": "3 min",
+    "source_name": "EJE GLOBAL · France 24 English / Foreign Policy / The Guardian World / The Moscow Times / Meduza / The Japan Times / The Hindu International",
+    "source_url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+    "is_dossier": false,
+    "body": [
+      "Los titulares RSS enlazados de France 24 English, Foreign Policy, The Guardian World, The Moscow Times, Meduza, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+      "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+      "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+      "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    ],
+    "sources": [
+      {
+        "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+        "medio": "France 24 English",
+        "tipo": "medio-secundario",
+        "agenciaCompartida": "",
+        "independiente": false,
+        "independenciaVerificada": false,
+        "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+        "pais_fuente": "FR",
+        "region_fuente": "Europa",
+        "id_publicador": "france24",
+        "fecha_publicacion": "2026-12-08T16:29:42Z",
+        "origen_informativo": "publisher:france24"
+      },
+      {
+        "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
+        "medio": "Foreign Policy",
+        "tipo": "medio-secundario",
+        "agenciaCompartida": "",
+        "independiente": false,
+        "independenciaVerificada": false,
+        "titular": "Russian Strike on Kyiv Damages German Embassy",
+        "pais_fuente": "US",
+        "region_fuente": "América del Norte",
+        "id_publicador": "foreign-policy",
+        "fecha_publicacion": "2026-12-03T22:08:05Z",
+        "origen_informativo": "publisher:foreign-policy"
+      },
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+        "medio": "The Guardian World",
+        "tipo": "medio-secundario",
+        "agenciaCompartida": "",
+        "independiente": false,
+        "independenciaVerificada": false,
+        "titular": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+        "pais_fuente": "GB",
+        "region_fuente": "Europa",
+        "id_publicador": "guardian",
+        "fecha_publicacion": "2026-12-08T20:24:44Z",
+        "origen_informativo": "publisher:guardian"
+      },
+      {
+        "url": "https://www.themoscowtimes.com/2026/12/04/russia-allocates-60m-for-crimea-power-grid-amid-rolling-blackouts-a812450",
+        "medio": "The Moscow Times",
+        "tipo": "medio-secundario",
+        "agenciaCompartida": "",
+        "independiente": false,
+        "independenciaVerificada": false,
+        "titular": "Russia Allocates $60M for Crimea Power Grid Amid Rolling Blackouts",
+        "pais_fuente": "NL",
+        "region_fuente": "Europa",
+        "id_publicador": "moscow-times",
+        "fecha_publicacion": "2026-12-04T09:49:59Z",
+        "origen_informativo": "publisher:moscow-times"
+      },
+      {
+        "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12",
+        "medio": "Meduza",
+        "tipo": "medio-secundario",
+        "agenciaCompartida": "",
+        "independiente": false,
+        "independenciaVerificada": false,
+        "titular": "Trump threatens to cut off aid to Ukraine if the U.S. government shuts down, which could start December 12",
+        "pais_fuente": "LV",
+        "region_fuente": "Europa",
+        "id_publicador": "meduza",
+        "fecha_publicacion": "2026-12-08T00:21:44Z",
+        "origen_informativo": "publisher:meduza"
+      },
+      {
+        "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+        "medio": "The Japan Times",
+        "tipo": "medio-secundario",
+        "agenciaCompartida": "",
+        "independiente": false,
+        "independenciaVerificada": false,
+        "titular": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+        "pais_fuente": "JP",
+        "region_fuente": "Asia-Pacífico",
+        "id_publicador": "japan-times",
+        "fecha_publicacion": "2026-12-08T08:40:00Z",
+        "origen_informativo": "publisher:japan-times"
+      },
+      {
+        "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
+        "medio": "The Hindu International",
+        "tipo": "medio-secundario",
+        "agenciaCompartida": "",
+        "independiente": false,
+        "independenciaVerificada": false,
+        "titular": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+        "pais_fuente": "IN",
+        "region_fuente": "Asia-Pacífico",
+        "id_publicador": "the-hindu",
+        "fecha_publicacion": "2026-12-07T17:48:14Z",
+        "origen_informativo": "publisher:the-hindu"
+      }
+    ],
+    "original_language": "en",
+    "route_to_global": true,
+    "original_title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+    "original_excerpt": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
+    "editorial_schema_version": 2,
+    "editorial_review_required": true,
+    "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+    "corroboration_status": "independencia_no_verificada",
+    "coverage_reports": [
+      {
+        "medio": "France 24 English",
+        "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+        "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
+      },
+      {
+        "medio": "Foreign Policy",
+        "titular": "Russian Strike on Kyiv Damages German Embassy",
+        "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
+      },
+      {
+        "medio": "The Guardian World",
+        "titular": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+        "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+      },
+      {
+        "medio": "The Moscow Times",
+        "titular": "Russia Allocates $60M for Crimea Power Grid Amid Rolling Blackouts",
+        "url": "https://www.themoscowtimes.com/2026/12/04/russia-allocates-60m-for-crimea-power-grid-amid-rolling-blackouts-a812450"
+      },
+      {
+        "medio": "The Moscow Times",
+        "titular": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
+        "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442"
+      },
+      {
+        "medio": "The Moscow Times",
+        "titular": "Ukrainian Drone Attacks Trigger Power Outages in Belgorod",
+        "url": "https://www.themoscowtimes.com/2026/12/02/ukrainian-drone-attacks-trigger-power-outages-in-belgorod-a812434"
+      },
+      {
+        "medio": "The Moscow Times",
+        "titular": "Russia Pounds Ukraine With Waves of Drones, Kills at Least 17",
+        "url": "https://www.themoscowtimes.com/2026/12/02/russia-pounds-ukraine-with-waves-of-drones-kills-at-least-17-a812433"
+      },
+      {
+        "medio": "Meduza",
+        "titular": "Trump threatens to cut off aid to Ukraine if the U.S. government shuts down, which could start December 12",
+        "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12"
+      },
+      {
+        "medio": "Meduza",
+        "titular": "Foreign Minister Sergey Lavrov says Moscow doesn’t recognize figures putting Russian military deaths in the war at more than 700,000",
+        "url": "https://meduza.io/en/news/2026/12/07/foreign-minister-sergey-lavrov-says-moscow-doesn-t-recognize-figures-putting-russian-military-deaths-in-the-war-at-more-than-700-000"
+      },
+      {
+        "medio": "The Japan Times",
+        "titular": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+        "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/"
+      },
+      {
+        "medio": "The Hindu International",
+        "titular": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+        "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece"
+      }
+    ],
+    "perspectives": [
+      {
+        "label": "Perspectiva A",
+        "medio": "The Guardian World",
+        "titular": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+        "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+      },
+      {
+        "label": "Perspectiva B",
+        "medio": "France 24 English",
+        "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+        "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
+      }
+    ],
+    "analysis_lenses": {
+      "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+      "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+      "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+    },
+    "id": "265bf861-0bb8-5c8c-84b0-663e70f0d44f",
+    "fecha_publicacion": "2026-12-03T22:08:05Z",
+    "categoria_geopolitica": [
+      "Diplomacia y estrategia"
+    ],
+    "region_principal": "Europa y Eurasia",
+    "actores_clave": [
+      "Alemania",
+      "Estados Unidos",
+      "Finlandia",
+      "Francia",
+      "Japón",
+      "OTAN",
+      "Reino Unido",
+      "Rusia",
+      "Ucrania"
+    ],
+    "nivel_triangulacion": "Alto",
+    "resumen_neutral": null
+  },
+  {
     "slug": "2026-12-08-ukrainian-drones-hit-a-depot-belonging-to-state-oil-giant-rosneft-in-sou",
     "title": "Ukrainian drones hit a depot belonging to state oil giant Rosneft in southern Russia. Officials reported five people injured.",
     "excerpt": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
@@ -1354,419 +1575,6 @@
       "China",
       "Emiratos Árabes Unidos",
       "Polonia",
-      "Rusia",
-      "Ucrania"
-    ],
-    "nivel_triangulacion": "Alto",
-    "resumen_neutral": null
-  },
-  {
-    "slug": "2026-12-08-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventabl",
-    "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-    "excerpt": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-    "region": "africa",
-    "region_label": "África",
-    "date": "2026-12-08",
-    "read_time": "3 min",
-    "source_name": "EJE GLOBAL · OMS Noticias / The Diplomat / SCMP Asia / The Hindu International",
-    "source_url": "https://www.who.int/news/item/09-09-2020-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventable-child-deaths-agencies-warn",
-    "is_dossier": false,
-    "body": [
-      "Los titulares RSS enlazados de OMS Noticias, The Diplomat, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-      "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-      "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-      "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
-    ],
-    "sources": [
-      {
-        "url": "https://www.who.int/news/item/09-09-2020-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventable-child-deaths-agencies-warn",
-        "medio": "OMS Noticias",
-        "tipo": "comunicado-oficial",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-        "pais_fuente": null,
-        "region_fuente": "Internacional",
-        "id_publicador": "who",
-        "fecha_publicacion": "2020-09-09T00:01:05Z",
-        "origen_informativo": "publisher:who"
-      },
-      {
-        "url": "https://thediplomat.com/2026/11/in-the-shadow-of-the-afghanistan-pakistan-border/",
-        "medio": "The Diplomat",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "In the Shadow of the Afghanistan-Pakistan Border",
-        "pais_fuente": "US",
-        "region_fuente": "Asia-Pacífico",
-        "id_publicador": "the-diplomat",
-        "fecha_publicacion": "2026-11-27T20:15:00Z",
-        "origen_informativo": "publisher:the-diplomat"
-      },
-      {
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
-        "medio": "SCMP Asia",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
-        "pais_fuente": "HK",
-        "region_fuente": "Asia-Pacífico",
-        "id_publicador": "scmp",
-        "fecha_publicacion": "2026-12-08T08:30:12Z",
-        "origen_informativo": "publisher:scmp"
-      },
-      {
-        "url": "https://www.thehindu.com/news/international/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting/article71792837.ece",
-        "medio": "The Hindu International",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
-        "pais_fuente": "IN",
-        "region_fuente": "Asia-Pacífico",
-        "id_publicador": "the-hindu",
-        "fecha_publicacion": "2026-12-08T17:36:10Z",
-        "origen_informativo": "publisher:the-hindu"
-      }
-    ],
-    "original_language": "en",
-    "route_to_global": true,
-    "original_title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-    "original_excerpt": "With the number of under-five deaths at an all-time recorded low of 5.2 million in 2019, disruptions in child and maternal health services due to the COVID-19 pandemic are putting millions of additional lives at stake The number of global under-five deaths dropped to its lowest point on record in 2019 – down to 5.2 million from 12.5 million in 1990, according to new mortality estimates released by UNICEF, the World Health Organization (WHO), the Population Division of the United Nations Department of Economic and Social Affairs and the World Bank Group. Since then, however, surveys by UNICEF and WHO reveal that the COVID-19 pandemic has resulted in major disruptions to health services that threaten to undo decades of hard-won progress. “The global community has come too far towards eliminating preventable child deaths to allow the COVID-19 pandemic to stop us in our tracks,” said Henrietta Fore, UNICEF Executive Director. “When children are denied access to health services because the system is overrun, and when women are afraid to give birth at the hospital for fear of infection, they, too, may become casualties of COVID-19. Without urgent investments to re-start disrupted health systems and services, millions of children under five, especially newborns, could die.” Over the past 30 years, health services to prevent or treat causes of child death such as preterm, low birthweight, complications during birth, neonatal sepsis, pneumonia, diarrhea and malaria, as well as vaccination, have played a large role in saving millions of lives. Now countries worldwide are experiencing disruptions in child and maternal health services, such as health checkups, vaccinations and prenatal and post-natal care, due to resource constraints and a general uneasiness with using health services due to a fear of getting COVID-19. A UNICEF survey conducted over the summer across 77 countries found that almost 68 per cent of countries reported at least some disruption in health checks for children and immunization services. In addition, 63 per cent of countries reported disruptions in antenatal checkups and 59 per cent in post-natal care. A recent WHO survey based on responses from 105 countries revealed that 52 per cent of countries reported disruptions in health services for sick children and 51 per cent in services for management of malnutrition. Health interventions such as these are critical for stopping preventable newborn and child deaths. For example, women who receive care by professional midwives trained according to internationals standards are 16 per cent less likely to lose their baby and 24 per cent less likely to experience pre-term birth, according to WHO . \"The fact that today more children live to see their first birthday than any time in history is a true mark of what can be achieved when the world puts health and well-being at the centre of our response,” said Dr. Tedros Adhanom Ghebreyesus, WHO Director-General. “Now, we must not let the COVID-19 pandemic turn back remarkable progress for our children and future generations. Rather, it’s time to use what we know works to save lives, and keep investing in stronger, resilient health systems.” Based on the responses from countries that participated in the UNICEF and WHO surveys, the most commonly cited reasons for health service disruptions included parents avoiding health centers for fear of infection; transport restrictions; suspension or closure of services and facilities; fewer healthcare workers due to diversions or fear of infection due to shortages in personal protective equipment such as masks and gloves; and greater financial difficulties. Afghanistan, Bolivia, Cameroon, the Central African Republic, Libya, Madagascar, Pakistan, Sudan and Yemen are among the hardest hit countries. Seven of the nine countries had high child mortality rates of more than 50 deaths per 1000 live births among children under five in 2019. In Afghanistan, where 1 in 17 children died before reaching age 5 in 2019, the Ministry of Health reported a significant reduction in visits to health facilities. Out of fear of contracting the COVID-19 virus, families are de-prioritizing pre- and post-natal care, adding to the risk faced by pregnant women and newborn babies. Even before COVID-19, newborns were at highest risk of death. In 2019, a newborn baby died every 13 seconds. Moreover, 47 per cent of all under-five deaths occurred in the neonatal period, up from 40 per cent in 1990. With severe disruptions in essential health services, newborn babies could be at much higher risk of dying. For example, in Cameroon, where 1 out of every 38 newborns died in 2019, the UNICEF survey reported an estimated 75 per cent disruptions in services for essential newborn care, antenatal check-ups, obstetric care and post-natal care. In May, initial modelling by Johns Hopkins University showed that almost 6,000 additional children could die per day due to disruptions due to COVID-19. These reports and surveys highlight the need for urgent action to restore and improve childbirth services and antenatal and postnatal care for mothers and babies, including having skilled health workers to care for them at birth. Working with parents to assuage their fears and reassure them is also important. “The COVID-19 pandemic has put years of global progress to end preventable child deaths in serious jeopardy,” said Muhammad Ali Pate, Global Director for Health, Nutrition and Population at the World Bank. “It is essential to protect life-saving services which have been key to reducing child mortality. We will continue to work with governments and partners to reinforce healthcare systems to ensure mothers and children get the services they need.” \"The new report demonstrates the ongoing progress worldwide in reducing child mortality,” said John Wilmoth, Director of the Population Division of the United Nations Department of Economic and Social Affairs. “While the report highlights the negative effects of the COVID-19 pandemic on interventions that are critical for children’s health, it also draws attention to the need to redress the vast inequities in a child's prospects for survival and good health.” ###### Download photos, b-roll, the full child mortality estimates report and data files here . For the UNICEF survey on disruptions due to COVID-19, click here . These links will go live after 00.01 GMT 9 September. Main report landing page: https://data.unicef.org/resources/levels-and-trends-in-child-mortality/ Datasets: https://data.unicef.org/resources/dataset/child-mortality/ Narrative page https://data.unicef.org/topic/child-survival/under-five-mortality/ About UN IGME The United Nations Inter-agency Group for Child Mortality Estimation or UN IGME was formed in 2004 to share data on child mortality, improve methods for child mortality estimation, report on progress towards child survival goals and enhance country capacity to produce timely and properly assessed estimates of child mortality. UN IGME is led by UNICEF and includes the World Health Organization, the World Bank Group and the United Nations Population Division of the Department of Economic and Social Affairs. For more information visit: http://www.childmortality.org/",
-    "editorial_schema_version": 2,
-    "editorial_review_required": true,
-    "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
-    "corroboration_status": "independencia_no_verificada",
-    "coverage_reports": [
-      {
-        "medio": "OMS Noticias",
-        "titular": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-        "url": "https://www.who.int/news/item/09-09-2020-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventable-child-deaths-agencies-warn"
-      },
-      {
-        "medio": "OMS Noticias",
-        "titular": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
-        "url": "https://www.who.int/news/item/19-08-2020-world-humanitarian-day-2020-a-tribute-to-aid-workers-on-the-front-lines"
-      },
-      {
-        "medio": "OMS Noticias",
-        "titular": "Plane carrying WHO trauma and surgical supplies arrives in Beirut, Lebanon",
-        "url": "https://www.who.int/news/item/05-08-2020-plane-carrying-who-trauma-and-surgical-supplies-arrives-in-beirut-lebanon"
-      },
-      {
-        "medio": "OMS Noticias",
-        "titular": "End in sight, but flare-ups likely in the Ebola outbreak in the Democratic Republic of the Congo",
-        "url": "https://www.who.int/news/item/06-03-2020-end-in-sight-but-flare-ups-likely-in-the-ebola-outbreak-in-the-democratic-republic-of-the-congo"
-      },
-      {
-        "medio": "The Diplomat",
-        "titular": "In the Shadow of the Afghanistan-Pakistan Border",
-        "url": "https://thediplomat.com/2026/11/in-the-shadow-of-the-afghanistan-pakistan-border/"
-      },
-      {
-        "medio": "SCMP Asia",
-        "titular": "Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say"
-      },
-      {
-        "medio": "The Hindu International",
-        "titular": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
-        "url": "https://www.thehindu.com/news/international/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting/article71792837.ece"
-      },
-      {
-        "medio": "The Hindu International",
-        "titular": "Pakistan airstrike on Afghanistan security post kills 3, wounds 4",
-        "url": "https://www.thehindu.com/news/international/pakistan-airstrike-on-afghanistan-security-post-kills-3-wounds-4/article71791242.ece"
-      }
-    ],
-    "perspectives": [
-      {
-        "label": "Perspectiva A",
-        "medio": "OMS Noticias",
-        "titular": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-        "url": "https://www.who.int/news/item/09-09-2020-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventable-child-deaths-agencies-warn"
-      },
-      {
-        "label": "Perspectiva B",
-        "medio": "The Diplomat",
-        "titular": "In the Shadow of the Afghanistan-Pakistan Border",
-        "url": "https://thediplomat.com/2026/11/in-the-shadow-of-the-afghanistan-pakistan-border/"
-      }
-    ],
-    "analysis_lenses": {
-      "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
-      "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
-      "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
-    },
-    "id": "e05f71b9-6685-5b91-80a0-42ec229de752",
-    "fecha_publicacion": "2020-03-06T15:39:12Z",
-    "categoria_geopolitica": [
-      "Migración y crisis humanitarias",
-      "Salud y medicamentos"
-    ],
-    "region_principal": "África",
-    "actores_clave": [
-      "Afganistán",
-      "Bolivia",
-      "Camerún",
-      "Emiratos Árabes Unidos",
-      "Irak",
-      "Libia",
-      "Líbano",
-      "Madagascar",
-      "Malí",
-      "Níger",
-      "Pakistán",
-      "República Centroafricana",
-      "República Democrática del Congo",
-      "Siria",
-      "Sudán",
-      "Sudán del Sur",
-      "Yemen"
-    ],
-    "nivel_triangulacion": "Alto",
-    "resumen_neutral": null
-  },
-  {
-    "slug": "2026-12-08-zelenskyy-urges-us-to-keep-troops-in-europe-after-trump-withdrawal-threa",
-    "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-    "excerpt": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-    "region": "europa-eurasia",
-    "region_label": "Europa y Eurasia",
-    "date": "2026-12-08",
-    "read_time": "3 min",
-    "source_name": "EJE GLOBAL · AFP Internacional / France 24 English / Foreign Policy / The Guardian World / The Moscow Times / Meduza / The Japan Times / The Hindu International",
-    "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5",
-    "is_dossier": false,
-    "body": [
-      "Los titulares RSS enlazados de AFP Internacional, France 24 English, Foreign Policy, The Guardian World, The Moscow Times, Meduza, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-      "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-      "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-      "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
-    ],
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5",
-        "medio": "AFP Internacional",
-        "tipo": "agencia",
-        "agenciaCompartida": "AFP",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
-        "pais_fuente": "FR",
-        "region_fuente": "Europa",
-        "id_publicador": "afp",
-        "fecha_publicacion": "2016-10-22T07:00:00Z",
-        "origen_informativo": "agency:afp"
-      },
-      {
-        "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
-        "medio": "France 24 English",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
-        "pais_fuente": "FR",
-        "region_fuente": "Europa",
-        "id_publicador": "france24",
-        "fecha_publicacion": "2026-12-08T16:29:42Z",
-        "origen_informativo": "publisher:france24"
-      },
-      {
-        "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
-        "medio": "Foreign Policy",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Russian Strike on Kyiv Damages German Embassy",
-        "pais_fuente": "US",
-        "region_fuente": "América del Norte",
-        "id_publicador": "foreign-policy",
-        "fecha_publicacion": "2026-12-03T22:08:05Z",
-        "origen_informativo": "publisher:foreign-policy"
-      },
-      {
-        "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-        "medio": "The Guardian World",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-        "pais_fuente": "GB",
-        "region_fuente": "Europa",
-        "id_publicador": "guardian",
-        "fecha_publicacion": "2026-12-08T20:24:44Z",
-        "origen_informativo": "publisher:guardian"
-      },
-      {
-        "url": "https://www.themoscowtimes.com/2026/12/04/russia-allocates-60m-for-crimea-power-grid-amid-rolling-blackouts-a812450",
-        "medio": "The Moscow Times",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Russia Allocates $60M for Crimea Power Grid Amid Rolling Blackouts",
-        "pais_fuente": "NL",
-        "region_fuente": "Europa",
-        "id_publicador": "moscow-times",
-        "fecha_publicacion": "2026-12-04T09:49:59Z",
-        "origen_informativo": "publisher:moscow-times"
-      },
-      {
-        "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12",
-        "medio": "Meduza",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Trump threatens to cut off aid to Ukraine if the U.S. government shuts down, which could start December 12",
-        "pais_fuente": "LV",
-        "region_fuente": "Europa",
-        "id_publicador": "meduza",
-        "fecha_publicacion": "2026-12-08T00:21:44Z",
-        "origen_informativo": "publisher:meduza"
-      },
-      {
-        "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
-        "medio": "The Japan Times",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Trump threatens troops and Ukraine aid cuts if government shuts down",
-        "pais_fuente": "JP",
-        "region_fuente": "Asia-Pacífico",
-        "id_publicador": "japan-times",
-        "fecha_publicacion": "2026-12-08T08:40:00Z",
-        "origen_informativo": "publisher:japan-times"
-      },
-      {
-        "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
-        "medio": "The Hindu International",
-        "tipo": "medio-secundario",
-        "agenciaCompartida": "",
-        "independiente": false,
-        "independenciaVerificada": false,
-        "titular": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-        "pais_fuente": "IN",
-        "region_fuente": "Asia-Pacífico",
-        "id_publicador": "the-hindu",
-        "fecha_publicacion": "2026-12-07T17:48:14Z",
-        "origen_informativo": "publisher:the-hindu"
-      }
-    ],
-    "original_language": "en",
-    "route_to_global": true,
-    "original_title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-    "original_excerpt": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
-    "editorial_schema_version": 2,
-    "editorial_review_required": true,
-    "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
-    "corroboration_status": "independencia_no_verificada",
-    "coverage_reports": [
-      {
-        "medio": "AFP Internacional",
-        "titular": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5"
-      },
-      {
-        "medio": "France 24 English",
-        "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
-        "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
-      },
-      {
-        "medio": "Foreign Policy",
-        "titular": "Russian Strike on Kyiv Damages German Embassy",
-        "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
-      },
-      {
-        "medio": "The Guardian World",
-        "titular": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-        "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
-      },
-      {
-        "medio": "The Moscow Times",
-        "titular": "Russia Allocates $60M for Crimea Power Grid Amid Rolling Blackouts",
-        "url": "https://www.themoscowtimes.com/2026/12/04/russia-allocates-60m-for-crimea-power-grid-amid-rolling-blackouts-a812450"
-      },
-      {
-        "medio": "The Moscow Times",
-        "titular": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
-        "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442"
-      },
-      {
-        "medio": "The Moscow Times",
-        "titular": "Ukrainian Drone Attacks Trigger Power Outages in Belgorod",
-        "url": "https://www.themoscowtimes.com/2026/12/02/ukrainian-drone-attacks-trigger-power-outages-in-belgorod-a812434"
-      },
-      {
-        "medio": "The Moscow Times",
-        "titular": "Russia Pounds Ukraine With Waves of Drones, Kills at Least 17",
-        "url": "https://www.themoscowtimes.com/2026/12/02/russia-pounds-ukraine-with-waves-of-drones-kills-at-least-17-a812433"
-      },
-      {
-        "medio": "Meduza",
-        "titular": "Trump threatens to cut off aid to Ukraine if the U.S. government shuts down, which could start December 12",
-        "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12"
-      },
-      {
-        "medio": "Meduza",
-        "titular": "Foreign Minister Sergey Lavrov says Moscow doesn’t recognize figures putting Russian military deaths in the war at more than 700,000",
-        "url": "https://meduza.io/en/news/2026/12/07/foreign-minister-sergey-lavrov-says-moscow-doesn-t-recognize-figures-putting-russian-military-deaths-in-the-war-at-more-than-700-000"
-      },
-      {
-        "medio": "The Japan Times",
-        "titular": "Trump threatens troops and Ukraine aid cuts if government shuts down",
-        "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/"
-      },
-      {
-        "medio": "The Hindu International",
-        "titular": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-        "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece"
-      }
-    ],
-    "perspectives": [
-      {
-        "label": "Perspectiva A",
-        "medio": "AFP Internacional",
-        "titular": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5"
-      },
-      {
-        "label": "Perspectiva B",
-        "medio": "France 24 English",
-        "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
-        "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
-      }
-    ],
-    "analysis_lenses": {
-      "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
-      "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
-      "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
-    },
-    "id": "265bf861-0bb8-5c8c-84b0-663e70f0d44f",
-    "fecha_publicacion": "2016-10-22T07:00:00Z",
-    "categoria_geopolitica": [
-      "Diplomacia y estrategia"
-    ],
-    "region_principal": "Europa y Eurasia",
-    "actores_clave": [
-      "Alemania",
-      "Estados Unidos",
-      "Finlandia",
-      "Francia",
-      "Japón",
-      "OTAN",
-      "Reino Unido",
       "Rusia",
       "Ucrania"
     ],

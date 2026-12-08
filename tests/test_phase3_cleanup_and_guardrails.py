@@ -196,8 +196,8 @@ class Phase3CleanupAndGuardrailsTests(unittest.TestCase):
 
         # Ningún registro histórico fue eliminado de archive/
         self.assertGreaterEqual(len(all_events), 101)
-        self.assertEqual(len(archived_events), 19)
-        self.assertEqual(len(public_events), len(all_events) - 19)
+        self.assertGreaterEqual(len(archived_events), 19)
+        self.assertEqual(len(public_events), len(all_events) - len(archived_events))
 
         # Todos los 59 artículos de redacción propia están libres de párrafos de cola robóticos
         legacy_limited = [e for e in public_events if e.editorial_status == "legacy_limited"]

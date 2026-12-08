@@ -235,6 +235,73 @@ class CacheBustingAndLanguageRoutingTests(unittest.TestCase):
         self.assertEqual(added[1]["region"], "europa-eurasia")
         self.assertEqual(len(report["routed_to_global_non_spanish"]), 1)
 
+    def test_global_region_sorts_newest_date_first_and_prioritizes_spanish_within_same_day(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            store = ArchiveStore(tmp / "archive")
+
+            ev_old_es = EventRecord(
+                event_id="evt_old_es",
+                slug="2026-12-02-acuerdo-multilateral-es",
+                schema_version=2,
+                headline="Acuerdo multilateral en español de hace días",
+                event_summary="Nota global en español de fecha anterior.",
+                original_language="es",
+                route_to_global=False,
+                event_date="2026-12-02",
+                published_at="2026-12-02T10:00:00Z",
+                updated_at="2026-12-02T10:00:00Z",
+                primary_region="global",
+                region_label="Agenda global",
+                regions=["global"],
+            )
+            ev_new_en = EventRecord(
+                event_id="evt_new_en",
+                slug="2026-12-08-new-english-brief",
+                schema_version=2,
+                headline="New English security brief from today",
+                event_summary="Recent English note routed to Agenda Global.",
+                original_language="en",
+                route_to_global=True,
+                event_date="2026-12-08",
+                published_at="2026-12-08T18:00:00Z",
+                updated_at="2026-12-08T18:00:00Z",
+                primary_region="europa-eurasia",
+                region_label="Europa y Eurasia",
+                regions=["europa-eurasia"],
+            )
+            ev_new_es = EventRecord(
+                event_id="evt_new_es",
+                slug="2026-12-08-cumbre-global-es",
+                schema_version=2,
+                headline="Cumbre global en español de hoy",
+                event_summary="Nota global en español del mismo día que la nota en inglés.",
+                original_language="es",
+                route_to_global=False,
+                event_date="2026-12-08",
+                published_at="2026-12-08T09:00:00Z",
+                updated_at="2026-12-08T09:00:00Z",
+                primary_region="global",
+                region_label="Agenda global",
+                regions=["global"],
+            )
+            store.save_event(ev_old_es)
+            store.save_event(ev_new_en)
+            store.save_event(ev_new_es)
+
+            renderer = SiteRenderer(root=tmp, build_version="ver20261208")
+            renderer.render_all(store, rebuild_articles=True)
+
+            global_html = (tmp / "regiones" / "global.html").read_text(encoding="utf-8")
+            pos_new_es = global_html.index(ev_new_es.slug)
+            pos_new_en = global_html.index(ev_new_en.slug)
+            pos_old_es = global_html.index(ev_old_es.slug)
+
+            # Fecha más reciente primero (2026-12-08 antes que 2026-12-02),
+            # y dentro del mismo día (2026-12-08) español antes que inglés.
+            self.assertLess(pos_new_es, pos_new_en)
+            self.assertLess(pos_new_en, pos_old_es)
+
 
 if __name__ == "__main__":
     unittest.main()

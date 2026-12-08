@@ -169,15 +169,21 @@ class SiteRenderer:
 
         for region_key, info in self.regions.items():
             if region_key == "global":
-                # Agenda Global recibe notas globales en español + 100% de notas en otros idiomas (priorizando castellano)
-                es_global = [
+                # Agenda Global recibe notas globales en español + 100% de notas en otros idiomas.
+                # Se ordena por fecha más reciente primero y, dentro del mismo día, se prioriza el castellano.
+                region_events = [
                     e for e in events
-                    if not _event_routed_to_global(e) and e.primary_region == "global"
+                    if _event_routed_to_global(e) or e.primary_region == "global"
                 ]
-                es_global.sort(key=lambda e: (e.event_date, e.published_at or "", e.slug), reverse=True)
-                non_es_global = [e for e in events if _event_routed_to_global(e)]
-                non_es_global.sort(key=lambda e: (e.event_date, e.published_at or "", e.slug), reverse=True)
-                region_events = es_global + non_es_global
+                region_events.sort(
+                    key=lambda e: (
+                        e.event_date,
+                        1 if not _event_routed_to_global(e) else 0,
+                        e.published_at or "",
+                        e.slug,
+                    ),
+                    reverse=True,
+                )
             else:
                 region_events = [
                     e for e in events

@@ -2,7 +2,7 @@
   "event_id": "e05f71b9-6685-5b91-80a0-42ec229de752",
   "slug": "2026-12-08-covid-19-could-reverse-decades-of-progress-toward-eliminating-preventabl",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -188,7 +188,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "corr_20261208_archive_stale_covid2020",
+      "event_id": "e05f71b9-6685-5b91-80a0-42ec229de752",
+      "date_utc": "2026-12-08T22:32:00Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published (nota OMS de 2020-09-09 mezclada con reportes de 2026-12-08)",
+      "after_summary": "archived",
+      "reason": "Nota histórica de 2020 ingresada por ausencia de ventana temporal RSS; se archiva sin borrar registro histórico.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de OMS Noticias, The Diplomat, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
