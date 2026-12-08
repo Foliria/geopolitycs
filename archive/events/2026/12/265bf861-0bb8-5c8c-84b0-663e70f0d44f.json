@@ -1,0 +1,388 @@
+{
+  "event_id": "265bf861-0bb8-5c8c-84b0-663e70f0d44f",
+  "slug": "2026-12-08-zelenskyy-urges-us-to-keep-troops-in-europe-after-trump-withdrawal-threa",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+  "original_summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
+  "event_date": "2026-12-08",
+  "captured_at": "2016-10-22T07:00:00Z",
+  "published_at": "2016-10-22T07:00:00Z",
+  "updated_at": "2016-10-22T07:00:00Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · AFP Internacional / France 24 English / Foreign Policy / The Guardian World / The Moscow Times / Meduza / The Japan Times / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_49cf828cbbae",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5",
+      "publisher_id": "afp",
+      "publisher_name": "AFP Internacional",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AFP",
+      "origin_key": "agency:afp",
+      "original_title": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
+      "original_rss_excerpt": "",
+      "published_at": "2016-10-22T07:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_79340b2b3ea1",
+      "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 English",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T16:29:42Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_5e92d43a78d0",
+      "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
+      "publisher_id": "foreign-policy",
+      "publisher_name": "Foreign Policy",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:foreign-policy",
+      "original_title": "Russian Strike on Kyiv Damages German Embassy",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-03T22:08:05Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_dd9cfb591169",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+      "publisher_id": "guardian",
+      "publisher_name": "The Guardian World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:guardian",
+      "original_title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T20:24:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2c913eb5b90f",
+      "url": "https://www.themoscowtimes.com/2026/12/04/russia-allocates-60m-for-crimea-power-grid-amid-rolling-blackouts-a812450",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Russia Allocates $60M for Crimea Power Grid Amid Rolling Blackouts",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-04T09:49:59Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_312486e861b9",
+      "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Trump threatens to cut off aid to Ukraine if the U.S. government shuts down, which could start December 12",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T00:21:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_9edfd3638ef7",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+      "publisher_id": "japan-times",
+      "publisher_name": "The Japan Times",
+      "author": null,
+      "source_country": "JP",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:japan-times",
+      "original_title": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T08:40:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_801be258fa5b",
+      "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-07T17:48:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_49cf828cbbae",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_79340b2b3ea1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_5e92d43a78d0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_dd9cfb591169",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2c913eb5b90f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_312486e861b9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_9edfd3638ef7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_801be258fa5b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Alemania",
+    "Estados Unidos",
+    "Finlandia",
+    "Francia",
+    "Japón",
+    "OTAN",
+    "Reino Unido",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de AFP Internacional, France 24 English, Foreign Policy, The Guardian World, The Moscow Times, Meduza, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "AFP Internacional",
+      "titular": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5"
+    },
+    {
+      "medio": "France 24 English",
+      "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+      "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
+    },
+    {
+      "medio": "Foreign Policy",
+      "titular": "Russian Strike on Kyiv Damages German Embassy",
+      "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
+    },
+    {
+      "medio": "The Guardian World",
+      "titular": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Russia Allocates $60M for Crimea Power Grid Amid Rolling Blackouts",
+      "url": "https://www.themoscowtimes.com/2026/12/04/russia-allocates-60m-for-crimea-power-grid-amid-rolling-blackouts-a812450"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
+      "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Ukrainian Drone Attacks Trigger Power Outages in Belgorod",
+      "url": "https://www.themoscowtimes.com/2026/12/02/ukrainian-drone-attacks-trigger-power-outages-in-belgorod-a812434"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Russia Pounds Ukraine With Waves of Drones, Kills at Least 17",
+      "url": "https://www.themoscowtimes.com/2026/12/02/russia-pounds-ukraine-with-waves-of-drones-kills-at-least-17-a812433"
+    },
+    {
+      "medio": "Meduza",
+      "titular": "Trump threatens to cut off aid to Ukraine if the U.S. government shuts down, which could start December 12",
+      "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12"
+    },
+    {
+      "medio": "Meduza",
+      "titular": "Foreign Minister Sergey Lavrov says Moscow doesn’t recognize figures putting Russian military deaths in the war at more than 700,000",
+      "url": "https://meduza.io/en/news/2026/12/07/foreign-minister-sergey-lavrov-says-moscow-doesn-t-recognize-figures-putting-russian-military-deaths-in-the-war-at-more-than-700-000"
+    },
+    {
+      "medio": "The Japan Times",
+      "titular": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+      "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "AFP Internacional",
+      "titular": "Russia deploys ‘cultural diplomacy’ in France - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEpnSTh0NDVsYk5UdWpyclZJWlRsVFMwRVhzTzVGZHM3al9PYnBzX2R3WkxtU2VUYzhzcXVWRDROSlJvNjk5RVNiektwUVd5VnJtN215UGh2YVpjSEZpR1VnczlidWw5U3lKVm9XUU51WGo0a1Mwc2FSQkFZUjJ1ME5IaEFGWGdyQkF4NkZ1cEhSeXg3d044MTdLbk1DRmlrUGFFLTRZSUo1SkJ4b3N0eHpmdk9HUGdPcFZ3b2s5TWI0VzZsT3BTcFppSmYtUURIM0pMejQ3WExUU0xxVWF3?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "France 24 English",
+      "titular": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+      "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
