@@ -619,6 +619,11 @@ def _extend_geography_from_taxonomy(taxonomy_path: Path = TAXONOMY_FILE) -> None
 
 _extend_geography_from_taxonomy()
 
+_ALNUM_TOKEN_RE = re.compile(r"[a-z0-9]+")
+_SINGLE_ALNUM_RE = re.compile(r"^[a-z0-9]+$")
+_YEAR_TOKEN_RE = re.compile(r"\b(?:19|20)\d{2}\b")
+_CUISINE_CHINA_RE = re.compile(r"\b(?:cocina|comida|gastronomia) china\b")
+
 
 def _keyword_pattern(keyword: str, exact: bool = False) -> str:
     norm_kw = _normalize_text(keyword).strip()
@@ -637,12 +642,64 @@ def _compiled_keyword_pattern(keyword: str, exact: bool = False) -> re.Pattern[s
     return re.compile(_keyword_pattern(keyword, exact=exact))
 
 
+def _build_exact_index(
+    groups: dict[str, list[str] | tuple[str, ...]],
+) -> tuple[dict[str, list[str]], dict[str, list[tuple[str, re.Pattern[str], str]]]]:
+    """Indexa alias exactos por token único o primer token para búsqueda O(tokens) 100% equivalente."""
+    single_map: dict[str, list[str]] = {}
+    multi_map: dict[str, list[tuple[str, re.Pattern[str], str]]] = {}
+    for target, aliases in groups.items():
+        for alias in aliases:
+            norm_kw = _normalize_text(alias).strip()
+            if not norm_kw:
+                continue
+            if _SINGLE_ALNUM_RE.match(norm_kw):
+                single_map.setdefault(norm_kw, []).append(target)
+            else:
+                first_match = _ALNUM_TOKEN_RE.search(norm_kw)
+                if not first_match:
+                    continue
+                first_tok = first_match.group(0)
+                multi_map.setdefault(first_tok, []).append(
+                    (norm_kw, _compiled_keyword_pattern(alias, exact=True), target)
+                )
+    return single_map, multi_map
+
+
+_REGION_SINGLE_INDEX, _REGION_MULTI_INDEX = _build_exact_index(REGION_KEYWORDS)
+_ENTITY_SINGLE_INDEX, _ENTITY_MULTI_INDEX = _build_exact_index(EVENT_ENTITY_ALIASES)
+
+
 def _contains_keyword(normalized_text: str, keyword: str, exact: bool = False) -> bool:
     return _compiled_keyword_pattern(keyword, exact=exact).search(normalized_text) is not None
 
 
 def _count_keyword(normalized_text: str, keyword: str, exact: bool = False) -> int:
     return len(_compiled_keyword_pattern(keyword, exact=exact).findall(normalized_text))
+
+
+def _score_regions_normalized(normalized: str) -> dict[str, int]:
+    """Cuenta coincidencias exactas por región usando índice por tokens (equivalente al escaneo lineal)."""
+    scores = {region: 0 for region in REGION_KEYWORDS}
+    word_set = set(_ALNUM_TOKEN_RE.findall(normalized))
+    for tok in word_set:
+        for region in _REGION_SINGLE_INDEX.get(tok, ()):
+            scores[region] += 1
+        for _, pattern, region in _REGION_MULTI_INDEX.get(tok, ()):
+            if pattern.search(normalized) is not None:
+                scores[region] += 1
+    return scores
+
+
+def _has_any_regional_actor(normalized: str) -> bool:
+    word_set = set(_ALNUM_TOKEN_RE.findall(normalized))
+    for tok in word_set:
+        if tok in _REGION_SINGLE_INDEX:
+            return True
+        for _, pattern, _ in _REGION_MULTI_INDEX.get(tok, ()):
+            if pattern.search(normalized) is not None:
+                return True
+    return False
 
 
 def _geopolitical_categories(text: str) -> list[str]:
@@ -659,25 +716,22 @@ def classify_region(text: str) -> tuple[str, str]:
     if region and is_clear:
         return region, REGIONS[region]["label"]
 
-    normalized = _normalize_text(text)
-    normalized = re.sub(r"\b(?:cocina|comida|gastronomia) china\b", " ", normalized)
+    normalized = _CUISINE_CHINA_RE.sub(" ", _normalize_text(text))
+    scores = _score_regions_normalized(normalized)
     best_region = "europa-eurasia"
     best_score = 0
-    for region, keywords in REGION_KEYWORDS.items():
-        score = sum(1 for kw in keywords if _contains_keyword(normalized, kw, exact=True))
+    for region in REGION_KEYWORDS:
+        score = scores[region]
         if score > best_score:
             best_score = score
             best_region = region
     return best_region, REGIONS[best_region]["label"]
 
 
+@lru_cache(maxsize=8192)
 def _region_confidence(text: str) -> tuple[str | None, int, bool]:
-    normalized = _normalize_text(text)
-    normalized = re.sub(r"\b(?:cocina|comida|gastronomia) china\b", " ", normalized)
-    scores = {
-        region: sum(1 for keyword in keywords if _contains_keyword(normalized, keyword, exact=True))
-        for region, keywords in REGION_KEYWORDS.items()
-    }
+    normalized = _CUISINE_CHINA_RE.sub(" ", _normalize_text(text))
+    scores = _score_regions_normalized(normalized)
     ranked = sorted(scores.items(), key=lambda item: item[1], reverse=True)
     has_global_signal = any(
         _contains_keyword(normalized, keyword) for keyword in GLOBAL_REGION_SIGNALS
@@ -694,6 +748,7 @@ def _region_confidence(text: str) -> tuple[str | None, int, bool]:
     return ranked[0][0], ranked[0][1], clear
 
 
+@lru_cache(maxsize=8192)
 def is_geopolitical(text: str) -> bool:
     normalized = _normalize_text(text)
     has_international_signal = any(
@@ -702,17 +757,20 @@ def is_geopolitical(text: str) -> bool:
     if has_international_signal:
         return True
 
-    has_regional_actor = any(
-        _contains_keyword(normalized, keyword, exact=True)
-        for keywords in REGION_KEYWORDS.values()
-        for keyword in keywords
-    )
+    has_regional_actor = _has_any_regional_actor(normalized)
+    if not has_regional_actor:
+        return False
+
     has_strategic_issue = any(
         _contains_keyword(normalized, keyword) for keyword in STRATEGIC_GEO_KEYWORDS
     )
+    if has_strategic_issue:
+        return True
     has_political_change = any(
         _contains_keyword(normalized, keyword) for keyword in POLITICAL_CHANGE_KEYWORDS
     )
+    if has_political_change:
+        return True
     has_business_actor = any(
         _contains_keyword(normalized, keyword)
         for keyword in (
@@ -720,17 +778,15 @@ def is_geopolitical(text: str) -> bool:
             "tesla",
         )
     )
-    has_cross_border_business_signal = any(
+    if not has_business_actor:
+        return False
+    return any(
         _contains_keyword(normalized, keyword)
         for keyword in (
             "export", "import", "comercio", "sancion", "control de chips", "contrabando",
             "cadena de suministro", "regulacion", "senado", "estrategic", "internacional",
             "china", "taiwan", "mercado global",
         )
-    )
-    has_business_influence = has_business_actor and has_cross_border_business_signal
-    return has_regional_actor and (
-        has_strategic_issue or has_political_change or has_business_influence
     )
 
 
@@ -739,32 +795,42 @@ def _story_text(story: dict) -> str:
     return f"{story.get('title', '')} {description}"
 
 
-def _story_tokens(text: str) -> set[str]:
+@lru_cache(maxsize=8192)
+def _story_tokens_cached(text: str) -> frozenset[str]:
     normalized = _normalize_text(text)
-    return {
+    return frozenset(
         token for token in re.findall(r"[a-z0-9]{3,}", normalized)
         if token not in MATCH_STOP_WORDS and not token.isdigit()
-    }
+    )
+
+
+def _story_tokens(text: str) -> set[str]:
+    return set(_story_tokens_cached(text))
+
+
+@lru_cache(maxsize=8192)
+def _extract_event_entities_cached(text: str) -> frozenset[str]:
+    normalized = _CUISINE_CHINA_RE.sub(" ", _normalize_text(text))
+    entities: set[str] = set()
+    word_set = set(_ALNUM_TOKEN_RE.findall(normalized))
+    for tok in word_set:
+        for canonical in _ENTITY_SINGLE_INDEX.get(tok, ()):
+            entities.add(canonical)
+        for _, pattern, canonical in _ENTITY_MULTI_INDEX.get(tok, ()):
+            if canonical not in entities and pattern.search(normalized) is not None:
+                entities.add(canonical)
+    entities.update(f"year:{year}" for year in _YEAR_TOKEN_RE.findall(normalized))
+    return frozenset(entities)
 
 
 def _extract_event_entities(text: str) -> set[str]:
-    normalized = _normalize_text(text)
-    normalized = re.sub(r"\b(?:cocina|comida|gastronomia) china\b", " ", normalized)
-    entities = set()
-    for canonical, aliases in EVENT_ENTITY_ALIASES.items():
-        if any(
-            _compiled_keyword_pattern(alias, exact=True).search(normalized)
-            for alias in aliases
-        ):
-            entities.add(canonical)
-    entities.update(f"year:{year}" for year in re.findall(r"\b(?:19|20)\d{2}\b", normalized))
-    return entities
+    return set(_extract_event_entities_cached(text))
 
 
 def _extract_key_actors(text: str) -> list[str]:
     actors = {
         ACTOR_DISPLAY_NAMES.get(entity, entity.title())
-        for entity in _extract_event_entities(text)
+        for entity in _extract_event_entities_cached(text)
         if not entity.startswith("year:")
     }
     return sorted(actors)
@@ -824,25 +890,27 @@ def _source_origin(story: dict) -> str:
 def _same_story(first: dict, second: dict) -> bool:
     first_text = _story_text(first)
     second_text = _story_text(second)
-    first_dates = {entity for entity in _extract_event_entities(first_text) if entity.startswith("year:")}
-    second_dates = {entity for entity in _extract_event_entities(second_text) if entity.startswith("year:")}
+    first_all_entities = _extract_event_entities_cached(first_text)
+    second_all_entities = _extract_event_entities_cached(second_text)
+    first_dates = {entity for entity in first_all_entities if entity.startswith("year:")}
+    second_dates = {entity for entity in second_all_entities if entity.startswith("year:")}
     if first_dates and second_dates and not first_dates.intersection(second_dates):
         return False
 
-    first_title = _story_tokens(first.get("title", ""))
-    second_title = _story_tokens(second.get("title", ""))
+    first_title = _story_tokens_cached(first.get("title", ""))
+    second_title = _story_tokens_cached(second.get("title", ""))
     shared_title = first_title & second_title
     title_overlap = len(shared_title) / max(1, min(len(first_title), len(second_title)))
     if len(shared_title) >= 2 and title_overlap >= 0.6:
         return True
 
-    first_entities = _extract_event_entities(first_text)
-    second_entities = _extract_event_entities(second_text)
-    shared_entities = first_entities & second_entities
-    shared_entities = {entity for entity in shared_entities if not entity.startswith("year:")}
+    shared_entities = {
+        entity for entity in (first_all_entities & second_all_entities)
+        if not entity.startswith("year:")
+    }
 
-    first_terms = _story_tokens(first_text)
-    second_terms = _story_tokens(second_text)
+    first_terms = _story_tokens_cached(first_text)
+    second_terms = _story_tokens_cached(second_text)
     shared_terms = first_terms & second_terms
     content_overlap = len(shared_terms) / max(1, min(len(first_terms), len(second_terms)))
     if len(shared_entities) >= 2 and len(shared_terms) >= 3 and content_overlap >= 0.22:
