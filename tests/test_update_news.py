@@ -840,6 +840,48 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertIn("../regiones/global.html", new_html)
         self.assertIn("<p>Contenido histórico intacto.</p>", new_html)
 
+    def test_indexed_entity_and_region_matching_is_exact_and_fast(self):
+        import time
+
+        samples = [
+            "Estados Unidos y Corea del Sur acuerdan maniobras navales cerca del estrecho de Taiwán en 2026.",
+            "EE.UU. sanciona a empresas de semiconductores vinculadas con China y Rusia.",
+            "Etiopía y Sudán del Sur negocian acceso portuario en el Mar Rojo junto a Egipto.",
+            "La Unión Europea evalúa respuesta comercial frente a aranceles en América Latina y Canadá.",
+        ]
+        for text in samples:
+            norm = update_news._CUISINE_CHINA_RE.sub(" ", update_news._normalize_text(text))
+            expected_entities = {
+                canonical
+                for canonical, aliases in update_news.EVENT_ENTITY_ALIASES.items()
+                if any(
+                    update_news._compiled_keyword_pattern(alias, exact=True).search(norm)
+                    for alias in aliases
+                )
+            }
+            expected_entities.update(
+                f"year:{year}" for year in update_news._YEAR_TOKEN_RE.findall(norm)
+            )
+            self.assertEqual(update_news._extract_event_entities(text), expected_entities)
+
+            expected_scores = {
+                region: sum(
+                    1
+                    for kw in kws
+                    if update_news._contains_keyword(norm, kw, exact=True)
+                )
+                for region, kws in update_news.REGION_KEYWORDS.items()
+            }
+            self.assertEqual(update_news._score_regions_normalized(norm), expected_scores)
+
+        stories = [{"title": s, "description": s} for s in samples * 5]
+        start = time.perf_counter()
+        for first in stories:
+            for second in stories:
+                update_news._same_story(first, second)
+        elapsed = time.perf_counter() - start
+        self.assertLess(elapsed, 1.0)
+
 
 if __name__ == "__main__":
     unittest.main()
