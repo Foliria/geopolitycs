@@ -882,6 +882,87 @@ class NewsAggregationTests(unittest.TestCase):
         elapsed = time.perf_counter() - start
         self.assertLess(elapsed, 1.0)
 
+    def test_lookback_window_google_news_when_and_stale_filtering(self):
+        ref_now = datetime(2026, 12, 8, 12, 0, tzinfo=timezone.utc)
+
+        # 1 día sin actualizar -> ventana mínima de 3 días, tope 30
+        self.assertEqual(
+            update_news._compute_lookback_window([{"date": "2026-12-08"}], now=ref_now),
+            (1, 3, 30),
+        )
+        # 3 días sin actualizar -> ventana de 5 días (3 + 2 margen), tope escalado a 90
+        self.assertEqual(
+            update_news._compute_lookback_window([{"date": "2026-12-05"}], now=ref_now),
+            (3, 5, 90),
+        )
+        # Override explícito --days 7
+        self.assertEqual(
+            update_news._compute_lookback_window([{"date": "2026-12-08"}], now=ref_now, override_days=7),
+            (7, 9, 90),
+        )
+
+        # Inyección when:Xd en Google News (con paréntesis cuando hay OR) y sin tocar otros feeds
+        reuters_url = "https://news.google.com/rss/search?q=site:reuters.com+world+geopolitics&hl=en-US&gl=US&ceid=US:en"
+        afp_url = "https://news.google.com/rss/search?q=AFP+geopolitics+OR+diplomacy&hl=en-US&gl=US&ceid=US:en"
+        bbc_url = "https://feeds.bbci.co.uk/mundo/internacional/rss.xml"
+        self.assertEqual(
+            update_news._apply_google_news_window(reuters_url, 5),
+            "https://news.google.com/rss/search?q=site:reuters.com+world+geopolitics+when:5d&hl=en-US&gl=US&ceid=US:en",
+        )
+        self.assertEqual(
+            update_news._apply_google_news_window(afp_url, 5),
+            "https://news.google.com/rss/search?q=(AFP+geopolitics+OR+diplomacy)+when:5d&hl=en-US&gl=US&ceid=US:en",
+        )
+        # Idempotente si ya trae when:
+        already_windowed = update_news._apply_google_news_window(reuters_url, 5)
+        self.assertEqual(update_news._apply_google_news_window(already_windowed, 5), already_windowed)
+        # Otros feeds permanecen intactos
+        self.assertEqual(update_news._apply_google_news_window(bbc_url, 5), bbc_url)
+
+        # Filtrado de ítems RSS antiguos fuera de lookback_days (bloquea 2016/2020 y acepta recientes)
+        recent_pub = format_datetime(datetime.now(timezone.utc) - timedelta(hours=4))
+        stale_pub = format_datetime(datetime(2020, 9, 9, 0, 1, tzinfo=timezone.utc))
+        feeds = [
+            ("OMS Noticias", "https://who.example/rss"),
+            ("BBC World", "https://bbc.example/rss"),
+            ("The Guardian World", "https://guardian.example/rss"),
+        ]
+        xml_by_url = {
+            "https://who.example/rss": f"""<rss><channel><item>
+              <title>COVID-19 could reverse decades of progress toward eliminating preventable child deaths</title>
+              <description>WHO warns pandemic threatens global health systems.</description>
+              <link>https://who.example/2020-covid</link>
+              <pubDate>{stale_pub}</pubDate>
+            </item></channel></rss>""",
+            "https://bbc.example/rss": f"""<rss><channel><item>
+              <title>Poland and NATO coordinate air defense over Ukrainian border</title>
+              <description>Allied defense ministers review NATO radar posture near Ukraine.</description>
+              <link>https://bbc.example/nato-poland</link>
+              <pubDate>{recent_pub}</pubDate>
+            </item></channel></rss>""",
+            "https://guardian.example/rss": f"""<rss><channel><item>
+              <title>NATO and Poland expand air defense coordination near Ukraine</title>
+              <description>European allies reinforce military radar systems along the Polish border.</description>
+              <link>https://guardian.example/nato-poland</link>
+              <pubDate>{recent_pub}</pubDate>
+            </item></channel></rss>""",
+        }
+
+        def fake_urlopen(req, timeout):
+            return BytesIO(xml_by_url[req.full_url].encode("utf-8"))
+
+        report = {}
+        with patch.object(update_news, "RSS_FEEDS", feeds), patch(
+            "scripts.update_news.urllib.request.urlopen", side_effect=fake_urlopen
+        ):
+            added = update_news.fetch_rss_news([], max_new=5, report=report, lookback_days=5)
+
+        self.assertEqual(len(added), 1)
+        self.assertIn("Poland", added[0]["title"])
+        self.assertEqual(report["lookback_days"], 5)
+        self.assertEqual(len(report["excluded_stale"]), 1)
+        self.assertIn("COVID-19", report["excluded_stale"][0]["titular"])
+
 
 if __name__ == "__main__":
     unittest.main()

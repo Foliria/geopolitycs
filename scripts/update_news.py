@@ -18,11 +18,11 @@ import unicodedata
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from functools import lru_cache
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qsl, quote_plus, urlencode, urlparse, urlsplit, urlunsplit
 from uuid import NAMESPACE_URL, uuid5
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,6 +43,10 @@ REGIONS_DIR = ROOT / "regiones"
 
 SITE_URL = "https://geopolitycs.com"
 MAX_FEED_BYTES = 2 * 1024 * 1024
+DEFAULT_MIN_LOOKBACK_DAYS = 3
+MAX_LOOKBACK_DAYS = 14
+DEFAULT_DAILY_MAX_NEW = 30
+MAX_CATCHUP_NEW = 90
 SPANISH_MONTHS = {
     1: "ENE", 2: "FEB", 3: "MAR", 4: "ABR", 5: "MAY", 6: "JUN",
     7: "JUL", 8: "AGO", 9: "SEP", 10: "OCT", 11: "NOV", 12: "DIC",
@@ -1426,16 +1430,76 @@ def _build_story_article(group: list[dict], today_str: str) -> dict:
     }
 
 
+def _compute_lookback_window(
+    articles: list[dict],
+    *,
+    now: datetime | None = None,
+    override_days: int | None = None,
+) -> tuple[int, int, int]:
+    """Calcula (dias_sin_actualizar, ventana_rss_dias, max_new_sugerido) según la última fecha publicada."""
+    ref_now = now or datetime.now(timezone.utc)
+    if override_days is not None:
+        missed_days = max(1, min(int(override_days), MAX_LOOKBACK_DAYS))
+    else:
+        latest_date: date | None = None
+        for article in articles:
+            raw_date = str(article.get("date") or "").strip()[:10]
+            if not raw_date:
+                continue
+            try:
+                parsed_date = date.fromisoformat(raw_date)
+            except ValueError:
+                continue
+            if latest_date is None or parsed_date > latest_date:
+                latest_date = parsed_date
+        if latest_date is not None:
+            missed_days = max(1, (ref_now.date() - latest_date).days)
+        else:
+            missed_days = 1
+
+    # Suma 2 días de margen para triangulación (48h) con mínimo de 3 días y tope seguro
+    lookback_days = min(max(missed_days + 2, DEFAULT_MIN_LOOKBACK_DAYS), MAX_LOOKBACK_DAYS)
+    effective_max_new = min(DEFAULT_DAILY_MAX_NEW * max(1, missed_days), MAX_CATCHUP_NEW)
+    return missed_days, lookback_days, effective_max_new
+
+
+def _apply_google_news_window(feed_url: str, lookback_days: int) -> str:
+    """Añade filtro temporal when:Xd a feeds de búsqueda de Google News RSS si aún no lo tienen."""
+    if lookback_days <= 0:
+        return feed_url
+    parts = urlsplit(feed_url)
+    if parts.netloc.lower() != "news.google.com" or not parts.path.startswith("/rss/search"):
+        return feed_url
+    params = parse_qsl(parts.query, keep_blank_values=True)
+    updated_params: list[tuple[str, str]] = []
+    changed = False
+    for key, value in params:
+        if key == "q" and not re.search(r"\bwhen:\d+[hdmy]\b", value, re.IGNORECASE):
+            if " OR " in value:
+                value = f"({value}) when:{lookback_days}d"
+            else:
+                value = f"{value} when:{lookback_days}d"
+            changed = True
+        updated_params.append((key, value))
+    if not changed:
+        return feed_url
+    new_query = urlencode(updated_params, quote_via=quote_plus, safe=":()")
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, new_query, parts.fragment))
+
+
 def fetch_rss_news(
     existing_articles: list[dict],
     max_new: int = 4,
     report: dict | None = None,
+    lookback_days: int | None = None,
 ) -> list[dict]:
     run_report = report if report is not None else {}
     run_report.update({
         "feeds_read": [],
         "feed_failures": [],
         "ingested": 0,
+        "lookback_days": lookback_days,
+        "excluded_stale": [],
         "single_source_groups": [],
         "pending_corroboration": [],
         "excluded_non_geopolitical": [],
@@ -1447,10 +1511,21 @@ def fetch_rss_news(
     })
     existing_titles = {a["title"].strip().lower() for a in existing_articles}
     existing_slugs = {a["slug"] for a in existing_articles}
-    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    now_utc = datetime.now(timezone.utc)
+    today_str = now_utc.strftime("%Y-%m-%d")
+    cutoff_dt = (
+        now_utc - timedelta(days=lookback_days)
+        if lookback_days is not None and lookback_days > 0
+        else None
+    )
     feed_items: list[dict] = []
 
-    for source_name, feed_url in RSS_FEEDS:
+    for source_name, raw_feed_url in RSS_FEEDS:
+        feed_url = (
+            _apply_google_news_window(raw_feed_url, lookback_days)
+            if lookback_days is not None and lookback_days > 0
+            else raw_feed_url
+        )
         try:
             req = urllib.request.Request(
                 feed_url,
@@ -1486,6 +1561,19 @@ def fetch_rss_news(
                     "titular": title,
                     "medio": source_name,
                     "motivo": "El titular ya existe en el archivo.",
+                })
+                continue
+
+            published_at = _parse_published_at(
+                item.findtext("pubDate")
+                or item.findtext("{http://purl.org/dc/elements/1.1/}date")
+            )
+            if cutoff_dt is not None and published_at is not None and published_at < cutoff_dt:
+                run_report["excluded_stale"].append({
+                    "titular": title,
+                    "medio": source_name,
+                    "fecha_publicacion": _datetime_string(published_at),
+                    "motivo": f"Fuera de la ventana temporal ({lookback_days} días).",
                 })
                 continue
 
@@ -1529,10 +1617,7 @@ def fetch_rss_news(
                 "source_name": source_name,
                 "language": detected_lang,
                 "route_to_global": route_to_global,
-                "published_at": _parse_published_at(
-                    item.findtext("pubDate")
-                    or item.findtext("{http://purl.org/dc/elements/1.1/}date")
-                ),
+                "published_at": published_at,
                 "source_country": feed_profile.get("country"),
                 "source_region": feed_profile.get("region"),
                 "publisher_id": feed_profile.get("publisher", slugify(source_name)),
@@ -1762,7 +1847,9 @@ def _write_daily_review(today: str, report: dict, corrections: list[dict]) -> Pa
 
 - Feeds consultados correctamente: {len(report.get('feeds_read', []))}/{len(RSS_FEEDS)}.
 - Feeds con error: {len(report.get('feed_failures', []))}.
+- Ventana temporal RSS aplicada: {f"{report['lookback_days']} días" if report.get('lookback_days') else 'sin límite'}.
 - Artículos RSS válidos ingeridos: {report.get('ingested', 0)}.
+- Artículos RSS descartados por antigüedad: {len(report.get('excluded_stale', []))}.
 - Noticias nuevas propuestas: {len(report.get('added', []))}.
 - Candidatos pendientes por falta de corroboración: {len(report.get('pending_corroboration', []))}.
 - Grupos de reportes del mismo evento: {len(report.get('duplicate_groups', []))}.
@@ -2057,9 +2144,19 @@ def build_region_pages(articles: list[dict]) -> None:
     REGIONS_DIR.mkdir(parents=True, exist_ok=True)
     for region_key, info in REGIONS.items():
         if region_key == "global":
-            es_global = [a for a in articles if not _article_routed_to_global(a) and a["region"] == "global"]
-            non_es_global = [a for a in articles if _article_routed_to_global(a)]
-            region_articles = es_global + non_es_global
+            region_articles = [
+                a for a in articles
+                if _article_routed_to_global(a) or a["region"] == "global"
+            ]
+            region_articles.sort(
+                key=lambda a: (
+                    a.get("date", ""),
+                    1 if not _article_routed_to_global(a) else 0,
+                    a.get("fecha_publicacion") or "",
+                    a.get("slug", ""),
+                ),
+                reverse=True,
+            )
         else:
             region_articles = [
                 a for a in articles
@@ -2507,6 +2604,18 @@ def main() -> None:
         action="store_true",
         help="Sincroniza la barra de navegación en páginas HTML históricas sin modificar su contenido",
     )
+    parser.add_argument(
+        "--days",
+        type=int,
+        default=None,
+        help="Días hacia atrás para la ventana temporal RSS (por defecto se calcula desde la última actualización)",
+    )
+    parser.add_argument(
+        "--max-new",
+        type=int,
+        default=None,
+        help="Máximo de fichas nuevas en este ciclo (por defecto se escala según días sin actualizar)",
+    )
     args = parser.parse_args()
 
     articles = json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -2523,7 +2632,21 @@ def main() -> None:
         region_corrections = _correct_legacy_regions(articles)
         refresh_slugs = {item["slug"] for item in region_corrections}
         dedup_corpus = articles + _archived_dedup_stubs()
-        new_items = fetch_rss_news(dedup_corpus, max_new=30, report=report)
+        missed_days, lookback_days, auto_max_new = _compute_lookback_window(
+            articles,
+            override_days=args.days,
+        )
+        effective_max_new = args.max_new if args.max_new is not None else auto_max_new
+        print(
+            f"[INFO] Ventana RSS automática: {lookback_days} días "
+            f"(días desde última actualización: {missed_days}, tope: {effective_max_new} fichas)."
+        )
+        new_items = fetch_rss_news(
+            dedup_corpus,
+            max_new=effective_max_new,
+            report=report,
+            lookback_days=lookback_days,
+        )
         if new_items or region_corrections:
             corrected_slugs = {item["slug"] for item in region_corrections}
             corrected_articles = [a for a in articles if a["slug"] in corrected_slugs]
