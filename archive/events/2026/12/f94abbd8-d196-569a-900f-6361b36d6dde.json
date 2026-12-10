@@ -1,0 +1,198 @@
+{
+  "event_id": "f94abbd8-d196-569a-900f-6361b36d6dde",
+  "slug": "2026-12-10-iberoamerica-el-lugar-mas-peligroso-para-informar-18-periodistas-asesina",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
+  "original_summary": "El ejercicio del periodismo sigue siendo una profesión de riesgo en muchos países del mundo y, prueba de ello, son los datos que este miércoles ofrece Reporteros sin Fronteras en los que se detalla que 35 periodistas han sido asesinados desde enero de 2026 hasta el 1 de diciembre del presente año, una estadística que aunque es la más baja de las últimas dos décadas, desde la Organización avisan de que se debe a la paralización de conflictos como el de Gaza e insisten en que aun así la represión contra los medios de comunicación no hace más que aumentar. Especial atención merece el caso de Hispanoamérica, donde se han producido 18 de los casos, lo que supone más de... Ver Más",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T09:30:00Z",
+  "published_at": "2026-12-09T09:30:00Z",
+  "updated_at": "2026-12-09T09:30:00Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / EL PAÍS América / ABC Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_97f0a7b951ca",
+      "url": "https://www.france24.com/es/video/20261209-am%C3%A9rica-latina-es-la-regi%C3%B3n-m%C3%A1s-peligrosa-del-mundo-para-los-periodistas-seg%C3%BAn-rsf",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "América Latina es la región más peligrosa del mundo para los periodistas, según RSF",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T18:55:29Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_cf3e611ec259",
+      "url": "https://elpais.com/mexico/2026-12-09/mexico-el-pais-mas-peligroso-para-la-prensa-con-nueve-periodistas-asesinados-en-2026.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS América",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "México, el país más peligroso para la prensa con nueve periodistas asesinados en 2026",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T09:30:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e87a372b3c3e",
+      "url": "https://www.abc.es/internacional/iberoamerica-region-peligrosa-periodistas-asesinatos-2026-20261209184421-nt.html",
+      "publisher_id": "abc",
+      "publisher_name": "ABC Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:abc",
+      "original_title": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T17:44:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_97f0a7b951ca",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_cf3e611ec259",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e87a372b3c3e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Gaza",
+    "México",
+    "Palestina"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Español, EL PAÍS América, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "América Latina es la región más peligrosa del mundo para los periodistas, según RSF",
+      "url": "https://www.france24.com/es/video/20261209-am%C3%A9rica-latina-es-la-regi%C3%B3n-m%C3%A1s-peligrosa-del-mundo-para-los-periodistas-seg%C3%BAn-rsf"
+    },
+    {
+      "medio": "France 24 Español",
+      "titular": "35 muertes, 474 detenciones y Latam como la región más peligrosa para periodistas en 2026, según RSF",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-35-muertes-474-detenciones-y-latam-como-la-regi%C3%B3n-m%C3%A1s-peligrosa-para-periodistas-en-2026-seg%C3%BAn-rsf"
+    },
+    {
+      "medio": "France 24 Español",
+      "titular": "Artur Romeu: \"La violencia contra periodistas en México es una dinámica sistémica instalada\"",
+      "url": "https://www.france24.com/es/video/20261209-artur-romeu-la-violencia-contra-periodistas-en-m%C3%A9xico-es-una-din%C3%A1mica-sist%C3%A9mica-instalada"
+    },
+    {
+      "medio": "EL PAÍS América",
+      "titular": "México, el país más peligroso para la prensa con nueve periodistas asesinados en 2026",
+      "url": "https://elpais.com/mexico/2026-12-09/mexico-el-pais-mas-peligroso-para-la-prensa-con-nueve-periodistas-asesinados-en-2026.html"
+    },
+    {
+      "medio": "ABC Internacional",
+      "titular": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
+      "url": "https://www.abc.es/internacional/iberoamerica-region-peligrosa-periodistas-asesinatos-2026-20261209184421-nt.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Español",
+      "titular": "América Latina es la región más peligrosa del mundo para los periodistas, según RSF",
+      "url": "https://www.france24.com/es/video/20261209-am%C3%A9rica-latina-es-la-regi%C3%B3n-m%C3%A1s-peligrosa-del-mundo-para-los-periodistas-seg%C3%BAn-rsf"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "EL PAÍS América",
+      "titular": "México, el país más peligroso para la prensa con nueve periodistas asesinados en 2026",
+      "url": "https://elpais.com/mexico/2026-12-09/mexico-el-pais-mas-peligroso-para-la-prensa-con-nueve-periodistas-asesinados-en-2026.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a poder, alianzas o soberanía, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

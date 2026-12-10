@@ -1,0 +1,329 @@
+{
+  "event_id": "50285d2b-7524-5676-8f1f-c88c993a6e58",
+  "slug": "2026-12-10-zelensky-says-trump-administration-doesnt-want-ukraine-to-win-the-war-be",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+  "original_summary": "The Trump administration does not want Ukraine to win its war with Russia. The U.S. understands that if we win, Russia loses, and it doesn’t know what would come next. Trump’s team believes that letting us win this war would amount to escalation. That’s why we have always strongly supported a ceasefire: it would mean no one won. For us, preserving our country and our people is already a victory.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T03:38:55Z",
+  "published_at": "2026-12-09T03:38:55Z",
+  "updated_at": "2026-12-09T03:38:55Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / New York Times World / BBC World / Euronews / Meduza / The Hindu International / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_ea09327f7c47",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T12:20:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_bb1bffedab55",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T03:38:55Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_93d435af5717",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T19:25:51Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4f57d0e5ed53",
+      "url": "https://www.euronews.com/video/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T08:13:31Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_449d4961d000",
+      "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T13:14:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_24ce98477af1",
+      "url": "https://www.thehindu.com/news/international/russian-military-claims-troops-are-closing-in-on-major-ukrainian-city-as-putin-vows-more-advances/article71797017.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Russian military claims troops are closing in on major Ukrainian city as Putin vows more advances",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T17:40:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7249b7b408f3",
+      "url": "http://www.africanews.com/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T08:13:37Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_ea09327f7c47",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_bb1bffedab55",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_93d435af5717",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4f57d0e5ed53",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_449d4961d000",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_24ce98477af1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7249b7b408f3",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Polonia",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Associated Press World, New York Times World, BBC World, Euronews, Meduza, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war - AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5"
+    },
+    {
+      "medio": "New York Times World",
+      "titular": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
+    },
+    {
+      "medio": "BBC World",
+      "titular": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+      "url": "https://www.euronews.com/video/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins"
+    },
+    {
+      "medio": "Meduza",
+      "titular": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+      "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Russian military claims troops are closing in on major Ukrainian city as Putin vows more advances",
+      "url": "https://www.thehindu.com/news/international/russian-military-claims-troops-are-closing-in-on-major-ukrainian-city-as-putin-vows-more-advances/article71797017.ece"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+      "url": "http://www.africanews.com/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Associated Press World",
+      "titular": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war - AP News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "New York Times World",
+      "titular": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
