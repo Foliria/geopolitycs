@@ -1,0 +1,152 @@
+{
+  "event_id": "ccf7d7e7-0284-5a89-af62-0893b1e0d070",
+  "slug": "2026-12-10-nueva-era-en-israel-eisenkot-fue-votado-primer-ministro-tras-una-agitada",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Nueva era en Israel: Eisenkot fue votado primer ministro tras una agitada sesión parlamentaria y destronó a Netanyahu",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Nueva era en Israel: Eisenkot fue votado primer ministro tras una agitada sesión parlamentaria y destronó a Netanyahu",
+  "original_summary": "El exjefe del Estado Mayor asumirá al frente de una coalición de 24 ministros que reúne a la derecha, el centro, la izquierda y sectores ultraortodoxos",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-10T17:10:17Z",
+  "published_at": "2026-12-10T17:10:17Z",
+  "updated_at": "2026-12-10T17:10:17Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · La Nación Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_b140edef46ac",
+      "url": "https://www.lanacion.com.ar/el-mundo/el-parlamento-de-israel-vota-si-gadi-eisenkot-se-convierte-en-primer-ministro-y-pone-fin-a-la-era-nid10122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Nueva era en Israel: Eisenkot fue votado primer ministro tras una agitada sesión parlamentaria y destronó a Netanyahu",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T20:56:16Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c640236dc2d2",
+      "url": "https://elcomercio.pe/mundo/eeuu/trump-dice-que-gadi-eisenkot-sera-un-excelente-primer-ministro-de-israel-estados-unidos-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Trump dice que Gadi Eisenkot será un “excelente” primer ministro de Israel",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T17:10:17Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_b140edef46ac",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c640236dc2d2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Nueva era en Israel: Eisenkot fue votado primer ministro tras una agitada sesión parlamentaria y destronó a Netanyahu",
+      "url": "https://www.lanacion.com.ar/el-mundo/el-parlamento-de-israel-vota-si-gadi-eisenkot-se-convierte-en-primer-ministro-y-pone-fin-a-la-era-nid10122026/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Trump dice que Gadi Eisenkot será un “excelente” primer ministro de Israel",
+      "url": "https://elcomercio.pe/mundo/eeuu/trump-dice-que-gadi-eisenkot-sera-un-excelente-primer-ministro-de-israel-estados-unidos-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "La Nación Mundo",
+      "titular": "Nueva era en Israel: Eisenkot fue votado primer ministro tras una agitada sesión parlamentaria y destronó a Netanyahu",
+      "url": "https://www.lanacion.com.ar/el-mundo/el-parlamento-de-israel-vota-si-gadi-eisenkot-se-convierte-en-primer-ministro-y-pone-fin-a-la-era-nid10122026/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Trump dice que Gadi Eisenkot será un “excelente” primer ministro de Israel",
+      "url": "https://elcomercio.pe/mundo/eeuu/trump-dice-que-gadi-eisenkot-sera-un-excelente-primer-ministro-de-israel-estados-unidos-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

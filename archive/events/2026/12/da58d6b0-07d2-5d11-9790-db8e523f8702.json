@@ -1,0 +1,159 @@
+{
+  "event_id": "da58d6b0-07d2-5d11-9790-db8e523f8702",
+  "slug": "2026-12-10-gaza-le-piogge-invernali-allagano-i-campi-profughi-14-milioni-a-rischio",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Gaza, le piogge invernali allagano i campi profughi: 1,4 milioni a rischio",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Gaza, le piogge invernali allagano i campi profughi: 1,4 milioni a rischio",
+  "original_summary": "Dopo le forti piogge che hanno allagato i campi per sfollati di Gaza, 1,4 milioni di palestinesi affrontano rifugi distrutti e crescenti rischi per la salute, spingendo l'ONU a chiedere interventi urgenti.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-08T18:29:22Z",
+  "published_at": "2026-12-08T18:29:22Z",
+  "updated_at": "2026-12-08T18:29:22Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / Euronews Italiano",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_7372a3ad742b",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Crolla muro su una tenda a Gaza, morto un bambino",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T05:39:50Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2e924fc9a675",
+      "url": "https://it.euronews.com/video/2026/12/09/gaza-le-piogge-invernali-allagano-i-campi-profughi-14-milioni-a-rischio",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Gaza, le piogge invernali allagano i campi profughi: 1,4 milioni a rischio",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T07:43:16Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_7372a3ad742b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2e924fc9a675",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Gaza",
+    "ONU",
+    "Palestina"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Crolla muro su una tenda a Gaza, morto un bambino",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Gaza, le piogge invernali allagano i campi profughi: 1,4 milioni a rischio",
+      "url": "https://it.euronews.com/video/2026/12/09/gaza-le-piogge-invernali-allagano-i-campi-profughi-14-milioni-a-rischio"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Gaza, il nuovo telone da 142 dollari non basta: le tende degli sfollati si allagano ogni inverno",
+      "url": "https://it.euronews.com/2026/12/08/gaza-il-nuovo-telone-da-142-dollari-non-basta-le-tende-degli-sfollati-si-allagano-ogni-inv"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Crolla muro su una tenda a Gaza, morto un bambino",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Italiano",
+      "titular": "Gaza, le piogge invernali allagano i campi profughi: 1,4 milioni a rischio",
+      "url": "https://it.euronews.com/video/2026/12/09/gaza-le-piogge-invernali-allagano-i-campi-profughi-14-milioni-a-rischio"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

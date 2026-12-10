@@ -1,0 +1,137 @@
+{
+  "event_id": "80664a3b-5d06-57cf-9ad0-a12b01613d26",
+  "slug": "2026-12-10-bei-moglichem-shutdown-trump-droht-mit-truppenabzug-aus-europa",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+  "original_summary": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-08T04:14:24Z",
+  "published_at": "2026-12-08T04:14:24Z",
+  "updated_at": "2026-12-08T04:14:24Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Tagesschau Ausland / SRF International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_32efece902b4",
+      "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T06:03:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_167109eb2add",
+      "url": "https://www.srf.ch/news/international/usa/streit-um-us-haushalt-trump-droht-bei-shutdown-mit-truppenabzug-aus-europa",
+      "publisher_id": "srf",
+      "publisher_name": "SRF International",
+      "author": null,
+      "source_country": "CH",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:srf",
+      "original_title": "Streit um US-Haushalt – Trump droht bei Shutdown mit Truppenabzug aus Europa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T04:14:24Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_32efece902b4",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_167109eb2add",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+      "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "Streit um US-Haushalt – Trump droht bei Shutdown mit Truppenabzug aus Europa",
+      "url": "https://www.srf.ch/news/international/usa/streit-um-us-haushalt-trump-droht-bei-shutdown-mit-truppenabzug-aus-europa"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

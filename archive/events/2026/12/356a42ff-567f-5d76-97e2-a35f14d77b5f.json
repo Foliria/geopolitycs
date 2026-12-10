@@ -1,0 +1,162 @@
+{
+  "event_id": "356a42ff-567f-5d76-97e2-a35f14d77b5f",
+  "slug": "2026-12-10-israilin-yeni-hukumetinde-kimler-yer-alyor",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "İsrail'in yeni hükümetinde kimler yer alıyor?",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "tr",
+  "route_to_global": true,
+  "original_headline": "İsrail'in yeni hükümetinde kimler yer alıyor?",
+  "original_summary": "İsrail'in yeni başbakanı olan Eisenkot, uzun yıllardır ülke siyasetinin en etkili isimlerinden biri olan Binyamin Netanyahu'yu görevden uzaklaştırma hedefi etrafında birleşen, soldan sağa uzanan geniş bir koalisyona liderlik ediyor.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-10T17:32:39Z",
+  "published_at": "2026-12-10T17:32:39Z",
+  "updated_at": "2026-12-10T17:32:39Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Türkçe / Euronews Türkçe",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_b833b2e028b5",
+      "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Türkçe",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T21:14:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e84b81f427aa",
+      "url": "https://tr.euronews.com/2026/12/10/netanyahunun-yerini-alabilecek-yeni-hukumet-icin-israil-parlamentosunda-guven-oylamasi-bas",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Türkçe",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "İsrail parlamentosunda Eisenkot hükümeti için güven oylaması",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T17:32:39Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_b833b2e028b5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e84b81f427aa",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Türkçe",
+      "titular": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+      "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Türkçe",
+      "titular": "İsrail'de hükümeti kuran Gadi Eisenkot kimdir?",
+      "url": "https://www.bbc.com/turkce/articles/cq3987zm19lgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Türkçe",
+      "titular": "İsrail'in yeni hükümetinde kimler yer alıyor?",
+      "url": "https://www.bbc.com/turkce/articles/c3j4rgqvgx19o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "Euronews Türkçe",
+      "titular": "İsrail parlamentosunda Eisenkot hükümeti için güven oylaması",
+      "url": "https://tr.euronews.com/2026/12/10/netanyahunun-yerini-alabilecek-yeni-hukumet-icin-israil-parlamentosunda-guven-oylamasi-bas"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Türkçe",
+      "titular": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+      "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Türkçe",
+      "titular": "İsrail parlamentosunda Eisenkot hükümeti için güven oylaması",
+      "url": "https://tr.euronews.com/2026/12/10/netanyahunun-yerini-alabilecek-yeni-hukumet-icin-israil-parlamentosunda-guven-oylamasi-bas"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

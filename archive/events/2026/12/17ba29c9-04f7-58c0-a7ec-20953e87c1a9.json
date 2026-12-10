@@ -1,0 +1,154 @@
+{
+  "event_id": "17ba29c9-04f7-58c0-a7ec-20953e87c1a9",
+  "slug": "2026-12-10-uk-a2a18481c6",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "uk",
+  "route_to_global": true,
+  "original_headline": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
+  "original_summary": "Володимир Зеленський заявив в інтерв'ю американському виданню Politico, що адміністрація президента США Дональда Трампа не прагне перемоги України у війні з Росією. Ці слова продовжили серію доволі різких заяв українського лідера про політику Білого дому щодо Києва.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T14:35:00Z",
+  "published_at": "2026-12-09T14:35:00Z",
+  "updated_at": "2026-12-09T14:35:00Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Ukrainian / DW Ukrainian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_c38a4342db5a",
+      "url": "https://www.bbc.com/ukrainian/articles/cq62pr1gkv7do?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Ukrainian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T14:35:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3dfb3bbddc52",
+      "url": "https://www.dw.com/uk/рубіо-назвав-невдячною-заяву-зеленського-про-позицію-сша/a-80185205?maca=ukr-rss-ukr-all-1496-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Ukrainian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Рубіо назвав \"невдячною\" заяву Зеленського про позицію США",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T19:59:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_c38a4342db5a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3dfb3bbddc52",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
+      "url": "https://www.bbc.com/ukrainian/articles/cq62pr1gkv7do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Ukrainian",
+      "titular": "Рубіо назвав \"невдячною\" заяву Зеленського про позицію США",
+      "url": "https://www.dw.com/uk/рубіо-назвав-невдячною-заяву-зеленського-про-позицію-сша/a-80185205?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Ukrainian",
+      "titular": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
+      "url": "https://www.bbc.com/ukrainian/articles/cq62pr1gkv7do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Ukrainian",
+      "titular": "Рубіо назвав \"невдячною\" заяву Зеленського про позицію США",
+      "url": "https://www.dw.com/uk/рубіо-назвав-невдячною-заяву-зеленського-про-позицію-сша/a-80185205?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

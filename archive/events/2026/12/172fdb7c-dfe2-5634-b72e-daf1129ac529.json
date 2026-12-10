@@ -1,0 +1,178 @@
+{
+  "event_id": "172fdb7c-dfe2-5634-b72e-daf1129ac529",
+  "slug": "2026-12-10-marco-rubio-espera-un-reajuste-de-las-relaciones-con-el-nuevo-gobierno-d",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
+  "original_summary": "El secretario de Estado de Estados Unidos, Marco Rubio, dijo este miércoles que espera un “reajuste de las relaciones” con España cuando tome posesión el nuevo Gobierno surgido de las últimas elecciones en las que resultó vencedor el Partido Popular (PP).",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T19:53:47Z",
+  "published_at": "2026-12-09T19:53:47Z",
+  "updated_at": "2026-12-09T19:53:47Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · EL PAÍS Internacional / 20minutos Internacional / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_59f2a26e7c58",
+      "url": "https://elpais.com/internacional/2026-12-09/marco-rubio-espera-una-recalibracion-de-las-relaciones-de-ee-uu-con-espana-tras-las-elecciones.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Marco Rubio espera una “recalibración” de las relaciones de EE UU con España tras las elecciones",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T19:53:47Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d70440fe3ea7",
+      "url": "https://www.20minutos.es/internacional/marco-rubio-espera-reiniciar-mejorar-las-relaciones-con-nuevo-gobierno-espana_7071542_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "Marco Rubio espera \"reiniciar y mejorar las relaciones\" de EEUU con el nuevo Gobierno de España",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T08:24:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a7d25b8d81e6",
+      "url": "https://elcomercio.pe/mundo/eeuu/marco-rubio-espera-un-reajuste-de-las-relaciones-con-el-nuevo-gobierno-de-espana-estados-unidos-alberto-nunez-feijoo-partido-popular-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T22:17:24Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_59f2a26e7c58",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d70440fe3ea7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a7d25b8d81e6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "España",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de EL PAÍS Internacional, 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "Marco Rubio espera una “recalibración” de las relaciones de EE UU con España tras las elecciones",
+      "url": "https://elpais.com/internacional/2026-12-09/marco-rubio-espera-una-recalibracion-de-las-relaciones-de-ee-uu-con-espana-tras-las-elecciones.html"
+    },
+    {
+      "medio": "20minutos Internacional",
+      "titular": "Marco Rubio espera \"reiniciar y mejorar las relaciones\" de EEUU con el nuevo Gobierno de España",
+      "url": "https://www.20minutos.es/internacional/marco-rubio-espera-reiniciar-mejorar-las-relaciones-con-nuevo-gobierno-espana_7071542_0.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
+      "url": "https://elcomercio.pe/mundo/eeuu/marco-rubio-espera-un-reajuste-de-las-relaciones-con-el-nuevo-gobierno-de-espana-estados-unidos-alberto-nunez-feijoo-partido-popular-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
