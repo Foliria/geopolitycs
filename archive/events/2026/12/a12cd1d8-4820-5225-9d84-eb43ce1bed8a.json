@@ -1,0 +1,230 @@
+{
+  "event_id": "a12cd1d8-4820-5225-9d84-eb43ce1bed8a",
+  "slug": "2026-12-10-el-regimen-de-corea-del-norte-disparo-varios-misiles-de-corto-alcance-po",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
+  "original_summary": "El Estado Mayor surcoreano informó que los proyectiles partieron desde la zona capitalina hacia las aguas orientales y que las fuerzas armadas reforzaron su vigilancia tras la nueva prueba militar",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T08:54:00Z",
+  "published_at": "2026-12-09T08:54:00Z",
+  "updated_at": "2026-12-09T08:54:00Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews Español / Infobae Mundo / El Comercio Mundo / RPP Perú Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_87ccd4a2e6e7",
+      "url": "https://es.euronews.com/2026/12/09/corea-del-norte-lanza-al-menos-un-misil-no-identificado-al-mar-de-japon-segun-seul",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Corea del Norte lanza al menos un misil no identificado al mar de Japón, según Seúl",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T08:54:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1334246007eb",
+      "url": "https://www.infobae.com/america/mundo/2026/12/10/el-regimen-de-corea-del-norte-disparo-varios-misiles-de-corto-alcance-por-segundo-dia-consecutivo/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T13:18:15Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ef12a6176ff6",
+      "url": "https://elcomercio.pe/mundo/asia/corea-del-norte-afirma-que-conservara-sus-armas-nucleares-en-cualquier-circunstancia-kim-yo-jong-kim-jong-un-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Corea del Norte afirma que conservará sus armas nucleares “en cualquier circunstancia”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T14:50:56Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d9476821bbc1",
+      "url": "https://rpp.pe/mundo/asia/corea-del-norte-lanzo-varios-misiles-balisticos-de-corto-alcance-hacia-el-mar-de-japon-noticia-1721979",
+      "publisher_id": "rpp",
+      "publisher_name": "RPP Perú Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rpp",
+      "original_title": "Corea del Norte lanzó varios misiles balísticos de corto alcance hacia el mar de Japón",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T16:11:51Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_87ccd4a2e6e7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1334246007eb",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ef12a6176ff6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d9476821bbc1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Corea del Norte",
+    "Corea del Sur",
+    "Estados Unidos",
+    "Japón",
+    "ONU"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Euronews Español, Infobae Mundo, El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews Español",
+      "titular": "Corea del Norte lanza al menos un misil no identificado al mar de Japón, según Seúl",
+      "url": "https://es.euronews.com/2026/12/09/corea-del-norte-lanza-al-menos-un-misil-no-identificado-al-mar-de-japon-segun-seul"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
+      "url": "https://www.infobae.com/america/mundo/2026/12/10/el-regimen-de-corea-del-norte-disparo-varios-misiles-de-corto-alcance-por-segundo-dia-consecutivo/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Corea del Norte afirma que conservará sus armas nucleares “en cualquier circunstancia”",
+      "url": "https://elcomercio.pe/mundo/asia/corea-del-norte-afirma-que-conservara-sus-armas-nucleares-en-cualquier-circunstancia-kim-yo-jong-kim-jong-un-noticia/"
+    },
+    {
+      "medio": "RPP Perú Mundo",
+      "titular": "Corea del Norte lanzó varios misiles balísticos de corto alcance hacia el mar de Japón",
+      "url": "https://rpp.pe/mundo/asia/corea-del-norte-lanzo-varios-misiles-balisticos-de-corto-alcance-hacia-el-mar-de-japon-noticia-1721979"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Euronews Español",
+      "titular": "Corea del Norte lanza al menos un misil no identificado al mar de Japón, según Seúl",
+      "url": "https://es.euronews.com/2026/12/09/corea-del-norte-lanza-al-menos-un-misil-no-identificado-al-mar-de-japon-segun-seul"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Infobae Mundo",
+      "titular": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
+      "url": "https://www.infobae.com/america/mundo/2026/12/10/el-regimen-de-corea-del-norte-disparo-varios-misiles-de-corto-alcance-por-segundo-dia-consecutivo/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

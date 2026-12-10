@@ -1,0 +1,230 @@
+{
+  "event_id": "31fd77c1-c0da-56c2-8afe-0c0b63fdfd54",
+  "slug": "2026-12-10-la-onu-pide-a-ecuador-restituir-los-derechos-politicos-de-rafael-correa",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+  "original_summary": "El Comité de Derechos Humanos de Naciones Unidas concluyó en un dictamen publicado este martes 8 de diciembre que el Estado ecuatoriano vulneró los derechos del expresidente de izquierda Rafael Correa y pidió revisar el proceso judicial por el que fue condenado a ocho años de prisión e inhabilitado políticamente. El organismo también instó a restablecer sus derechos políticos y el pago de su pensión vitalicia.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-08T18:37:05Z",
+  "published_at": "2026-12-08T18:37:05Z",
+  "updated_at": "2026-12-08T18:37:05Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Derechos humanos y gobernanza"
+  ],
+  "event_type": "",
+  "tags": [
+    "Derechos humanos y gobernanza"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 América Latina / La Nación Mundo / El Comercio Mundo / RPP Perú Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_d4dc51bdb8be",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-rafael-correa-un-dictamen-de-la-onu-le-permitir%C3%A1-volver-al-frente-pol%C3%ADtico-en-ecuador",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 América Latina",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Rafael Correa: ¿un dictamen de la ONU le permitirá volver al frente político en Ecuador?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T00:42:01Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e2118a59960e",
+      "url": "https://www.lanacion.com.ar/el-mundo/ecuador-la-onu-pidio-revisar-la-sentencia-contra-el-expresidente-rafael-correa-y-restablecer-sus-nid09122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Ecuador: la ONU pidió revisar la sentencia contra el expresidente Rafael Correa y restablecer sus derechos políticos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T14:39:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_9eba43c842a1",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/ecuador-onu-falla-a-favor-del-expresidente-rafael-correa-quien-celebra-el-recuperar-sus-derechos-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "ONU falla a favor del expresidente Rafael Correa, quien celebra el recuperar sus derechos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T00:26:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b799a99b01f8",
+      "url": "https://rpp.pe/mundo/latinoamerica/onu-falla-a-favor-del-expresidente-rafael-correa-y-ordena-a-ecuador-restituir-sus-derechos-politicos-noticia-1721845",
+      "publisher_id": "rpp",
+      "publisher_name": "RPP Perú Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rpp",
+      "original_title": "ONU falla a favor del expresidente Rafael Correa y ordena a Ecuador restituir sus derechos políticos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T18:40:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_d4dc51bdb8be",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e2118a59960e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_9eba43c842a1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b799a99b01f8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Ecuador",
+    "ONU"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 América Latina, La Nación Mundo, El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 América Latina",
+      "titular": "Rafael Correa: ¿un dictamen de la ONU le permitirá volver al frente político en Ecuador?",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-rafael-correa-un-dictamen-de-la-onu-le-permitir%C3%A1-volver-al-frente-pol%C3%ADtico-en-ecuador"
+    },
+    {
+      "medio": "France 24 América Latina",
+      "titular": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena"
+    },
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Ecuador: la ONU pidió revisar la sentencia contra el expresidente Rafael Correa y restablecer sus derechos políticos",
+      "url": "https://www.lanacion.com.ar/el-mundo/ecuador-la-onu-pidio-revisar-la-sentencia-contra-el-expresidente-rafael-correa-y-restablecer-sus-nid09122026/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "ONU falla a favor del expresidente Rafael Correa, quien celebra el recuperar sus derechos",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/ecuador-onu-falla-a-favor-del-expresidente-rafael-correa-quien-celebra-el-recuperar-sus-derechos-ultimas-noticia/"
+    },
+    {
+      "medio": "RPP Perú Mundo",
+      "titular": "ONU falla a favor del expresidente Rafael Correa y ordena a Ecuador restituir sus derechos políticos",
+      "url": "https://rpp.pe/mundo/latinoamerica/onu-falla-a-favor-del-expresidente-rafael-correa-y-ordena-a-ecuador-restituir-sus-derechos-politicos-noticia-1721845"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 América Latina",
+      "titular": "Rafael Correa: ¿un dictamen de la ONU le permitirá volver al frente político en Ecuador?",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-rafael-correa-un-dictamen-de-la-onu-le-permitir%C3%A1-volver-al-frente-pol%C3%ADtico-en-ecuador"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Nación Mundo",
+      "titular": "Ecuador: la ONU pidió revisar la sentencia contra el expresidente Rafael Correa y restablecer sus derechos políticos",
+      "url": "https://www.lanacion.com.ar/el-mundo/ecuador-la-onu-pidio-revisar-la-sentencia-contra-el-expresidente-rafael-correa-y-restablecer-sus-nid09122026/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

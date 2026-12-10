@@ -1,0 +1,152 @@
+{
+  "event_id": "f525de53-0ce5-57a4-993f-c7822582dda0",
+  "slug": "2026-12-10-presidente-paraguayo-asegura-que-no-tuvo-injerencia-en-escandalo-bancari",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
+  "original_summary": "El presidente paraguayo Pedro Alliana negó haber intervenido en el escándalo financiero de Ueno Bank durante su primera aparición pública en una festividad religiosa, donde recibió abucheos. La crisis bancaria afectó a cientos de miles de ahorristas y derivó en la destitución y encarcelamiento de su antecesor, Santiago Peña.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-08T19:00:00Z",
+  "published_at": "2026-12-08T19:00:00Z",
+  "updated_at": "2026-12-08T19:00:00Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Comercio Mundo / RPP Perú Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_ef6db2f1162a",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/presidente-paraguayo-pedro-alliana-asegura-que-no-tuvo-injerencia-en-escandalo-bancario-en-medio-de-abucheos-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T23:40:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_dbb1d15e15c5",
+      "url": "https://rpp.pe/mundo/latinoamerica/el-presidente-de-paraguay-pide-perdon-por-el-caso-ueno-bank-y-promete-soluciones-noticia-1721849",
+      "publisher_id": "rpp",
+      "publisher_name": "RPP Perú Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rpp",
+      "original_title": "El presidente de Paraguay pide \"perdón\" por el caso Ueno bank y promete soluciones",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T19:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_ef6db2f1162a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_dbb1d15e15c5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Paraguay"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/presidente-paraguayo-pedro-alliana-asegura-que-no-tuvo-injerencia-en-escandalo-bancario-en-medio-de-abucheos-ultimas-noticia/"
+    },
+    {
+      "medio": "RPP Perú Mundo",
+      "titular": "El presidente de Paraguay pide \"perdón\" por el caso Ueno bank y promete soluciones",
+      "url": "https://rpp.pe/mundo/latinoamerica/el-presidente-de-paraguay-pide-perdon-por-el-caso-ueno-bank-y-promete-soluciones-noticia-1721849"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Comercio Mundo",
+      "titular": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/presidente-paraguayo-pedro-alliana-asegura-que-no-tuvo-injerencia-en-escandalo-bancario-en-medio-de-abucheos-ultimas-noticia/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RPP Perú Mundo",
+      "titular": "El presidente de Paraguay pide \"perdón\" por el caso Ueno bank y promete soluciones",
+      "url": "https://rpp.pe/mundo/latinoamerica/el-presidente-de-paraguay-pide-perdon-por-el-caso-ueno-bank-y-promete-soluciones-noticia-1721849"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

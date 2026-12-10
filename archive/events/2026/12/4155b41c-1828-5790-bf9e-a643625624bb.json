@@ -1,0 +1,199 @@
+{
+  "event_id": "4155b41c-1828-5790-bf9e-a643625624bb",
+  "slug": "2026-12-10-putin-acusa-a-europa-de-arrastrar-a-sus-pueblos-a-una-guerra-de-aniquila",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
+  "original_summary": "El presidente de Rusia, Vladimir Putin, ha avisado este jueves de que los gobiernos europeos parecen empeñados en arrastrar a toda su población a una \"guerra de aniquilación\" contra Moscú por su partidismo hacia Ucrania a pesar de que, ha reiterado el mandatario, su país no representa amenaza alguna para ellos.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-10T10:45:09Z",
+  "published_at": "2026-12-10T10:45:09Z",
+  "updated_at": "2026-12-10T10:45:09Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Mundo Internacional / Europa Press Internacional / RPP Perú Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_2ad2f685fe4a",
+      "url": "https://www.elmundo.es/internacional/2026/12/10/6b1a792e21efa095508b4571.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "Vladimir Putin promete blindar Kaliningrado y alimenta el bulo de un complot franco-británico contra Rusia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T15:25:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_474c883c51d8",
+      "url": "https://www.europapress.es/internacional/noticia-putin-acusa-europa-arrastrar-pueblos-guerra-aniquilacion-ucrania-motivo-alguno-20261210143214.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:europapress",
+      "original_title": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T13:32:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c324c4ddde22",
+      "url": "https://rpp.pe/mundo/actualidad/zelenski-denuncia-que-rusia-planea-desplegar-40-000-soldados-en-kaliningrado-noticia-1722130",
+      "publisher_id": "rpp",
+      "publisher_name": "RPP Perú Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rpp",
+      "original_title": "Zelenski denuncia que Rusia planea desplegar 40 000 soldados en Kaliningrado",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T17:07:47Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_2ad2f685fe4a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_474c883c51d8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c324c4ddde22",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Lituania",
+    "Polonia",
+    "Reino Unido",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Mundo Internacional, Europa Press Internacional, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "Vladimir Putin promete blindar Kaliningrado y alimenta el bulo de un complot franco-británico contra Rusia",
+      "url": "https://www.elmundo.es/internacional/2026/12/10/6b1a792e21efa095508b4571.html"
+    },
+    {
+      "medio": "Europa Press Internacional",
+      "titular": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
+      "url": "https://www.europapress.es/internacional/noticia-putin-acusa-europa-arrastrar-pueblos-guerra-aniquilacion-ucrania-motivo-alguno-20261210143214.html"
+    },
+    {
+      "medio": "RPP Perú Mundo",
+      "titular": "Zelenski denuncia que Rusia planea desplegar 40 000 soldados en Kaliningrado",
+      "url": "https://rpp.pe/mundo/actualidad/zelenski-denuncia-que-rusia-planea-desplegar-40-000-soldados-en-kaliningrado-noticia-1722130"
+    },
+    {
+      "medio": "RPP Perú Mundo",
+      "titular": "Vladímir Putin sobre el fin de la guerra: “Cuando liberemos Donetsk, pensaremos qué hacer a continuación”",
+      "url": "https://rpp.pe/mundo/rusia/vladimir-putin-sobre-el-fin-de-la-guerra-cuando-liberemos-donetsk-pensaremos-que-hacer-a-continuacion-noticia-1722071"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Mundo Internacional",
+      "titular": "Vladimir Putin promete blindar Kaliningrado y alimenta el bulo de un complot franco-británico contra Rusia",
+      "url": "https://www.elmundo.es/internacional/2026/12/10/6b1a792e21efa095508b4571.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Europa Press Internacional",
+      "titular": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
+      "url": "https://www.europapress.es/internacional/noticia-putin-acusa-europa-arrastrar-pueblos-guerra-aniquilacion-ucrania-motivo-alguno-20261210143214.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

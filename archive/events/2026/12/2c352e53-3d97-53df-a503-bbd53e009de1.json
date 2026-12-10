@@ -1,0 +1,159 @@
+{
+  "event_id": "2c352e53-3d97-53df-a503-bbd53e009de1",
+  "slug": "2026-12-10-coca-cola-2026",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+  "original_summary": "Президент России Владимир Путин провел ежегодную пресс-конференцию, совмещенную с «прямой линией». Он не назвал сроков окончания войне в Украине, несколько раз упомянул фальшивую «стенограмму» разговора Эмманюэля Макрона и Энди Бернема, похвалил Иосифа Сталина и заявил, что президент США Дональд Трамп просил его не передавать российские активы Coca-Cola под внешнее управление.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T12:03:14Z",
+  "published_at": "2026-12-09T12:03:14Z",
+  "updated_at": "2026-12-09T12:03:14Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / BBC Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_40f65c9ff08e",
+      "url": "https://meduza.io/news/2026/12/10/rossiya-naraschivaet-voennuyu-gruppirovku-v-kaliningrade-zayavil-zelenskiy",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Россия наращивает военную группировку в Калининграде, заявил Зеленский",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T15:38:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1a6189bb5eaf",
+      "url": "https://www.bbc.com/russian/articles/cmx20j7zlwx2o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T16:06:25Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_40f65c9ff08e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1a6189bb5eaf",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "Россия наращивает военную группировку в Калининграде, заявил Зеленский",
+      "url": "https://meduza.io/news/2026/12/10/rossiya-naraschivaet-voennuyu-gruppirovku-v-kaliningrade-zayavil-zelenskiy"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+      "url": "https://www.bbc.com/russian/articles/cmx20j7zlwx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "«Они не хотят победы Украины». Зеленский все резче отзывается о политике Трампа — вот что он говорил в последние дни",
+      "url": "https://www.bbc.com/russian/articles/cwzd922509e1o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Meduza Russian",
+      "titular": "Россия наращивает военную группировку в Калининграде, заявил Зеленский",
+      "url": "https://meduza.io/news/2026/12/10/rossiya-naraschivaet-voennuyu-gruppirovku-v-kaliningrade-zayavil-zelenskiy"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC Russian",
+      "titular": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+      "url": "https://www.bbc.com/russian/articles/cmx20j7zlwx2o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
