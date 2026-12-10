@@ -10,6 +10,7 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import re
@@ -30,6 +31,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from eje_global import ARCHIVE_DIR
+from eje_global.ai.language import _normalize_code as normalize_lang_code
 from eje_global.ai.language import detect_item_language, should_route_to_global
 from eje_global.archive.store import ArchiveStore
 from eje_global.archive.writer import rebuild_articles_projection, upsert_event_from_article
@@ -45,8 +47,8 @@ SITE_URL = "https://geopolitycs.com"
 MAX_FEED_BYTES = 2 * 1024 * 1024
 DEFAULT_MIN_LOOKBACK_DAYS = 3
 MAX_LOOKBACK_DAYS = 14
-DEFAULT_DAILY_MAX_NEW = 30
-MAX_CATCHUP_NEW = 90
+DEFAULT_DAILY_MAX_NEW = 45
+MAX_CATCHUP_NEW = 100
 SPANISH_MONTHS = {
     1: "ENE", 2: "FEB", 3: "MAR", 4: "ABR", 5: "MAY", 6: "JUN",
     7: "JUL", 8: "AGO", 9: "SEP", 10: "OCT", 11: "NOV", 12: "DIC",
@@ -139,6 +141,72 @@ RSS_FEEDS = [
     ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
     ("Middle East Eye", "https://www.middleeasteye.net/rss"),
     ("Africanews", "https://www.africanews.com/feed/rss"),
+    # --- Ampliación prioritaria en español (medios europeos, latinoamericanos y agencias) ---
+    ("RFI Español", "https://www.rfi.fr/es/rss"),
+    ("Euronews Español", "https://es.euronews.com/rss?level=theme&name=news"),
+    ("El Mundo Internacional", "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml"),
+    ("La Vanguardia Internacional", "https://www.lavanguardia.com/rss/internacional.xml"),
+    ("elDiario.es Internacional", "https://www.eldiario.es/rss/internacional/"),
+    ("20minutos Internacional", "https://www.20minutos.es/rss/internacional/"),
+    ("Europa Press Internacional", "https://www.europapress.es/rss/rss.aspx?ch=00069"),
+    ("BBC Mundo América Latina", "https://feeds.bbci.co.uk/mundo/america_latina/rss.xml"),
+    ("France 24 América Latina", "https://www.france24.com/es/am%C3%A9rica-latina/rss"),
+    ("Clarín Mundo", "https://www.clarin.com/rss/mundo/"),
+    ("La Nación Mundo", "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/el-mundo/?outputType=xml"),
+    ("Infobae Mundo", "https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/"),
+    ("El Comercio Mundo", "https://elcomercio.pe/arcio/rss/category/mundo/"),
+    ("RPP Perú Mundo", "https://rpp.pe/feed/mundo"),
+    ("El Colombiano Internacional", "https://www.elcolombiano.com/rss/internacional.xml"),
+    ("Semana Mundo", "https://www.semana.com/arc/outboundfeeds/rss/category/mundo/"),
+    # --- Referencias internacionales por idioma relevante (para contraste en Agenda Global) ---
+    # Francés (fr)
+    ("France 24 Français", "https://www.france24.com/fr/rss"),
+    ("RFI Français", "https://www.rfi.fr/fr/rss"),
+    ("Le Monde International", "https://www.lemonde.fr/international/rss_full.xml"),
+    ("BBC Afrique", "https://feeds.bbci.co.uk/afrique/rss.xml"),
+    # Alemán (de)
+    ("DW Deutsch", "https://rss.dw.com/xml/rss-de-all"),
+    ("Tagesschau Ausland", "https://www.tagesschau.de/ausland/index~rss2.xml"),
+    ("SRF International", "https://www.srf.ch/news/bnf/rss/1922"),
+    # Portugués (pt)
+    ("BBC News Brasil", "https://feeds.bbci.co.uk/portuguese/rss.xml"),
+    ("DW Brasil", "https://rss.dw.com/xml/rss-br-all"),
+    ("G1 Mundo", "https://g1.globo.com/rss/g1/mundo/"),
+    # Italiano (it)
+    ("ANSA Mondo", "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml"),
+    ("Euronews Italiano", "https://it.euronews.com/rss?level=theme&name=news"),
+    ("La Repubblica Esteri", "https://www.repubblica.it/rss/esteri/rss2.0.xml"),
+    # Árabe (ar)
+    ("Al Jazeera Arabic", "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"),
+    ("BBC Arabic", "https://feeds.bbci.co.uk/arabic/rss.xml"),
+    ("France 24 Arabic", "https://www.france24.com/ar/rss"),
+    # Ruso (ru)
+    ("Meduza Russian", "https://meduza.io/rss/all"),
+    ("BBC Russian", "https://feeds.bbci.co.uk/russian/rss.xml"),
+    ("DW Russian", "https://rss.dw.com/xml/rss-ru-all"),
+    # Ucraniano (uk)
+    ("BBC Ukrainian", "https://feeds.bbci.co.uk/ukrainian/rss.xml"),
+    ("DW Ukrainian", "https://rss.dw.com/xml/rss-ukr-all"),
+    # Chino (zh)
+    ("BBC Chinese", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"),
+    ("DW Chinese", "https://rss.dw.com/xml/rss-chi-all"),
+    ("RFI Chinese", "https://www.rfi.fr/cn/rss"),
+    # Japonés (ja)
+    ("BBC Japanese", "https://feeds.bbci.co.uk/japanese/rss.xml"),
+    ("NHK News International", "https://www3.nhk.or.jp/rss/news/cat6.xml"),
+    # Coreano (ko)
+    ("BBC Korean", "https://feeds.bbci.co.uk/korean/rss.xml"),
+    ("Yonhap World KO", "https://www.yna.co.kr/rss/international.xml"),
+    # Turco (tr)
+    ("BBC Türkçe", "https://feeds.bbci.co.uk/turkce/rss.xml"),
+    ("DW Türkçe", "https://rss.dw.com/xml/rss-tur-all"),
+    ("Euronews Türkçe", "https://tr.euronews.com/rss?level=theme&name=news"),
+    # Persa (fa)
+    ("BBC Persian", "https://feeds.bbci.co.uk/persian/rss.xml"),
+    ("RFI Persian", "https://www.rfi.fr/fa/rss"),
+    # Hindi (hi)
+    ("BBC Hindi", "https://feeds.bbci.co.uk/hindi/rss.xml"),
+    ("NDTV Hindi World", "https://feeds.feedburner.com/ndtvkhabar-world"),
 ]
 
 FEED_PROFILES = {
@@ -184,6 +252,59 @@ FEED_PROFILES = {
     "Al Jazeera": {"country": "QA", "region": "Oriente Medio", "publisher": "aljazeera", "type": "medio-secundario", "language": "en"},
     "Middle East Eye": {"country": "GB", "region": "Oriente Medio", "publisher": "middle-east-eye", "type": "medio-secundario", "language": "en"},
     "Africanews": {"country": "CG", "region": "África", "publisher": "africanews", "type": "medio-secundario", "language": "en"},
+    # Ampliación en español
+    "RFI Español": {"country": "FR", "region": "Europa", "publisher": "rfi", "type": "medio-secundario", "language": "es"},
+    "Euronews Español": {"country": "FR", "region": "Europa", "publisher": "euronews", "type": "medio-secundario", "language": "es"},
+    "El Mundo Internacional": {"country": "ES", "region": "Europa", "publisher": "elmundo", "type": "medio-secundario", "language": "es"},
+    "La Vanguardia Internacional": {"country": "ES", "region": "Europa", "publisher": "lavanguardia", "type": "medio-secundario", "language": "es"},
+    "elDiario.es Internacional": {"country": "ES", "region": "Europa", "publisher": "eldiario", "type": "medio-secundario", "language": "es"},
+    "20minutos Internacional": {"country": "ES", "region": "Europa", "publisher": "20minutos", "type": "medio-secundario", "language": "es"},
+    "Europa Press Internacional": {"country": "ES", "region": "Europa", "publisher": "europapress", "type": "agencia", "language": "es"},
+    "BBC Mundo América Latina": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario", "language": "es"},
+    "France 24 América Latina": {"country": "FR", "region": "Europa", "publisher": "france24", "type": "medio-secundario", "language": "es"},
+    "Clarín Mundo": {"country": "AR", "region": "América Latina", "publisher": "clarin", "type": "medio-secundario", "language": "es"},
+    "La Nación Mundo": {"country": "AR", "region": "América Latina", "publisher": "lanacion", "type": "medio-secundario", "language": "es"},
+    "Infobae Mundo": {"country": "AR", "region": "América Latina", "publisher": "infobae", "type": "medio-secundario", "language": "es"},
+    "El Comercio Mundo": {"country": "PE", "region": "América Latina", "publisher": "elcomercio", "type": "medio-secundario", "language": "es"},
+    "RPP Perú Mundo": {"country": "PE", "region": "América Latina", "publisher": "rpp", "type": "medio-secundario", "language": "es"},
+    "El Colombiano Internacional": {"country": "CO", "region": "América Latina", "publisher": "elcolombiano", "type": "medio-secundario", "language": "es"},
+    "Semana Mundo": {"country": "CO", "region": "América Latina", "publisher": "semana", "type": "medio-secundario", "language": "es"},
+    # Idiomas relevantes para contraste en Agenda Global
+    "France 24 Français": {"country": "FR", "region": "Europa", "publisher": "france24", "type": "medio-secundario", "language": "fr"},
+    "RFI Français": {"country": "FR", "region": "Europa", "publisher": "rfi", "type": "medio-secundario", "language": "fr"},
+    "Le Monde International": {"country": "FR", "region": "Europa", "publisher": "lemonde", "type": "medio-secundario", "language": "fr"},
+    "BBC Afrique": {"country": "GB", "region": "África", "publisher": "bbc", "type": "medio-secundario", "language": "fr"},
+    "DW Deutsch": {"country": "DE", "region": "Europa", "publisher": "dw", "type": "medio-secundario", "language": "de"},
+    "Tagesschau Ausland": {"country": "DE", "region": "Europa", "publisher": "tagesschau", "type": "medio-secundario", "language": "de"},
+    "SRF International": {"country": "CH", "region": "Europa", "publisher": "srf", "type": "medio-secundario", "language": "de"},
+    "BBC News Brasil": {"country": "GB", "region": "América Latina", "publisher": "bbc", "type": "medio-secundario", "language": "pt"},
+    "DW Brasil": {"country": "DE", "region": "América Latina", "publisher": "dw", "type": "medio-secundario", "language": "pt"},
+    "G1 Mundo": {"country": "BR", "region": "América Latina", "publisher": "g1", "type": "medio-secundario", "language": "pt"},
+    "ANSA Mondo": {"country": "IT", "region": "Europa", "publisher": "ansa", "type": "agencia", "language": "it"},
+    "Euronews Italiano": {"country": "FR", "region": "Europa", "publisher": "euronews", "type": "medio-secundario", "language": "it"},
+    "La Repubblica Esteri": {"country": "IT", "region": "Europa", "publisher": "repubblica", "type": "medio-secundario", "language": "it"},
+    "Al Jazeera Arabic": {"country": "QA", "region": "Oriente Medio", "publisher": "aljazeera", "type": "medio-secundario", "language": "ar"},
+    "BBC Arabic": {"country": "GB", "region": "Oriente Medio", "publisher": "bbc", "type": "medio-secundario", "language": "ar"},
+    "France 24 Arabic": {"country": "FR", "region": "Oriente Medio", "publisher": "france24", "type": "medio-secundario", "language": "ar"},
+    "Meduza Russian": {"country": "LV", "region": "Europa", "publisher": "meduza", "type": "medio-secundario", "language": "ru"},
+    "BBC Russian": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario", "language": "ru"},
+    "DW Russian": {"country": "DE", "region": "Europa", "publisher": "dw", "type": "medio-secundario", "language": "ru"},
+    "BBC Ukrainian": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario", "language": "uk"},
+    "DW Ukrainian": {"country": "DE", "region": "Europa", "publisher": "dw", "type": "medio-secundario", "language": "uk"},
+    "BBC Chinese": {"country": "GB", "region": "Asia-Pacífico", "publisher": "bbc", "type": "medio-secundario", "language": "zh"},
+    "DW Chinese": {"country": "DE", "region": "Asia-Pacífico", "publisher": "dw", "type": "medio-secundario", "language": "zh"},
+    "RFI Chinese": {"country": "FR", "region": "Asia-Pacífico", "publisher": "rfi", "type": "medio-secundario", "language": "zh"},
+    "BBC Japanese": {"country": "GB", "region": "Asia-Pacífico", "publisher": "bbc", "type": "medio-secundario", "language": "ja"},
+    "NHK News International": {"country": "JP", "region": "Asia-Pacífico", "publisher": "nhk", "type": "medio-secundario", "language": "ja"},
+    "BBC Korean": {"country": "GB", "region": "Asia-Pacífico", "publisher": "bbc", "type": "medio-secundario", "language": "ko"},
+    "Yonhap World KO": {"country": "KR", "region": "Asia-Pacífico", "publisher": "yonhap", "type": "agencia", "language": "ko"},
+    "BBC Türkçe": {"country": "GB", "region": "Europa", "publisher": "bbc", "type": "medio-secundario", "language": "tr"},
+    "DW Türkçe": {"country": "DE", "region": "Europa", "publisher": "dw", "type": "medio-secundario", "language": "tr"},
+    "Euronews Türkçe": {"country": "FR", "region": "Europa", "publisher": "euronews", "type": "medio-secundario", "language": "tr"},
+    "BBC Persian": {"country": "GB", "region": "Oriente Medio", "publisher": "bbc", "type": "medio-secundario", "language": "fa"},
+    "RFI Persian": {"country": "FR", "region": "Oriente Medio", "publisher": "rfi", "type": "medio-secundario", "language": "fa"},
+    "BBC Hindi": {"country": "GB", "region": "Asia-Pacífico", "publisher": "bbc", "type": "medio-secundario", "language": "hi"},
+    "NDTV Hindi World": {"country": "IN", "region": "Asia-Pacífico", "publisher": "ndtv", "type": "medio-secundario", "language": "hi"},
 }
 
 MATCH_STOP_WORDS = {
@@ -363,8 +484,10 @@ REGION_KEYWORDS = {
 
 GLOBAL_REGION_SIGNALS = (
     "multipolaridad", "multipolar", "orden internacional", "orden mundial",
-    "gobernanza global", "g20", "brics", "sur global", "global south",
+    "gobernanza global", "g20", "g7", "brics", "sur global", "global south",
     "reforma del consejo de seguridad", "gobernanza multilateral",
+    "naciones unidas", "asamblea general", "consejo de seguridad", "onu",
+    "unrwa", "oms", "omc", "fmi", "banco mundial", "corte penal internacional",
 )
 
 GEO_CATEGORIES = {
@@ -794,18 +917,217 @@ def is_geopolitical(text: str) -> bool:
     )
 
 
+_UNICODE_NON_LATIN_RE = re.compile(
+    r"[\u0400-\u04ff\u0600-\u06ff\u0900-\u097f\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]"
+)
+_CJK_RUN_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]{2,}")
+_UNICODE_WORD_RE = re.compile(r"[\u0400-\u04ff\u0600-\u06ff\u0900-\u097f\uac00-\ud7af]{2,}")
+
+_MULTILINGUAL_GEO_SIGNALS: dict[str, tuple[str, ...]] = {
+    "fr": (
+        "geopolitique", "diplomatie", "sanctions", "otan", "onu", "union europeenne",
+        "gouvernement", "premier ministre", "president", "parlement", "elections",
+        "guerre", "armee", "militaire", "nucleaire", "missile", "cessez-le-feu",
+        "frontiere", "sommet", "traite", "droits de douane", "commerce", "crise",
+        "israel", "gaza", "ukraine", "russie", "chine", "iran", "etats-unis", "afrique",
+    ),
+    "de": (
+        "geopolitik", "diplomatie", "sanktionen", "nato", "uno", "europaische union",
+        "regierung", "ministerprasident", "kanzler", "prasident", "parlament", "wahl",
+        "krieg", "militar", "armee", "atom", "rakete", "waffenstillstand", "grenze",
+        "gipfel", "abkommen", "zolle", "handel", "aussenpolitik", "sicherheit",
+        "israel", "gaza", "ukraine", "russland", "china", "iran", "usa",
+    ),
+    "pt": (
+        "geopolitica", "diplomacia", "sancoes", "otan", "onu", "uniao europeia",
+        "governo", "primeiro-ministro", "presidente", "parlamento", "eleicoes",
+        "guerra", "militar", "exercito", "nuclear", "missil", "cessar-fogo",
+        "fronteira", "cupula", "acordo", "tarifas", "comercio", "crise",
+        "israel", "gaza", "ucrania", "russia", "china", "ira", "eua", "estados unidos",
+    ),
+    "it": (
+        "geopolitica", "diplomazia", "sanzioni", "nato", "onu", "unione europea",
+        "governo", "primo ministro", "presidente", "parlamento", "elezioni",
+        "guerra", "militare", "esercito", "nucleare", "missile", "tregua",
+        "confine", "vertice", "accordo", "dazi", "commercio", "crisi",
+        "israele", "gaza", "ucraina", "russia", "cina", "iran", "stati uniti",
+    ),
+    "tr": (
+        "jeopolitik", "diplomasi", "yaptirim", "nato", "bm", "avrupa birligi",
+        "hukumet", "basbakan", "cumhurbaskani", "parlamento", "secim",
+        "savas", "askeri", "ordu", "nukleer", "fuze", "ateskes", "sinir",
+        "zirve", "anlasma", "ticaret", "disisleri", "guvenlik",
+        "israil", "gazze", "ukrayna", "rusya", "cin", "iran", "abd",
+    ),
+    "ar": (
+        "حرب", "حكومة", "رئيس", "وزراء", "عقوبات", "دبلوماسية", "عسكري", "جيش",
+        "نووي", "صاروخ", "هدنة", "حدود", "قمة", "اتفاق", "انتخابات", "برلمان",
+        "الأمم المتحدة", "الناتو", "الاتحاد الأوروبي", "أمن", "تجارة", "اقتصاد",
+        "إسرائيل", "غزة", "إيران", "أوكرانيا", "روسيا", "الصين", "الولايات المتحدة", "أمريكا",
+    ),
+    "ru": (
+        "война", "правительство", "президент", "премьер", "санкции", "дипломатия",
+        "военн", "армия", "ядерн", "ракет", "перемирие", "граница", "саммит",
+        "договор", "выборы", "парламент", "оон", "нато", "евросоюз", "безопасн",
+        "израиль", "газа", "иран", "украин", "росси", "китай", "сша",
+    ),
+    "uk": (
+        "війна", "уряд", "президент", "прем'єр", "санкції", "дипломатія",
+        "військ", "армія", "ядерн", "ракет", "перемир'я", "кордон", "саміт",
+        "угода", "вибори", "парламент", "оон", "нато", "єс", "безпек",
+        "ізраїль", "газа", "іран", "україн", "росі", "китай", "сша",
+    ),
+    "zh": (
+        "战争", "政府", "总统", "总理", "制裁", "外交", "军事", "军队", "核",
+        "导弹", "停火", "边境", "峰会", "协议", "选举", "议会", "联合国", "北约",
+        "欧盟", "贸易", "关税", "安全", "地缘", "以色列", "加沙", "伊朗", "乌克兰",
+        "俄罗斯", "中国", "美国", "台湾", "日本", "印度",
+    ),
+    "ja": (
+        "戦争", "政府", "大統領", "首相", "制裁", "外交", "軍事", "軍", "核",
+        "ミサイル", "停戦", "国境", "首脳", "合意", "選挙", "議会", "国連",
+        "貿易", "関税", "安全保障", "イスラエル", "ガザ", "イラン", "ウクライナ",
+        "ロシア", "中国", "米国", "アメリカ", "台湾", "韓国", "北朝鮮",
+    ),
+    "ko": (
+        "전쟁", "정부", "대통령", "총리", "제재", "외교", "군사", "군대", "핵",
+        "미사일", "휴전", "국경", "정상회담", "합의", "선거", "의회", "유엔", "나토",
+        "무역", "관세", "안보", "이스라엘", "가자", "이란", "우크라이나", "러시아",
+        "중국", "미국", "대만", "일본", "북한",
+    ),
+    "fa": (
+        "جنگ", "دولت", "رئیس", "نخست‌وزیر", "نخست وزیر", "تحریم", "دیپلماسی",
+        "نظامی", "ارتش", "هسته‌ای", "موشک", "آتش‌بس", "مرز", "نشست", "توافق",
+        "انتخابات", "پارلمان", "سازمان ملل", "ناتو", "اتحادیه اروپا", "امنیت",
+        "اسرائیل", "غزه", "ایران", "اوکراین", "روسیه", "چین", "آمریکا",
+    ),
+    "hi": (
+        "युद्ध", "सरकार", "राष्ट्रपति", "प्रधानमंत्री", "प्रतिबंध", "कूटनीति",
+        "सैन्य", "सेना", "परमाणु", "मिसाइल", "युद्धविराम", "सीमा", "शिखर",
+        "समझौता", "चुनाव", "संसद", "संयुक्त राष्ट्र", "नाटो", "व्यापार", "सुरक्षा",
+        "इज़राइल", "इजराइल", "गाजा", "ईरान", "यूक्रेन", "रूस", "चीन", "अमेरिका", "भारत", "पाकिस्तान",
+    ),
+}
+
+_MULTILINGUAL_ENTITY_HINTS: dict[str, tuple[str, ...]] = {
+    "israel": ("إسرائيل", "اسرائيل", "اسرائیل", "израиль", "ізраїль", "以色列", "イスラエル", "이스라엘", "इज़राइल", "इजराइल"),
+    "gaza": ("غزة", "غزه", "газа", "加沙", "ガザ", "가자", "गाजा"),
+    "iran": ("إيران", "ایران", "иран", "іран", "伊朗", "イラン", "이란", "ईरान"),
+    "rusia": ("روسيا", "روسیه", "росси", "росі", "俄罗斯", "ロシア", "러시아", "रूस"),
+    "ucrania": ("أوكرانيا", "اوکراین", "украин", "україн", "乌克兰", "ウクライナ", "우크라이나", "यूक्रेन"),
+    "china": ("الصين", "چین", "китай", "кита", "中国", "중국", "चीन"),
+    "estados unidos": ("الولايات المتحدة", "أمريكا", "آمریکا", "сша", "美国", "米国", "アメリカ", "미국", "अमेरिका"),
+    "taiwan": ("تايوان", "تایوان", "тайван", "台湾", "대만", "ताइवान"),
+    "union europea": ("الاتحاد الأوروبي", "اتحادیه اروپا", "евросоюз", "євросоюз", "欧盟", "欧州連合", "유럽연합"),
+    "otan": ("الناتو", "ناتو", "нато", "北约", "나토", "नाटो"),
+    "onu": ("الأمم المتحدة", "سازمان ملل", "оон", "联合国", "国連", "유엔", "संयुक्त राष्ट्र"),
+    "india": ("الهند", "هند", "инди", "індій", "印度", "インド", "인도", "भारत"),
+    "pakistan": ("باكستان", "پاکستان", "пакистан", "巴基斯坦", "パキスタン", "파키스탄", "पाकिस्तान"),
+    "japon": ("اليابان", "ژاپن", "япон", "日本", "일본", "जापान"),
+    "corea del sur": ("كوريا الجنوبية", "کره جنوبی", "южн", "韩国", "韓国", "한국"),
+    "corea del norte": ("كوريا الشمالية", "کره شمالی", "кндр", "朝鲜", "北朝鮮", "북한"),
+    "turquia": ("تركيا", "ترکیه", "турци", "туречч", "土耳其", "トルコ", "튀르키예"),
+    "arabia saudita": ("السعودية", "عربستان", "саудов", "沙特", "サウジアラビア", "사우디"),
+    "siria": ("سوريا", "سوریه", "сири", "сирі", "叙利亚", "シリア", "시리아"),
+    "libano": ("لبنان", "ливан", "ліван", "黎巴嫩", "レバノン", "레바논"),
+    "yemen": ("اليمن", "یمن", "йемен", "ємен", "也门", "イエメン", "예멘"),
+    "francia": ("فرنسا", "فرانسه", "франц", "法国", "フランス", "프랑스", "फ्रांस"),
+    "alemania": ("ألمانيا", "آلمان", "герман", "німечч", "德国", "ドイツ", "독일", "जर्मनी"),
+    "reino unido": ("بريطانيا", "بریتانیا", "великобритан", "британ", "英国", "イギリス", "영국", "ब्रिटेन"),
+    "canada": ("كندا", "کانادا", "канад", "加拿大", "カナダ", "캐나다", "कनाडा"),
+    "venezuela": ("فنزويلا", "ونزوئلا", "венесуэл", "委内瑞拉", "ベネズエラ", "베네수엘라"),
+    "brasil": ("البرازيل", "برزیل", "бразил", "巴西", "ブラジル", "브라질"),
+}
+
+_CANONICAL_ENTITY_TO_REGION: dict[str, str] = {
+    "israel": "oriente-medio",
+    "gaza": "oriente-medio",
+    "iran": "oriente-medio",
+    "arabia saudita": "oriente-medio",
+    "siria": "oriente-medio",
+    "libano": "oriente-medio",
+    "yemen": "oriente-medio",
+    "rusia": "europa-eurasia",
+    "ucrania": "europa-eurasia",
+    "union europea": "europa-eurasia",
+    "otan": "europa-eurasia",
+    "turquia": "europa-eurasia",
+    "francia": "europa-eurasia",
+    "alemania": "europa-eurasia",
+    "reino unido": "europa-eurasia",
+    "china": "indo-pacifico",
+    "taiwan": "indo-pacifico",
+    "india": "indo-pacifico",
+    "pakistan": "indo-pacifico",
+    "japon": "indo-pacifico",
+    "corea del sur": "indo-pacifico",
+    "corea del norte": "indo-pacifico",
+    "estados unidos": "norteamerica",
+    "canada": "norteamerica",
+    "venezuela": "america-latina",
+    "brasil": "america-latina",
+    "onu": "global",
+}
+
+
+def _is_geopolitical_for_language(text: str, language: str) -> bool:
+    """Evalúa relevancia geopolítica manteniendo intacto el filtro ES/EN y soportando idiomas adicionales."""
+    if is_geopolitical(text):
+        return True
+    lang = normalize_lang_code(language)
+    if lang in {"es", "en"}:
+        return False
+    signals = _MULTILINGUAL_GEO_SIGNALS.get(lang)
+    if not signals:
+        return False
+    if _UNICODE_NON_LATIN_RE.search(text):
+        lowered = text.lower()
+        return any(term in lowered for term in signals)
+    normalized = _normalize_text(text)
+    return any(_contains_keyword(normalized, term) for term in signals)
+
+
+def _infer_multilingual_region(text: str) -> str | None:
+    """Infiere región temática para textos en alfabetos no latinos usando entidades clave."""
+    entities = [
+        e for e in _extract_event_entities_cached(text)
+        if not e.startswith("year:") and e in _CANONICAL_ENTITY_TO_REGION
+    ]
+    if not entities:
+        return None
+    counts: dict[str, int] = {}
+    for entity in entities:
+        region = _CANONICAL_ENTITY_TO_REGION[entity]
+        counts[region] = counts.get(region, 0) + 1
+    ranked = sorted(counts.items(), key=lambda item: item[1], reverse=True)
+    if len(ranked) == 1 or ranked[0][1] > ranked[1][1]:
+        return ranked[0][0]
+    return "global"
+
+
 def _story_text(story: dict) -> str:
-    description = story.get("description") or story.get("excerpt") or ""
-    return f"{story.get('title', '')} {description}"
+    description = story.get("description") or story.get("original_excerpt") or ""
+    if not description:
+        raw_excerpt = str(story.get("excerpt") or "")
+        if not raw_excerpt.lower().startswith("lectura editorial de los reportes enlazados"):
+            description = raw_excerpt
+    return f"{story.get('title', '')} {description}".strip()
 
 
 @lru_cache(maxsize=8192)
 def _story_tokens_cached(text: str) -> frozenset[str]:
     normalized = _normalize_text(text)
-    return frozenset(
+    tokens = {
         token for token in re.findall(r"[a-z0-9]{3,}", normalized)
         if token not in MATCH_STOP_WORDS and not token.isdigit()
-    )
+    }
+    if _UNICODE_NON_LATIN_RE.search(text):
+        lowered = text.lower()
+        tokens.update(_UNICODE_WORD_RE.findall(lowered))
+        for run in _CJK_RUN_RE.findall(lowered):
+            for idx in range(len(run) - 1):
+                tokens.add(run[idx : idx + 2])
+    return frozenset(tokens)
 
 
 def _story_tokens(text: str) -> set[str]:
@@ -822,6 +1144,11 @@ def _extract_event_entities_cached(text: str) -> frozenset[str]:
             entities.add(canonical)
         for _, pattern, canonical in _ENTITY_MULTI_INDEX.get(tok, ()):
             if canonical not in entities and pattern.search(normalized) is not None:
+                entities.add(canonical)
+    if _UNICODE_NON_LATIN_RE.search(text):
+        lowered = text.lower()
+        for canonical, variants in _MULTILINGUAL_ENTITY_HINTS.items():
+            if canonical not in entities and any(variant in lowered for variant in variants):
                 entities.add(canonical)
     entities.update(f"year:{year}" for year in _YEAR_TOKEN_RE.findall(normalized))
     return frozenset(entities)
@@ -916,13 +1243,18 @@ def _same_story(first: dict, second: dict) -> bool:
     first_terms = _story_tokens_cached(first_text)
     second_terms = _story_tokens_cached(second_text)
     shared_terms = first_terms & second_terms
-    content_overlap = len(shared_terms) / max(1, min(len(first_terms), len(second_terms)))
+    min_terms = max(1, min(len(first_terms), len(second_terms)))
+    content_overlap = len(shared_terms) / min_terms
     if len(shared_entities) >= 2 and len(shared_terms) >= 3 and content_overlap >= 0.22:
         return True
 
     same_origin = _source_origin(first) and _source_origin(first) == _source_origin(second)
     if same_origin and shared_entities and len(shared_terms) >= 3 and content_overlap >= 0.18:
         return True
+
+    # Evita falsos duplicados entre textos largos y stubs cortos archivados sin entidades comunes
+    if not shared_entities:
+        return len(shared_title) >= 2 and title_overlap >= 0.45 and len(shared_terms) >= 4
 
     return len(shared_title) >= 1 and len(shared_terms) >= 4 and content_overlap >= 0.35
 
@@ -931,7 +1263,7 @@ def _group_feed_items(items: list[dict]) -> list[list[dict]]:
     groups: list[list[dict]] = []
     for item in items:
         matching_group = next(
-            (group for group in groups if any(_same_story(item, member) for member in group)),
+            (group for group in groups if _same_story(item, group[0])),
             None,
         )
         if matching_group is None:
@@ -939,6 +1271,69 @@ def _group_feed_items(items: list[dict]) -> list[list[dict]]:
         else:
             matching_group.append(item)
     return groups
+
+
+def _group_feed_items_by_language(items: list[dict]) -> list[list[dict]]:
+    """Agrupa reportes por idioma para permitir contraste temático entre idiomas sin bloquear notas extranjeras."""
+    buckets: dict[str, list[dict]] = {}
+    for item in items:
+        lang = normalize_lang_code(item.get("language"))
+        buckets.setdefault(lang, []).append(item)
+    groups: list[list[dict]] = []
+    for lang_items in buckets.values():
+        groups.extend(_group_feed_items(lang_items))
+    return groups
+
+
+def _article_language(article: dict) -> str:
+    explicit = article.get("original_language") or article.get("language")
+    if explicit:
+        return normalize_lang_code(str(explicit))
+    return normalize_lang_code(
+        detect_item_language(
+            str(article.get("title") or ""),
+            str(article.get("original_excerpt") or article.get("excerpt") or ""),
+        )
+    )
+
+
+def _order_groups_spanish_first(groups: list[list[dict]]) -> list[list[dict]]:
+    """Prioriza siempre el español y luego intercala los idiomas de referencia para evitar monopolio de uno solo."""
+    spanish_groups: list[list[dict]] = []
+    foreign_by_lang: dict[str, list[list[dict]]] = {}
+    for group in groups:
+        if any(not should_route_to_global(r.get("language")) for r in group):
+            spanish_groups.append(group)
+        else:
+            lang = normalize_lang_code(group[0].get("language"))
+            foreign_by_lang.setdefault(lang, []).append(group)
+
+    def _group_rank(group: list[list[dict]] | list[dict]) -> tuple[int, int]:
+        return (len({r["source_name"] for r in group}), len(group))
+
+    spanish_groups.sort(key=_group_rank, reverse=True)
+    for lang_groups in foreign_by_lang.values():
+        lang_groups.sort(key=_group_rank, reverse=True)
+
+    # Round-robin entre idiomas no españoles ordenados por volumen de grupos confirmables
+    ordered_langs = sorted(
+        foreign_by_lang.keys(),
+        key=lambda lang: (
+            sum(1 for g in foreign_by_lang[lang] if len({r["source_name"] for r in g}) >= 2),
+            len(foreign_by_lang[lang]),
+            lang,
+        ),
+        reverse=True,
+    )
+    interleaved_foreign: list[list[dict]] = []
+    max_depth = max((len(v) for v in foreign_by_lang.values()), default=0)
+    for idx in range(max_depth):
+        for lang in ordered_langs:
+            lang_groups = foreign_by_lang[lang]
+            if idx < len(lang_groups):
+                interleaved_foreign.append(lang_groups[idx])
+
+    return spanish_groups + interleaved_foreign
 
 
 def _source_record(report: dict) -> dict:
@@ -1385,7 +1780,11 @@ def _build_story_article(group: list[dict], today_str: str) -> dict:
         f"Relevancia geopolítica: {_geopolitical_analysis(combined_text)} "
         "Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos.",
     ]
-    slug = f"{today_str}-{slugify(title)}"
+    slug_base = slugify(title)
+    if slug_base == "analisis-geopolitico" and primary_lang != "es":
+        title_hash = hashlib.sha1(title.encode("utf-8")).hexdigest()[:10]
+        slug_base = f"{primary_lang}-{title_hash}"
+    slug = f"{today_str}-{slug_base}"
     return {
         "id": str(uuid5(NAMESPACE_URL, f"{SITE_URL}/articulos/{slug}")),
         "slug": slug,
@@ -1587,7 +1986,7 @@ def fetch_rss_news(
             route_to_global = should_route_to_global(detected_lang)
 
             combined = f"{title} {desc}"
-            if not is_geopolitical(combined):
+            if not _is_geopolitical_for_language(combined, detected_lang):
                 run_report["excluded_non_geopolitical"].append({
                     "titular": title,
                     "medio": source_name,
@@ -1600,7 +1999,7 @@ def fetch_rss_news(
                 region_key, _, region_is_clear = _region_confidence(combined)
             if not region_key or not region_is_clear:
                 if route_to_global:
-                    region_key = "global"
+                    region_key = _infer_multilingual_region(combined) or "global"
                 else:
                     run_report["excluded_region_unclear"].append({
                         "titular": title,
@@ -1624,7 +2023,7 @@ def fetch_rss_news(
                 "source_type": feed_profile.get("type", "medio-secundario"),
             })
 
-    groups = _group_feed_items(feed_items)
+    groups = _group_feed_items_by_language(feed_items)
     run_report["duplicate_groups"] = [
         {
             "titular": group[0]["title"],
@@ -1634,14 +2033,8 @@ def fetch_rss_news(
         for group in groups
         if len(group) > 1
     ]
-    # Prioridad editorial al castellano: primero grupos con fuentes en español, luego mayor número de medios
-    groups.sort(
-        key=lambda group: (
-            1 if any(not should_route_to_global(r.get("language")) for r in group) else 0,
-            len({report["source_name"] for report in group}),
-        ),
-        reverse=True,
-    )
+    # Prioridad editorial absoluta al castellano; después contraste balanceado entre idiomas extranjeros
+    groups = _order_groups_spanish_first(groups)
 
     added: list[dict] = []
     for group in groups:
@@ -1652,15 +2045,18 @@ def fetch_rss_news(
                 "motivo": f"Se alcanzó el máximo de {max_new} fichas para este ciclo; queda para revisión posterior.",
             })
             continue
-        group_is_non_spanish = all(
-            should_route_to_global(r.get("language")) for r in group
+        group_lang = (
+            "es"
+            if any(not should_route_to_global(r.get("language")) for r in group)
+            else normalize_lang_code(group[0].get("language"))
         )
-        # Se permite coexistencia temática entre notas en español y notas en otros idiomas (en Agenda Global)
+        # Deduplicación estricta dentro del mismo idioma: si el mismo tema aparece en otros idiomas
+        # distintos (p. ej. español + inglés + francés + árabe), todas quedan accesibles para contraste.
         duplicate = next(
             (
                 previous
                 for previous in existing_articles + added
-                if _article_routed_to_global(previous) == group_is_non_spanish
+                if _article_language(previous) == group_lang
                 and any(_same_story(report, previous) for report in group)
             ),
             None,
@@ -1695,14 +2091,13 @@ def fetch_rss_news(
             continue
         article = _build_story_article(group, today_str)
         group_titles = " ".join(item["title"] for item in group)
+        group_combined = " ".join(f"{item['title']} {item['description']}" for item in group)
         region_key, _, region_is_clear = _region_confidence(group_titles)
         if not region_key or not region_is_clear:
-            region_key, _, region_is_clear = _region_confidence(
-                " ".join(f"{item['title']} {item['description']}" for item in group)
-            )
+            region_key, _, region_is_clear = _region_confidence(group_combined)
         if not region_key or not region_is_clear:
             if article.get("route_to_global"):
-                region_key = "global"
+                region_key = _infer_multilingual_region(group_combined) or "global"
             else:
                 run_report["excluded_region_unclear"].append({
                     "titular": article["title"],
@@ -2579,6 +2974,8 @@ def _archived_dedup_stubs(archive_dir: Path | None = None) -> list[dict]:
                 "slug": event.slug,
                 "title": event.headline,
                 "date": event.event_date,
+                "original_language": event.original_language,
+                "route_to_global": event.is_routed_to_global(),
                 "source_url": next((s.url for s in event.sources if s.url), ""),
                 "sources": [{"url": s.url} for s in event.sources if s.url],
             }

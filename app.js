@@ -143,8 +143,12 @@
     cards.forEach((card) => {
       const text = card.dataset.search || "";
       const lang = card.dataset.lang || "es";
+      const langCode = card.dataset.langCode || lang;
       const matchText = !q || text.includes(q);
-      const matchLang = activeLang === "all" || lang === activeLang;
+      const matchLang =
+        activeLang === "all" ||
+        activeLang === lang ||
+        activeLang === langCode;
       const show = matchText && matchLang;
       card.hidden = !show;
       if (show) visible += 1;

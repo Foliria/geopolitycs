@@ -197,7 +197,8 @@ class SiteRenderer:
                 "url": f"{SITE_URL}/regiones/{region_key}.html",
             }
             event_languages = {e.slug: _event_language(e) for e in region_events}
-            has_non_spanish = any(lang != "es" for lang in event_languages.values())
+            foreign_languages = sorted({lang for lang in event_languages.values() if lang != "es"})
+            has_non_spanish = bool(foreign_languages)
             ctx = self._base_context(
                 page_title=f"{info['title']} | EJE GLOBAL",
                 page_description=info["description"],
@@ -212,6 +213,7 @@ class SiteRenderer:
                 "region_events": region_events,
                 "region_key": region_key,
                 "event_languages": event_languages,
+                "foreign_languages": foreign_languages,
                 "has_non_spanish": has_non_spanish,
             })
             target = regions_dir / f"{region_key}.html"
