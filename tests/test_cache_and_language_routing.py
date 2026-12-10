@@ -302,6 +302,55 @@ class CacheBustingAndLanguageRoutingTests(unittest.TestCase):
             self.assertLess(pos_new_es, pos_new_en)
             self.assertLess(pos_new_en, pos_old_es)
 
+    def test_multilingual_script_detection_and_global_language_filter_pills(self):
+        # Alfabetos no latinos y europeos relevantes incluso en titulares cortos
+        self.assertEqual(detect_language("غادي آيزنكوت رئيس وزراء إسرائيل"), "ar")
+        self.assertEqual(detect_language("گادی آیزنکوت نخست‌وزیر اسرائیل شد", feed_hint="fa"), "fa")
+        self.assertEqual(detect_language("В Израиле новое правительство"), "ru")
+        self.assertEqual(detect_language("Голова Нацбанку подав у відставку", feed_hint="uk"), "uk")
+        self.assertEqual(detect_language("以色列新政府宣誓就职"), "zh")
+        self.assertEqual(detect_language("米FRB、金利を引き上げ"), "ja")
+        self.assertEqual(detect_language("유엔 안보리 긴급 회의 소집"), "ko")
+        self.assertEqual(detect_language("भारत-कनाडा व्यापार समझौता"), "hi")
+        self.assertEqual(detect_language("Israels neue Regierung und EU-Sanktionen", feed_hint="de"), "de")
+        self.assertEqual(detect_language("Nuovo governo in Israele dopo il voto", feed_hint="it"), "it")
+        self.assertEqual(detect_language("İsrail'de yeni hükümet güvenoyu aldı", feed_hint="tr"), "tr")
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            store = ArchiveStore(tmp / "archive")
+            for idx, (lang, slug, title) in enumerate([
+                ("en", "2026-12-10-israel-coalition-en", "Israel parliament approves new coalition government"),
+                ("fr", "2026-12-10-israel-coalition-fr", "Israël: le parlement investit le nouveau gouvernement"),
+                ("ar", "2026-12-10-ar-abcdef1234", "الكنيست الإسرائيلي يمنح الثقة للحكومة الجديدة"),
+            ]):
+                store.save_event(
+                    EventRecord(
+                        event_id=f"evt_multi_{idx}",
+                        slug=slug,
+                        schema_version=2,
+                        headline=title,
+                        event_summary="Resumen de contraste.",
+                        original_language=lang,
+                        route_to_global=True,
+                        event_date="2026-12-10",
+                        published_at="2026-12-10T10:00:00Z",
+                        updated_at="2026-12-10T10:00:00Z",
+                        primary_region="oriente-medio",
+                        region_label="Oriente Medio",
+                        regions=["oriente-medio"],
+                    )
+                )
+
+            renderer = SiteRenderer(root=tmp, build_version="ver20261210")
+            renderer.render_all(store, rebuild_articles=True)
+            global_html = (tmp / "regiones" / "global.html").read_text(encoding="utf-8")
+            self.assertIn('data-lang-filter="ar"', global_html)
+            self.assertIn('data-lang-filter="en"', global_html)
+            self.assertIn('data-lang-filter="fr"', global_html)
+            self.assertIn('data-lang-code="ar"', global_html)
+            self.assertIn(">AR<", global_html)
+
 
 if __name__ == "__main__":
     unittest.main()

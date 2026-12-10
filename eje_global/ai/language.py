@@ -32,6 +32,18 @@ _PT_STOPWORDS = {
     "nao", "uma", "dos", "das", "pelo", "pela", "com", "para", "mais",
     "como", "apos", "sobre", "entre", "paises", "governo", "diz",
 }
+_DE_STOPWORDS = {
+    "der", "die", "das", "und", "mit", "von", "zu", "den", "des", "im",
+    "ein", "eine", "nicht", "auf", "fur", "nach", "uber", "aus", "bei",
+}
+_IT_STOPWORDS = {
+    "il", "gli", "dello", "della", "delle", "degli", "nel", "nella", "che",
+    "non", "per", "con", "sul", "sulla", "dopo", "contro", "governo", "nuovo",
+}
+_TR_STOPWORDS = {
+    "ve", "bir", "icin", "ile", "olarak", "daha", "sonra", "karsi", "yeni",
+    "devlet", "hukumet", "basbakan", "cumhurbaskani", "bakan",
+}
 _ES_EXCLUSIVE_STOPWORDS = {
     "el", "los", "las", "del", "por", "para", "con", "una", "sobre", "tras",
     "ante", "entre", "desde", "pero", "sus", "este", "esta", "contra",
@@ -41,7 +53,18 @@ _ES_UNIQUE_CHARS_RE = re.compile(r"[ñ¿¡]", re.IGNORECASE)
 _ES_DIACRITICS_RE = re.compile(r"[áéíóúüñ¿¡]", re.IGNORECASE)
 _FR_DIACRITICS_RE = re.compile(r"[àâçèêëîïôùûœ]", re.IGNORECASE)
 _PT_DIACRITICS_RE = re.compile(r"[ãõçêô]", re.IGNORECASE)
+_DE_DIACRITICS_RE = re.compile(r"[äöüÄÖÜß]")
+_TR_DIACRITICS_RE = re.compile(r"[ğĞıİşŞ]")
 _EN_GERUND_RE = re.compile(r"\b[a-z]{4,}ing\b")
+
+_JA_KANA_RE = re.compile(r"[\u3040-\u30ff]")
+_KO_HANGUL_RE = re.compile(r"[\uac00-\ud7af]")
+_ZH_HAN_RE = re.compile(r"[\u4e00-\u9fff]")
+_HI_DEVANAGARI_RE = re.compile(r"[\u0900-\u097f]")
+_CYRILLIC_RE = re.compile(r"[\u0400-\u04ff]")
+_UK_SPECIFIC_RE = re.compile(r"[іїєґІЇЄҐ]")
+_ARABIC_SCRIPT_RE = re.compile(r"[\u0600-\u06ff]")
+_FA_SPECIFIC_RE = re.compile(r"[پچژگکی]")
 
 
 def _normalize_code(code: str | None) -> str:
@@ -51,15 +74,52 @@ def _normalize_code(code: str | None) -> str:
     return cleaned if re.match(r"^[a-z]{2,3}$", cleaned) else "es"
 
 
+def _detect_non_latin_script(text: str, feed_hint: str | None = None) -> str | None:
+    """Identifica de forma determinista alfabetos no latinos incluso en titulares cortos."""
+    hint = _normalize_code(feed_hint) if feed_hint else None
+    if _JA_KANA_RE.search(text):
+        return "ja"
+    if _KO_HANGUL_RE.search(text):
+        return "ko"
+    if _ZH_HAN_RE.search(text):
+        return "ja" if hint == "ja" else "zh"
+    if _HI_DEVANAGARI_RE.search(text):
+        return "hi"
+    if _CYRILLIC_RE.search(text):
+        if _UK_SPECIFIC_RE.search(text) or hint == "uk":
+            return "uk"
+        return "ru"
+    if _ARABIC_SCRIPT_RE.search(text):
+        if _FA_SPECIFIC_RE.search(text) or hint == "fa":
+            return "fa"
+        return "ar"
+    return None
+
+
 def _heuristic_language(text: str, feed_hint: str | None = None) -> str:
+    non_latin = _detect_non_latin_script(text, feed_hint=feed_hint)
+    if non_latin:
+        return non_latin
+
     tokens = set(re.findall(r"[a-zA-Z]{2,}", text.lower()))
     es_score = len(tokens & _ES_STOPWORDS) + (2 if _ES_UNIQUE_CHARS_RE.search(text) else 0)
     en_score = len(tokens & _EN_STOPWORDS)
     fr_score = len(tokens & _FR_STOPWORDS) + (2 if _FR_DIACRITICS_RE.search(text) else 0)
     pt_score = len(tokens & _PT_STOPWORDS) + (2 if _PT_DIACRITICS_RE.search(text) else 0)
+    de_score = len(tokens & _DE_STOPWORDS) + (2 if _DE_DIACRITICS_RE.search(text) else 0)
+    it_score = len(tokens & _IT_STOPWORDS)
+    tr_score = len(tokens & _TR_STOPWORDS) + (2 if _TR_DIACRITICS_RE.search(text) else 0)
 
     ranked = sorted(
-        [("es", es_score), ("en", en_score), ("fr", fr_score), ("pt", pt_score)],
+        [
+            ("es", es_score),
+            ("en", en_score),
+            ("fr", fr_score),
+            ("pt", pt_score),
+            ("de", de_score),
+            ("it", it_score),
+            ("tr", tr_score),
+        ],
         key=lambda item: item[1],
         reverse=True,
     )
@@ -73,10 +133,13 @@ def _heuristic_language(text: str, feed_hint: str | None = None) -> str:
 
 
 def detect_language(text: str, *, feed_hint: str | None = None) -> str:
-    """Detecta código ISO 639-1 ('es', 'en', 'fr', 'pt', ...) de forma determinista."""
+    """Detecta código ISO 639-1 ('es', 'en', 'fr', 'pt', 'ar', 'ru', 'zh', ...) de forma determinista."""
     cleaned = re.sub(r"\s+", " ", (text or "")).strip()
     if not cleaned:
         return _normalize_code(feed_hint)
+    non_latin = _detect_non_latin_script(cleaned, feed_hint=feed_hint)
+    if non_latin:
+        return non_latin
     if len(cleaned) < 25 or detect is None:
         return _heuristic_language(cleaned, feed_hint=feed_hint)
     probs: dict[str, float] = {}
@@ -91,7 +154,12 @@ def detect_language(text: str, *, feed_hint: str | None = None) -> str:
         return _heuristic_language(cleaned, feed_hint=feed_hint)
 
     tokens = set(re.findall(r"[a-zA-Z]{2,}", cleaned.lower()))
-    has_non_es_diacritics = bool(_FR_DIACRITICS_RE.search(cleaned) or _PT_DIACRITICS_RE.search(cleaned))
+    has_non_es_diacritics = bool(
+        _FR_DIACRITICS_RE.search(cleaned)
+        or _PT_DIACRITICS_RE.search(cleaned)
+        or _DE_DIACRITICS_RE.search(cleaned)
+        or _TR_DIACRITICS_RE.search(cleaned)
+    )
 
     # Protección contra titulares en inglés con varios nombres propios hispanos (p. ej. Venezuela/González/Havana)
     if lang != "en" and probs.get("en", 0.0) >= 0.15 and not has_non_es_diacritics and not _ES_UNIQUE_CHARS_RE.search(cleaned):
@@ -109,6 +177,18 @@ def detect_language(text: str, *, feed_hint: str | None = None) -> str:
             or (_ES_DIACRITICS_RE.search(cleaned) and es_exclusive_hits >= 2)
         ):
             return "es"
+
+    # Si hay pista del feed y langdetect duda con un idioma inesperado (p. ej. italiano -> esloveno)
+    if feed_hint:
+        hint = _normalize_code(feed_hint)
+        if lang != hint and (
+            probs.get(hint, 0.0) >= 0.15
+            or (
+                lang not in {"es", "en", "fr", "pt", "de", "it", "tr"}
+                and _heuristic_language(cleaned, feed_hint=hint) == hint
+            )
+        ):
+            return hint
     return lang
 
 

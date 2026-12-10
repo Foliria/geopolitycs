@@ -885,20 +885,20 @@ class NewsAggregationTests(unittest.TestCase):
     def test_lookback_window_google_news_when_and_stale_filtering(self):
         ref_now = datetime(2026, 12, 8, 12, 0, tzinfo=timezone.utc)
 
-        # 1 día sin actualizar -> ventana mínima de 3 días, tope 30
+        # 1 día sin actualizar -> ventana mínima de 3 días, tope diario base (45)
         self.assertEqual(
             update_news._compute_lookback_window([{"date": "2026-12-08"}], now=ref_now),
-            (1, 3, 30),
+            (1, 3, update_news.DEFAULT_DAILY_MAX_NEW),
         )
-        # 3 días sin actualizar -> ventana de 5 días (3 + 2 margen), tope escalado a 90
+        # 3 días sin actualizar -> ventana de 5 días (3 + 2 margen), tope escalado al máximo (100)
         self.assertEqual(
             update_news._compute_lookback_window([{"date": "2026-12-05"}], now=ref_now),
-            (3, 5, 90),
+            (3, 5, update_news.MAX_CATCHUP_NEW),
         )
         # Override explícito --days 7
         self.assertEqual(
             update_news._compute_lookback_window([{"date": "2026-12-08"}], now=ref_now, override_days=7),
-            (7, 9, 90),
+            (7, 9, update_news.MAX_CATCHUP_NEW),
         )
 
         # Inyección when:Xd en Google News (con paréntesis cuando hay OR) y sin tocar otros feeds
@@ -962,6 +962,130 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertEqual(report["lookback_days"], 5)
         self.assertEqual(len(report["excluded_stale"]), 1)
         self.assertIn("COVID-19", report["excluded_stale"][0]["titular"])
+
+    def test_multilingual_feeds_cross_language_contrast_and_spanish_priority(self):
+        # 1. Cobertura ampliada en español y al menos un feed por cada idioma internacional relevante
+        langs = {
+            update_news.FEED_PROFILES[name]["language"]
+            for name, _ in update_news.RSS_FEEDS
+        }
+        es_count = sum(
+            1
+            for name, _ in update_news.RSS_FEEDS
+            if update_news.FEED_PROFILES[name]["language"] == "es"
+        )
+        self.assertGreaterEqual(es_count, 25)
+        for required_lang in ("es", "en", "fr", "de", "pt", "it", "ar", "ru", "uk", "zh", "ja", "ko", "tr", "fa", "hi"):
+            self.assertIn(required_lang, langs)
+
+        # 2. Regresión contra falsos duplicados entre nota larga en español y stub corto archivado
+        ecuador_un = {
+            "title": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+            "description": "Un comité de derechos humanos de Naciones Unidas revisó la condena de hace años y los últimos fallos en Ecuador.",
+            "source_name": "France 24 Español",
+        }
+        archived_body_temp = {
+            "slug": "2026-12-03-temperatura-corporal",
+            "title": "¿Por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años?",
+            "original_language": "es",
+        }
+        self.assertFalse(update_news._same_story(ecuador_un, archived_body_temp))
+
+        # 3. Mismo acontecimiento en español, inglés, francés y árabe:
+        #    todos se publican para contraste, priorizando español primero;
+        #    pero un duplicado en el mismo idioma (inglés) sí se bloquea.
+        pub_date = format_datetime(datetime.now(timezone.utc) - timedelta(hours=2))
+        feeds = [
+            ("BBC Mundo", "https://bbc-es.example/rss"),
+            ("DW Español", "https://dw-es.example/rss"),
+            ("BBC World", "https://bbc-en.example/rss"),
+            ("The Guardian World", "https://guardian-en.example/rss"),
+            ("France 24 Français", "https://f24-fr.example/rss"),
+            ("BBC Afrique", "https://bbc-fr.example/rss"),
+            ("Al Jazeera Arabic", "https://aj-ar.example/rss"),
+            ("BBC Arabic", "https://bbc-ar.example/rss"),
+        ]
+        xml_by_url = {
+            "https://bbc-es.example/rss": f"""<rss><channel><item>
+              <title>El Parlamento de Israel aprueba nuevo gobierno liderado por Eisenkot tras caída de Netanyahu</title>
+              <description>La coalición de gobierno en Israel reemplaza a Netanyahu tras una votación parlamentaria clave en Oriente Medio.</description>
+              <link>https://bbc-es.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+            "https://dw-es.example/rss": f"""<rss><channel><item>
+              <title>Israel aprueba nuevo gobierno encabezado por Eisenkot y pone fin a la era Netanyahu</title>
+              <description>El Parlamento de Israel confirma la coalición de gobierno de Eisenkot tras la derrota de Netanyahu.</description>
+              <link>https://dw-es.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+            "https://bbc-en.example/rss": f"""<rss><channel><item>
+              <title>Israel parliament approves new coalition government led by Eisenkot after Netanyahu ouster</title>
+              <description>Israeli lawmakers backed Eisenkot new coalition government in Jerusalem ending Netanyahu tenure.</description>
+              <link>https://bbc-en.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+            "https://guardian-en.example/rss": f"""<rss><channel><item>
+              <title>Israeli parliament backs Eisenkot coalition government ending Netanyahu era</title>
+              <description>Lawmakers in Israel approved the new coalition government led by Eisenkot after Netanyahu lost support.</description>
+              <link>https://guardian-en.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+            "https://f24-fr.example/rss": f"""<rss><channel><item>
+              <title>Israël: Gadi Eisenkot est investi Premier ministre par la Knesset après Netanyahu</title>
+              <description>Le parlement d'Israël approuve le nouveau gouvernement de coalition de Gadi Eisenkot face à Netanyahu.</description>
+              <link>https://f24-fr.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+            "https://bbc-fr.example/rss": f"""<rss><channel><item>
+              <title>Gadi Eisenkot devient Premier ministre d'Israël après le vote de la Knesset contre Netanyahu</title>
+              <description>Le nouveau gouvernement de coalition d'Israël mené par Gadi Eisenkot remplace Netanyahu.</description>
+              <link>https://bbc-fr.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+            "https://aj-ar.example/rss": f"""<rss><channel><item>
+              <title>الكنيست الإسرائيلي يمنح الثقة لحكومة غادي آيزنكوت الجديدة بعد نتنياهو</title>
+              <description>صادق البرلمان في إسرائيل على حكومة غادي آيزنكوت الجديدة لتنهي حكم نتنياهو.</description>
+              <link>https://aj-ar.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+            "https://bbc-ar.example/rss": f"""<rss><channel><item>
+              <title>غادي آيزنكوت يتولى رئاسة حكومة إسرائيل الجديدة بعد تصويت الكنيست وإقصاء نتنياهو</title>
+              <description>حكومة غادي آيزنكوت الجديدة في إسرائيل تنال ثقة الكنيست وتنهي ولاية نتنياهو.</description>
+              <link>https://bbc-ar.example/israel</link>
+              <pubDate>{pub_date}</pubDate>
+            </item></channel></rss>""",
+        }
+
+        def fake_urlopen(req, timeout):
+            return BytesIO(xml_by_url[req.full_url].encode("utf-8"))
+
+        # Ya existe una ficha previa en inglés sobre un tema distinto, y otra en alemán sobre Israel:
+        # la ficha existente en alemán NO debe bloquear español, inglés, francés ni árabe.
+        existing = [
+            {
+                "slug": "2026-12-09-israels-neue-regierung-eisenkot",
+                "title": "Israels neue Regierung unter Eisenkot ersetzt Netanyahu",
+                "original_language": "de",
+                "route_to_global": True,
+            }
+        ]
+        report = {}
+        with patch.object(update_news, "RSS_FEEDS", feeds), patch(
+            "scripts.update_news.urllib.request.urlopen", side_effect=fake_urlopen
+        ):
+            added = update_news.fetch_rss_news(existing, max_new=10, report=report, lookback_days=4)
+
+        self.assertEqual(len(added), 4)
+        # Prioridad estricta al español primero
+        self.assertEqual(added[0]["original_language"], "es")
+        self.assertFalse(added[0]["route_to_global"])
+        # Coexistencia de inglés, francés y árabe en Agenda Global como referencia de contraste
+        foreign_langs = {item["original_language"] for item in added[1:]}
+        self.assertEqual(foreign_langs, {"en", "fr", "ar"})
+        self.assertTrue(all(item["route_to_global"] for item in added[1:]))
+        ar_item = next(item for item in added if item["original_language"] == "ar")
+        self.assertEqual(ar_item["region"], "oriente-medio")
+        self.assertIn("-ar-", ar_item["slug"])
 
 
 if __name__ == "__main__":

@@ -29,6 +29,9 @@
           <button type="button" class="filter-pill active" data-lang-filter="all">Todos</button>
           <button type="button" class="filter-pill" data-lang-filter="es">Castellano</button>
           <button type="button" class="filter-pill" data-lang-filter="other">Otros idiomas</button>
+          {%- for flang in (foreign_languages or []) %}
+          <button type="button" class="filter-pill" data-lang-filter="{{ flang }}">{{ flang | upper }}</button>
+          {%- endfor %}
         </div>
         {%- endif %}
       </div>
@@ -41,7 +44,8 @@
         <article
           class="editorial-card"
           data-lang="{{ 'es' if card_lang == 'es' else 'other' }}"
-          data-search="{{ (a.headline ~ ' ' ~ a.event_summary ~ ' ' ~ a.region_label ~ ' ' ~ (a.strategic_sectors | join(' '))) | lower }}"
+          data-lang-code="{{ card_lang }}"
+          data-search="{{ (a.headline ~ ' ' ~ a.event_summary ~ ' ' ~ a.region_label ~ ' ' ~ card_lang ~ ' ' ~ (a.strategic_sectors | join(' '))) | lower }}"
         >
           <div>
             <div class="meta-line">
