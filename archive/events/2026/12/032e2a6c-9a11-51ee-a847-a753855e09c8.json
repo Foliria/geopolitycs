@@ -1,0 +1,156 @@
+{
+  "event_id": "032e2a6c-9a11-51ee-a847-a753855e09c8",
+  "slug": "2026-12-10-hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+  "original_summary": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area, with human rights activists warning that civilians are being caught in the crossfire. Haitians on the run told the Associated Press on Wednesday that they walked for several days to flee heavy shooting and drone attacks, saying that gangs were beating people and charging them money as they tried to leave. Continue reading...",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T22:10:12Z",
+  "published_at": "2026-12-09T22:10:12Z",
+  "updated_at": "2026-12-09T22:10:12Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Derechos humanos y gobernanza"
+  ],
+  "event_type": "",
+  "tags": [
+    "Derechos humanos y gobernanza"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Guardian World / Al Jazeera",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_18ffd2779e4f",
+      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+      "publisher_id": "guardian",
+      "publisher_name": "The Guardian World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T22:21:04Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c4482e69bd89",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+      "publisher_id": "aljazeera",
+      "publisher_name": "Al Jazeera",
+      "author": null,
+      "source_country": "QA",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:aljazeera",
+      "original_title": "Haiti gang violence drives families from their homes in Carrefour",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T22:10:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_18ffd2779e4f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c4482e69bd89",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Haití"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de The Guardian World, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Guardian World",
+      "titular": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour"
+    },
+    {
+      "medio": "Al Jazeera",
+      "titular": "Haiti gang violence drives families from their homes in Carrefour",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "The Guardian World",
+      "titular": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Al Jazeera",
+      "titular": "Haiti gang violence drives families from their homes in Carrefour",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

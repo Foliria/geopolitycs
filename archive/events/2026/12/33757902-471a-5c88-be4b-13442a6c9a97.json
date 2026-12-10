@@ -1,0 +1,165 @@
+{
+  "event_id": "33757902-471a-5c88-be4b-13442a6c9a97",
+  "slug": "2026-12-10-uk-police-say-no-action-will-be-taken-against-four-men-arrested-near-raf",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "UK police say no action will be taken against four men arrested near RAF Fairford",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "UK police say no action will be taken against four men arrested near RAF Fairford",
+  "original_summary": "UK police say no action will be taken against four men arrested near RAF Fairford British police will not take any further action against four men who were arrested near the RAF Fairford military base in September, following an incident that prompted the US to withdraw its B-1 bombers from the base. Five men were arrested outside the base in southwest England, which had been used by the US to carry out strikes on Iran, in the early hours of 27 September. Four of the five, who have been on police bail since 28 September, will no longer be investigated, Counter Terrorism Policing said in a statement. The fifth man, who was previously charged in relation to alleged reconnaissance of the base on 22 August, will stand trial next year alongside another man who was not present.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T16:47:12Z",
+  "published_at": "2026-12-09T16:47:12Z",
+  "updated_at": "2026-12-09T16:47:12Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Salud y medicamentos"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Salud y medicamentos"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Guardian World / Middle East Eye",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_a2887e87560c",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "publisher_id": "guardian",
+      "publisher_name": "The Guardian World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:guardian",
+      "original_title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T19:00:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_82bbf11cee10",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-police-say-no-action-will-be-taken-against-four-men-arrested-near-raf",
+      "publisher_id": "middle-east-eye",
+      "publisher_name": "Middle East Eye",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:middle-east-eye",
+      "original_title": "UK police say no action will be taken against four men arrested near RAF Fairford",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T16:47:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_a2887e87560c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_82bbf11cee10",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Arabia Saudita",
+    "Irán",
+    "Reino Unido"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de The Guardian World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Guardian World",
+      "titular": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+    },
+    {
+      "medio": "The Guardian World",
+      "titular": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing"
+    },
+    {
+      "medio": "Middle East Eye",
+      "titular": "UK police say no action will be taken against four men arrested near RAF Fairford",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-police-say-no-action-will-be-taken-against-four-men-arrested-near-raf"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "The Guardian World",
+      "titular": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Middle East Eye",
+      "titular": "UK police say no action will be taken against four men arrested near RAF Fairford",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-police-say-no-action-will-be-taken-against-four-men-arrested-near-raf"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

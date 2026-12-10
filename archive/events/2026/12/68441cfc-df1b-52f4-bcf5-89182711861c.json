@@ -1,0 +1,378 @@
+{
+  "event_id": "68441cfc-df1b-52f4-bcf5-89182711861c",
+  "slug": "2026-12-10-que-esta-ofreciendo-la-extrema-derecha-para-imponerse-en-europa",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+  "original_summary": "Terrible lo de Alemania cuando las crónicas tienen que recordar que nos encontramos ante algo nunca visto desde 1932. El primer estado federado alemán en tener un gobierno liderado por el Partido Nazi (NSDAP) fue lo que entonces se conocía como el Estado Libre de Anhalt en mayo de 1932. Al convertirse en ministro presidente de Sajonia-Anhalt, el político Ulrich Siegmund ha demostrado hasta qué punto Alternativa para Alemania está siendo capaz de escalar posiciones y aprovechar la crisis de los grandes partidos tradicionales , tan contagiosa entre las democracias occidentales. En esencia, la AfD ha sabido no tanto empujar la extrema derecha hacia la normalidad como atraer la normalidad hacia la extrema derecha, con una mezcla aparentemente contradictoria de... Ver Más",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-08T08:29:38Z",
+  "published_at": "2026-12-08T08:29:38Z",
+  "updated_at": "2026-12-08T08:29:38Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Salud y medicamentos"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Salud y medicamentos"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · New York Times World / BBC Mundo / DW Español / NPR World / ABC Internacional / Euronews / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_40692ca0a072",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T17:18:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_492d61470916",
+      "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Mundo",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T21:10:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_6626ea077470",
+      "url": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Español",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T20:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c2c51929d682",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+      "publisher_id": "npr",
+      "publisher_name": "NPR World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:npr",
+      "original_title": "A far-right party will lead a German state for the first time since the Nazi era",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T12:29:28Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_958f386d4602",
+      "url": "https://www.abc.es/internacional/pedro-rodriguez-ofreciendo-extrema-derecha-imponerse-europa-20261210010904-nt.html",
+      "publisher_id": "abc",
+      "publisher_name": "ABC Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:abc",
+      "original_title": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T00:09:04Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e2d3b7c4b556",
+      "url": "https://www.euronews.com/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Moment AfD's Siegmund is elected and sworn in as German state premier",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T13:15:26Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_12d154aa0e86",
+      "url": "http://www.africanews.com/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "Germany: Hundreds rally against prospect of first AfD-led state government",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-08T08:39:28Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_40692ca0a072",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_492d61470916",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_6626ea077470",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c2c51929d682",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_958f386d4602",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e2d3b7c4b556",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_12d154aa0e86",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Alemania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de New York Times World, BBC Mundo, DW Español, NPR World, ABC Internacional, Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "New York Times World",
+      "titular": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
+    },
+    {
+      "medio": "New York Times World",
+      "titular": "Who is Ulrich Siegmund?",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt"
+    },
+    {
+      "medio": "BBC Mundo",
+      "titular": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Mundo",
+      "titular": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
+      "url": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Español",
+      "titular": "Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945",
+      "url": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "DW Español",
+      "titular": "Alemania: preocupación tras la histórica victoria de la AfD",
+      "url": "https://www.dw.com/es/alemania-preocupación-tras-la-histórica-victoria-de-la-afd/a-80173030?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "DW Español",
+      "titular": "Merz dice que resultado en Sajonia-Anhalt es un \"punto de inflexión\"",
+      "url": "https://www.dw.com/es/merz-dice-que-resultado-en-sajonia-anhalt-es-un-punto-de-inflexión/a-80169843?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "DW Español",
+      "titular": "Ultraderechista Siegmund es elegido jefe de Gobierno de Sajonia-Anhalt",
+      "url": "https://www.dw.com/es/ultraderechista-siegmund-es-elegido-jefe-de-gobierno-de-sajonia-anhalt/a-80167232?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "DW Español",
+      "titular": "La ultraderecha de AfD gobierna el estado alemán de Sajonia-Anhalt",
+      "url": "https://www.dw.com/es/la-ultraderecha-de-afd-gobierna-el-estado-alemán-de-sajonia-anhalt/live-80164862?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "NPR World",
+      "titular": "A far-right party will lead a German state for the first time since the Nazi era",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+    },
+    {
+      "medio": "ABC Internacional",
+      "titular": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+      "url": "https://www.abc.es/internacional/pedro-rodriguez-ofreciendo-extrema-derecha-imponerse-europa-20261210010904-nt.html"
+    },
+    {
+      "medio": "ABC Internacional",
+      "titular": "La victoria ultra de AfD abre grietas entre los conservadores de Alemania",
+      "url": "https://www.abc.es/internacional/victoria-ultra-afd-abre-grietas-conservadores-alemania-20261209185829-nt.html"
+    },
+    {
+      "medio": "ABC Internacional",
+      "titular": "El primer Gobierno regional de AfD en Alemania presionará para acelerar las expulsiones de inmigrantes ilegales y con delitos",
+      "url": "https://www.abc.es/internacional/primer-gobierno-regional-afd-alemania-acelerara-expulsiones-20261209114851-nt.html"
+    },
+    {
+      "medio": "ABC Internacional",
+      "titular": "Terremoto político en Alemania al llegar la derecha radical de AfD al poder por cinco tránsfugas",
+      "url": "https://www.abc.es/internacional/terremoto-politico-alemania-llegar-derecha-radical-afd-20261209005856-nt.html"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Moment AfD's Siegmund is elected and sworn in as German state premier",
+      "url": "https://www.euronews.com/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Germany: Hundreds rally against prospect of first AfD-led state government",
+      "url": "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "Germany: Hundreds rally against prospect of first AfD-led state government",
+      "url": "http://www.africanews.com/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "New York Times World",
+      "titular": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC Mundo",
+      "titular": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre comercio o interdependencia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a comercio o interdependencia, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

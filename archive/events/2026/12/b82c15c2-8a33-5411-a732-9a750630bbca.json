@@ -1,0 +1,153 @@
+{
+  "event_id": "b82c15c2-8a33-5411-a732-9a750630bbca",
+  "slug": "2026-12-10-iranian-embassy-in-london-slams-uk-accusations-of-spying",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Iranian embassy in London slams UK accusations of spying",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Iranian embassy in London slams UK accusations of spying",
+  "original_summary": "Iranian embassy in London slams UK accusations of spying The embassy has “strongly rejected” British allegations that a British-Iranian dual national spied on the UK Foreign Office at the behest of an Iran-based handler. “It emphasises that attributing an individual’s actions to the Iranian Government or its official institutions, without providing credible evidence, is unjustified,” the diplomatic mission said on X. “Regrettably, over recent years, the British Government has pursued a confrontational policy and adopted hostile measures against the Islamic Republic of Iran, contributing to growing mistrust and undermining bilateral relations,\" the embassy said.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-09T10:26:46Z",
+  "published_at": "2026-12-09T10:26:46Z",
+  "updated_at": "2026-12-09T10:26:46Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · SCMP Asia / Middle East Eye",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_5eae871ab143",
+      "url": "https://www.scmp.com/news/world/europe/article/3377450/uk-charges-man-spying-iran-summons-iranian-ambassador",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "UK charges man with spying for Iran, summons Iranian ambassador",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T10:26:46Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_368a7a16ebc3",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying",
+      "publisher_id": "middle-east-eye",
+      "publisher_name": "Middle East Eye",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:middle-east-eye",
+      "original_title": "Iranian embassy in London slams UK accusations of spying",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T23:08:54Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_5eae871ab143",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_368a7a16ebc3",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Irán",
+    "Reino Unido"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de SCMP Asia, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "SCMP Asia",
+      "titular": "UK charges man with spying for Iran, summons Iranian ambassador",
+      "url": "https://www.scmp.com/news/world/europe/article/3377450/uk-charges-man-spying-iran-summons-iranian-ambassador"
+    },
+    {
+      "medio": "Middle East Eye",
+      "titular": "Iranian embassy in London slams UK accusations of spying",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "SCMP Asia",
+      "titular": "UK charges man with spying for Iran, summons Iranian ambassador",
+      "url": "https://www.scmp.com/news/world/europe/article/3377450/uk-charges-man-spying-iran-summons-iranian-ambassador"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Middle East Eye",
+      "titular": "Iranian embassy in London slams UK accusations of spying",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

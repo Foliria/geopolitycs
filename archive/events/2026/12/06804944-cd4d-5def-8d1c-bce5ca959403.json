@@ -1,0 +1,158 @@
+{
+  "event_id": "06804944-cd4d-5def-8d1c-bce5ca959403",
+  "slug": "2026-12-10-putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Putin decree lets state seize Russian data centres that refuse to share capacity",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Putin decree lets state seize Russian data centres that refuse to share capacity",
+  "original_summary": "Data centre owners in Russia must hand over 10% of their capacity within 24 hours if a government commission orders it to keep state-approved sites online during internet shutdowns. The decree follows Ukrainian drone strikes on Yandex, Sberbank and VK facilities.",
+  "event_date": "2026-12-10",
+  "captured_at": "2026-12-06T14:50:39Z",
+  "published_at": "2026-12-06T14:50:39Z",
+  "updated_at": "2026-12-06T14:50:39Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews / The Moscow Times",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_4663be6a191e",
+      "url": "https://www.euronews.com/2026/12/09/putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share-capacity",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Putin decree lets state seize Russian data centres that refuse to share capacity",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-09T13:20:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2123d3dee3d6",
+      "url": "https://www.themoscowtimes.com/2026/12/07/putin-authorizes-state-takeover-of-private-data-centers-that-fail-to-reserve-a812470",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Putin Authorizes State Takeover of Private Data Centers That Fail to Reserve Capacity",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-07T17:20:46Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_4663be6a191e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2123d3dee3d6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Euronews, The Moscow Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews",
+      "titular": "Putin decree lets state seize Russian data centres that refuse to share capacity",
+      "url": "https://www.euronews.com/2026/12/09/putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share-capacity"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Putin Authorizes State Takeover of Private Data Centers That Fail to Reserve Capacity",
+      "url": "https://www.themoscowtimes.com/2026/12/07/putin-authorizes-state-takeover-of-private-data-centers-that-fail-to-reserve-a812470"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Russian Attacks Kill 5, Wound 40 in Ukraine’s Zaporizhzhia Region",
+      "url": "https://www.themoscowtimes.com/2026/12/06/russian-attacks-kill-5-wound-40-in-ukraine-s-zaporizhzhia-region-a812461"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Euronews",
+      "titular": "Putin decree lets state seize Russian data centres that refuse to share capacity",
+      "url": "https://www.euronews.com/2026/12/09/putin-decree-lets-state-seize-russian-data-centres-that-refuse-to-share-capacity"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Moscow Times",
+      "titular": "Putin Authorizes State Takeover of Private Data Centers That Fail to Reserve Capacity",
+      "url": "https://www.themoscowtimes.com/2026/12/07/putin-authorizes-state-takeover-of-private-data-centers-that-fail-to-reserve-a812470"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
