@@ -32,7 +32,11 @@ if str(ROOT) not in sys.path:
 
 from eje_global import ARCHIVE_DIR
 from eje_global.ai.language import _normalize_code as normalize_lang_code
-from eje_global.ai.language import detect_item_language, should_route_to_global
+from eje_global.ai.language import (
+    detect_item_language,
+    should_route_to_global,
+    transliterate_to_latin,
+)
 from eje_global.archive.store import ArchiveStore
 from eje_global.archive.writer import rebuild_articles_projection, upsert_event_from_article
 from eje_global.build.version import resolve_build_version
@@ -668,10 +672,34 @@ LIBERAL_SIGNAL_GROUPS = {
 }
 
 
+NON_LATIN_SLUG_LANGS = {"ar", "fa", "hi", "ja", "ko", "ru", "uk", "zh"}
+
+
 def slugify(text: str) -> str:
-    norm = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    transliterated = transliterate_to_latin(text or "")
+    norm = unicodedata.normalize("NFKD", transliterated).encode("ascii", "ignore").decode("ascii")
     cleaned = re.sub(r"[^a-zA-Z0-9\s-]", "", norm).strip().lower()
     return re.sub(r"[-\s]+", "-", cleaned)[:72].strip("-") or "analisis-geopolitico"
+
+
+def _build_article_slug(today_str: str, title: str, primary_lang: str) -> str:
+    slug_base = slugify(title)
+    alpha_count = sum(1 for ch in slug_base if ch.isalpha())
+    title_hash = hashlib.sha1(title.encode("utf-8")).hexdigest()
+
+    if primary_lang in NON_LATIN_SLUG_LANGS:
+        if slug_base == "analisis-geopolitico" or alpha_count < 5:
+            if slug_base != "analisis-geopolitico" and alpha_count >= 1 and len(slug_base) >= 2:
+                slug_base = f"{primary_lang}-{slug_base[:36].strip('-')}-{title_hash[:8]}"
+            else:
+                slug_base = f"{primary_lang}-{title_hash[:10]}"
+        else:
+            slug_base = f"{primary_lang}-{slug_base[:68].strip('-')}"
+    elif slug_base == "analisis-geopolitico" and primary_lang != "es":
+        slug_base = f"{primary_lang}-{title_hash[:10]}"
+    elif alpha_count < 3:
+        slug_base = f"{slug_base[:56].strip('-')}-{title_hash[:8]}"
+    return f"{today_str}-{slug_base}"
 
 
 def strip_html(raw: str) -> str:
@@ -1780,11 +1808,7 @@ def _build_story_article(group: list[dict], today_str: str) -> dict:
         f"Relevancia geopolítica: {_geopolitical_analysis(combined_text)} "
         "Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos.",
     ]
-    slug_base = slugify(title)
-    if slug_base == "analisis-geopolitico" and primary_lang != "es":
-        title_hash = hashlib.sha1(title.encode("utf-8")).hexdigest()[:10]
-        slug_base = f"{primary_lang}-{title_hash}"
-    slug = f"{today_str}-{slug_base}"
+    slug = _build_article_slug(today_str, title, primary_lang)
     return {
         "id": str(uuid5(NAMESPACE_URL, f"{SITE_URL}/articulos/{slug}")),
         "slug": slug,

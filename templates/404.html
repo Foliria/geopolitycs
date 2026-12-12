@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+  <main class="container" style="padding: 4rem 0 5rem;">
+    <section class="section-header" style="max-width: 720px; margin: 0 auto; text-align: left;">
+      <span class="kicker">ERROR 404 · RECURSO NO ENCONTRADO</span>
+      <h1 style="font-family: var(--font-serif); font-size: clamp(2rem, 4vw, 3rem); margin: 0.75rem 0 1rem;">
+        La página solicitada no existe o fue archivada
+      </h1>
+      <p style="color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 2rem;">
+        Es posible que el enlace haya cambiado tras una actualización editorial o que la ficha haya sido retirada del catálogo público. Puedes volver a la portada o explorar las secciones principales del observatorio.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <a class="btn btn-primary" href="/index.html?v={{ build_version }}">Ir a la Portada</a>
+        <a class="btn btn-outline" href="/regiones/global.html?v={{ build_version }}">Agenda global</a>
+        <a class="btn btn-outline" href="/puntos-criticos.html?v={{ build_version }}">Puntos Críticos</a>
+        <a class="btn btn-outline" href="/dossiers.html?v={{ build_version }}">Dossiers</a>
+      </div>
+    </section>
+  </main>
+{% endblock %}

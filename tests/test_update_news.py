@@ -1111,6 +1111,59 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertEqual(report["feeds_read"], ["ONU Noticias"])
         self.assertEqual(report["feed_failures"], [])
 
+    def test_non_latin_slug_transliteration_and_numeric_guard(self):
+        ru_slug = update_news._build_article_slug(
+            "2026-12-12",
+            "Гади Айзенкот стал новым премьером Израиля",
+            "ru",
+        )
+        self.assertTrue(ru_slug.startswith("2026-12-12-ru-gadi-ayzenkot-stal-novym"))
+
+        uk_slug = update_news._build_article_slug(
+            "2026-12-12",
+            "Трамп поговорив із Путіним та Зеленським",
+            "uk",
+        )
+        self.assertTrue(uk_slug.startswith("2026-12-12-uk-tramp-pogovoriv-iz-putinim"))
+
+        ar_slug = update_news._build_article_slug(
+            "2026-12-12",
+            "آيزنكوت رئيسا للحكومة الإسرائيلية",
+            "ar",
+        )
+        self.assertTrue(ar_slug.startswith("2026-12-12-ar-ayznkwt-ryysa"))
+
+        ko_slug = update_news._build_article_slug(
+            "2026-12-12",
+            "트럼프 푸틴 휴전 동의",
+            "ko",
+        )
+        self.assertTrue(ko_slug.startswith("2026-12-12-ko-teureompeu-putin"))
+
+        tr_slug = update_news._build_article_slug(
+            "2026-12-12",
+            "Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
+            "tr",
+        )
+        self.assertIn("satin-almayi", tr_slug)
+
+        # Titulares en chino/cjk con solo un número o sigla no deben generar slugs desnudos como 2026-12-12-2
+        zh_num_slug = update_news._build_article_slug(
+            "2026-12-12",
+            "美迈阿密G20峰会：习近平出席、普京缺席",
+            "zh",
+        )
+        self.assertTrue(zh_num_slug.startswith("2026-12-12-zh-g20-"))
+        self.assertNotEqual(zh_num_slug, "2026-12-12-g20")
+
+        zh_digit_slug = update_news._build_article_slug(
+            "2026-12-12",
+            "2022年中东局势分析",
+            "zh",
+        )
+        self.assertTrue(zh_digit_slug.startswith("2026-12-12-zh-"))
+        self.assertNotEqual(zh_digit_slug, "2026-12-12-2022")
+
 
 if __name__ == "__main__":
     unittest.main()

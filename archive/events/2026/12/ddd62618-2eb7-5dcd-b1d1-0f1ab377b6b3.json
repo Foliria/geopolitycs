@@ -2,7 +2,7 @@
   "event_id": "ddd62618-2eb7-5dcd-b1d1-0f1ab377b6b3",
   "slug": "2026-12-12-royaume-uni-la-britannique-ethel-caterham-doyenne-de-lhumanite-est-morte",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Royaume-Uni : la Britannique Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T22:39:48Z",
   "published_at": "2026-12-11T22:39:48Z",
-  "updated_at": "2026-12-11T22:39:48Z",
+  "updated_at": "2026-12-12T15:47:49Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -106,7 +106,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_bb_arch_ddd62618-2eb",
+      "event_id": "ddd62618-2eb7-5dcd-b1d1-0f1ab377b6b3",
+      "date_utc": "2026-12-12T15:47:49Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Saneamiento Bloque B: obituario de longevidad sin vínculo geopolítico demostrable.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

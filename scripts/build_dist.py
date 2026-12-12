@@ -19,12 +19,18 @@ PUBLIC_FILES = (
     "puntos-criticos.html",
     "dossiers.html",
     "guia-editorial.html",
+    "404.html",
     "styles.css",
     "app.js",
     "CNAME",
     ".nojekyll",
     "robots.txt",
     "sitemap.xml",
+)
+
+OPTIONAL_PUBLIC_FILES = (
+    "favicon.svg",
+    "og-image.png",
 )
 
 PUBLIC_DIRS = (
@@ -63,6 +69,11 @@ def build_dist(root: Path = ROOT, output_dir: Path | None = None) -> Path:
             missing.append(filename)
             continue
         shutil.copy2(src, dest / filename)
+
+    for filename in OPTIONAL_PUBLIC_FILES:
+        src = root / filename
+        if src.is_file():
+            shutil.copy2(src, dest / filename)
 
     for dirname in PUBLIC_DIRS:
         src_dir = root / dirname
