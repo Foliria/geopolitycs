@@ -1,0 +1,201 @@
+{
+  "event_id": "0a79bea9-34c2-5092-8558-d43e2c135dbd",
+  "slug": "2026-12-12-enrico-letta-cette-philosophie-deurope-des-nations-ca-va-etre-un-brexit",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Enrico Letta : \"Cette philosophie d'Europe des nations, ça va être un Brexit masqué\"",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Enrico Letta : \"Cette philosophie d'Europe des nations, ça va être un Brexit masqué\"",
+  "original_summary": "Cette semaine, Caroline de Camaret reçoit Enrico Letta, ancien président du Conseil italien, président de l'Institut Jacques Delors, doyen de l'IE School of Politics, Economics and Global Affairs à Madrid et auteur du rapport de 2024 sur l'avenir du marché unique. Les négociations des Vingt-Sept sur le budget 2028-2034, prévues au sommet des 17 et 18 décembre, viennent d'être reportées à la seconde moitié de janvier. Enrico Letta décrypte les défis de l'Union européenne (UE), prise en étau entre la guerre commerciale de Donald Trump, l'invasion russe de l'Ukraine, la concurrence industrielle chinoise et la flambée des prix de l'énergie liée au détroit d'Ormuz. Il aborde le budget européen 2028-2034, le soutien à l'Ukraine, le projet d'Europe des nations : il appelle les Européens à résister à la tentation nationaliste.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T17:19:48Z",
+  "published_at": "2026-12-11T17:19:48Z",
+  "updated_at": "2026-12-11T17:19:48Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / RFI Français / Le Monde International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_207c704e8b29",
+      "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T21:35:28Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4be7e04aa7c7",
+      "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T22:12:42Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_651f0aee4bf7",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
+      "publisher_id": "lemonde",
+      "publisher_name": "Le Monde International",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lemonde",
+      "original_title": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-12T04:00:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_207c704e8b29",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4be7e04aa7c7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_651f0aee4bf7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "España",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+      "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie"
+    },
+    {
+      "medio": "France 24 Français",
+      "titular": "Enrico Letta : \"Cette philosophie d'Europe des nations, ça va être un Brexit masqué\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261211-enrico-letta-cette-philosophie-d-europe-des-nations-%C3%A7a-va-%C3%AAtre-un-brexit-masqu%C3%A9"
+    },
+    {
+      "medio": "France 24 Français",
+      "titular": "🔴 Ukraine en direct : Donald Trump annonce que Vladimir Poutine a accepté deux trèves pour les fêtes de fin d'année",
+      "url": "https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+      "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+      "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Français",
+      "titular": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+      "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

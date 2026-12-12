@@ -1,0 +1,152 @@
+{
+  "event_id": "db4a7783-4bd1-518f-a0c9-4dce8755a8ba",
+  "slug": "2026-12-12-colombia-cerca-i-responsabili-dellattentato-a-de-la-espriella-con-lappog",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Colombia cerca i responsabili dell'attentato a De la Espriella con l'appoggio degli Stati Uniti",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Colombia cerca i responsabili dell'attentato a De la Espriella con l'appoggio degli Stati Uniti",
+  "original_summary": "L'attentato contro il presidente colombiano a Pasto ha già provocato due morti. Le autorità indagano sul possibile coinvolgimento delle dissidenze di Iván Mordisco, mentre gli Stati Uniti offrono la loro collaborazione per individuare i responsabili",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-10T17:19:08Z",
+  "published_at": "2026-12-10T17:19:08Z",
+  "updated_at": "2026-12-10T17:19:08Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / Euronews Italiano",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_532e1d244f37",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_104eb93f-0d30-458e-ade0-9a58b27a2f72.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Bombardato campo ribelli in Colombia, almeno 20 morti",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T04:44:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b48d15fdc96c",
+      "url": "https://it.euronews.com/2026/12/10/colombia-cerca-i-responsabili-dellattentato-a-de-la-espriella-con-lappoggio-degli-stati-un",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Colombia cerca i responsabili dell'attentato a De la Espriella con l'appoggio degli Stati Uniti",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T17:19:08Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_532e1d244f37",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b48d15fdc96c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Colombia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Bombardato campo ribelli in Colombia, almeno 20 morti",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_104eb93f-0d30-458e-ade0-9a58b27a2f72.html"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Colombia cerca i responsabili dell'attentato a De la Espriella con l'appoggio degli Stati Uniti",
+      "url": "https://it.euronews.com/2026/12/10/colombia-cerca-i-responsabili-dellattentato-a-de-la-espriella-con-lappoggio-degli-stati-un"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Bombardato campo ribelli in Colombia, almeno 20 morti",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_104eb93f-0d30-458e-ade0-9a58b27a2f72.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Italiano",
+      "titular": "Colombia cerca i responsabili dell'attentato a De la Espriella con l'appoggio degli Stati Uniti",
+      "url": "https://it.euronews.com/2026/12/10/colombia-cerca-i-responsabili-dellattentato-a-de-la-espriella-con-lappoggio-degli-stati-un"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

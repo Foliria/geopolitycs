@@ -1,0 +1,156 @@
+{
+  "event_id": "77dc8c84-2111-5ba7-855d-6edaf3d27e5f",
+  "slug": "2026-12-12-germanys-christian-democrats-vote-to-expel-member-for-taking-role-under",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+  "original_summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee of the CDU, the party of the chancellor, Friedrich Merz, voted unanimously to exclude Mike Mohring, a former state party chair, after he accepted the invitation from the Alternative für Deutschland’s (AfD) first ever state leader, and the first far-right head in Germany since 1945. Continue reading...",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T10:34:23Z",
+  "published_at": "2026-12-11T10:34:23Z",
+  "updated_at": "2026-12-11T10:34:23Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Salud y medicamentos"
+  ],
+  "event_type": "",
+  "tags": [
+    "Salud y medicamentos"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · New York Times World / The Guardian World",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_9fb43ad55061",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T10:34:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_fd848c5e62fe",
+      "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+      "publisher_id": "guardian",
+      "publisher_name": "The Guardian World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:guardian",
+      "original_title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T17:26:22Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_9fb43ad55061",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_fd848c5e62fe",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Alemania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de New York Times World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "New York Times World",
+      "titular": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html"
+    },
+    {
+      "medio": "The Guardian World",
+      "titular": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+      "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "New York Times World",
+      "titular": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Guardian World",
+      "titular": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+      "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

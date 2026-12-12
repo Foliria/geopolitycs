@@ -1,0 +1,158 @@
+{
+  "event_id": "94a00072-9717-53e3-a0c0-ef5ad181c3ff",
+  "slug": "2026-12-12-g20",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "zh",
+  "route_to_global": true,
+  "original_headline": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
+  "original_summary": "中国外交部周五（12月11号）表示，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将于下周（13号至16号）出席在美国佛罗里达州迈阿密举行的21届二十国集团（G20)峰会。这将是今年中美两大经济体领导人的第四次会晤。",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T12:26:03Z",
+  "published_at": "2026-12-11T12:26:03Z",
+  "updated_at": "2026-12-11T12:26:03Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Chinese / RFI Chinese",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_344661fe0946",
+      "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Chinese",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "习近平将再会特朗普 本届G20有哪些看点？",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T13:53:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_cb0dcd688e20",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E7%BE%8E%E8%BF%88%E9%98%BF%E5%AF%86g20%E5%B3%B0%E4%BC%9A-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD-%E6%99%AE%E4%BA%AC%E7%BC%BA%E5%B8%AD%EF%BC%8C%E6%9C%89%E5%93%AA%E4%BA%9B%E7%9C%8B%E7%82%B9",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Chinese",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T12:26:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_344661fe0946",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_cb0dcd688e20",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Estados Unidos",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Chinese",
+      "titular": "习近平将再会特朗普 本届G20有哪些看点？",
+      "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "medio": "RFI Chinese",
+      "titular": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E7%BE%8E%E8%BF%88%E9%98%BF%E5%AF%86g20%E5%B3%B0%E4%BC%9A-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD-%E6%99%AE%E4%BA%AC%E7%BC%BA%E5%B8%AD%EF%BC%8C%E6%9C%89%E5%93%AA%E4%BA%9B%E7%9C%8B%E7%82%B9"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Chinese",
+      "titular": "习近平将再会特朗普 本届G20有哪些看点？",
+      "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Chinese",
+      "titular": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E7%BE%8E%E8%BF%88%E9%98%BF%E5%AF%86g20%E5%B3%B0%E4%BC%9A-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD-%E6%99%AE%E4%BA%AC%E7%BC%BA%E5%B8%AD%EF%BC%8C%E6%9C%89%E5%93%AA%E4%BA%9B%E7%9C%8B%E7%82%B9"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

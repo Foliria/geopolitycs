@@ -1,0 +1,153 @@
+{
+  "event_id": "b949bd51-88ba-5f12-87f3-7d92cd953ced",
+  "slug": "2026-12-12-ar-1a0d6199b4",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ar",
+  "route_to_global": true,
+  "original_headline": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
+  "original_summary": "قال الرئيس الأمريكي دونالد ترامب الجمعة إن نظيره الروسي فلاديمير بوتين وافق على هدنتين في أوكرانيا بمناسبة رأس السنة وعيد الميلاد الأرثوذكسي، فضلا عن اتفاق لتبادل 3404 أسرى بين موسكو وكييف. من جانبه، أعرب الرئيس الأوكراني فولوديمير زيلينسكي عن تأييده وقف إطلاق النار، آملا أن يمهّد الطريق أمام مفاوضات تفضي إلى سلام دائم.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T21:45:03Z",
+  "published_at": "2026-12-11T21:45:03Z",
+  "updated_at": "2026-12-11T21:45:03Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Arabic / France 24 Arabic",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f2d10b308900",
+      "url": "https://www.bbc.com/arabic/articles/c6wy4m1x2mwpo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Arabic",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "روسيا وأوكرانيا تبديان موافقتهما على وقف لإطلاق النار خلال فترة عيد الميلاد بوساطة من ترامب",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-12T00:38:57Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b5a9a4c37020",
+      "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Arabic",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T21:45:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f2d10b308900",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b5a9a4c37020",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Arabic",
+      "titular": "روسيا وأوكرانيا تبديان موافقتهما على وقف لإطلاق النار خلال فترة عيد الميلاد بوساطة من ترامب",
+      "url": "https://www.bbc.com/arabic/articles/c6wy4m1x2mwpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "France 24 Arabic",
+      "titular": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
+      "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Arabic",
+      "titular": "روسيا وأوكرانيا تبديان موافقتهما على وقف لإطلاق النار خلال فترة عيد الميلاد بوساطة من ترامب",
+      "url": "https://www.bbc.com/arabic/articles/c6wy4m1x2mwpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "France 24 Arabic",
+      "titular": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
+      "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

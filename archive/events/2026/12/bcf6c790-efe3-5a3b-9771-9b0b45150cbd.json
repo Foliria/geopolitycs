@@ -1,0 +1,162 @@
+{
+  "event_id": "bcf6c790-efe3-5a3b-9771-9b0b45150cbd",
+  "slug": "2026-12-12-israel-im-umbruch-netanjahu-droht-machtverlust",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Israel im Umbruch: Netanjahu droht Machtverlust",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Israel im Umbruch: Netanjahu droht Machtverlust",
+  "original_summary": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-09T04:02:54Z",
+  "published_at": "2026-12-09T04:02:54Z",
+  "updated_at": "2026-12-09T04:02:54Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Tagesschau Ausland / SRF International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_5c35706d7123",
+      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T14:06:08Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a2242bfc3356",
+      "url": "https://www.srf.ch/news/international/nahost/regierung-in-israel-uebernimmt-eisenkot-heute-die-macht",
+      "publisher_id": "srf",
+      "publisher_name": "SRF International",
+      "author": null,
+      "source_country": "CH",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:srf",
+      "original_title": "Regierung in Israel – Übernimmt Eisenkot heute die Macht?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T06:30:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_5c35706d7123",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a2242bfc3356",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
+      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Israel im Umbruch: Netanjahu droht Machtverlust",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "Regierung in Israel – Übernimmt Eisenkot heute die Macht?",
+      "url": "https://www.srf.ch/news/international/nahost/regierung-in-israel-uebernimmt-eisenkot-heute-die-macht"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Tagesschau Ausland",
+      "titular": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
+      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SRF International",
+      "titular": "Regierung in Israel – Übernimmt Eisenkot heute die Macht?",
+      "url": "https://www.srf.ch/news/international/nahost/regierung-in-israel-uebernimmt-eisenkot-heute-die-macht"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

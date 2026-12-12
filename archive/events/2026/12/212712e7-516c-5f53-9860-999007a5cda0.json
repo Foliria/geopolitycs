@@ -1,0 +1,158 @@
+{
+  "event_id": "212712e7-516c-5f53-9860-999007a5cda0",
+  "slug": "2026-12-12-fa-ba167930c4",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "روایت خبرنگار بی‌بی‌سی از حمله موشکی روسیه به کی‌یف: «هرگز این‌قدر نترسیده بودم»",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "fa",
+  "route_to_global": true,
+  "original_headline": "روایت خبرنگار بی‌بی‌سی از حمله موشکی روسیه به کی‌یف: «هرگز این‌قدر نترسیده بودم»",
+  "original_summary": "داریا تارادای، خبرنگار بی‌بی‌سی، از زمانی که ولادیمیر پوتین، رئیس‌جمهور روسیه، نزدیک به پنج سال پیش تهاجم تمام‌عیار به اوکراین را آغاز کرد، در شهر لویو و کی‌یف، پایتخت این کشور، زندگی و کار کرده است. اما همین هفته گذشته، اتفاقی برای او افتاد که باعث شد به شکلی بی‌سابقه، خودش بخشی از ماجرایی شود که سال‌ها درباره آن گزارش می‌داد.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-09T07:21:55Z",
+  "published_at": "2026-12-09T07:21:55Z",
+  "updated_at": "2026-12-09T07:21:55Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Persian / RFI Persian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_27a6ac2231a9",
+      "url": "https://www.bbc.com/persian/articles/c8qlq1lpve69o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Persian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "حمله روسیه به اتوبوس‌ها در زاپوریژیا ۲۵ کشته بر جای گذاشت؛ انفجار مرگبار در کی‌یف",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T16:55:47Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ca6b1057cbaf",
+      "url": "https://www.rfi.fr/fa/%D8%AC%D9%87%D8%A7%D9%86/20261211-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%DB%8C%DA%A9-%DA%98%D9%86%D8%B1%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%D8%A8%D9%85%D8%A8-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B4%D8%AF%D9%87-%D8%AF%D8%B1-%DA%A9%DB%8C-%DB%8C%D9%81%D8%9B-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%A7%DB%8C%D9%86-%D8%AD%D9%85%D9%84%D9%87-%D8%B1%D8%A7-%D8%AA%D8%B1%D9%88%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AE%D9%88%D8%A7%D9%86%D8%AF",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Persian",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "کشته شدن یک ژنرال در انفجار خودروی بمب‌گذاری‌شده در کی‌یف؛ اوکراین این حمله را تروریستی خواند",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T15:50:08Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_27a6ac2231a9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ca6b1057cbaf",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Persian",
+      "titular": "حمله روسیه به اتوبوس‌ها در زاپوریژیا ۲۵ کشته بر جای گذاشت؛ انفجار مرگبار در کی‌یف",
+      "url": "https://www.bbc.com/persian/articles/c8qlq1lpve69o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Persian",
+      "titular": "روایت خبرنگار بی‌بی‌سی از حمله موشکی روسیه به کی‌یف: «هرگز این‌قدر نترسیده بودم»",
+      "url": "https://www.bbc.com/persian/articles/cq5y1eg38pd3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "RFI Persian",
+      "titular": "کشته شدن یک ژنرال در انفجار خودروی بمب‌گذاری‌شده در کی‌یف؛ اوکراین این حمله را تروریستی خواند",
+      "url": "https://www.rfi.fr/fa/%D8%AC%D9%87%D8%A7%D9%86/20261211-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%DB%8C%DA%A9-%DA%98%D9%86%D8%B1%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%D8%A8%D9%85%D8%A8-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B4%D8%AF%D9%87-%D8%AF%D8%B1-%DA%A9%DB%8C-%DB%8C%D9%81%D8%9B-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%A7%DB%8C%D9%86-%D8%AD%D9%85%D9%84%D9%87-%D8%B1%D8%A7-%D8%AA%D8%B1%D9%88%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AE%D9%88%D8%A7%D9%86%D8%AF"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Persian",
+      "titular": "حمله روسیه به اتوبوس‌ها در زاپوریژیا ۲۵ کشته بر جای گذاشت؛ انفجار مرگبار در کی‌یف",
+      "url": "https://www.bbc.com/persian/articles/c8qlq1lpve69o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Persian",
+      "titular": "کشته شدن یک ژنرال در انفجار خودروی بمب‌گذاری‌شده در کی‌یف؛ اوکراین این حمله را تروریستی خواند",
+      "url": "https://www.rfi.fr/fa/%D8%AC%D9%87%D8%A7%D9%86/20261211-%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-%DB%8C%DA%A9-%DA%98%D9%86%D8%B1%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%D8%A8%D9%85%D8%A8-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B4%D8%AF%D9%87-%D8%AF%D8%B1-%DA%A9%DB%8C-%DB%8C%D9%81%D8%9B-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%A7%DB%8C%D9%86-%D8%AD%D9%85%D9%84%D9%87-%D8%B1%D8%A7-%D8%AA%D8%B1%D9%88%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C-%D8%AE%D9%88%D8%A7%D9%86%D8%AF"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

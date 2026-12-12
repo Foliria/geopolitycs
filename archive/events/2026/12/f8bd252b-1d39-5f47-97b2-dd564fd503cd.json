@@ -1,0 +1,154 @@
+{
+  "event_id": "f8bd252b-1d39-5f47-97b2-dd564fd503cd",
+  "slug": "2026-12-12-israele-cosa-cambia-ora-con-il-governo-eisenkot-dai-coloni-alliran-a-gaz",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+  "original_summary": "La politica del nuovo esecutivo non sarà totalmente diversa da quella di Netanyahu, ma su alcuni temi rappresenterà comunque una svolta",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T16:11:13Z",
+  "published_at": "2026-12-11T16:11:13Z",
+  "updated_at": "2026-12-11T16:11:13Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_b826fb1f100f",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/sheinbaum-auspica-ritorno-della-pace-in-medio-oriente-con-il-nuovo-governo_6161964d-f79e-413a-b0f2-c379bedb93af.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Sheinbaum auspica ritorno della pace in Medio Oriente con il nuovo governo in Israele",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T17:46:47Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_71ee5a001444",
+      "url": "https://www.repubblica.it/esteri/2026/12/11/news/israele_cosa_cambia_con_il_governo_eisenkot_dai_coloni_all_iran_a_gaza-425787892/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T16:11:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_b826fb1f100f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_71ee5a001444",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Gaza",
+    "Israel",
+    "Palestina"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Sheinbaum auspica ritorno della pace in Medio Oriente con il nuovo governo in Israele",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/sheinbaum-auspica-ritorno-della-pace-in-medio-oriente-con-il-nuovo-governo_6161964d-f79e-413a-b0f2-c379bedb93af.html"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+      "url": "https://www.repubblica.it/esteri/2026/12/11/news/israele_cosa_cambia_con_il_governo_eisenkot_dai_coloni_all_iran_a_gaza-425787892/?rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Sheinbaum auspica ritorno della pace in Medio Oriente con il nuovo governo in Israele",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/sheinbaum-auspica-ritorno-della-pace-in-medio-oriente-con-il-nuovo-governo_6161964d-f79e-413a-b0f2-c379bedb93af.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Repubblica Esteri",
+      "titular": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+      "url": "https://www.repubblica.it/esteri/2026/12/11/news/israele_cosa_cambia_con_il_governo_eisenkot_dai_coloni_all_iran_a_gaza-425787892/?rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
