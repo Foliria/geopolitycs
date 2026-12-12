@@ -1,0 +1,157 @@
+{
+  "event_id": "9e2c2d29-44cb-52f3-afd8-542b45ee4e95",
+  "slug": "2026-12-12-al-menos-dos-muertos-incluido-el-atacante-en-un-tiroteo-en-un-centro-isl",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+  "original_summary": "Un hombre de 19 años vestido con ropa militar mató este viernes a dos personas e hirió a otra antes de ser abatido a las puertas de una mezquita de Milwaukee. El agresor murió después en un hospital, según informó la Policía de la ciudad. \"Este fue un ataque dirigido contra la comunidad musulmana\", afirmaron las autoridades. Informa nuestro corresponsal, Cristóbal Vásquez.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T21:20:09Z",
+  "published_at": "2026-12-11T21:20:09Z",
+  "updated_at": "2026-12-11T21:20:09Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f5ded378af72",
+      "url": "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-12T01:10:40Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f132470a5455",
+      "url": "https://elcomercio.pe/mundo/eeuu/autor-de-tiroteo-en-centro-islamico-de-eeuu-mata-a-una-persona-antes-de-ser-abatido-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Autor de tiroteo en centro islámico de EE.UU. mata a una persona antes de ser abatido",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-12T00:13:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f5ded378af72",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f132470a5455",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+      "url": "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee"
+    },
+    {
+      "medio": "France 24 Español",
+      "titular": "EE. UU.: al menos dos muertos deja un tiroteo en un centro islámico de Milwaukee",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261211-ee-uu-al-menos-dos-muertos-deja-un-tiroteo-en-un-centro-isl%C3%A1mico-de-milwaukee"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Autor de tiroteo en centro islámico de EE.UU. mata a una persona antes de ser abatido",
+      "url": "https://elcomercio.pe/mundo/eeuu/autor-de-tiroteo-en-centro-islamico-de-eeuu-mata-a-una-persona-antes-de-ser-abatido-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Español",
+      "titular": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+      "url": "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Autor de tiroteo en centro islámico de EE.UU. mata a una persona antes de ser abatido",
+      "url": "https://elcomercio.pe/mundo/eeuu/autor-de-tiroteo-en-centro-islamico-de-eeuu-mata-a-una-persona-antes-de-ser-abatido-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

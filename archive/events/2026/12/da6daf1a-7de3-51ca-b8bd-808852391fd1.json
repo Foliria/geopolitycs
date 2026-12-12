@@ -1,0 +1,137 @@
+{
+  "event_id": "da6daf1a-7de3-51ca-b8bd-808852391fd1",
+  "slug": "2026-12-12-congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+  "original_summary": "Il via libera del Senato dopo quello della Camera. Il provvedimento va da Trump",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-12T02:16:44Z",
+  "published_at": "2026-12-12T02:16:44Z",
+  "updated_at": "2026-12-12T02:16:44Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_f4090b981bd5",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-12T02:17:35Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a3b02886f83a",
+      "url": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-12T02:16:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f4090b981bd5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a3b02886f83a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+      "url": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

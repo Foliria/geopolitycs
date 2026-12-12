@@ -1,0 +1,153 @@
+{
+  "event_id": "d094b55a-1cf2-5d29-be54-455fa5c006d6",
+  "slug": "2026-12-12-uk-1135fac33a",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "uk",
+  "route_to_global": true,
+  "original_headline": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
+  "original_summary": "Дональд Трамп повідомив, що провів \"продуктивну розмову\" з Володимиром Путіним. Американський президент заявив, що російський лідер погодився на \"святкове перемир'я\" з 31 грудня по 2 січня, а також з 6 по 8 січня. Згодом відбулася розмова вже між Трампом і Зеленським.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T21:04:53Z",
+  "published_at": "2026-12-11T21:04:53Z",
+  "updated_at": "2026-12-11T21:04:53Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Ukrainian / DW Ukrainian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_73f4262a204e",
+      "url": "https://www.bbc.com/ukrainian/articles/cr2kl7jqpg74o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Ukrainian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T21:04:53Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c308601ee8ef",
+      "url": "https://www.dw.com/uk/зеленський-поговорив-з-трампом-підтримує-три-святкові-перемир-я/a-80205858?maca=ukr-rss-ukr-all-1496-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Ukrainian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Зеленський поговорив з Трампом: підтримує три \"святкові\" перемир'я",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T21:09:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_73f4262a204e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c308601ee8ef",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
+      "url": "https://www.bbc.com/ukrainian/articles/cr2kl7jqpg74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Ukrainian",
+      "titular": "Зеленський поговорив з Трампом: підтримує три \"святкові\" перемир'я",
+      "url": "https://www.dw.com/uk/зеленський-поговорив-з-трампом-підтримує-три-святкові-перемир-я/a-80205858?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Ukrainian",
+      "titular": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
+      "url": "https://www.bbc.com/ukrainian/articles/cr2kl7jqpg74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Ukrainian",
+      "titular": "Зеленський поговорив з Трампом: підтримує три \"святкові\" перемир'я",
+      "url": "https://www.dw.com/uk/зеленський-поговорив-з-трампом-підтримує-три-святкові-перемир-я/a-80205858?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

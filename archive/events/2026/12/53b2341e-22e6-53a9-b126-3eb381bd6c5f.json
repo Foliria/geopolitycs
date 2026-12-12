@@ -1,0 +1,158 @@
+{
+  "event_id": "53b2341e-22e6-53a9-b126-3eb381bd6c5f",
+  "slug": "2026-12-12-el-regimen-de-iran-declaro-otro-feriado-para-ahorrar-energia-ante-la-cri",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
+  "original_summary": "La medida se repite por segunda vez en una semana y refleja el deterioro del suministro de gas causado por el conflicto con el país norteamericano e Israel. El gobierno argumenta que también hay una epidemia de gripe",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T12:21:45Z",
+  "published_at": "2026-12-11T12:21:45Z",
+  "updated_at": "2026-12-11T12:21:45Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Economía política internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Economía política internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · 20minutos Internacional / Infobae Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_3dd4044745a9",
+      "url": "https://www.20minutos.es/internacional/trump-dice-ya-era-hora-que-netanyahu-abandonara-poder-tras-dejar-reputacion-israel-bajo-minimos_7072421_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "Trump dice ya \"era hora\" de que Netanyahu abandonara el poder tras dejar la reputación de Israel \"bajo mínimos\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T17:15:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d092993dfc18",
+      "url": "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-de-iran-declaro-otro-feriado-para-ahorrar-energia-ante-la-crisis-provocada-por-las-medidas-de-estados-unidos/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T12:21:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_3dd4044745a9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d092993dfc18",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Irán",
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de 20minutos Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "20minutos Internacional",
+      "titular": "Trump dice ya \"era hora\" de que Netanyahu abandonara el poder tras dejar la reputación de Israel \"bajo mínimos\"",
+      "url": "https://www.20minutos.es/internacional/trump-dice-ya-era-hora-que-netanyahu-abandonara-poder-tras-dejar-reputacion-israel-bajo-minimos_7072421_0.html"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
+      "url": "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-de-iran-declaro-otro-feriado-para-ahorrar-energia-ante-la-crisis-provocada-por-las-medidas-de-estados-unidos/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "20minutos Internacional",
+      "titular": "Trump dice ya \"era hora\" de que Netanyahu abandonara el poder tras dejar la reputación de Israel \"bajo mínimos\"",
+      "url": "https://www.20minutos.es/internacional/trump-dice-ya-era-hora-que-netanyahu-abandonara-poder-tras-dejar-reputacion-israel-bajo-minimos_7072421_0.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Infobae Mundo",
+      "titular": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
+      "url": "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-de-iran-declaro-otro-feriado-para-ahorrar-energia-ante-la-crisis-provocada-por-las-medidas-de-estados-unidos/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,153 @@
+{
+  "event_id": "2a79a236-bcce-5350-994c-68365623438e",
+  "slug": "2026-12-12-haiti-incertidumbre-sobre-la-operacion-salvadorena-en-su-lucha-contra-la",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
+  "original_summary": "Cerca de Puerto Príncipe, la ofensiva contra las bandas ha permitido recuperar posiciones estratégicas desde principios de noviembre de 2026. El presidente salvadoreño Nayib Bukele la utiliza para destacar que El Salvador es capaz de intervenir más allá de sus fronteras. Pero, más allá de las imágenes de victoria salvadoreña, la policía haitiana desempeña un papel fundamental y el futuro de la operación es incierto.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-10T16:01:51Z",
+  "published_at": "2026-12-10T16:01:51Z",
+  "updated_at": "2026-12-10T16:01:51Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · RFI Español / La Nación Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_a75975aba726",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261211-hait%C3%AD-incertidumbre-sobre-la-operaci%C3%B3n-salvadore%C3%B1a-en-su-lucha-contra-las-bandas-criminales",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T13:50:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_aa4f3e567106",
+      "url": "https://www.lanacion.com.ar/el-mundo/bukele-mostro-las-nuevas-tecnicas-de-sus-tropas-en-carrefour-epicentro-de-la-ofensiva-contra-las-nid10122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva contra las pandillas en Haití",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-10T16:01:51Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_a75975aba726",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_aa4f3e567106",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "El Salvador",
+    "Haití"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de RFI Español, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "RFI Español",
+      "titular": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261211-hait%C3%AD-incertidumbre-sobre-la-operaci%C3%B3n-salvadore%C3%B1a-en-su-lucha-contra-las-bandas-criminales"
+    },
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva contra las pandillas en Haití",
+      "url": "https://www.lanacion.com.ar/el-mundo/bukele-mostro-las-nuevas-tecnicas-de-sus-tropas-en-carrefour-epicentro-de-la-ofensiva-contra-las-nid10122026/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "RFI Español",
+      "titular": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261211-hait%C3%AD-incertidumbre-sobre-la-operaci%C3%B3n-salvadore%C3%B1a-en-su-lucha-contra-las-bandas-criminales"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Nación Mundo",
+      "titular": "Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva contra las pandillas en Haití",
+      "url": "https://www.lanacion.com.ar/el-mundo/bukele-mostro-las-nuevas-tecnicas-de-sus-tropas-en-carrefour-epicentro-de-la-ofensiva-contra-las-nid10122026/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a poder, alianzas o soberanía. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

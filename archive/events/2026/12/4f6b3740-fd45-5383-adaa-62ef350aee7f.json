@@ -1,0 +1,157 @@
+{
+  "event_id": "4f6b3740-fd45-5383-adaa-62ef350aee7f",
+  "slug": "2026-12-12-israele-il-nuovo-premier-gadi-eisenkot-promette-una-nuova-era-politica-l",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
+  "original_summary": "Il nuovo premier Gadi Eisenkot promette di guidare il Paese in un'altra direzione dopo la risicata vittoria su Netanyahu, ma ammette che Israele resta diviso e che il cambiamento richiederà tempo. Il presidente statunitense Donald Trump ha invitato Eisenkot alla Casa Bianca",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T14:16:18Z",
+  "published_at": "2026-12-11T14:16:18Z",
+  "updated_at": "2026-12-11T14:16:18Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / Euronews Italiano",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_ff8b01c41e61",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_4020acc7-b53d-4f36-b137-0cf65b6fdac5.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Axios, 'si è dimesso l'ambasciatore di Israele negli Usa'",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T14:16:18Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a32ccc769a1e",
+      "url": "https://it.euronews.com/2026/12/11/israele-il-nuovo-premier-gadi-eisenkot-promette-una-nuova-era-politica-linvito-di-trump-ne",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T17:11:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_ff8b01c41e61",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a32ccc769a1e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Axios, 'si è dimesso l'ambasciatore di Israele negli Usa'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_4020acc7-b53d-4f36-b137-0cf65b6fdac5.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Axios, 'si è dimesso l'ambasciatore di Israele negli Usa'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_72f000ad-9d71-4ed8-b09b-c477ed4cb6ff.html"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
+      "url": "https://it.euronews.com/2026/12/11/israele-il-nuovo-premier-gadi-eisenkot-promette-una-nuova-era-politica-linvito-di-trump-ne"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Axios, 'si è dimesso l'ambasciatore di Israele negli Usa'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_4020acc7-b53d-4f36-b137-0cf65b6fdac5.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Italiano",
+      "titular": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
+      "url": "https://it.euronews.com/2026/12/11/israele-il-nuovo-premier-gadi-eisenkot-promette-una-nuova-era-politica-linvito-di-trump-ne"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

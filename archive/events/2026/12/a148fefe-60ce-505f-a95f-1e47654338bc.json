@@ -1,0 +1,164 @@
+{
+  "event_id": "a148fefe-60ce-505f-a95f-1e47654338bc",
+  "slug": "2026-12-12-2",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ko",
+  "route_to_global": true,
+  "original_headline": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+  "original_summary": "(워싱턴·이스탄불=연합뉴스) 백나리 류미나 특파원 = 도널드 트럼프 미국 대통령은 11일(현지시간) 블라디미르 푸틴 러시아 대통령이 연말 연초 ...",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T17:15:43Z",
+  "published_at": "2026-12-11T17:15:43Z",
+  "updated_at": "2026-12-11T17:15:43Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Korean / Yonhap World KO",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_533d09fc684a",
+      "url": "https://www.bbc.com/korean/articles/cmjwjx280xgvo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Korean",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-12T03:00:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_af3fdd487e99",
+      "url": "https://www.yna.co.kr/view/AKR20261212003952071",
+      "publisher_id": "yonhap",
+      "publisher_name": "Yonhap World KO",
+      "author": null,
+      "source_country": "KR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:yonhap",
+      "original_title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T18:42:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_533d09fc684a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_af3fdd487e99",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Korean",
+      "titular": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명",
+      "url": "https://www.bbc.com/korean/articles/cmjwjx280xgvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261212003952071"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "트럼프 \"푸틴, 연말 연초 두차례 우크라전 휴전에 동의\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261212003951071"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "트럼프 \"푸틴과 연말연초 두 차례 우크라전 휴전 합의\"",
+      "url": "https://www.yna.co.kr/view/AKR20261212003900071"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Korean",
+      "titular": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명",
+      "url": "https://www.bbc.com/korean/articles/cmjwjx280xgvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Yonhap World KO",
+      "titular": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261212003952071"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

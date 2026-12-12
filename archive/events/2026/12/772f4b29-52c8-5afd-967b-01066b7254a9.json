@@ -1,0 +1,179 @@
+{
+  "event_id": "772f4b29-52c8-5afd-967b-01066b7254a9",
+  "slug": "2026-12-12-japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
+  "original_summary": "Las autoridades japonesas despliegan este viernes su primer sistema de misiles de largo alcance en la isla de Hokkaido, ubicada en el norte del archipiélago, en el marco del fortalecimiento de las defensas de Japón, a pesar de su Constitución pacifista y de las protestas de Rusia.",
+  "event_date": "2026-12-12",
+  "captured_at": "2026-12-11T03:37:40Z",
+  "published_at": "2026-12-11T03:37:40Z",
+  "updated_at": "2026-12-11T03:37:40Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · EL PAÍS Internacional / Euronews Español / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_ae1da8e2c3f7",
+      "url": "https://elpais.com/internacional/2026-12-11/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-las-advertencias-de-rusia-y-china.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a las advertencias de Rusia y China",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T11:21:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c08504630ad6",
+      "url": "https://es.euronews.com/2026/12/11/japon-despliega-misiles-de-largo-alcance-en-hokkaido-junto-a-rusia",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Japón despliega misiles de largo alcance en Hokkaido, junto a Rusia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T12:20:37Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d92186935c1b",
+      "url": "https://elcomercio.pe/mundo/asia/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-protestas-de-rusia-vladimir-putin-kamifurano-shizuoka-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-11T03:37:40Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_ae1da8e2c3f7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c08504630ad6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d92186935c1b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Japón",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de EL PAÍS Internacional, Euronews Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a las advertencias de Rusia y China",
+      "url": "https://elpais.com/internacional/2026-12-11/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-las-advertencias-de-rusia-y-china.html"
+    },
+    {
+      "medio": "Euronews Español",
+      "titular": "Japón despliega misiles de largo alcance en Hokkaido, junto a Rusia",
+      "url": "https://es.euronews.com/2026/12/11/japon-despliega-misiles-de-largo-alcance-en-hokkaido-junto-a-rusia"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
+      "url": "https://elcomercio.pe/mundo/asia/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-protestas-de-rusia-vladimir-putin-kamifurano-shizuoka-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
