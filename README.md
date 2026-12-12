@@ -1,32 +1,40 @@
 # EJE GLOBAL — Observatorio de Geopolítica y Estrategia Internacional
 
-Sitio web estático multipágina en **HTML5, CSS3 y JavaScript puro**, con diseño editorial claro/oscuro, SEO técnico completo y flujo editorial automatizado con revisión humana mediante **GitHub Actions** y **GitHub Pages** (`https://geopolitycs.com`).
+Sitio web estático multipágina en **HTML5, CSS3 y JavaScript puro**, compilado con **Jinja2 + SQLite/FTS5** desde un archivo estructurado inmutable (`archive/`), con diseño editorial claro/oscuro, SEO técnico completo y flujo editorial automatizado con revisión humana mediante **GitHub Actions** y **GitHub Pages** (`https://geopolitycs.com`).
 
-## Arquitectura SEO Multipágina
+## Arquitectura Multipágina y Archivo
 
-- `index.html`: Portada editorial con nota principal, despachos recientes y cobertura general.
-- `regiones/*.html`: Páginas dedicadas e indexables por región (Norteamérica, Indo-Pacífico, Europa y Eurasia, América Latina, Oriente Medio, África y Agenda global).
-- `articulos/*.html`: Cada noticia o análisis tiene su propia página HTML con `<title>`, `<meta description>`, `<link rel="canonical">`, OpenGraph y datos estructurados `NewsArticle` (JSON-LD).
-- `puntos-criticos.html`, `dossiers.html` y `guia-editorial.html`: Secciones independientes.
-- `sitemap.xml` y `robots.txt`: Generados y validados automáticamente para buscadores.
+- `archive/events/` (y `archive/dossiers/`, `archive/infrastructures/`): fuente de verdad inmutable en JSON con trazabilidad, idiomas, fuentes y registros `CorrectionLog`.
+- `data/articles.json`: proyección derivada sincronizada 1:1 con los eventos publicados de `archive/events/`.
+- `templates/` + `eje_global/`: plantillas Jinja2, detector/transliterador multilingüe (`eje_global/ai/language.py`), índice SQLite+FTS5 y motor de renderizado (`SiteRenderer`).
+- `index.html`: Portada editorial en castellano con nota principal, despachos recientes y panorama por regiones.
+- `regiones/*.html`: Páginas dedicadas e indexables por región (Norteamérica, Indo-Pacífico, Europa y Eurasia, América Latina, Oriente Medio, África y Agenda global, donde además se enrutan las notas en idiomas distintos del español para contraste).
+- `articulos/*.html`: Cada noticia o análisis tiene su propia página HTML con `<title>`, `<meta description>`, `<link rel="canonical">`, OpenGraph (`og:image`), Twitter Card (`summary_large_image`) y datos estructurados `NewsArticle` (JSON-LD).
+- `puntos-criticos.html`, `dossiers.html`, `guia-editorial.html` y `404.html`: Secciones independientes y página de error personalizada.
+- `favicon.svg`, `og-image.png`, `sitemap.xml` y `robots.txt`: Activos de marca y SEO validados automáticamente para buscadores.
 
 ## Automatización diaria de noticias
 
 El workflow `.github/workflows/daily-geopolitics.yml` se ejecuta todos los días a las `11:00 UTC` (06:00 en Colombia) o manualmente desde **Actions**:
 
-1. Ejecuta pruebas unitarias y validaciones editoriales.
-2. Lee **42 feeds RSS** globales, regionales y oficiales configurados en `scripts/update_news.py` (`RSS_FEEDS` y `FEED_PROFILES`), con límite de tamaño de respuesta de 2 MB por feed.
+1. Ejecuta la suite de pruebas unitarias (`tests/`) y validaciones editoriales.
+2. Lee **93 feeds RSS en HTTPS** distribuidos en **15 idiomas** (incluidos 28 en español y 30 en inglés, además de francés, alemán, portugués, italiano, árabe, ruso, ucraniano, chino, japonés, coreano, turco, persa e hindi) configurados en `scripts/update_news.py` (`RSS_FEEDS` y `FEED_PROFILES`), con límite de 2 MB por feed y ventana temporal adaptativa (mínimo 3 días, hasta 14 días en recuperación).
 3. Usa señales temáticas y regionales con coincidencia por límites de palabra para encontrar candidatos. La triangulación es **alta** con dos publicadores de países y orígenes distintos dentro de 48 horas, o un medio y una fuente oficial pertinente. También admite triangulación **media** cuando dos publicadores distintos del mismo país informan dentro de 48 horas y no se detecta un cable compartido; la ficha queda marcada para revisión humana. Si faltan fechas, país/origen identificable o hay una sola fuente o cable compartido, el caso queda pendiente.
-4. Actualiza el archivo sin truncarlo, genera páginas solo para artículos nuevos y reconstruye portada, páginas regionales y `sitemap.xml`.
-5. Abre o actualiza un Pull Request (`borrador-diario`) para revisión humana. No publica ni fusiona automáticamente; GitHub Pages publica después de que una persona aprueba y fusiona el PR en `main`.
+4. Aplica un máximo técnico de **45 noticias por ciclo diario** (hasta **100** en recuperación tras varios días sin fusión), priorizando el castellano y generando slugs transliterados para alfabetos no latinos.
+5. Sincroniza `archive/events/` y `data/articles.json`, genera páginas solo para artículos nuevos, valida enlaces y compila/verifica `dist/` antes de abrir o actualizar el Pull Request (`borrador-diario`) para revisión humana. No publica ni fusiona automáticamente; GitHub Pages publica después de que una persona aprueba y fusiona el PR en `main`.
 
-> **Nota SEO:** El dominio canónico está configurado como `https://geopolitycs.com` en `scripts/update_news.py`. Para reconstruir el sitio localmente sin consultar RSS:
-> - `python scripts/update_news.py --build-only`
-> - `python scripts/update_news.py --build-only --sync-nav` (sincroniza la barra de navegación en páginas históricas sin alterar su contenido)
-> - `python scripts/build_dist.py` (ensambla la carpeta pública limpia `dist/`)
+> **Comandos locales útiles (sin consultar RSS):**
+> - `pip install -r requirements.txt`
+> - `python -m unittest discover -s tests -v`
+> - `python scripts/validate_editorial.py`
+> - `python scripts/build_site.py --dist` (reconstruye el índice SQLite+FTS5, renderiza las vistas Jinja2, incluida `404.html`, y ensambla el artefacto público limpio `dist/`)
+> - `python scripts/validate_archive_sync.py --dist-root dist`
+> - `python scripts/validate_navigation_and_routing.py --root dist`
 
-## Publicación segura en GitHub Pages
+## Publicación segura y mantenimiento en GitHub Pages
 
-1. En **Settings → Pages**, selecciona **Source: GitHub Actions**.
-2. Cada fusión en `main` ejecuta `.github/workflows/deploy-pages.yml`, que corre pruebas, valida metadatos, ensambla únicamente los archivos públicos en `dist/` (excluyendo `scripts/`, `tests/`, `borradores/` y `data/`) y publica en `geopolitycs.com`.
-3. En **Settings → Actions → General → Workflow permissions**, asegúrate de tener habilitado **Read and write permissions** para que el workflow diario pueda abrir el PR `borrador-diario`.
+1. En **Settings → Pages**, mantén **Source: GitHub Actions** y **Enforce HTTPS** activado para `geopolitycs.com`.
+2. Cada fusión en `main` ejecuta `.github/workflows/deploy-pages.yml`, que corre pruebas, valida metadatos, compila el sitio desde `archive/`, ensambla únicamente los archivos públicos en `dist/` (excluyendo `scripts/`, `tests/`, `borradores/`, `data/`, `archive/`, `eje_global/`, `templates/` y `prompts/`) y publica en `geopolitycs.com`.
+3. En **Settings → Actions → General → Workflow permissions**, mantén habilitado **Read and write permissions** para que el workflow diario pueda abrir el PR `borrador-diario`.
+4. **Higiene del repositorio:** se recomienda activar **Branch Protection** sobre `main` exigiendo Pull Request y aprobación de `@Foliria` (`CODEOWNERS`), activar el borrado automático de ramas tras fusionar PRs (*Automatically delete head branches*) y rotar periódicamente los informes antiguos de `borradores/` si su peso acumulado crece demasiado.
+

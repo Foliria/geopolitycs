@@ -28,9 +28,11 @@ Separar lo que informa una fuente de la interpretación editorial. Aplicar las l
 
 ## Flujo y revisión humana
 
-`scripts/update_news.py` recopila candidatos y crea un borrador en `borradores/`. El workflow abre o actualiza el PR `borrador-diario`; no debe fusionarlo ni publicar por sí mismo. La persona editora comprueba relevancia, región, fuentes, duplicados, límites de evidencia y correcciones antes de fusionar. GitHub Pages publica los cambios tras la fusión en `main`.
+`scripts/update_news.py` recopila candidatos de los **93 feeds RSS en 15 idiomas**, sincroniza `archive/events/` y `data/articles.json`, y crea un informe de revisión en `borradores/`. Las notas en castellano se enrutan a su región correspondiente y portada; las notas en otros idiomas se enrutan exclusivamente a **Agenda global** como contraste documental. El workflow abre o actualiza el PR `borrador-diario`; no debe fusionarlo ni publicar por sí mismo. La persona editora comprueba relevancia, región, fuentes, duplicados, límites de evidencia y correcciones antes de fusionar. GitHub Pages compila `dist/` desde `archive/` y publica los cambios tras la fusión en `main`.
 
-El límite de 30 noticias es un máximo técnico, no una cuota diaria ni una promesa de cantidad. El volumen final depende de feeds disponibles, relevancia, fuentes y revisión.
+El límite de **45 noticias por ciclo diario** (ampliable técnicamente hasta **100** en recuperación tras varios días sin fusión, con una ventana RSS de 3 a 14 días) es un máximo técnico, no una cuota diaria ni una promesa de cantidad. El volumen final depende de feeds disponibles, relevancia, fuentes y revisión.
+
+Las retiradas editoriales posteriores a la publicación siguen el principio de **archivo inmutable**: no se borra el registro JSON de `archive/events/`, sino que se marca `editorial_status: "archived"` con su entrada `CorrectionLog`, y se retira de `data/articles.json`, `articulos/` y `sitemap.xml`. Los informes en `borradores/` se conservan para auditoría reciente y pueden depurarse periódicamente una vez cerrados los ciclos anteriores.
 
 ## Correcciones y controles de acceso
 
