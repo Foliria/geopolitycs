@@ -235,6 +235,7 @@ class SiteRenderer:
             "@type": "NewsArticle",
             "headline": event.headline,
             "description": event.event_summary,
+            "image": f"{SITE_URL}/og-image.png",
             "datePublished": event.event_date,
             "dateModified": event.updated_at,
             "author": {"@type": "Organization", "name": event.source_name or "EJE GLOBAL"},
@@ -341,6 +342,20 @@ class SiteRenderer:
         out.write_text(self.env.get_template("guia_editorial.html").render(**ctx), encoding="utf-8")
         return out
 
+    def render_404(self) -> Path:
+        ctx = self._base_context(
+            page_title="Página no encontrada (404) | EJE GLOBAL",
+            page_description="La página solicitada no existe o fue archivada en EJE GLOBAL.",
+            rel_root="/",
+            canonical_path="404.html",
+            active_nav="",
+            utility_badge="ERROR 404",
+            ticker_text="Recurso no encontrado · Navega a las secciones principales de EJE GLOBAL",
+        )
+        out = self.root / "404.html"
+        out.write_text(self.env.get_template("404.html").render(**ctx), encoding="utf-8")
+        return out
+
     def render_sitemap(self, events: list[EventRecord]) -> Path:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         urls = [
@@ -444,6 +459,7 @@ class SiteRenderer:
         self.render_chokepoints()
         self.render_dossiers(events)
         self.render_editorial_guide()
+        self.render_404()
         self.render_sitemap(events)
         return {
             "total_events": len(events),

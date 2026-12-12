@@ -11,9 +11,15 @@
   <meta property="og:title" content="{{ page_title }}" />
   <meta property="og:description" content="{{ page_description }}" />
   <meta property="og:site_name" content="EJE GLOBAL" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="{{ site_url }}/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="EJE GLOBAL — Observatorio de Geopolítica y Estrategia Internacional" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{{ page_title }}" />
   <meta name="twitter:description" content="{{ page_description }}" />
+  <meta name="twitter:image" content="{{ site_url }}/og-image.png" />
+  <link rel="icon" type="image/svg+xml" href="{{ rel_root }}favicon.svg?v={{ build_version }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -67,8 +73,8 @@
         <a href="{{ rel_root }}index.html?v={{ build_version }}">Portada</a>
         <a href="{{ rel_root }}puntos-criticos.html?v={{ build_version }}">Puntos Críticos</a>
         <a href="{{ rel_root }}dossiers.html?v={{ build_version }}">Dossiers</a>
-        <a href="{{ rel_root }}guia-editorial.html">Guía editorial</a>
-        <a href="{{ rel_root }}guia-editorial.html#correcciones">Correcciones</a>
+        <a href="{{ rel_root }}guia-editorial.html?v={{ build_version }}">Guía editorial</a>
+        <a href="{{ rel_root }}guia-editorial.html?v={{ build_version }}#correcciones">Correcciones</a>
         <a href="{{ rel_root }}sitemap.xml">Sitemap SEO</a>
       </div>
     </div>

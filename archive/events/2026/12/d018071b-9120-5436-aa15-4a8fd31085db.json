@@ -2,7 +2,7 @@
   "event_id": "d018071b-9120-5436-aa15-4a8fd31085db",
   "slug": "2026-12-10-elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-esc",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T06:37:56Z",
   "published_at": "2026-12-09T06:37:56Z",
-  "updated_at": "2026-12-09T06:37:56Z",
+  "updated_at": "2026-12-12T15:47:49Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -141,7 +141,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_bb_arch_d018071b-912",
+      "event_id": "d018071b-9120-5436-aa15-4a8fd31085db",
+      "date_utc": "2026-12-12T15:47:49Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Saneamiento Bloque B: noticia de fauna/suceso local (búsqueda de tigre fugado de zoológico) sin vínculo geopolítico demostrable.",
+      "issue_url": null,
+      "author": "@Foliria"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de Associated Press World, France 24 English, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

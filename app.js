@@ -109,23 +109,7 @@
   render("malaca");
 })();
 
-// 4. Boletín estático
-(function initNewsletter() {
-  const form = document.getElementById("newsletter-form");
-  const email = document.getElementById("email-input");
-  const feedback = document.getElementById("form-feedback");
-  if (!form || !email || !feedback) return;
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const val = email.value.trim();
-    if (!val) return;
-    feedback.textContent = `Registro simulado para ${val}. Conecta Formspree o Buttondown para envíos reales en GitHub Pages.`;
-    form.reset();
-  });
-})();
-
-// 5. Filtro instantáneo por texto e idioma en secciones regionales y Agenda Global
+// 4. Filtro instantáneo por texto e idioma en secciones regionales y Agenda Global
 (function initRegionFilter() {
   const grid = document.getElementById("region-articles-grid");
   const input = document.getElementById("region-search");
@@ -154,7 +138,7 @@
       if (show) visible += 1;
     });
     if (counter) {
-      counter.textContent = `${visible} ${visible === 1 ? "análisis" : "análisis"}`;
+      counter.textContent = `${visible} análisis`;
     }
     if (emptyMsg) {
       emptyMsg.hidden = visible > 0;
