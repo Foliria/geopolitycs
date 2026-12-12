@@ -98,8 +98,8 @@ RSS_FEEDS = [
     ("AFP Internacional", "https://news.google.com/rss/search?q=AFP+geopolitics+OR+diplomacy&hl=en-US&gl=US&ceid=US:en"),
     ("Agencia EFE", "https://news.google.com/rss/search?q=site:efe.com+mundo+OR+internacional&hl=es-419&gl=CO&ceid=CO:es-419"),
     ("Associated Press World", "https://news.google.com/rss/search?q=site:apnews.com+world+news&hl=en-US&gl=US&ceid=US:en"),
-    ("CNN World", "http://rss.cnn.com/rss/edition_world.rss"),
-    ("CNN en Español", "https://cnnespanol.cnn.com/feed/"),
+    ("CNN World", "https://news.google.com/rss/search?q=site:edition.cnn.com+world&hl=en-US&gl=US&ceid=US:en"),
+    ("CNN en Español", "https://news.google.com/rss/search?q=site:cnnespanol.cnn.com+mundo+OR+internacional&hl=es-419&gl=CO&ceid=CO:es-419"),
     ("New York Times World", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
     ("New York Times Americas", "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml"),
     ("BBC Mundo", "https://feeds.bbci.co.uk/mundo/internacional/rss.xml"),
@@ -112,8 +112,8 @@ RSS_FEEDS = [
     ("OMS Noticias", "https://www.who.int/rss-feeds/news-english.xml"),
     # América Latina
     ("El Tiempo Mundo", "https://www.eltiempo.com/rss/mundo.xml"),
-    ("El Espectador Mundo", "https://www.elespectador.com/arc/outboundfeeds/rss/category/mundo/?outputType=xml"),
-    ("Infobae América", "https://www.infobae.com/feeds/rss/"),
+    ("El Espectador Mundo", "https://www.elespectador.com/arc/outboundfeeds/discover/category/mundo/"),
+    ("Infobae América", "https://www.infobae.com/arc/outboundfeeds/rss/category/america/"),
     ("EL PAÍS América", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"),
     ("MercoPress", "https://en.mercopress.com/rss/"),
     # Norteamérica y análisis estratégico
@@ -122,7 +122,7 @@ RSS_FEEDS = [
     ("Defense One", "https://www.defenseone.com/rss/all/"),
     ("Foreign Affairs", "https://www.foreignaffairs.com/rss.xml"),
     ("Foreign Policy", "https://foreignpolicy.com/feed/"),
-    ("CSIS Analysis", "https://www.csis.org/analysis/feed"),
+    ("CSIS Analysis", "https://news.google.com/rss/search?q=site:csis.org/analysis&hl=en-US&gl=US&ceid=US:en"),
     # Europa y Eurasia
     ("EL PAÍS Internacional", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"),
     ("ABC Internacional", "https://www.abc.es/rss/feeds/abc_Internacional.xml"),
@@ -131,7 +131,7 @@ RSS_FEEDS = [
     ("Politico Europe", "https://www.politico.eu/feed/"),
     ("The Moscow Times", "https://www.themoscowtimes.com/rss/news"),
     ("Meduza", "https://meduza.io/rss/en/all"),
-    ("Kyiv Independent", "https://kyivindependent.com/feed/"),
+    ("Kyiv Independent", "https://kyivindependent.com/feed/rss/"),
     # Indo-Pacífico
     ("The Diplomat", "https://thediplomat.com/feed/"),
     ("SCMP Asia", "https://www.scmp.com/rss/91/feed"),
@@ -1886,6 +1886,31 @@ def _apply_google_news_window(feed_url: str, lookback_days: int) -> str:
     return urlunsplit((parts.scheme, parts.netloc, parts.path, new_query, parts.fragment))
 
 
+FEED_BOT_USER_AGENT = "EjeGlobalBot/1.0 (+https://geopolitycs.com)"
+FEED_BROWSER_USER_AGENT = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+)
+FEED_ACCEPT_HEADER = (
+    "application/rss+xml, application/atom+xml, application/xml;q=0.9, "
+    "text/xml;q=0.8, */*;q=0.5"
+)
+BROWSER_FEED_HOSTS = {"www.cbc.ca"}
+
+
+def _feed_request_headers(feed_url: str) -> dict[str, str]:
+    host = (urlparse(feed_url).hostname or "").lower()
+    user_agent = (
+        FEED_BROWSER_USER_AGENT
+        if host in BROWSER_FEED_HOSTS
+        else FEED_BOT_USER_AGENT
+    )
+    return {
+        "User-Agent": user_agent,
+        "Accept": FEED_ACCEPT_HEADER,
+    }
+
+
 def fetch_rss_news(
     existing_articles: list[dict],
     max_new: int = 4,
@@ -1928,13 +1953,13 @@ def fetch_rss_news(
         try:
             req = urllib.request.Request(
                 feed_url,
-                headers={"User-Agent": "EjeGlobalBot/1.0 (+https://pages.github.com)"},
+                headers=_feed_request_headers(feed_url),
             )
             with urllib.request.urlopen(req, timeout=12) as resp:
                 xml_bytes = resp.read(MAX_FEED_BYTES + 1)
             if len(xml_bytes) > MAX_FEED_BYTES:
                 raise ValueError(f"El feed excede el límite de {MAX_FEED_BYTES} bytes.")
-            root = ET.fromstring(xml_bytes)
+            root = ET.fromstring(xml_bytes.lstrip(b"\xef\xbb\xbf \t\r\n"))
         except (urllib.error.URLError, TimeoutError, OSError, ET.ParseError, ValueError) as exc:
             print(f"[WARN] No se pudo leer {source_name} ({feed_url}): {exc}")
             run_report["feed_failures"].append({"medio": source_name, "error": str(exc)})

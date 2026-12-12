@@ -293,7 +293,6 @@ def _write_github_summary(articles: list[dict], links: dict[str, list[dict]]) ->
         for line in report.splitlines():
             if line.startswith((
                 "- Artículos RSS válidos ingeridos:",
-                "- Noticias nuevas propuestas:",
                 "- Candidatos pendientes por falta de corroboración:",
                 "- Feeds con error:",
                 "- Grupos de reportes",

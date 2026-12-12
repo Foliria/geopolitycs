@@ -143,6 +143,35 @@ class EditorialValidationTests(unittest.TestCase):
         self.assertIn("temporary timeout", detail)
         self.assertEqual(opener.call_count, 2)
 
+    def test_github_summary_does_not_duplicate_proposed_articles_count(self):
+        from datetime import datetime, timezone
+        from pathlib import Path
+        import tempfile
+
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            borradores = root / "borradores"
+            borradores.mkdir()
+            (borradores / f"{today}-revision.md").write_text(
+                "# Revisión\n"
+                "- Feeds con error: 0.\n"
+                "- Artículos RSS válidos ingeridos: 120.\n"
+                "- Noticias nuevas propuestas: 1.\n"
+                "- Candidatos pendientes por falta de corroboración: 4.\n",
+                encoding="utf-8",
+            )
+            articles = [{"date": today, "editorial_schema_version": 2}]
+            links = {"broken": [], "unverified": [], "checked": []}
+            with patch.object(validate_editorial, "ROOT", root), patch.dict(
+                "os.environ", {}, clear=False
+            ):
+                summary = validate_editorial._write_github_summary(articles, links)
+
+        self.assertEqual(summary.count("- Noticias nuevas propuestas:"), 1)
+        self.assertIn("- Feeds con error: 0.", summary)
+        self.assertIn("- Artículos RSS válidos ingeridos: 120.", summary)
+
 
 if __name__ == "__main__":
     unittest.main()

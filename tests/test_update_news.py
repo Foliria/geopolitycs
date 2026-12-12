@@ -1087,6 +1087,30 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertEqual(ar_item["region"], "oriente-medio")
         self.assertIn("-ar-", ar_item["slug"])
 
+    def test_rss_feed_headers_https_and_bom_tolerance(self):
+        for name, url in update_news.RSS_FEEDS:
+            self.assertTrue(
+                url.startswith("https://"),
+                f"El feed {name} debe usar HTTPS: {url}",
+            )
+
+        cbc_headers = update_news._feed_request_headers("https://www.cbc.ca/webfeed/rss/rss-world")
+        self.assertEqual(cbc_headers["User-Agent"], update_news.FEED_BROWSER_USER_AGENT)
+        self.assertIn("application/rss+xml", cbc_headers["Accept"])
+
+        default_headers = update_news._feed_request_headers("https://feeds.bbci.co.uk/mundo/internacional/rss.xml")
+        self.assertEqual(default_headers["User-Agent"], update_news.FEED_BOT_USER_AGENT)
+
+        bom_xml = b"\xef\xbb\xbf  \n<rss><channel></channel></rss>"
+        report = {}
+        with patch.object(update_news, "RSS_FEEDS", [("ONU Noticias", "https://news.un.org/feed/test.xml")]), patch(
+            "scripts.update_news.urllib.request.urlopen",
+            return_value=BytesIO(bom_xml),
+        ):
+            update_news.fetch_rss_news([], max_new=1, report=report)
+        self.assertEqual(report["feeds_read"], ["ONU Noticias"])
+        self.assertEqual(report["feed_failures"], [])
+
 
 if __name__ == "__main__":
     unittest.main()
