@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -15,6 +16,19 @@ from urllib.parse import quote, urlparse, urlsplit, urlunsplit
 from uuid import UUID
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from eje_global.ai.validator_stage9 import (
+    DETERMINISTIC_PREDICTION_RE,
+    TRUNCATED_ELLIPSIS_RE,
+    _norm_basic,
+    detect_attachment_chips,
+    detect_internal_leaks,
+    detect_llm_cliches,
+    is_robotic_rss_article,
+)
+
 DATA_FILE = ROOT / "data" / "articles.json"
 GUIDE_FILE = ROOT / "guia-editorial.html"
 SITEMAP_FILE = ROOT / "sitemap.xml"
@@ -273,7 +287,109 @@ def _append_link_report(path: Path, links: dict[str, list[dict]]) -> None:
     path.write_text(content, encoding="utf-8")
 
 
-def _write_github_summary(articles: list[dict], links: dict[str, list[dict]]) -> str:
+def audit_editorial_prose(articles: list[dict]) -> dict[str, list[dict]]:
+    """Audita prosa periodística (Etapa 9) de los artículos publicados sin bloquear por defecto."""
+    report: dict[str, list[dict]] = {
+        "robotic_drafts": [],
+        "style_warnings": [],
+    }
+    for index, article in enumerate(articles):
+        slug = str(article.get("slug") or f"articulo-{index + 1}")
+        body = article.get("body") if isinstance(article.get("body"), list) else []
+        excerpt = str(article.get("excerpt") or "")
+        summary = article.get("resumen_neutral")
+        summary_str = summary if isinstance(summary, str) else ""
+        title = str(article.get("title") or "")
+
+        is_robotic = is_robotic_rss_article(
+            schema_version=article.get("editorial_schema_version"),
+            informative_summary=summary_str,
+            excerpt=excerpt,
+            body=body,
+        )
+        if is_robotic:
+            report["robotic_drafts"].append({
+                "slug": slug,
+                "date": str(article.get("date") or ""),
+                "reason": "borrador RSS pendiente de redacción periodística",
+            })
+
+        issues: list[str] = []
+        joined = "\n".join(part for part in [title, excerpt, summary_str, *(str(p or "") for p in body)] if part)
+        leaks = detect_internal_leaks(joined)
+        if leaks and not is_robotic:
+            issues.append(f"fugas internas: {', '.join(leaks)}")
+        cliches = detect_llm_cliches(joined)
+        if cliches:
+            issues.append(f"clichés LLM: {', '.join(cliches)}")
+        det = DETERMINISTIC_PREDICTION_RE.findall(_norm_basic(joined))
+        if det:
+            issues.append(f"lenguaje determinista: {', '.join(det)}")
+        chips = detect_attachment_chips(joined)
+        if chips:
+            issues.append(f"chips de adjunto: {', '.join(chips)}")
+        if TRUNCATED_ELLIPSIS_RE.search(excerpt.strip()) or TRUNCATED_ELLIPSIS_RE.search(summary_str.strip()):
+            issues.append("resumen/excerpt truncado con elipsis")
+        for p_idx, paragraph in enumerate(body, 1):
+            if TRUNCATED_ELLIPSIS_RE.search(str(paragraph or "").strip()):
+                issues.append(f"párrafo #{p_idx} truncado con elipsis")
+                break
+
+        if issues:
+            report["style_warnings"].append({
+                "slug": slug,
+                "issues": issues,
+            })
+
+    return report
+
+
+def _append_prose_report(path: Path, prose_audit: dict[str, list[dict]]) -> None:
+    if path.exists():
+        content = path.read_text(encoding="utf-8")
+    else:
+        content = f"# Revisión editorial diaria — {datetime.now(timezone.utc):%Y-%m-%d}\n"
+    marker = "\n## Control de estilo periodístico (Etapa 9)\n"
+    if marker in content:
+        content = content.split(marker, 1)[0]
+    robotic = prose_audit["robotic_drafts"]
+    warnings = prose_audit["style_warnings"]
+    content += (
+        f"{marker}\n"
+        f"- Artículos pendientes de redacción periodística (borrador RSS): {len(robotic)}.\n"
+        f"- Alertas de estilo periodístico (clichés, fugas, chips o truncados): {len(warnings)}.\n\n"
+    )
+    if robotic:
+        content += "### Borradores RSS pendientes de transformación periodística\n\n"
+        content += "".join(
+            f"- `{item['slug']}` ({item['date'] or 'sin fecha'}): {item['reason']}.\n"
+            for item in robotic[:30]
+        )
+        if len(robotic) > 30:
+            content += f"- *(... y {len(robotic) - 30} artículos adicionales; ver `borradores/lotes_gemini/INDICE.md`.)*\n"
+        content += "\n"
+    if warnings:
+        content += "### Alertas de estilo detectadas\n\n"
+        content += "".join(
+            f"- `{item['slug']}`: {'; '.join(item['issues'])}.\n"
+            for item in warnings[:30]
+        )
+        content += "\n"
+    if not robotic and not warnings:
+        content += "No se detectaron borradores robóticos ni alertas de estilo periodístico.\n"
+    content += (
+        "\nEstas comprobaciones emiten advertencias informativas en el PR y no bloquean la fusión a `main`. "
+        "Para transformar borradores pendientes sin API, usa `prompts/transformacion_periodistica_v1.md` "
+        "con los lotes de `borradores/lotes_gemini/` y aplícalos con `scripts/apply_gemini_markdown.py`.\n"
+    )
+    path.write_text(content, encoding="utf-8")
+
+
+def _write_github_summary(
+    articles: list[dict],
+    links: dict[str, list[dict]],
+    prose_audit: dict[str, list[dict]] | None = None,
+) -> str:
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     new_articles = [
         article for article in articles
@@ -289,6 +405,13 @@ def _write_github_summary(articles: list[dict], links: dict[str, list[dict]]) ->
         f"- Enlaces no verificables: {len(links['unverified'])}.\n"
         f"- Informe: `borradores/{today}-revision.md`.\n"
     )
+    if prose_audit is not None:
+        robotic_count = len(prose_audit["robotic_drafts"])
+        style_count = len(prose_audit["style_warnings"])
+        summary += (
+            f"- Pendientes de redacción periodística (borrador RSS): {robotic_count}.\n"
+            f"- Alertas de estilo periodístico (Etapa 9): {style_count}.\n"
+        )
     if report:
         for line in report.splitlines():
             if line.startswith((
@@ -314,6 +437,11 @@ def _write_github_summary(articles: list[dict], links: dict[str, list[dict]]) ->
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check-links", action="store_true", help="Comprueba los enlaces y los registra en el PR diario")
+    parser.add_argument(
+        "--strict-prose",
+        action="store_true",
+        help="Falla con código 1 si existen borradores RSS sin redactar o alertas de estilo Etapa 9",
+    )
     args = parser.parse_args()
 
     articles = json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -330,15 +458,29 @@ def main() -> int:
             print(f"[ERROR] {error}")
         return 1
 
+    prose_audit = audit_editorial_prose(articles)
+    in_gha = os.environ.get("GITHUB_ACTIONS", "").lower() == "true"
+    if prose_audit["robotic_drafts"]:
+        msg = (
+            f"Hay {len(prose_audit['robotic_drafts'])} artículos en borrador RSS pendientes de redacción "
+            "periodística (ver borradores/lotes_gemini/ y prompts/transformacion_periodistica_v1.md)."
+        )
+        print(f"::warning::{msg}" if in_gha else f"[WARN] {msg}")
+    for warn in prose_audit["style_warnings"]:
+        msg = f"Estilo periodístico ({warn['slug']}): {'; '.join(warn['issues'])}."
+        print(f"::warning::{msg}" if in_gha else f"[WARN] {msg}")
+
     links = {"broken": [], "unverified": [], "checked": []}
     if args.check_links:
         links = inspect_links(articles)
-        _append_link_report(
-            ROOT / "borradores" / f"{datetime.now(timezone.utc):%Y-%m-%d}-revision.md",
-            links,
-        )
-    summary = _write_github_summary(articles, links)
+        report_file = ROOT / "borradores" / f"{datetime.now(timezone.utc):%Y-%m-%d}-revision.md"
+        _append_link_report(report_file, links)
+        _append_prose_report(report_file, prose_audit)
+
+    summary = _write_github_summary(articles, links, prose_audit=prose_audit)
     print(summary, end="")
+    if args.strict_prose and (prose_audit["robotic_drafts"] or prose_audit["style_warnings"]):
+        return 1
     return 0
 
 

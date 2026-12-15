@@ -42,6 +42,10 @@ jobs:
         id: quality
         run: python scripts/validate_editorial.py --check-links
 
+      - name: Exportar lotes de 20 artículos pendientes para redacción periodística (Gemini sin API)
+        id: gemini_batches
+        run: python scripts/export_pending_editorial_batches.py --batch-size 20 --clean
+
       - name: Verificar compilación dist/, sincronización de archive/ y ruteo por idioma
         run: |
           python scripts/build_site.py --dist
@@ -65,6 +69,8 @@ jobs:
           body: |
             Este Pull Request contiene un borrador automatizado sincronizado con `archive/events/`. No se fusiona ni se publica automáticamente.
 
-            Antes de fusionar, revisa fuentes, corroboración, relevancia, región, duplicados y las dos lentes de análisis. El informe de control está en `borradores/`.
+            Antes de fusionar, revisa fuentes, corroboración, relevancia, región, duplicados y aplica la transformación periodística sobre los lotes generados en `borradores/lotes_gemini/` usando `prompts/transformacion_periodistica_v1.md` y `scripts/apply_gemini_markdown.py`. El informe de control está en `borradores/`.
 
             ${{ steps.quality.outputs.summary }}
+
+            ${{ steps.gemini_batches.outputs.summary }}

@@ -31,12 +31,28 @@ INTERNAL_LEAK_PHRASES = (
     "la persona editora debe",
     "se propone para revision",
     "esta ficha no reproduce sus descripciones rss",
+    "los titulares rss enlazados",
+    "es una interpretacion preliminar basada en metadatos rss",
     "resumen de la resena rss",
     "monitoreo diario automatizado",
     "puedes consultar la cobertura completa en la fuente original",
     "contraste de cobertura:",
     "la agrupacion es automatica",
     "el contenido automatizado parte de titulares y metadatos rss",
+)
+
+ROBOTIC_EXCERPT_PHRASES = (
+    "lectura editorial de los reportes enlazados; separa lo que publican las fuentes",
+)
+
+ATTACHMENT_CHIP_LINE_RE = re.compile(
+    r"^(?:\d{4}-\d{2}-\d{2}-)?(?:lote_\d+|articles|events)[\w.-]*\.json$",
+    re.IGNORECASE,
+)
+
+ATTACHMENT_CHIP_INLINE_RE = re.compile(
+    r"\b(?:\d{4}-\d{2}-\d{2}-)?lote_\d+[\w.-]*\.json\b",
+    re.IGNORECASE,
 )
 
 LLM_CLICHE_PHRASES = (
@@ -76,6 +92,40 @@ def detect_llm_cliches(text: str) -> list[str]:
     """Detecta muletillas y clichés robóticos de LLM en prosa editorial."""
     norm = _norm_basic(text or "")
     return [phrase for phrase in LLM_CLICHE_PHRASES if phrase in norm]
+
+
+def detect_attachment_chips(text: str) -> list[str]:
+    """Detecta fugas de chips de citación de adjuntos de Gemini (p. ej. lote_01.json)."""
+    if not text:
+        return []
+    found: list[str] = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        if ATTACHMENT_CHIP_LINE_RE.match(stripped) and stripped not in found:
+            found.append(stripped)
+    for match in ATTACHMENT_CHIP_INLINE_RE.findall(text):
+        if match not in found:
+            found.append(match)
+    return found
+
+
+def is_robotic_rss_article(
+    *,
+    schema_version: int | None,
+    informative_summary: str | None,
+    excerpt: str | None,
+    body: list[str] | None,
+) -> bool:
+    """Determina si una ficha publicada sigue en estado borrador robótico RSS pendiente de redacción."""
+    if schema_version in {1, 2} and not (informative_summary or "").strip():
+        return True
+    excerpt_norm = _norm_basic(excerpt or "")
+    if any(phrase in excerpt_norm for phrase in ROBOTIC_EXCERPT_PHRASES):
+        return True
+    joined_body = "\n".join(str(p or "") for p in (body or []))
+    if detect_internal_leaks(joined_body):
+        return True
+    return False
 
 
 def validate_v3_event(

@@ -22,9 +22,11 @@ if str(ROOT) not in sys.path:
 
 from eje_global import ARCHIVE_DIR, CONFIG_DIR
 from eje_global.ai.validator_stage9 import (
+    ATTACHMENT_CHIP_LINE_RE,
     DETERMINISTIC_PREDICTION_RE,
     TRUNCATED_ELLIPSIS_RE,
     _norm_basic,
+    detect_attachment_chips,
     detect_internal_leaks,
     detect_llm_cliches,
 )
@@ -85,7 +87,7 @@ def parse_markdown_batch(text: str) -> list[dict[str, Any]]:
                 p = re.sub(r"^\s*\d+\.\s+", "", chunk.strip())
                 p = re.sub(r"\s+", " ", p).strip()
                 # Descarta chips de citación de adjuntos del UI de Gemini (p. ej. "lote_02.json")
-                if not p or re.match(r"^(?:lote_\d+|articles|events)[\w.-]*\.json$", p, re.IGNORECASE):
+                if not p or ATTACHMENT_CHIP_LINE_RE.match(p):
                     continue
                 paragraphs.append(p)
 
@@ -139,6 +141,9 @@ def validate_entry_prose(entry: dict[str, Any]) -> list[str]:
     det = DETERMINISTIC_PREDICTION_RE.findall(_norm_basic(joined))
     if det:
         issues.append(f"Lenguaje predictivo determinista: {det}")
+    chips = detect_attachment_chips(joined)
+    if chips:
+        issues.append(f"Chips de adjunto de Gemini detectados: {chips}")
     for idx, para in enumerate(paragraphs, 1):
         if TRUNCATED_ELLIPSIS_RE.search(para):
             issues.append(f"Párrafo #{idx} termina en elipsis truncada.")
