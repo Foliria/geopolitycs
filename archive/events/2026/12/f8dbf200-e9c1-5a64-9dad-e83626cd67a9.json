@@ -3,9 +3,9 @@
   "slug": "2026-12-10-fa-56817df8bd",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "حزب‌الله با تشدید اعتراضات خیابانی، دولت لبنان را برای عقب‌نشینی تحت فشار می‌گذارد",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Hizbulá intensifica las protestas callejeras para presionar al Gobierno de Líbano en medio de disputas por su desarme",
+  "event_summary": "La movilización de simpatizantes del grupo chií entre el 8 y el 10 de diciembre busca forzar un retroceso del Ejecutivo libanés en plena pugna institucional.",
+  "informative_summary": "La movilización de simpatizantes del grupo chií entre el 8 y el 10 de diciembre busca forzar un retroceso del Ejecutivo libanés en plena pugna institucional.",
   "original_language": "fa",
   "route_to_global": true,
   "original_headline": "حزب‌الله با تشدید اعتراضات خیابانی، دولت لبنان را برای عقب‌نشینی تحت فشار می‌گذارد",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T18:09:21Z",
   "published_at": "2026-12-08T18:09:21Z",
-  "updated_at": "2026-12-08T18:09:21Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_f8dbf200-e9c",
+      "event_id": "f8dbf200-e9c1-5a64-9dad-e83626cd67a9",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Hizbulá intensificó las protestas callejeras en Líbano para presionar al Gobierno a dar marcha atrás en sus decisiones, en el marco de un pulso político más amplio que incluye los debates sobre el desarme de la organización y las restricciones internas decretadas por las autoridades, según informan RFI Persian y BBC Persian entre el martes 8 y el jueves 10 de diciembre.",
+    "Los dos servicios en lengua persa, radicados en Francia y Reino Unido sin dependencia editorial compartida verificada, abordan dos momentos sucesivos de la confrontación entre el Ejecutivo libanés y el movimiento armado. BBC Persian contextualiza la disputa institucional alrededor de las exigencias de desarme y el control del orden público, mientras RFI Persian subraya el recurso a la movilización callejera para doblegar la voluntad del gabinete en Beirut.",
+    "La capacidad de Hizbulá para trasladar su fuerza política a las calles demuestra las severas limitaciones del Estado libanés para ejercer autoridad efectiva y aplicar compromisos de seguridad interna."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

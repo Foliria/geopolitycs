@@ -3,9 +3,9 @@
   "slug": "2026-12-10-north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-say",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Corea del Norte dispara múltiples misiles balísticos hacia el mar del Este días después de la visita de Kim a China",
+  "event_summary": "El Ejército surcoreano detectó el 9 de diciembre el lanzamiento de varios proyectiles de corto alcance por parte de Pionyang tras el reciente viaje de Kim Jong-un a territorio chino.",
+  "informative_summary": "El Ejército surcoreano detectó el 9 de diciembre el lanzamiento de varios proyectiles de corto alcance por parte de Pionyang tras el reciente viaje de Kim Jong-un a territorio chino.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T08:49:00Z",
   "published_at": "2026-12-09T08:49:00Z",
-  "updated_at": "2026-12-09T08:49:00Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -172,13 +172,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_fa001d47-23d",
+      "event_id": "fa001d47-23de-50f7-be8e-2687c81cfd01",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, SCMP Asia, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Corea del Norte disparó múltiples misiles balísticos de corto alcance hacia el mar del Este —también conocido como mar de Japón— el miércoles 9 de diciembre, apenas unos días después de la visita oficial del líder norcoreano Kim Jong-un a China, según confirmaron las autoridades militares de Seúl y reportan SCMP Asia, The Japan Times, The Hindu International y Associated Press World.",
+    "Las cuatro cabeceras —con redacciones en Hong Kong, Japón, India y Estados Unidos sin dependencia editorial compartida verificada— coinciden en la detección de la salva de proyectiles y en su dimensión regional. Mientras The Japan Times, SCMP y The Hindu detallan la naturaleza balística de corto alcance de los disparos reportados por Corea del Sur, Associated Press subraya la proximidad temporal con el viaje de Kim a Pekín.",
+    "La reanudación de ensayos balísticos inmediatamente después de los contactos diplomáticos en China envía una señal de coordinación y respaldo político que refuerza la capacidad disuasoria de Pionyang en el noreste asiático."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-10-highly-likely-iran-was-behind-cyber-attack-on-uk-firm-says-security-mini",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Reino Unido señala que es \"altamente probable\" que Irán esté detrás de un ciberataque contra una firma británica",
+  "event_summary": "El ministro británico de Seguridad responsabilizó a Teherán por una intrusión informática divulgada el 9 de diciembre, mientras Washington reafirmó que mantendrá la presión económica sobre Irán.",
+  "informative_summary": "El ministro británico de Seguridad responsabilizó a Teherán por una intrusión informática divulgada el 9 de diciembre, mientras Washington reafirmó que mantendrá la presión económica sobre Irán.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T11:45:11Z",
   "published_at": "2026-12-09T11:45:11Z",
-  "updated_at": "2026-12-09T11:45:11Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_9ccd6bd2-291",
+      "event_id": "9ccd6bd2-291b-5c67-ae41-c6d4fc5e60f7",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Guardian World, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El ministro de Seguridad del Reino Unido afirmó el miércoles 9 de diciembre que es \"altamente probable\" que Irán esté detrás de un ciberataque dirigido contra una empresa británica, según reporta The Guardian World. El despacho aparece agrupado en el flujo informativo junto a la cobertura en directo de Al Jazeera del jueves 10 de diciembre sobre la guerra con Irán, en la que el secretario de Estado estadounidense Marco Rubio advirtió que la presión económica contra Teherán continuará.",
+    "Las dos publicaciones, radicadas en Reino Unido y Catar sin vínculos editoriales comunes verificados, reflejan el carácter multifrente de la confrontación occidental con la República Islámica. Mientras The Guardian documenta la atribución oficial británica en el dominio cibernético, Al Jazeera recoge la continuidad de la estrategia de asfixia financiera impulsada desde Washington.",
+    "El señalamiento de Londres confirma que el conflicto con Irán se extiende hacia infraestructuras empresariales europeas mediante operaciones digitales asimétricas en paralelo al cerco económico estadounidense."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

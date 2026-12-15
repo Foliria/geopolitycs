@@ -3,9 +3,9 @@
   "slug": "2026-12-10-iranian-embassy-in-london-slams-uk-accusations-of-spying",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Iranian embassy in London slams UK accusations of spying",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La embajada de Irán en Londres rechaza las acusaciones británicas de espionaje tras la citación de su embajador",
+  "event_summary": "La legación diplomática iraní condenó el 9 de diciembre los señalamientos del Reino Unido luego de que Londres imputara a un sospechoso por espiar para Teherán y convocara al embajador.",
+  "informative_summary": "La legación diplomática iraní condenó el 9 de diciembre los señalamientos del Reino Unido luego de que Londres imputara a un sospechoso por espiar para Teherán y convocara al embajador.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Iranian embassy in London slams UK accusations of spying",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T10:26:46Z",
   "published_at": "2026-12-09T10:26:46Z",
-  "updated_at": "2026-12-09T10:26:46Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_b82c15c2-8a3",
+      "event_id": "b82c15c2-8a33-5411-a732-9a750630bbca",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de SCMP Asia, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La embajada de Irán en Londres rechazó con dureza el miércoles 9 de diciembre las acusaciones de espionaje formuladas por el Gobierno británico, después de que las autoridades del Reino Unido imputaran a un hombre por espiar para Teherán y convocaran formalmente al embajador iraní, según informan Middle East Eye y SCMP Asia.",
+    "Los dos medios, radicados en Reino Unido y Hong Kong sin dependencia editorial compartida verificada, reconstruyen ambas fases del incidente diplomático ocurrido en la capital británica. El South China Morning Post detalla la imputación judicial y la llamada a consultas al representante diplomático iraní por parte del Ministerio de Exteriores británico, mientras Middle East Eye recoge la réplica oficial de la embajada desestimando los cargos.",
+    "El cruce de imputaciones judiciales y protestas diplomáticas profundiza el deterioro de las relaciones entre Londres y Teherán, sumando el frente de contrainteligencia a las tensiones cibernéticas y regionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

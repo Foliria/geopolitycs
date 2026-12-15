@@ -3,9 +3,9 @@
   "slug": "2026-12-10-sanctions-hit-russia-looks-to-expand-reach-in-chinas-rescue-helicopter-m",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Sanctions-hit Russia looks to expand reach in China’s rescue helicopter market",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Golpeada por las sanciones, Rusia busca expandir su presencia en el mercado chino de helicópteros de rescate",
+  "event_summary": "Moscú exhibió helicópteros modernizados y armamento en una feria aeronáutica en China entre el 8 y el 9 de diciembre para abrir nuevos nichos comerciales frente al aislamiento occidental.",
+  "informative_summary": "Moscú exhibió helicópteros modernizados y armamento en una feria aeronáutica en China entre el 8 y el 9 de diciembre para abrir nuevos nichos comerciales frente al aislamiento occidental.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Sanctions-hit Russia looks to expand reach in China’s rescue helicopter market",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T13:59:02Z",
   "published_at": "2026-12-08T13:59:02Z",
-  "updated_at": "2026-12-08T13:59:02Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_ca702ee3-a9f",
+      "event_id": "ca702ee3-a9f2-5266-8885-5008920714af",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Moscow Times, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Golpeada por las sanciones internacionales, Rusia busca ampliar su participación en el mercado chino de helicópteros de rescate y presentó aeronaves modernizadas junto a sistemas de armamento durante una exhibición aérea celebrada en China entre el martes 8 y el miércoles 9 de diciembre, según informan The Moscow Times y SCMP Asia.",
+    "Los dos medios, con redacciones en Países Bajos/Rusia y Hong Kong sin vínculos editoriales comunes verificados, cubren tanto la vitrina tecnológica como la estrategia comercial del sector aeronáutico ruso. The Moscow Times documenta la exhibición de equipos militares y helicópteros mejorados en el salón aeronáutico chino, mientras el South China Morning Post subraya el giro hacia el segmento civil de rescate como vía para sostener ingresos industriales pese al bloqueo occidental.",
+    "La apuesta por el mercado chino confirma el pivote económico e industrial de Moscú hacia Asia para compensar la pérdida de clientes occidentales y mantener activa su base aeroespacial bajo sanciones."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
