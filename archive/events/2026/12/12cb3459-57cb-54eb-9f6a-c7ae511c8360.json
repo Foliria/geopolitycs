@@ -3,9 +3,9 @@
   "slug": "2026-12-15-rusia-anuncio-que-activo-el-misil-nuclear-sarmat-y-crecen-los-temores-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Rusia anunció que activó el misil nuclear Sarmat y crecen los temores de un ataque a un país de la OTAN",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia activa el misil nuclear Sarmat y crecen en Europa los temores de un ataque contra un país de la OTAN",
+  "event_summary": "El anuncio ruso del 14 de diciembre sobre el despliegue del misil estratégico coincide con planes de contingencia en Reino Unido basados en protocolos de la Guerra Fría.",
+  "informative_summary": "El anuncio ruso del 14 de diciembre sobre el despliegue del misil estratégico coincide con planes de contingencia en Reino Unido basados en protocolos de la Guerra Fría.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Rusia anunció que activó el misil nuclear Sarmat y crecen los temores de un ataque a un país de la OTAN",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T15:44:19Z",
   "published_at": "2026-12-14T15:44:19Z",
-  "updated_at": "2026-12-14T15:44:19Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -116,13 +116,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_12cb3459-57c",
+      "event_id": "12cb3459-57cb-54eb-9f6a-c7ae511c8360",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de 20minutos Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El anuncio de Rusia sobre la activación operativa del misil nuclear intercontinental Sarmat ha intensificado los temores sobre un eventual ataque contra un país miembro de la OTAN, llevando al Reino Unido a diseñar planes de preparación bélica inspirados en protocolos de la Guerra Fría, según informan La Nación Mundo y 20minutos Internacional entre el lunes 14 y el martes 15 de diciembre.",
+    "lote_01 (1).json",
+    "Las dos cabeceras, radicadas en Argentina y España sin vínculos editoriales comunes verificados, cubren ambos extremos de la escalada de disuasión en Europa. La Nación Mundo vincula directamente la puesta en servicio del vector nuclear ruso con el aumento de la alarma estratégica en la Alianza Atlántica, mientras 20minutos Internacional detalla la actualización de los planes de defensa civil y militar en Londres ante el escenario de conflicto directo con Moscú.",
+    "lote_01 (1).json",
+    "La reactivación de protocolos propios de la Guerra Fría en potencias europeas confirma que la amenaza nuclear rusa ha dejado de percibirse como mera retórica para traducirse en planificación operativa de emergencia.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-15-nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-moni",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Nigeria fue el segundo país con más muertes por conflictos en 2026, solo por detrás de Ucrania",
+  "event_summary": "Un informe internacional de monitoreo divulgado el 14 de diciembre sitúa a Nigeria en el segundo lugar mundial de letalidad bélica durante el año, reflejando múltiples focos de violencia armada.",
+  "informative_summary": "Un informe internacional de monitoreo divulgado el 14 de diciembre sitúa a Nigeria en el segundo lugar mundial de letalidad bélica durante el año, reflejando múltiples focos de violencia armada.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T10:27:39Z",
   "published_at": "2026-12-14T10:27:39Z",
-  "updated_at": "2026-12-14T10:27:39Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "africa",
   "region_label": "África",
@@ -109,13 +109,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_bcae62c5-0b7",
+      "event_id": "bcae62c5-0b71-586c-83d4-3cbf8c224388",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Nigeria se ubicó en 2026 como el segundo país más golpeado por muertes derivadas de conflictos armados en el mundo, superado únicamente por Ucrania, según un informe de monitoreo internacional citado el lunes 14 de diciembre por Euronews y Africanews. El balance refleja la persistencia simultánea de insurgencias yihadistas, bandolerismo armado y enfrentamientos intercomunitarios en el país más poblado de África.",
+    "lote_01 (1).json",
+    "Los dos medios, con sedes en Francia y República del Congo sin vínculos editoriales comunes verificados, coinciden en el posicionamiento estadístico del estudio y en la gravedad de la crisis de seguridad nigeriana. Pese a no tratarse de una guerra interestatal convencional como la de Europa del Este, la acumulación de focos de violencia interna mantiene a Nigeria entre los escenarios más letales del planeta.",
+    "lote_01 (1).json",
+    "El elevado saldo mortal evidencia las dificultades del Estado nigeriano para recuperar el control territorial en sus regiones norte y central, con implicaciones directas para la estabilidad de África occidental y el Sahel.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

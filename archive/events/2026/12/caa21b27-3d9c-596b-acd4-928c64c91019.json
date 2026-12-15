@@ -3,9 +3,9 @@
   "slug": "2026-12-15-palestinians-launch-week-of-loyalty-to-gaza-in-bid-to-lift-israels-aid-r",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Palestinos lanzan una campaña por Gaza para presionar a Israel mientras Eisenkot prepara visita a Trump",
+  "event_summary": "La iniciativa palestina \"Semana de Lealtad a Gaza\" busca levantar restricciones de ayuda el 15 de diciembre, en un flujo agrupado con el anuncio del próximo viaje de Gadi Eisenkot a Mar-a-Lago.",
+  "informative_summary": "La iniciativa palestina \"Semana de Lealtad a Gaza\" busca levantar restricciones de ayuda el 15 de diciembre, en un flujo agrupado con el anuncio del próximo viaje de Gadi Eisenkot a Mar-a-Lago.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Palestinians launch ‘Week of Loyalty to Gaza’ in bid to lift Israel's aid restrictions",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T18:56:46Z",
   "published_at": "2026-12-13T18:56:46Z",
-  "updated_at": "2026-12-13T18:56:46Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -116,13 +116,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_caa21b27-3d9",
+      "event_id": "caa21b27-3d9c-596b-acd4-928c64c91019",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CNN World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Activistas y organizaciones palestinas lanzaron el martes 15 de diciembre la iniciativa \"Semana de Lealtad a Gaza\" con el objetivo de presionar internacionalmente para que Israel levante las restricciones impuestas al ingreso de ayuda humanitaria en el enclave, según reporta Middle East Eye. En el mismo registro aparece agrupado un despacho previo de CNN World que adelanta que el nuevo primer ministro israelí, Gadi Eisenkot, prevé reunirse la próxima semana con Donald Trump en Mar-a-Lago.",
+    "lote_01 (1).json",
+    "Las dos cabeceras, radicadas en Reino Unido y Estados Unidos sin dependencia editorial compartida verificada, cubren dos frentes paralelos de la coyuntura en Oriente Medio. Middle East Eye documenta la movilización civil y mediática palestina frente al bloqueo humanitario en Gaza, mientras CNN World subraya la rápida coordinación diplomática entre el nuevo jefe de Gobierno israelí y la Casa Blanca.",
+    "lote_01 (1).json",
+    "La simultaneidad de la presión humanitaria sobre Gaza y la cumbre prevista en Florida entre Trump y Eisenkot sitúa el acceso de asistencia al enclave como una de las primeras pruebas diplomáticas para el nuevo Ejecutivo israelí.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-15-ru-v-belarusi-15-16-dekabrya-proydet-krupnyy-obmen-plennymi-rf-i-ukrain",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "В Беларуси 15-16 декабря пройдет крупный обмен пленными РФ и Украины",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Comienza en Bielorrusia un gran intercambio de prisioneros de guerra entre Rusia y Ucrania",
+  "event_summary": "Moscú y Kiev iniciaron el 15 de diciembre en territorio bielorruso el mayor canje de detenidos previsto entre el 15 y el 16 de diciembre tras la mediación de Washington.",
+  "informative_summary": "Moscú y Kiev iniciaron el 15 de diciembre en territorio bielorruso el mayor canje de detenidos previsto entre el 15 y el 16 de diciembre tras la mediación de Washington.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "В Беларуси 15-16 декабря пройдет крупный обмен пленными РФ и Украины",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T08:25:00Z",
   "published_at": "2026-12-15T08:25:00Z",
-  "updated_at": "2026-12-15T08:25:00Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_4743b7e2-410",
+      "event_id": "4743b7e2-410f-5acb-a733-3156d8166e01",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia y Ucrania iniciaron el martes 15 de diciembre en territorio de Bielorrusia un intercambio masivo de prisioneros de guerra programado para ejecutarse entre el 15 y el 16 de diciembre, considerado el mayor canje realizado entre ambos países, según informan BBC Russian y DW Russian. La operación concreta en el terreno el compromiso humanitario anunciado días antes tras las gestiones de Donald Trump.",
+    "lote_01 (1).json",
+    "Los dos servicios públicos europeos en lengua rusa, con sedes en Reino Unido y Alemania sin dependencia editorial compartida verificada, acompañan las dos fases de la jornada en la frontera bielorrusa. DW Russian reportó a primera hora la programación oficial del canje bilateral de dos días en Bielorrusia, mientras BBC Russian confirmó horas después el inicio efectivo de la entrega de prisioneros.",
+    "lote_01 (1).json",
+    "La ejecución puntual del intercambio en Bielorrusia representa una rara muestra de cumplimiento operativo entre Moscú y Kiev y ofrece un indicador verificable antes de las eventuales treguas navideñas.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-15-us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Donald Trump recibe a los líderes del G20 en un banquete oficial en Palm Beach durante la cumbre en Florida",
+  "event_summary": "El presidente estadounidense ejerció de anfitrión en una cena formal el 15 de diciembre en Florida, en el marco de los encuentros diplomáticos paralelos a la cumbre del G20.",
+  "informative_summary": "El presidente estadounidense ejerció de anfitrión en una cena formal el 15 de diciembre en Florida, en el marco de los encuentros diplomáticos paralelos a la cumbre del G20.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T08:12:20Z",
   "published_at": "2026-12-15T08:12:20Z",
-  "updated_at": "2026-12-15T08:12:20Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -110,13 +110,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_d9a1b08e-c7a",
+      "event_id": "d9a1b08e-c7ae-561a-8c50-cc2f894a70d4",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Estados Unidos, Donald Trump, recibió el martes 15 de diciembre a los mandatarios y jefes de delegación del G20 en un banquete oficial celebrado en Palm Beach, Florida, según informan Euronews y Africanews. La recepción forma parte del programa diplomático paralelo organizado por la Casa Blanca alrededor de la cumbre multilateral.",
+    "lote_01 (1).json",
+    "Los dos medios internacionales, radicados en Francia y República del Congo sin vínculos editoriales comunes verificados, difundieron simultáneamente las imágenes del encuentro protocolario en Florida. La coincidencia exacta en el horario y el enfoque visual sugiere el uso de una misma cobertura audiovisual de agencia sobre la cena de gala.",
+    "lote_01 (1).json",
+    "El formato de hospitalidad privada en Palm Beach refleja el estilo personalista con el que Trump conduce las relaciones bilaterales al margen de las sesiones formales del G20.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

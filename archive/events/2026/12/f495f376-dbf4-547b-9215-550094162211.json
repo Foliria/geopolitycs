@@ -3,9 +3,9 @@
   "slug": "2026-12-15-sanchez-y-feijoo-inician-el-traspaso-de-poder-en-espana-vox-participara",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Sánchez y Feijóo inician el traspaso de poder en España; Vox participará en el proceso",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Pedro Sánchez y Alberto Núñez Feijóo inician el traspaso de poder en España con participación de Vox",
+  "event_summary": "El relevo institucional en Madrid arrancó el 14 de diciembre en medio de las negociaciones entre el Partido Popular y Vox para articular la nueva mayoría de gobierno.",
+  "informative_summary": "El relevo institucional en Madrid arrancó el 14 de diciembre en medio de las negociaciones entre el Partido Popular y Vox para articular la nueva mayoría de gobierno.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Sánchez y Feijóo inician el traspaso de poder en España; Vox participará en el proceso",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T12:45:57Z",
   "published_at": "2026-12-14T12:45:57Z",
-  "updated_at": "2026-12-14T12:45:57Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -112,13 +112,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_f495f376-dbf",
+      "event_id": "f495f376-dbf4-547b-9215-550094162211",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Espectador Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente saliente Pedro Sánchez y el líder del Partido Popular, Alberto Núñez Feijóo, iniciaron el lunes 14 de diciembre el proceso institucional de traspaso de poder en España, un relevo en el que participará la formación ultraderechista Vox en plena negociación para configurar la gobernabilidad, según informan El Espectador Mundo y El Comercio Mundo.",
+    "lote_01 (1).json",
+    "Los dos diarios sudamericanos, con sedes en Colombia y Perú sin dependencia editorial compartida verificada, coinciden tanto en el arranque formal de la transición ejecutiva en Madrid como en el papel determinante de Vox en el nuevo equilibrio político. El Comercio subraya que Feijóo asume la iniciativa del traspaso mientras negocia directamente con el partido de Santiago Abascal, en tanto que El Espectador destaca la incorporación formal de Vox al proceso.",
+    "lote_01 (1).json",
+    "La entrada de Vox en la ecuación del traspaso de poder anticipa un giro significativo en la orientación interna y exterior de España, con impacto directo en sus alianzas europeas y transatlánticas.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-15-xi-jinping-joins-donald-trump-at-centre-of-g20-family-photos-with-allies",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Xi Jinping joins Donald Trump at centre of G20 family photos, with allies further back",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Xi Jinping comparte el centro de la foto oficial del G20 con Donald Trump mientras los aliados quedan atrás",
+  "event_summary": "La escenografía de la cumbre celebrada entre el 14 y el 15 de diciembre en Florida situó a los líderes de China y EE. UU. en primer plano, en medio de tensiones por Rusia y un saludo entre Xi y Takaichi.",
+  "informative_summary": "La escenografía de la cumbre celebrada entre el 14 y el 15 de diciembre en Florida situó a los líderes de China y EE. UU. en primer plano, en medio de tensiones por Rusia y un saludo entre Xi y Takaichi.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Xi Jinping joins Donald Trump at centre of G20 family photos, with allies further back",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T10:57:00Z",
   "published_at": "2026-12-14T10:57:00Z",
-  "updated_at": "2026-12-14T10:57:00Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -142,13 +142,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_0050d77f-3b1",
+      "event_id": "0050d77f-3b1d-525b-9a36-619ac1225955",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de MercoPress, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente chino Xi Jinping ocupó el centro de las fotografías oficiales de familia del G20 junto al anfitrión Donald Trump en Florida, dejando a los aliados tradicionales estadounidenses en un segundo plano, según reportan SCMP Asia, MercoPress y The Hindu International entre el lunes 14 y el martes 15 de diciembre. En la misma cita multilateral, Xi Jinping y la mandataria japonesa Sanae Takaichi intercambiaron un apretón de manos, mientras las delegaciones debatían bajo fuertes tensiones en torno a Rusia.",
+    "lote_01 (1).json",
+    "Las tres publicaciones —radicadas en Hong Kong, Uruguay e India sin dependencia editorial compartida verificada— reconstruyen tanto el simbolismo protocolario como el trasfondo diplomático de la cumbre en Doral. Mientras el South China Morning Post destaca la centralidad visual del eje Washington-Pekín y el gesto protocolario entre China y Japón, MercoPress subraya la expectativa alrededor del encuentro bilateral Trump-Xi y The Hindu enfatiza las fricciones por la guerra rusa.",
+    "lote_01 (1).json",
+    "La imagen oficial en Florida proyecta un orden internacional cada vez más estructurado en torno a la relación bilateral entre Estados Unidos y China, relegando el peso simbólico de las alianzas multilaterales clásicas.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

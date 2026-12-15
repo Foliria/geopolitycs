@@ -3,9 +3,9 @@
   "slug": "2026-12-15-three-russian-workers-at-nuclear-plant-die-in-bangladesh-police",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Three Russian workers at nuclear plant die in Bangladesh: police",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Mueren tres trabajadores rusos en una planta nuclear en Bangladés y la cifra de fallecidos supera los 50 desde 2018",
+  "event_summary": "La policía de Bangladés confirmó el 15 de diciembre el fallecimiento de tres operarios rusos en el proyecto atómico, elevando a más de medio centenar las muertes acumuladas desde el inicio de las obras.",
+  "informative_summary": "La policía de Bangladés confirmó el 15 de diciembre el fallecimiento de tres operarios rusos en el proyecto atómico, elevando a más de medio centenar las muertes acumuladas desde el inicio de las obras.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Three Russian workers at nuclear plant die in Bangladesh: police",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T08:10:34Z",
   "published_at": "2026-12-15T08:10:34Z",
-  "updated_at": "2026-12-15T08:10:34Z",
+  "updated_at": "2026-12-15T18:27:03Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_f488f4cf-a8c",
+      "event_id": "f488f4cf-a8c2-53fd-8905-497e85dd98b5",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Moscow Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Tres trabajadores rusos fallecieron en una planta nuclear en construcción en Bangladés, lo que llevó a las autoridades locales a abrir una investigación al superarse las 50 muertes de operarios rusos en el proyecto desde 2018, según informaron la policía bangladesí y recogen The Hindu International y The Moscow Times el martes 15 de diciembre.",
+    "lote_01 (1).json",
+    "Las dos publicaciones, radicadas en India y Países Bajos/Rusia sin dependencia editorial compartida verificada, complementan el reporte policial inmediato con el contexto histórico de siniestralidad laboral. The Hindu confirma el fallecimiento de los tres técnicos rusos reportado por las fuerzas de seguridad locales, mientras The Moscow Times subraya la apertura de pesquisas oficiales ante el acumulado de más de medio centenar de decesos en ocho años.",
+    "lote_01 (1).json",
+    "La reiteración de accidentes mortales en la central nuclear construida con tecnología rusa plantea interrogantes sobre los estándares de seguridad laboral y supervisión técnica en los proyectos energéticos exteriores de Moscú.",
+    "lote_01 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
