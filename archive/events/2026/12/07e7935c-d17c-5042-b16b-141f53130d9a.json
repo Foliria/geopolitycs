@@ -3,9 +3,9 @@
   "slug": "2026-12-12-telefonata-trump-putin-tregua-per-le-feste-e-scambio-di-prigionieri",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Llamada entre Trump y Putin: tregua para las fiestas y canje de prisioneros entre Rusia y Ucrania",
+  "event_summary": "Tras conversar con Donald Trump entre el 11 y el 12 de diciembre, Vladímir Putin propuso ejecutar un intercambio de prisioneros con Kiev los días 15 y 16 de diciembre junto a una tregua festiva.",
+  "informative_summary": "Tras conversar con Donald Trump entre el 11 y el 12 de diciembre, Vladímir Putin propuso ejecutar un intercambio de prisioneros con Kiev los días 15 y 16 de diciembre junto a una tregua festiva.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T18:12:27Z",
   "published_at": "2026-12-11T18:12:27Z",
-  "updated_at": "2026-12-11T18:12:27Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_07e7935c-d17",
+      "event_id": "07e7935c-d17c-5042-b16b-141f53130d9a",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Vladímir Putin acordó impulsar una tregua para las fiestas y propuso realizar un intercambio de prisioneros con Ucrania los próximos 15 y 16 de diciembre tras conversar por teléfono con Donald Trump, según reportan ANSA Mondo y La Repubblica Esteri. Los despachos difundidos entre la noche del viernes 11 y la madrugada del sábado 12 de diciembre precisan el calendario inmediato planteado por el Kremlin para el canje de detenidos.",
+    "Las dos cabeceras italianas ofrecen ángulos complementarios de la misma gestión diplomática, si bien su independencia editorial de origen permanece sin verificar al tratarse de medios del mismo país. ANSA Mondo adelanta las fechas concretas del 15 y 16 de diciembre propuestas por Moscú para el intercambio con Kiev, mientras La Repubblica enmarca ese paso dentro del entendimiento más amplio alcanzado en la llamada entre Trump y Putin sobre una pausa festiva.",
+    "Fijar fechas inmediatas para el canje de prisioneros introduce un primer mecanismo verificable que pondrá a prueba la voluntad real de Moscú y Kiev antes de la eventual tregua navideña."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-05-trump-elige-a-su-nuevo-portavoz-mike-waltz-el-embajador-de-eeuu-ante-la",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump nombra a Mike Waltz, embajador de EE. UU. ante la ONU, como nuevo portavoz de la Casa Blanca",
+  "event_summary": "El presidente estadounidense designó el 5 de diciembre al actual representante ante Naciones Unidas como jefe de prensa presidencial, reforzando el perfil de seguridad nacional en la comunicación ejecutiva.",
+  "informative_summary": "El presidente estadounidense designó el 5 de diciembre al actual representante ante Naciones Unidas como jefe de prensa presidencial, reforzando el perfil de seguridad nacional en la comunicación ejecutiva.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-05T06:16:00Z",
   "published_at": "2026-12-05T06:16:00Z",
-  "updated_at": "2026-12-05T06:16:00Z",
+  "updated_at": "2026-12-15T16:20:23Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 8_394f8c3f-d67",
+      "event_id": "394f8c3f-d67c-5e34-9710-771a2575d0ba",
+      "date_utc": "2026-12-15T16:20:23Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 8) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump eligió el sábado 5 de diciembre al embajador de Estados Unidos ante Naciones Unidas, Mike Waltz, como nuevo portavoz de la Casa Blanca, según informan DW Español y ABC Internacional. El nombramiento traslada a un perfil procedente de la diplomacia multilateral y la seguridad nacional al puesto de máxima exposición mediática de la Administración estadounidense.",
+    "Las dos cabeceras europeas, radicadas en Alemania y España sin vínculos editoriales comunes verificados, coinciden en el alcance inmediato del relevo tras las salidas registradas en el equipo de comunicación presidencial. Colocar al embajador ante la ONU en el atril de la Casa Blanca estrecha la coordinación directa entre la narrativa doméstica del Ejecutivo y los mensajes dirigidos a los aliados y rivales externos.",
+    "El movimiento consolida una comunicación presidencial alineada con la agenda de política exterior de Washington, aunque deja pendiente definir quién asumirá la representación estadounidense en Naciones Unidas en un momento de alta fricción diplomática."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

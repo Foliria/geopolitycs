@@ -3,9 +3,9 @@
   "slug": "2026-12-10-quien-es-ulrich-siegmund-el-primer-politico-de-extrema-derecha-en-gobern",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Quién es Ulrich Siegmund, el primer dirigente de extrema derecha en gobernar un estado alemán desde 1945",
+  "event_summary": "La llegada del político de Alternativa para Alemania al Ejecutivo de Sajonia-Anhalt entre el 8 y el 9 de diciembre rompe un tabú histórico en la política alemana de posguerra.",
+  "informative_summary": "La llegada del político de Alternativa para Alemania al Ejecutivo de Sajonia-Anhalt entre el 8 y el 9 de diciembre rompe un tabú histórico en la política alemana de posguerra.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T21:10:21Z",
   "published_at": "2026-12-08T21:10:21Z",
-  "updated_at": "2026-12-08T21:10:21Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -137,13 +137,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_fb724b41-02e",
+      "event_id": "fb724b41-02ec-5064-8f90-c07bdc9151b7",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Mundo, BBC Mundo América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Ulrich Siegmund, dirigente de la formación ultraderechista Alternativa para Alemania, se convirtió en el primer político de extrema derecha en gobernar un estado federado alemán desde 1945 al asumir la jefatura del Ejecutivo de Sajonia-Anhalt, según informan BBC Mundo y El Comercio Mundo entre el 8 y el 9 de diciembre.",
+    "Los dos medios, radicados en Reino Unido y Perú —descontando el enlace duplicado entre ediciones de la cadena británica—, coinciden en la trascendencia histórica del ascenso de Siegmund para el sistema político alemán. Ambos perfiles examinan la trayectoria del líder regional de AfD y explican cómo su llegada al poder en el este de Alemania quiebra el aislamiento institucional que los partidos tradicionales habían mantenido desde el fin de la Segunda Guerra Mundial.",
+    "La consolidación de un gobierno regional liderado por AfD altera los equilibrios internos de la República Federal y proyecta incertidumbre sobre el consenso europeo de Berlín."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

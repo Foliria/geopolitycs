@@ -3,9 +3,9 @@
   "slug": "2026-12-10-cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cuba calls on U.S. to prevent unauthorised incursions into its airspace",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cuba exige a Estados Unidos que impida incursiones no autorizadas en su espacio aéreo",
+  "event_summary": "El Gobierno cubano reclamó a Washington el 8 de diciembre medidas para frenar violaciones de su soberanía aérea en medio de la creciente tensión bilateral en el Caribe.",
+  "informative_summary": "El Gobierno cubano reclamó a Washington el 8 de diciembre medidas para frenar violaciones de su soberanía aérea en medio de la creciente tensión bilateral en el Caribe.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Cuba calls on U.S. to prevent unauthorised incursions into its airspace",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T19:45:00Z",
   "published_at": "2026-12-08T19:45:00Z",
-  "updated_at": "2026-12-08T19:45:00Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_efc5ce37-93a",
+      "event_id": "efc5ce37-93a2-5d9e-91ed-994ea701a036",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Cuba instó el martes 8 de diciembre a Estados Unidos a impedir incursiones no autorizadas dentro de su espacio aéreo, según informan Associated Press World y The Hindu International. La protesta diplomática de La Habana se produce en un clima de fuerte fricción bilateral tras las sucesivas amenazas de presión política y militar emitidas desde Washington.",
+    "Ambos medios, radicados en Estados Unidos e India sin dependencia editorial compartida verificada, coinciden en el contenido exacto del reclamo oficial formulado por las autoridades cubanas. La denuncia sobre sobrevuelos no autorizados refleja el estado de alerta de las defensas y de la diplomacia de la isla ante cualquier movimiento aéreo procedente del norte.",
+    "La exigencia de Cuba busca dejar constancia formal de posibles violaciones a su soberanía territorial en un momento de máxima vulnerabilidad estratégica y económica para La Habana."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

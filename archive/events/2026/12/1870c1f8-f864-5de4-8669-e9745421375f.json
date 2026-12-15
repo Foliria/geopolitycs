@@ -3,9 +3,9 @@
   "slug": "2026-12-10-france-emmanuel-macron-appelle-a-un-effort-existentiel-pour-les-armees-f",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "France: Emmanuel Macron appelle à un «effort existentiel» pour les armées face à l'intelligence artificielle",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Emmanuel Macron pide un \"esfuerzo existencial\" a las Fuerzas Armadas francesas ante la inteligencia artificial",
+  "event_summary": "El presidente francés advirtió el 10 de diciembre que la inteligencia artificial inaugura la \"quinta era de la guerra\" y reclamó una transformación urgente de las capacidades militares de Francia.",
+  "informative_summary": "El presidente francés advirtió el 10 de diciembre que la inteligencia artificial inaugura la \"quinta era de la guerra\" y reclamó una transformación urgente de las capacidades militares de Francia.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "France: Emmanuel Macron appelle à un «effort existentiel» pour les armées face à l'intelligence artificielle",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T13:38:29Z",
   "published_at": "2026-12-10T13:38:29Z",
-  "updated_at": "2026-12-10T13:38:29Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_1870c1f8-f86",
+      "event_id": "1870c1f8-f864-5de4-8669-e9745421375f",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Francia, Emmanuel Macron, llamó el jueves 10 de diciembre a realizar un \"esfuerzo existencial\" en las Fuerzas Armadas francesas para adaptarse al despliegue de la inteligencia artificial, advirtiendo que el mundo entra en la \"quinta era de la guerra\", según informan RFI Français y France 24 Français.",
+    "Las dos redacciones públicas francesas coinciden en el tono de urgencia estratégica del discurso presidencial, aunque al tratarse de medios del mismo país su independencia de origen requiere verificación adicional. RFI Français subraya la exigencia de transformación profunda dirigida a la institución castrense, mientras France 24 destaca el marco conceptual empleado por Macron al situar la inteligencia artificial como un cambio de época en los conflictos armados.",
+    "El mensaje de Macron busca acelerar la modernización tecnológica de la defensa francesa y consolidar la autonomía militar europea frente a la competencia de Estados Unidos y China en sistemas autónomos de combate."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

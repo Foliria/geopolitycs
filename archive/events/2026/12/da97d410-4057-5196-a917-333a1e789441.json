@@ -3,9 +3,9 @@
   "slug": "2026-12-05-unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moro",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La UNESCO incluye el arte del mosaico zellige en su lista de patrimonio y reaviva la tensión entre Argelia y Marruecos",
+  "event_summary": "La inscripción cultural aprobada entre el 4 y el 5 de diciembre desató una nueva disputa diplomática entre Rabat y Argel por la titularidad histórica de esta tradición artesanal.",
+  "informative_summary": "La inscripción cultural aprobada entre el 4 y el 5 de diciembre desató una nueva disputa diplomática entre Rabat y Argel por la titularidad histórica de esta tradición artesanal.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-04T10:32:11Z",
   "published_at": "2026-12-04T10:32:11Z",
-  "updated_at": "2026-12-04T10:32:11Z",
+  "updated_at": "2026-12-15T16:20:23Z",
   "read_time": "3 min",
   "primary_region": "africa",
   "region_label": "África",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 8_da97d410-405",
+      "event_id": "da97d410-4057-5196-a917-333a1e789441",
+      "date_utc": "2026-12-15T16:20:23Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 8) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 English, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La cultura puede proyectar identidad e influencia y abrir espacios de diplomacia pública; el artículo no demuestra por sí solo un cambio de alineamientos, por lo que conviene observar la recepción y los acuerdos concretos. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La decisión de la UNESCO de incorporar el arte tradicional del mosaico zellige a su lista de patrimonio cultural reavivó las tensiones diplomáticas entre Argelia y Marruecos, según informan Africanews y France 24 English entre el viernes 4 y el sábado 5 de diciembre. La inscripción volvió a enfrentar a ambos países vecinos del Magreb en torno a la atribución histórica y geográfica de este patrimonio artesanal.",
+    "Las dos publicaciones, radicadas en República del Congo y Francia sin dependencia editorial compartida verificada, coinciden en señalar que el reconocimiento multilateral derivó de inmediato en un choque político bilateral. Africanews enmarca el episodio como una nueva disputa cultural entre Rabat y Argel en el seno de Naciones Unidas, mientras France 24 destaca cómo el fallo reactiva una rivalidad regional que permanece abierta en múltiples frentes.",
+    "La controversia sobre el zellige demuestra cómo la diplomacia cultural y las listas patrimoniales de la UNESCO se utilizan en el norte de África como terreno de disputa simbólica y afirmación nacional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

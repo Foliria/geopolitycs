@@ -3,9 +3,9 @@
   "slug": "2026-12-10-bloomberg-2029-55",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Bloomberg: К 2029 году выплаты ветеранам в РФ получат 5,5 млн человек",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Bloomberg proyecta que 5,5 millones de personas recibirán pensiones de veteranos en Rusia hacia 2029",
+  "event_summary": "Un informe financiero citado el 10 de diciembre estima que el padrón ruso de beneficiarios mensuales por servicio militar alcanzará los 5,5 millones en tres años debido al impacto de la guerra.",
+  "informative_summary": "Un informe financiero citado el 10 de diciembre estima que el padrón ruso de beneficiarios mensuales por servicio militar alcanzará los 5,5 millones en tres años debido al impacto de la guerra.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Bloomberg: К 2029 году выплаты ветеранам в РФ получат 5,5 млн человек",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T11:47:49Z",
   "published_at": "2026-12-10T11:47:49Z",
-  "updated_at": "2026-12-10T11:47:49Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_8f6db052-51e",
+      "event_id": "8f6db052-51eb-5f0e-a596-d06799942e82",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un total de 5,5 millones de personas en Rusia recibirán pagos mensuales como veteranos hacia el año 2029, según estimaciones de Bloomberg difundidas el jueves 10 de diciembre por Meduza Russian y DW Russian. La proyección refleja el fuerte crecimiento de la población vinculada al aparato militar ruso tras casi cinco años de guerra contra Ucrania.",
+    "Los dos medios en lengua rusa, con sedes en Letonia y Alemania sin dependencia editorial compartida verificada, recogen la misma cifra central del estudio financiero con matices editoriales propios. DW Russian presenta el dato estadístico sobre la expansión del padrón de veteranos hasta 2029, mientras Meduza Russian enfatiza de forma irónica que el origen de ese salto demográfico y presupuestario responde directamente a la prolongación del conflicto bélico.",
+    "El compromiso fiscal permanente que supone sostener a millones de excombatientes y sus familias introduce una carga estructural creciente sobre el presupuesto federal ruso a mediano plazo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

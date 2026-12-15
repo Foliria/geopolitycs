@@ -3,9 +3,9 @@
   "slug": "2026-12-12-ulrich-siegmund-escolhe-homens-com-passado-neonazista-para-governo-estad",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Ulrich Siegmund escolhe homens com passado neonazista para governo estadual na Alemanha",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ulrich Siegmund nombra a figuras con pasado neonazista para integrar un gobierno estatal en Alemania",
+  "event_summary": "El dirigente ultraderechista seleccionó colaboradores vinculados al neonazismo para su gabinete regional en Alemania, según reportes publicados el 9 de diciembre.",
+  "informative_summary": "El dirigente ultraderechista seleccionó colaboradores vinculados al neonazismo para su gabinete regional en Alemania, según reportes publicados el 9 de diciembre.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "Ulrich Siegmund escolhe homens com passado neonazista para governo estadual na Alemanha",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-09T11:21:00Z",
   "published_at": "2026-12-09T11:21:00Z",
-  "updated_at": "2026-12-09T11:21:00Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_073d716e-231",
+      "event_id": "073d716e-231a-55eb-a5c2-945f18b08785",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El dirigente de extrema derecha Ulrich Siegmund designó a hombres con pasado neonazista para ocupar cargos dentro de un gobierno estatal en Alemania, según informan DW Brasil y G1 Mundo el miércoles 9 de diciembre. Los nombramientos marcan la conformación del equipo ejecutivo regional encabezado por el líder de Alternativa para Alemania.",
+    "Los dos medios, con sedes en Alemania y Brasil sin independencia editorial compartida verificada, coinciden en señalar los antecedentes extremistas de los perfiles elegidos para integrar la administración estadual. La incorporación de figuras procedentes de redes neonazistas al aparato ejecutivo regional rompe décadas de consenso democrático en la política alemana de posguerra.",
+    "La llegada de cuadros con historial extremista a responsabilidades institucionales en un estado federado profundiza la alarma política en Berlín y amenaza con tensar las relaciones de Alemania dentro de la Unión Europea."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

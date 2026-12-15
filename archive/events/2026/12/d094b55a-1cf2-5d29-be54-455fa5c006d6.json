@@ -3,9 +3,9 @@
   "slug": "2026-12-12-uk-1135fac33a",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump habla con Putin y Zelenski y abre la puerta a una tregua festiva y un gran canje de prisioneros",
+  "event_summary": "El presidente estadounidense conversó por separado con los líderes de Rusia y Ucrania el 11 de diciembre, logrando el respaldo de Kiev a tres pausas festivas y a un intercambio de detenidos.",
+  "informative_summary": "El presidente estadounidense conversó por separado con los líderes de Rusia y Ucrania el 11 de diciembre, logrando el respaldo de Kiev a tres pausas festivas y a un intercambio de detenidos.",
   "original_language": "uk",
   "route_to_global": true,
   "original_headline": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T21:04:53Z",
   "published_at": "2026-12-11T21:04:53Z",
-  "updated_at": "2026-12-11T21:04:53Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_d094b55a-1cf",
+      "event_id": "d094b55a-1cf2-5d29-be54-455fa5c006d6",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump sostuvo conversaciones telefónicas consecutivas con Vladímir Putin y Volodímir Zelenski el viernes 11 de diciembre para impulsar una tregua durante las festividades de fin de año y un intercambio masivo de prisioneros, según informan BBC Ukrainian y DW Ukrainian. Tras el contacto con la Casa Blanca, el mandatario ucraniano manifestó su apoyo a la propuesta de establecer tres pausas festivas en las hostilidades.",
+    "Los dos servicios públicos europeos, radicados en Reino Unido y Alemania sin dependencia editorial compartida verificada, coinciden en el orden de las llamadas y en la disposición de Kiev a respaldar un alto el fuego acotado al calendario navideño. Mientras BBC Ukrainian plantea el interrogante sobre la viabilidad real del canje y de la tregua en el frente, DW Ukrainian subraya la adhesión explícita de Zelenski a la fórmula planteada por Washington.",
+    "La mediación directa de Trump logra alinear temporalmente a Moscú y Kiev en torno a gestos humanitarios limitados, aunque el alcance real de las pausas festivas sigue supeditado a su cumplimiento operativo sobre el terreno."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-12-hi-277f2209ef",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "गादी आइजनकोट बने इजराइल के नए प्रधानमंत्री, नेतन्याहू युग का अंत, पीएम मोदी ने दी बधाई",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Gadi Eisenkot se convierte en primer ministro de Israel y recibe la felicitación de Narendra Modi",
+  "event_summary": "El relevo de Benjamín Netanyahu por Gadi Eisenkot el 11 de diciembre provocó reacciones diplomáticas inmediatas, incluido un mensaje de felicitación del primer ministro indio Narendra Modi.",
+  "informative_summary": "El relevo de Benjamín Netanyahu por Gadi Eisenkot el 11 de diciembre provocó reacciones diplomáticas inmediatas, incluido un mensaje de felicitación del primer ministro indio Narendra Modi.",
   "original_language": "hi",
   "route_to_global": true,
   "original_headline": "गादी आइजनकोट बने इजराइल के नए प्रधानमंत्री, नेतन्याहू युग का अंत, पीएम मोदी ने दी बधाई",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T01:12:36Z",
   "published_at": "2026-12-11T01:12:36Z",
-  "updated_at": "2026-12-11T01:12:36Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_fbaadbe7-36d",
+      "event_id": "fbaadbe7-36d1-5b10-8b6b-679246838042",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Hindi, NDTV Hindi World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Gadi Eisenkot se convirtió el viernes 11 de diciembre en el nuevo primer ministro de Israel, poniendo fin a la era política de Benjamín Netanyahu y recibiendo de inmediato las felicitaciones del jefe de Gobierno de India, Narendra Modi, según reportan BBC Hindi y NDTV Hindi World.",
+    "Los dos medios en lengua hindi, con redacciones en Reino Unido e India sin dependencia editorial compartida verificada, recogen el cambio de mando en Jerusalén con énfasis complementarios. BBC Hindi subraya el cierre histórico del ciclo de Netanyahu tras su derrota parlamentaria, mientras NDTV Hindi destaca el rápido respaldo diplomático expresado por Modi hacia el nuevo Ejecutivo israelí.",
+    "La pronta reacción de Nueva Delhi confirma que el relevo gubernamental en Israel mantiene intactos sus canales estratégicos con socios clave de Asia, al margen de las disputas políticas internas en Jerusalén."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

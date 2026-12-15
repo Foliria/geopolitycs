@@ -3,9 +3,9 @@
   "slug": "2026-12-05-munitions-blast-kills-five-at-russian-nuclear-research-centre",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Munitions blast kills five at Russian nuclear research centre",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Una explosión de municiones mata a cinco trabajadores en el principal centro de investigación nuclear de Rusia",
+  "event_summary": "El incidente ocurrido el 4 de diciembre en el complejo nuclear de Sarov causó cinco muertos entre el personal técnico, aunque el Kremlin aseguró que la situación está bajo control.",
+  "informative_summary": "El incidente ocurrido el 4 de diciembre en el complejo nuclear de Sarov causó cinco muertos entre el personal técnico, aunque el Kremlin aseguró que la situación está bajo control.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Munitions blast kills five at Russian nuclear research centre",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-04T09:16:00Z",
   "published_at": "2026-12-04T09:16:00Z",
-  "updated_at": "2026-12-04T09:16:00Z",
+  "updated_at": "2026-12-15T16:20:23Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -166,13 +166,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 8_2ffb6c84-702",
+      "event_id": "2ffb6c84-7029-5e8a-aeb8-83e9b5d693bf",
+      "date_utc": "2026-12-15T16:20:23Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 8) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, Euronews, Politico Europe, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Una explosión de municiones ocurrida el viernes 4 de diciembre en el principal centro de investigación de armas nucleares de Rusia, ubicado en Sarov, causó la muerte de cinco integrantes del personal, mientras el Kremlin aseguró que la situación se encuentra completamente \"bajo control\", según informan Euronews, The Japan Times, Politico Europe y The New York Times.",
+    "Las cuatro cabeceras —con redacciones en Francia, Japón, Bélgica y Estados Unidos sin vínculos editoriales comunes verificados— coinciden en el saldo de cinco empleados fallecidos y en el hermetismo oficial sobre las circunstancias técnicas del suceso. Mientras The New York Times y Euronews identifican la explosión de municiones en el complejo de Sarov, Politico Europe destaca la rápida declaración tranquilizadora de Moscú y The Japan Times subraya la falta de detalles operativos ofrecidos por las autoridades rusas.",
+    "La muerte de cinco especialistas en un centro neurálgico del desarrollo atómico ruso expone los riesgos operativos derivados de la aceleración de pruebas y producción armamentística en Rusia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

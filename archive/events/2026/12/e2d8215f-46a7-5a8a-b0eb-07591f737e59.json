@@ -3,9 +3,9 @@
   "slug": "2026-12-05-houthis-strike-saudi-red-sea-port-as-attacks-on-kingdoms-infrastructure",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Los hutíes atacan un puerto saudí en el mar Rojo en medio de una escalada contra la infraestructura del reino",
+  "event_summary": "Milicias yemeníes golpearon instalaciones portuarias saudíes el 5 de diciembre, en un registro agrupado junto a un reporte sobre la muerte de oficiales sirios en Arabia Saudita.",
+  "informative_summary": "Milicias yemeníes golpearon instalaciones portuarias saudíes el 5 de diciembre, en un registro agrupado junto a un reporte sobre la muerte de oficiales sirios en Arabia Saudita.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-04T06:28:42Z",
   "published_at": "2026-12-04T06:28:42Z",
-  "updated_at": "2026-12-04T06:28:42Z",
+  "updated_at": "2026-12-15T16:20:23Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 8_e2d8215f-46a",
+      "event_id": "e2d8215f-46a7-5a8a-b0eb-07591f737e59",
+      "date_utc": "2026-12-15T16:20:23Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 8) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Los rebeldes hutíes de Yemen atacaron un puerto de Arabia Saudita en el mar Rojo el sábado 5 de diciembre, en el marco de una creciente escalada ofensiva contra la infraestructura estratégica del reino, según reporta Middle East Eye. El registro agrupa esta noticia junto a un despacho publicado la víspera por The New York Times sobre la muerte de oficiales militares sirios en un incidente registrado en territorio saudí.",
+    "Las dos publicaciones, radicadas en Reino Unido y Estados Unidos sin vínculos editoriales comunes verificados, documentan episodios distintos dentro del tenso tablero de seguridad de la península arábiga. Middle East Eye pone el foco en la vulnerabilidad de los nodos portuarios saudíes del mar Rojo frente a los ataques de largo alcance hutíes, mientras The New York Times recoge un incidente aún opaco que involucra a mandos castrenses sirios en Arabia Saudita.",
+    "Los golpes directos contra puertos del mar Rojo amenazan las rutas comerciales y energéticas saudíes, elevando el riesgo de una respuesta militar de Riad contra posiciones en Yemen."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

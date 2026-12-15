@@ -3,9 +3,9 @@
   "slug": "2026-12-10-iberoamerica-el-lugar-mas-peligroso-para-informar-18-periodistas-asesina",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Iberoamérica suma 18 periodistas asesinados en 2026 y se consolida como la región más peligrosa para la prensa",
+  "event_summary": "Un informe de Reporteros Sin Fronteras divulgado el 9 de diciembre sitúa a América Latina a la cabeza mundial de agresiones letales contra informadores, con nueve crímenes solo en México.",
+  "informative_summary": "Un informe de Reporteros Sin Fronteras divulgado el 9 de diciembre sitúa a América Latina a la cabeza mundial de agresiones letales contra informadores, con nueve crímenes solo en México.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T09:30:00Z",
   "published_at": "2026-12-09T09:30:00Z",
-  "updated_at": "2026-12-09T09:30:00Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -139,13 +139,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_f94abbd8-d19",
+      "event_id": "f94abbd8-d196-569a-900f-6361b36d6dde",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, EL PAÍS América, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Iberoamérica registró 18 periodistas asesinados a lo largo de 2026, consolidándose como la región más peligrosa del mundo para ejercer el periodismo según el balance anual de Reporteros Sin Fronteras recogido el miércoles 9 de diciembre por ABC Internacional, France 24 Español y EL PAÍS América. Dentro de ese balance regional, México vuelve a encabezar la lista como el país más letal para la prensa con nueve informadores asesinados durante el año.",
+    "Las tres publicaciones, radicadas en España y Francia sin vínculos editoriales comunes verificados, convergen en la gravedad de las cifras documentadas por la organización internacional. Mientras France 24 y ABC destacan la dimensión hemisférica del informe y el total de dieciocho víctimas en Iberoamérica, EL PAÍS América desglosa el peso específico de la violencia en México, donde se concentra exactamente la mitad de los crímenes registrados en la región.",
+    "La persistencia de asesinatos contra periodistas evidencia la incapacidad de varios Estados latinoamericanos para garantizar la libertad de expresión frente al control territorial del crimen organizado y las redes de corrupción local."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

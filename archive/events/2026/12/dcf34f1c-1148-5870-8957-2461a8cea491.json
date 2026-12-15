@@ -3,9 +3,9 @@
   "slug": "2026-12-05-at-least-two-australians-among-miners-taken-hostage-in-pakistan",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "At least two Australians among miners taken hostage in Pakistan",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Al menos dos ciudadanos australianos entre los mineros secuestrados tras un ataque letal en Baluchistán, Pakistán",
+  "event_summary": "El asalto armado contra un campamento minero en la provincia pakistaní de Baluchistán reportado el 5 de diciembre dejó cinco muertos y numerosos trabajadores extranjeros retenidos como rehenes.",
+  "informative_summary": "El asalto armado contra un campamento minero en la provincia pakistaní de Baluchistán reportado el 5 de diciembre dejó cinco muertos y numerosos trabajadores extranjeros retenidos como rehenes.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "At least two Australians among miners taken hostage in Pakistan",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-05T04:46:18Z",
   "published_at": "2026-12-05T04:46:18Z",
-  "updated_at": "2026-12-05T04:46:18Z",
+  "updated_at": "2026-12-15T16:20:23Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 8_dcf34f1c-114",
+      "event_id": "dcf34f1c-1148-5870-8957-2461a8cea491",
+      "date_utc": "2026-12-15T16:20:23Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 8) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de NPR World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Al menos dos ciudadanos australianos figuran entre los trabajadores mineros tomados como rehenes tras un ataque armado contra un campamento en la provincia pakistaní de Baluchistán que dejó cinco personas muertas, según informan The Guardian World y NPR World el sábado 5 de diciembre. El asalto golpeó directamente una operación extractiva con presencia de personal internacional en el suroeste de Pakistán.",
+    "Los dos medios anglosajones, radicados en Reino Unido y Estados Unidos sin vínculos editoriales comunes verificados, complementan el alcance humano y diplomático del suceso. NPR World recoge la confirmación oficial pakistaní sobre las cinco víctimas mortales y el secuestro múltiple en el campamento minero de Baluchistán, mientras The Guardian precisa la nacionalidad australiana de al menos dos de los cautivos.",
+    "La captura de técnicos extranjeros en Baluchistán internacionaliza la crisis de seguridad interna de Pakistán y pone en entredicho la protección de las inversiones mineras estratégicas en la región."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

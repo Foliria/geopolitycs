@@ -3,9 +3,9 @@
   "slug": "2026-12-08-trump-amenaza-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump amenaza con cortar la ayuda a Ucrania y reducir tropas si no se aprueba el presupuesto federal",
+  "event_summary": "El mandatario estadounidense advirtió entre el 7 y el 8 de diciembre que suspenderá el respaldo a Kiev y disminuirá fuerzas en el exterior ante un eventual bloqueo fiscal.",
+  "informative_summary": "El mandatario estadounidense advirtió entre el 7 y el 8 de diciembre que suspenderá el respaldo a Kiev y disminuirá fuerzas en el exterior ante un eventual bloqueo fiscal.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-07T20:50:00Z",
   "published_at": "2026-12-07T20:50:00Z",
-  "updated_at": "2026-12-07T20:50:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_887c7474-dd3",
+      "event_id": "887c7474-dd37-5367-ae39-30888765ad61",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, France 24 Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump amenazó entre el lunes 7 y el martes 8 de diciembre con cortar la ayuda a Ucrania y reducir el despliegue de tropas estadounidenses si el Congreso no aprueba el presupuesto federal a tiempo, según informan DW Español y France 24 Español. La advertencia coloca la asistencia militar a Kiev en el centro de la pulseada fiscal en Washington.",
+    "Las dos cadenas públicas europeas, radicadas en Alemania y Francia sin vínculos editoriales comunes verificados, coinciden en la doble vertiente de la presión ejercida desde la Casa Blanca. Mientras DW Español precisa que el recorte alcanzaría tanto a los fondos para Ucrania como a los efectivos militares desplegados, France 24 Español enfatiza el condicionamiento directo de la ayuda a la aprobación inmediata de las cuentas públicas.",
+    "La amenaza de interrumpir el flujo de asistencia en pleno invierno debilita la posición estratégica de Kiev y aumenta la incertidumbre entre los socios europeos de la OTAN."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

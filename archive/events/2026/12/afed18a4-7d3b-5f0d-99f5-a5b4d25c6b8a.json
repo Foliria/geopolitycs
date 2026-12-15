@@ -3,9 +3,9 @@
   "slug": "2026-12-10-estonian-defense-minister-warns-no-european-country-could-withstand-russ",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Estonian defense minister warns no European country could withstand Russian drone and missile strikes for more than a week",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El ministro de Defensa de Estonia advierte que ningún país europeo resistiría más de una semana de ataques rusos",
+  "event_summary": "El titular estonio alertó entre el 8 y el 9 de diciembre sobre la vulnerabilidad aérea de Europa frente a drones y misiles rusos y cuestionó si la OTAN estará lista para 2030.",
+  "informative_summary": "El titular estonio alertó entre el 8 y el 9 de diciembre sobre la vulnerabilidad aérea de Europa frente a drones y misiles rusos y cuestionó si la OTAN estará lista para 2030.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Estonian defense minister warns no European country could withstand Russian drone and missile strikes for more than a week",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T17:18:43Z",
   "published_at": "2026-12-08T17:18:43Z",
-  "updated_at": "2026-12-08T17:18:43Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_afed18a4-7d3",
+      "event_id": "afed18a4-7d3b-5f0d-99f5-a5b4d25c6b8a",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El ministro de Defensa de Estonia advirtió que ningún país europeo podría resistir por sí solo una campaña de ataques rusos con drones y misiles durante más de una semana, cuestionando además si la OTAN estará plenamente preparada para disuadir una amenaza rusa hacia el año 2030, según reportan Meduza y BBC World entre el martes 8 y el miércoles 9 de diciembre.",
+    "Las dos publicaciones, con sedes en Letonia y Reino Unido sin vínculos editoriales comunes verificados, coinciden en el diagnóstico alarmante emitido desde Tallin sobre las brechas industriales y defensivas del continente. BBC World recoge las dudas sobre los plazos de preparación de la Alianza Atlántica de cara a 2030, mientras Meduza destaca la cruda estimación sobre el agotamiento de las defensas antiaéreas nacionales ante un bombardeo sostenido.",
+    "Las declaraciones desde el flanco báltico buscan acelerar el rearme europeo y la producción conjunta de defensa aérea, subrayando que la disuasión continental sigue dependiendo de la cohesión colectiva de la OTAN."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

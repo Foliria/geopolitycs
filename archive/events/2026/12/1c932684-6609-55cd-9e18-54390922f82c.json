@@ -3,9 +3,9 @@
   "slug": "2026-12-12-russian-law-limits-central-bank-chief-elvira-nabiullina-to-three-terms-b",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Russian law limits central bank chief Elvira Nabiullina to three terms, but Putin has already promised to back her for a fourth. A new documentary premiering on Meduza tells her story.",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Putin respalda un cuarto mandato de Elvira Nabiullina al frente del Banco Central pese al límite legal ruso",
+  "event_summary": "El mandatario ruso prometió apoyar la continuidad de la jefa monetaria por encima del tope de tres periodos, en coincidencia con nuevas sanciones europeas contra el sector financiero y cripto de Rusia.",
+  "informative_summary": "El mandatario ruso prometió apoyar la continuidad de la jefa monetaria por encima del tope de tres periodos, en coincidencia con nuevas sanciones europeas contra el sector financiero y cripto de Rusia.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Russian law limits central bank chief Elvira Nabiullina to three terms, but Putin has already promised to back her for a fourth. A new documentary premiering on Meduza tells her story.",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T16:17:30Z",
   "published_at": "2026-12-11T16:17:30Z",
-  "updated_at": "2026-12-11T16:17:30Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_1c932684-660",
+      "event_id": "1c932684-6609-55cd-9e18-54390922f82c",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Politico Europe, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Vladímir Putin prometió respaldar a la gobernadora del Banco Central de Rusia, Elvira Nabiullina, para un cuarto mandato pese a que la legislación rusa limita el cargo a tres periodos consecutivos, según recoge un reportaje documental publicado por Meduza el 11 de diciembre. La información se agrupa junto a un despacho de Politico Europe de la misma jornada sobre la aprobación por parte de la Unión Europea de nuevas sanciones contra atletas, excombatientes y operaciones con criptoactivos de Rusia.",
+    "Ambos medios europeos, radicados en Letonia y Bélgica sin independencia editorial compartida verificada, abordan dos caras de la batalla financiera alrededor de Moscú. Meduza se centra en el papel interno de Nabiullina como arquitecta de la estabilidad monetaria rusa bajo presión bélica, mientras Politico Europe detalla el nuevo paquete restrictivo con el que Bruselas intenta cerrar vías de financiamiento alternativo mediante criptomonedas.",
+    "La decisión del Kremlin de sortear los límites legales internos para retener a Nabiullina confirma que la gestión tecnocrática del Banco Central sigue siendo un pilar vital de la resistencia económica rusa frente a las sanciones occidentales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

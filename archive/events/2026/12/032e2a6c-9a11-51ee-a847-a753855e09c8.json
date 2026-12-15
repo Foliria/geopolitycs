@@ -3,9 +3,9 @@
   "slug": "2026-12-10-hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cientos de personas huyen de un punto estratégico en Haití ante la intensificación de la ofensiva contra pandillas",
+  "event_summary": "Familias desplazadas abandonaron sus hogares en el sector de Carrefour entre el 9 y el 10 de diciembre tras el recrudecimiento de los combates contra las bandas armadas.",
+  "informative_summary": "Familias desplazadas abandonaron sus hogares en el sector de Carrefour entre el 9 y el 10 de diciembre tras el recrudecimiento de los combates contra las bandas armadas.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T22:10:12Z",
   "published_at": "2026-12-09T22:10:12Z",
-  "updated_at": "2026-12-09T22:10:12Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_032e2a6c-9a1",
+      "event_id": "032e2a6c-9a11-51ee-a847-a753855e09c8",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Guardian World, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Cientos de personas huyeron de un cruce estratégico en Haití, en la zona de Carrefour, ante la intensificación de las operaciones armadas contra las pandillas que disputan el control de la periferia de Puerto Príncipe, según reportan Al Jazeera y The Guardian World el miércoles 9 de diciembre.",
+    "Las dos cabeceras internacionales, con sedes en Catar y Reino Unido sin vínculos editoriales comunes verificados, coinciden en el impacto humanitario inmediato de los enfrentamientos sobre la población civil. Al Jazeera documenta el desplazamiento forzado de familias obligadas a abandonar sus viviendas en Carrefour por la violencia de las bandas, mientras The Guardian subraya el valor estratégico del nodo vial donde se concentran los choques.",
+    "La ofensiva en torno a Carrefour confirma que la disputa por los corredores logísticos de acceso a la capital haitiana sigue generando desplazamientos masivos sin que las fuerzas de seguridad logren estabilizar aún el territorio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

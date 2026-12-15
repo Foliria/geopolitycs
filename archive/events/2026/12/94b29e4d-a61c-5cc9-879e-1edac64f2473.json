@@ -3,9 +3,9 @@
   "slug": "2026-12-12-right-wing-protesters-rally-against-eisenkots-proposed-government",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Right-wing protesters rally against Eisenkot's proposed government",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Manifestantes de derecha protestan en Israel contra el Gobierno propuesto por Gadi Eisenkot",
+  "event_summary": "Cientos de manifestantes opositores salieron a las calles entre el 10 y el 11 de diciembre para rechazar la formación del nuevo Ejecutivo israelí encabezado por Gadi Eisenkot.",
+  "informative_summary": "Cientos de manifestantes opositores salieron a las calles entre el 10 y el 11 de diciembre para rechazar la formación del nuevo Ejecutivo israelí encabezado por Gadi Eisenkot.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Right-wing protesters rally against Eisenkot's proposed government",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T14:18:54Z",
   "published_at": "2026-12-10T14:18:54Z",
-  "updated_at": "2026-12-10T14:18:54Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_94b29e4d-a61",
+      "event_id": "94b29e4d-a61c-5cc9-879e-1edac64f2473",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Cientos de manifestantes de sectores de derecha se congregaron entre el jueves 10 y el viernes 11 de diciembre para protestar contra la formación del nuevo Gobierno israelí propuesto por Gadi Eisenkot, según reportan Euronews y Africanews. Las movilizaciones reflejan el rechazo de las bases conservadoras y nacionalistas al relevo político que desplazó del poder a Benjamín Netanyahu.",
+    "Los dos medios, con sedes en Francia y República del Congo sin independencia editorial compartida verificada, coinciden en documentar la reacción callejera frente al nuevo Ejecutivo en formación. Ambos reportes destacan la rápida capacidad de movilización de los grupos de derecha israelíes en rechazo a la coalición articulada por el exjefe del Estado Mayor.",
+    "Las protestas anticipan que el Gobierno de Eisenkot enfrentará una oposición callejera e institucional intensa desde el inicio de su mandato, condicionando su margen de maniobra en política interna y de seguridad."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

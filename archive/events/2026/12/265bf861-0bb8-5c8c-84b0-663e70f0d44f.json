@@ -3,9 +3,9 @@
   "slug": "2026-12-08-zelenskyy-urges-us-to-keep-troops-in-europe-after-trump-withdrawal-threa",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Zelenski insta a Estados Unidos a mantener sus tropas en Europa tras la amenaza de retirada de Trump",
+  "event_summary": "El presidente ucraniano pidió el 8 de diciembre sostener la presencia militar estadounidense en el continente y aumentar la presión sobre Moscú ante la amenaza de recortes por un cierre fiscal.",
+  "informative_summary": "El presidente ucraniano pidió el 8 de diciembre sostener la presencia militar estadounidense en el continente y aumentar la presión sobre Moscú ante la amenaza de recortes por un cierre fiscal.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-03T22:08:05Z",
   "published_at": "2026-12-03T22:08:05Z",
-  "updated_at": "2026-12-08T22:32:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -277,14 +277,25 @@
       "reason": "Depuración de fuente histórica de 2016 arrastrada por Google News RSS sin ventana temporal.",
       "issue_url": null,
       "author": "@Foliria"
+    },
+    {
+      "correction_id": "cor_ed_rw_Lote 7_265bf861-0bb",
+      "event_id": "265bf861-0bb8-5c8c-84b0-663e70f0d44f",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
     }
   ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 English, Foreign Policy, The Guardian World, The Moscow Times, Meduza, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Volodímir Zelenski instó el martes 8 de diciembre a Estados Unidos a mantener sus tropas desplegadas en Europa y a redoblar la presión sobre Rusia, después de que Donald Trump amenazara con retirar efectivos y cortar la ayuda a Ucrania si se produce un cierre del Gobierno federal el 12 de diciembre, según informan The Guardian World, France 24 English, Meduza y The Japan Times. El registro agrupa además reportes sobre el envío de más misiles británicos de largo alcance a Kiev, daños en la embajada alemana por un ataque ruso y fondos rusos para la red eléctrica de Crimea.",
+    "Las siete publicaciones —procedentes de Reino Unido, Francia, Estados Unidos, Países Bajos, Japón e India sin vínculos editoriales comunes verificados— muestran la convergencia entre la crisis presupuestaria de Washington y el sostén europeo a Kiev. Mientras The Guardian y France 24 destacan el llamamiento urgente de Zelenski para no debilitar el flanco atlántico, The Hindu confirma el refuerzo británico con misiles de largo alcance y Meduza precisa la fecha límite del 12 de diciembre fijada por la amenaza de Trump.",
+    "El llamamiento de Zelenski evidencia que la disuasión europea frente a Moscú sigue dependiendo críticamente de la permanencia militar estadounidense, obligando a Londres y otras capitales europeas a compensar las vacilaciones de Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

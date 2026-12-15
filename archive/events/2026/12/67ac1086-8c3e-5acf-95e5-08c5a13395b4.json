@@ -3,9 +3,9 @@
   "slug": "2026-12-08-the-gambia-thousands-celebrate-barrows-election-victory-in-banjul",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Miles de personas celebran en Banjul la victoria electoral de Adama Barrow para un tercer mandato en Gambia",
+  "event_summary": "Seguidores del presidente gambiano festejaron en la capital el 7 de diciembre su reelección presidencial, consolidando su continuidad política en África occidental.",
+  "informative_summary": "Seguidores del presidente gambiano festejaron en la capital el 7 de diciembre su reelección presidencial, consolidando su continuidad política en África occidental.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-07T08:59:33Z",
   "published_at": "2026-12-07T08:59:33Z",
-  "updated_at": "2026-12-07T08:59:33Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "africa",
   "region_label": "África",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_67ac1086-8c3",
+      "event_id": "67ac1086-8c3e-5acf-95e5-08c5a13395b4",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Miles de simpatizantes salieron a las calles de Banjul el lunes 7 de diciembre para celebrar la victoria electoral del presidente de Gambia, Adama Barrow, quien aseguró así un tercer mandato al frente del país de África occidental, según reportan Euronews y Africanews. Las movilizaciones festivas marcaron el cierre de la jornada tras la confirmación oficial de los resultados en las urnas.",
+    "Los dos medios, con sedes en Francia y República del Congo sin vínculos editoriales comunes verificados, coinciden tanto en el ambiente de celebración masiva en la capital gambiana como en la trascendencia institucional de la reelección de Barrow. Mientras Euronews destaca la dimensión multitudinaria de los festejos callejeros, Africanews subraya la obtención del tercer periodo presidencial consecutivo.",
+    "La continuidad de Barrow ofrece estabilidad institucional en Gambia dentro de una subregión de África occidental sacudida en los últimos años por golpes militares y rupturas constitucionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

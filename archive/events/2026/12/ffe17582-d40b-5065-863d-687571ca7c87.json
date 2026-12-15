@@ -3,9 +3,9 @@
   "slug": "2026-12-12-four-killed-in-taiz-as-un-says-3600-wounded-taken-to-hospitals-since-fig",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Four killed in Taiz as UN says 3,600 wounded taken to hospitals since fighting surged",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cuatro muertos en Taiz mientras la ONU reporta 3.600 heridos en Yemen desde el repunte de los combates",
+  "event_summary": "Bombardeos en Taiz mataron a cuatro personas el 12 de diciembre, en medio de un balance de Naciones Unidas que cifra en 3.600 los hospitalizados por la escalada en Yemen.",
+  "informative_summary": "Bombardeos en Taiz mataron a cuatro personas el 12 de diciembre, en medio de un balance de Naciones Unidas que cifra en 3.600 los hospitalizados por la escalada en Yemen.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Four killed in Taiz as UN says 3,600 wounded taken to hospitals since fighting surged",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T21:31:00Z",
   "published_at": "2026-12-11T21:31:00Z",
-  "updated_at": "2026-12-11T21:31:00Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_ffe17582-d40",
+      "event_id": "ffe17582-d40b-5065-863d-687571ca7c87",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Al menos cuatro personas murieron en la ciudad yemení de Taiz en una jornada marcada por el deterioro humanitario que lleva a Naciones Unidas a contabilizar 3.600 heridos trasladados a hospitales desde el repunte de los combates, según informan Middle East Eye y Associated Press World. En paralelo al reporte sobre Taiz difundido el 12 de diciembre, un despacho previo de Associated Press recoge la denuncia de un funcionario hutí sobre un ataque aéreo que habría causado la muerte de 32 prisioneros en otro punto de Yemen.",
+    "La cobertura reúne dos reportes independientes de Reino Unido y Estados Unidos publicados dentro de un margen de 48 horas, aunque la independencia editorial entre sus fuentes originarias sobre el terreno sigue sin verificación directa. Mientras Middle East Eye vincula las víctimas de Taiz con el balance hospitalario de la ONU, Associated Press apunta a la vulnerabilidad de los centros de detención frente a los bombardeos, dibujando un escenario de violencia simultánea en distintos frentes internos.",
+    "El repunte sostenido de bajas civiles y prisioneros expone la fragilidad de la distensión en Yemen, donde la ausencia de mecanismos efectivos de contención mantiene abierto el desgaste humanitario y militar en la península arábiga."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

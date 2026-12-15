@@ -3,9 +3,9 @@
   "slug": "2026-12-10-zelensky-says-trump-administration-doesnt-want-ukraine-to-win-the-war-be",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Zelenski afirma que EE. UU. teme una derrota rusa y Marco Rubio le responde llamándolo \"ingrato\"",
+  "event_summary": "Las declaraciones del presidente ucraniano el 9 de diciembre cuestionando el apoyo de Washington provocaron una dura réplica del jefe de la diplomacia estadounidense en pleno quinto invierno de guerra.",
+  "informative_summary": "Las declaraciones del presidente ucraniano el 9 de diciembre cuestionando el apoyo de Washington provocaron una dura réplica del jefe de la diplomacia estadounidense en pleno quinto invierno de guerra.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T03:38:55Z",
   "published_at": "2026-12-09T03:38:55Z",
-  "updated_at": "2026-12-09T03:38:55Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -260,13 +260,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_50285d2b-752",
+      "event_id": "50285d2b-7524-5676-8f1f-c88c993a6e58",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, New York Times World, BBC World, Euronews, Meduza, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Volodímir Zelenski afirmó el miércoles 9 de diciembre que la Administración de Donald Trump no quiere que Ucrania gane la guerra porque teme las consecuencias de una eventual derrota de Rusia, unas palabras que llevaron al secretario de Estado estadounidense Marco Rubio a tachar de \"ingrato\" al mandatario ucraniano, según reportan Meduza, BBC World y Associated Press World. En paralelo, el primer ministro polaco Donald Tusk advirtió en Pekín que Rusia representa una amenaza para toda Europa, mientras Kiev encendía su árbol navideño al inicio del quinto invierno de conflicto, según recogen The New York Times, Euronews y Africanews.",
+    "Las siete publicaciones —procedentes de Letonia, Reino Unido, Estados Unidos, Francia y República del Congo sin vínculos editoriales comunes verificados— muestran el deterioro de la confianza entre Kiev y Washington frente a la persistencia de la presión rusa. Mientras Meduza, BBC y AP documentan el cruce verbal directo entre Zelenski y Rubio sobre el sentido del respaldo estadounidense, The New York Times subraya la ofensiva diplomática europea ante China para contener a Moscú.",
+    "El choque público entre Kiev y la Casa Blanca evidencia una brecha estratégica sobre el desenlace deseable de la guerra, debilitando el frente occidental en el arranque del quinto invierno de hostilidades."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

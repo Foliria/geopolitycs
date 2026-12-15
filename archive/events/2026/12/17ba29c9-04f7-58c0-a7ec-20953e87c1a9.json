@@ -3,9 +3,9 @@
   "slug": "2026-12-10-uk-a2a18481c6",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Zelenski endurece sus críticas a la política de Trump y Marco Rubio lo tilda de \"ingrato\"",
+  "event_summary": "El presidente ucraniano cuestionó el 9 de diciembre que Washington busque una victoria de Kiev, provocando una dura réplica del secretario de Estado estadounidense Marco Rubio.",
+  "informative_summary": "El presidente ucraniano cuestionó el 9 de diciembre que Washington busque una victoria de Kiev, provocando una dura réplica del secretario de Estado estadounidense Marco Rubio.",
   "original_language": "uk",
   "route_to_global": true,
   "original_headline": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T14:35:00Z",
   "published_at": "2026-12-09T14:35:00Z",
-  "updated_at": "2026-12-09T14:35:00Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_17ba29c9-04f",
+      "event_id": "17ba29c9-04f7-58c0-a7ec-20953e87c1a9",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Ucrania, Volodímir Zelenski, endureció el miércoles 9 de diciembre sus críticas contra la política de la Administración de Donald Trump al afirmar que Washington no desea una victoria ucraniana en la guerra, una declaración que el secretario de Estado estadounidense Marco Rubio calificó de \"ingrata\", según reportan BBC Ukrainian y DW Ukrainian.",
+    "Los dos servicios públicos europeos, radicados en Reino Unido y Alemania sin dependencia editorial compartida verificada, reconstruyen la secuencia completa del choque diplomático entre Kiev y la Casa Blanca. BBC Ukrainian recoge el creciente malestar de Zelenski frente a las condiciones impulsadas desde Estados Unidos, mientras DW Ukrainian destaca la respuesta directa de Rubio reprochando la falta de gratitud del liderazgo ucraniano ante la posición estadounidense.",
+    "El intercambio de reproches públicos expone la fractura estratégica entre Washington y Kiev sobre los términos aceptables para cerrar el conflicto con Rusia, debilitando la posición negociadora ucraniana."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

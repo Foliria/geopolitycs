@@ -3,9 +3,9 @@
   "slug": "2026-12-12-enrico-letta-cette-philosophie-deurope-des-nations-ca-va-etre-un-brexit",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Enrico Letta : \"Cette philosophie d'Europe des nations, ça va être un Brexit masqué\"",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Zelenski respalda el plan de tregua navideña de Trump en Ucrania tras aceptar Putin dos pausas festivas",
+  "event_summary": "Pese al titular inicial sobre Enrico Letta, las fuentes agrupadas reportan el apoyo de Volodímir Zelenski al proyecto de alto el fuego festivo en Ucrania anunciado por Donald Trump.",
+  "informative_summary": "Pese al titular inicial sobre Enrico Letta, las fuentes agrupadas reportan el apoyo de Volodímir Zelenski al proyecto de alto el fuego festivo en Ucrania anunciado por Donald Trump.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Enrico Letta : \"Cette philosophie d'Europe des nations, ça va être un Brexit masqué\"",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T17:19:48Z",
   "published_at": "2026-12-11T17:19:48Z",
-  "updated_at": "2026-12-11T17:19:48Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -142,13 +142,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_0a79bea9-34c",
+      "event_id": "0a79bea9-34c2-5092-8558-d43e2c135dbd",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Volodímir Zelenski respaldó el proyecto de alto el fuego para las fiestas impulsado por Donald Trump calificándolo como una oportunidad para detener la guerra, después de que el mandatario estadounidense asegurara que Vladímir Putin aceptó dos treguas navideñas en Ucrania, según informan France 24 Français, RFI Français y Le Monde International entre el 11 y el 12 de diciembre. Aunque el registro original conserva un titular sobre una entrevista al exprimer ministro italiano Enrico Letta, los tres enlaces asociados corresponden íntegramente a la negociación diplomática sobre Ucrania.",
+    "Los tres medios franceses ofrecen matices distintos sobre el alcance real del anuncio, aunque al ser publicadores del mismo país su independencia editorial requiere revisión adicional. France 24 y RFI recogen las declaraciones de respaldo de Zelenski y el anuncio de Trump sobre las dos pausas festivas, mientras Le Monde introduce un tono más escéptico al describir la iniciativa como una tregua de pocos días de contornos todavía inciertos.",
+    "La divergencia entre el entusiasmo político de Washington y la cautela sobre los detalles operativos confirma que el cese de hostilidades sigue careciendo de garantías sólidas sobre el terreno."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

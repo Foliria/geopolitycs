@@ -3,9 +3,9 @@
   "slug": "2026-12-12-etats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-a",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un tiroteo en un centro islámico de Milwaukee deja múltiples víctimas en Estados Unidos",
+  "event_summary": "Un hombre armado atacó una mezquita en Milwaukee el 11 de diciembre, causando al menos una víctima mortal y un herido en un episodio de violencia armada interna.",
+  "informative_summary": "Un hombre armado atacó una mezquita en Milwaukee el 11 de diciembre, causando al menos una víctima mortal y un herido en un episodio de violencia armada interna.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T20:27:13Z",
   "published_at": "2026-12-11T20:27:13Z",
-  "updated_at": "2026-12-11T20:27:13Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -135,13 +135,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_78e90b5d-ccc",
+      "event_id": "78e90b5d-cccd-5515-8c1e-0979c514f1a3",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un hombre armado abrió fuego el viernes 11 de diciembre en un centro islámico de Milwaukee, en el norte de Estados Unidos, dejando un saldo de al menos una persona fallecida y otra herida, según informan France 24 Français, RFI Français y Le Monde International. Las autoridades locales intervinieron en el recinto religioso tras el ataque, que volvió a encender las alertas en torno a la seguridad de las comunidades musulmanas en territorio estadounidense.",
+    "Los tres medios franceses publicaron sus despachos con pocas horas de diferencia, aunque al tratarse de cabeceras del mismo país la independencia entre sus fuentes primarias requiere revisión editorial. Mientras France 24 y RFI hablan de múltiples víctimas en el ataque, Le Monde precisa el balance en un muerto y un herido, reflejando las habituales actualizaciones policiales en las primeras horas tras un tiroteo.",
+    "Aunque el episodio carece de vínculos operativos con actores estatales extranjeros, alimenta el debate interno en Estados Unidos sobre los delitos de odio y la protección de centros comunitarios frente a la violencia armada."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

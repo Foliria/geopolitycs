@@ -3,9 +3,9 @@
   "slug": "2026-12-10-presidente-paraguayo-asegura-que-no-tuvo-injerencia-en-escandalo-bancari",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Gobierno de Paraguay pide perdón por el caso Ueno Bank mientras el presidente niega injerencia",
+  "event_summary": "En medio de abucheos públicos el 8 de diciembre, el Ejecutivo paraguayo prometió soluciones por el escándalo financiero del caso Ueno Bank y rechazó acusaciones de intervención política.",
+  "informative_summary": "En medio de abucheos públicos el 8 de diciembre, el Ejecutivo paraguayo prometió soluciones por el escándalo financiero del caso Ueno Bank y rechazó acusaciones de intervención política.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T19:00:00Z",
   "published_at": "2026-12-08T19:00:00Z",
-  "updated_at": "2026-12-08T19:00:00Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_f525de53-0ce",
+      "event_id": "f525de53-0ce5-57a4-993f-c7822582dda0",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las máximas autoridades de Paraguay negaron haber tenido injerencia en el escándalo financiero vinculado a Ueno Bank y pidieron perdón prometiendo soluciones en medio de abucheos públicos el martes 8 de diciembre, según reportan RPP Perú Mundo y El Comercio Mundo.",
+    "Los dos diarios peruanos cubren el mismo episodio de crisis política en Asunción dentro de una ventana de pocas horas, aunque al tratarse de medios del mismo país su independencia de origen requiere revisión editorial. RPP recoge el pedido de disculpas y el compromiso oficial de buscar salidas al caso Ueno Bank, mientras El Comercio destaca la defensa pública frente a los abucheos y la negativa rotunda a cualquier intromisión en el sistema bancario.",
+    "La controversia financiera erosiona el capital político del Ejecutivo paraguayo y abre interrogantes sobre la transparencia institucional y la supervisión bancaria en el país."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

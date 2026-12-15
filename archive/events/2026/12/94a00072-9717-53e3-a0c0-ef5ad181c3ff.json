@@ -3,9 +3,9 @@
   "slug": "2026-12-12-g20",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cumbre del G20 en Miami: Xi Jinping asistirá para reunirse con Trump mientras Vladímir Putin estará ausente",
+  "event_summary": "La confirmación de la presencia del presidente chino y la ausencia del mandatario ruso el 11 de diciembre perfilan un nuevo cara a cara entre Pekín y Washington en la cumbre del G20 en Miami.",
+  "informative_summary": "La confirmación de la presencia del presidente chino y la ausencia del mandatario ruso el 11 de diciembre perfilan un nuevo cara a cara entre Pekín y Washington en la cumbre del G20 en Miami.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T12:26:03Z",
   "published_at": "2026-12-11T12:26:03Z",
-  "updated_at": "2026-12-11T12:26:03Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_94a00072-971",
+      "event_id": "94a00072-9717-53e3-a0c0-ef5ad181c3ff",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente chino, Xi Jinping, asistirá a la cumbre del G20 en Miami para sostener un nuevo encuentro con Donald Trump, mientras que el mandatario ruso, Vladímir Putin, no acudirá a la cita, según informan RFI Chinese y DW Chinese el viernes 11 de diciembre.",
+    "Las dos redacciones en lengua china, radicadas en Francia y Alemania sin dependencia editorial compartida verificada, coinciden en señalar que la reunión bilateral entre Xi y Trump concentrará el foco político del foro ante el vacío dejado por Moscú. Ambas cabeceras analizan los temas clave que marcarán la cumbre en Florida, subrayando el peso de la relación entre Estados Unidos y China en la agenda económica y estratégica global.",
+    "La presencia de Xi en Miami junto a la ausencia de Putin convierte el G20 en un escenario bilateral de alto nivel donde Washington y Pekín medirán el alcance de su competencia comercial y geopolítica."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

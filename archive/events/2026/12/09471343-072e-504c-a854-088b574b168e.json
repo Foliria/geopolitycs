@@ -3,9 +3,9 @@
   "slug": "2026-12-10-kash-patel-makes-unannounced-moscow-trip-first-by-an-fbi-director-since",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El director del FBI Kash Patel realiza un viaje secreto a Moscú y se reúne con el jefe del FSB ruso",
+  "event_summary": "Patel protagonizó el 9 de diciembre la primera visita de un titular del FBI a Rusia desde 2013 para sostener un encuentro reservado con Alexander Bortnikov en Moscú.",
+  "informative_summary": "Patel protagonizó el 9 de diciembre la primera visita de un titular del FBI a Rusia desde 2013 para sostener un encuentro reservado con Alexander Bortnikov en Moscú.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T18:58:46Z",
   "published_at": "2026-12-09T18:58:46Z",
-  "updated_at": "2026-12-09T18:58:46Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_09471343-072",
+      "event_id": "09471343-072e-504c-a854-088b574b168e",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Guardian World, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El director del FBI, Kash Patel, realizó un viaje no anunciado a Moscú —el primero de un titular de la agencia estadounidense a Rusia desde 2013— y se reunió con el jefe del Servicio Federal de Seguridad ruso, Alexander Bortnikov, según informaron Meduza y The Guardian World el miércoles 9 de diciembre.",
+    "Las dos publicaciones, con sedes en Letonia y Reino Unido sin vínculos editoriales comunes verificados, coinciden en el carácter reservado y excepcional de la misión diplomática y de inteligencia. The Guardian destaca el hito histórico que supone retomar visitas de este nivel tras más de una década de congelamiento institucional, mientras Meduza precisa citando a Axios la identidad del interlocutor ruso en la cúpula del FSB.",
+    "El contacto directo entre los máximos responsables de seguridad interior de Washington y Moscú abre un canal reservado de comunicación operativa en paralelo a las negociaciones políticas sobre Ucrania."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

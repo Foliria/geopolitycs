@@ -3,9 +3,9 @@
   "slug": "2026-12-12-20",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "«Анти-Биби». Чем известен Гади Айзенкот — новый премьер-министр Израиля. И что изменится в стране после почти 20 лет у власти Биньямина Нетаниягу",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Gadi Eisenkot asume como primer ministro de Israel y pone fin a casi dos décadas de liderazgo de Netanyahu",
+  "event_summary": "El dirigente apodado \"Anti-Bibi\" relevó a Benjamín Netanyahu el 11 de diciembre, abriendo interrogantes sobre el rumbo político de Israel tras casi veinte años de hegemonía del exmandatario.",
+  "informative_summary": "El dirigente apodado \"Anti-Bibi\" relevó a Benjamín Netanyahu el 11 de diciembre, abriendo interrogantes sobre el rumbo político de Israel tras casi veinte años de hegemonía del exmandatario.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "«Анти-Биби». Чем известен Гади Айзенкот — новый премьер-министр Израиля. И что изменится в стране после почти 20 лет у власти Биньямина Нетаниягу",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T05:10:04Z",
   "published_at": "2026-12-11T05:10:04Z",
-  "updated_at": "2026-12-11T05:10:04Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_f9b1b5e8-ac2",
+      "event_id": "f9b1b5e8-ac2b-5c67-9745-9c9bc1d8ba92",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Gadi Eisenkot asumió la jefatura del Gobierno de Israel el viernes 11 de diciembre, cerrando casi veinte años de liderazgo político marcado por la figura de Benjamín Netanyahu, según informan BBC Russian y Meduza Russian. Ambos medios destacan el perfil del exjefe del Estado Mayor como referente del bloque opositor que logró desplazar al veterano dirigente conservador.",
+    "Las dos redacciones en lengua rusa, radicadas en Reino Unido y Letonia sin vínculos editoriales comunes verificados, coinciden en presentar la investidura como un punto de inflexión institucional tras un prolongado ciclo de polarización interna. Mientras BBC Russian plantea qué transformaciones concretas puede impulsar el nuevo primer ministro, Meduza profundiza en la trayectoria pública de Eisenkot y en los desafíos de gobernabilidad que hereda en Jerusalén.",
+    "La salida de Netanyahu inaugura una etapa de transición política en Israel cuya estabilidad dependerá de la capacidad de Eisenkot para sostener una coalición heterogénea en medio de frentes abiertos en Gaza y la región."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

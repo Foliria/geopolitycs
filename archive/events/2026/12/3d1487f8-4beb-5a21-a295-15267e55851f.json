@@ -3,9 +3,9 @@
   "slug": "2026-12-12-india-bangladesh-water-treaty-set-to-expire-with-no-deal-in-sight",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "India-Bangladesh water treaty set to expire with no deal in sight",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El tratado de aguas entre India y Bangladés se acerca a su vencimiento sin un acuerdo a la vista",
+  "event_summary": "El convenio bilateral sobre recursos hídricos entre Nueva Delhi y Daca enfrenta su expiración en diciembre de 2026 sin consenso para su renovación, tensionando la relación entre ambos vecinos.",
+  "informative_summary": "El convenio bilateral sobre recursos hídricos entre Nueva Delhi y Daca enfrenta su expiración en diciembre de 2026 sin consenso para su renovación, tensionando la relación entre ambos vecinos.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "India-Bangladesh water treaty set to expire with no deal in sight",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T16:04:00Z",
   "published_at": "2026-12-10T16:04:00Z",
-  "updated_at": "2026-12-10T16:04:00Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_3d1487f8-4be",
+      "event_id": "3d1487f8-4beb-5a21-a295-15267e55851f",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, The Diplomat se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El tratado bilateral de aguas entre India y Bangladés se encamina a su expiración sin que exista un acuerdo de renovación a la vista, convirtiendo diciembre en un mes crítico para los vínculos entre ambos países del sur de Asia, según informan The Diplomat y BBC World entre el 10 y el 11 de diciembre.",
+    "Las dos publicaciones, con redacciones en Estados Unidos y Reino Unido sin dependencia editorial compartida verificada, convergen en señalar el estancamiento diplomático en torno a la gestión de los caudales compartidos. Mientras BBC World subraya la inminencia del vencimiento del tratado sin salida negociada, The Diplomat encuadra el bloqueo hídrico dentro de un momento decisivo para el conjunto de las relaciones políticas y estratégicas entre Nueva Delhi y Daca.",
+    "La falta de consenso sobre un recurso vital como el agua amenaza con convertirse en un foco de fricción estructural entre India y Bangladés, con impacto directo en la estabilidad regional del golfo de Bengala."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

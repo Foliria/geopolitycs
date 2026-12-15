@@ -3,9 +3,9 @@
   "slug": "2026-12-12-trump-irak-turkiyenin-s-400-hava-savunma-sistemini-satn-almay-degerlendi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump asegura que Irak evalúa comprar a Turquía el sistema de defensa aérea S-400",
+  "event_summary": "El presidente estadounidense afirmó entre el 10 y el 11 de diciembre que Bagdad estudia adquirir las baterías antiaéreas S-400 de Turquía, en medio de elogios de Trump hacia Erdogan.",
+  "informative_summary": "El presidente estadounidense afirmó entre el 10 y el 11 de diciembre que Bagdad estudia adquirir las baterías antiaéreas S-400 de Turquía, en medio de elogios de Trump hacia Erdogan.",
   "original_language": "tr",
   "route_to_global": true,
   "original_headline": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T15:15:58Z",
   "published_at": "2026-12-10T15:15:58Z",
-  "updated_at": "2026-12-10T15:15:58Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_096f3fb6-858",
+      "event_id": "096f3fb6-858d-5678-9321-bc564d948fa8",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump declaró que Irak evalúa comprar el sistema de defensa aérea S-400 que posee Turquía, al tiempo que expresó su admiración por Ankara y por el presidente Recep Tayyip Erdogan, según informan Euronews Türkçe y BBC Türkçe entre el 10 y el 11 de diciembre.",
+    "Los dos servicios en lengua turca, radicados en Francia y Reino Unido sin vínculos editoriales comunes verificados, recogen distintas declaraciones del mandatario estadounidense en torno a la relación con Turquía. BBC Türkçe destaca el anuncio sobre la eventual transferencia de las baterías antiaéreas S-400 desde Ankara hacia Bagdad, mientras Euronews Türkçe subraya los elogios personales de Trump hacia Erdogan y la sintonía política entre ambos líderes.",
+    "Una eventual cesión de los sistemas S-400 turcos a Irak reconfiguraría la arquitectura de defensa aérea en Oriente Medio y abriría una vía para destrabar los contenciosos militares que esas baterías generaron entre Ankara y Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

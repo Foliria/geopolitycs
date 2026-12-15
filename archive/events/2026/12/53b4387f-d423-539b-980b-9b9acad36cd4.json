@@ -3,9 +3,9 @@
   "slug": "2026-12-08-vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-th",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Vietnam acelera planes para una Trump Tower de 86 pisos en Hanói en medio de negociaciones arancelarias",
+  "event_summary": "Las autoridades vietnamitas impulsaron entre el 7 y el 8 de diciembre un rascacielos valorado en unos 920 millones de dólares en plena negociación comercial con Washington.",
+  "informative_summary": "Las autoridades vietnamitas impulsaron entre el 7 y el 8 de diciembre un rascacielos valorado en unos 920 millones de dólares en plena negociación comercial con Washington.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-07T15:15:10Z",
   "published_at": "2026-12-07T15:15:10Z",
-  "updated_at": "2026-12-07T15:15:10Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -141,13 +141,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_53b4387f-d42",
+      "event_id": "53b4387f-d423-539b-980b-9b9acad36cd4",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, New York Times World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Vietnam presentó los planes para construir una Trump Tower de 86 pisos en Hanói —valorada en cerca de 920 millones de dólares y llamada a convertirse en el rascacielos más alto de la capital—, acelerando su aprobación mientras continúan las negociaciones arancelarias con Estados Unidos, según informan The Guardian World, The New York Times y Associated Press World entre el lunes 7 y el martes 8 de diciembre.",
+    "Los tres medios anglosajones, radicados en Reino Unido y Estados Unidos sin dependencia editorial compartida verificada, vinculan directamente el megaproyecto inmobiliario con la diplomacia comercial bilateral. Mientras The Guardian destaca la dimensión arquitectónica de la torre en Hanói, The New York Times y Associated Press subrayan la celeridad administrativa otorgada por el Gobierno vietnamita como gesto político para facilitar un acuerdo tarifario con la Administración Trump.",
+    "La convergencia entre inversiones ligadas a la marca presidencial estadounidense y negociaciones arancelarias ilustra cómo los socios comerciales asiáticos adaptan sus estrategias diplomáticas al estilo transaccional de Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

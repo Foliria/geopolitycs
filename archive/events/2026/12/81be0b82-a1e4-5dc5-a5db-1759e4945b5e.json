@@ -3,9 +3,9 @@
   "slug": "2026-12-10-canada-unveils-new-north-star-foreign-policy-plan-to-reduce-reliance-on",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Canadá presenta su plan exterior \"North Star\" para reducir su dependencia de EE. UU. y acercarse a China",
+  "event_summary": "Ottawa divulgó el 9 de diciembre su primera estrategia de política exterior en veinte años, apostando por diversificar sus alianzas globales y recalibrar sus vínculos con Pekín.",
+  "informative_summary": "Ottawa divulgó el 9 de diciembre su primera estrategia de política exterior en veinte años, apostando por diversificar sus alianzas globales y recalibrar sus vínculos con Pekín.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T15:34:43Z",
   "published_at": "2026-12-09T15:34:43Z",
-  "updated_at": "2026-12-09T15:34:43Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -143,13 +143,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_81be0b82-a1e",
+      "event_id": "81be0b82-a1e4-5dc5-a5db-1759e4945b5e",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, The Guardian World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Canadá presentó el miércoles 9 de diciembre su nuevo plan de política exterior denominado \"North Star\" —el primero de este alcance en veinte años—, diseñado para reducir su histórica dependencia estratégica y comercial respecto a Estados Unidos mediante un giro calificado como responsable hacia China, según informan The Guardian World, SCMP Asia y AFP Internacional.",
+    "Las tres publicaciones, radicadas en Reino Unido, Hong Kong y Francia sin dependencia editorial compartida verificada, convergen en el doble eje del documento presentado por Ottawa. Mientras The Guardian destaca la búsqueda de mayor autonomía frente a Washington, el South China Morning Post y AFP subrayan la apertura pragmática hacia Pekín tras años de fricciones diplomáticas bilaterales.",
+    "El giro doctrinal de Ottawa confirma cómo incluso los aliados norteamericanos más estrechos de Washington reajustan sus cadenas de suministro y sus equilibrios diplomáticos ante la volatilidad comercial estadounidense."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

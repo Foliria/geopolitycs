@@ -3,9 +3,9 @@
   "slug": "2026-12-05-a-checkpoint-stop-explosives-and-street-protests-are-hezbollah-and-leban",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Hizbulá promete protestas indefinidas y escala su choque con el Gobierno de Líbano tras incautación de explosivos",
+  "event_summary": "Un incidente con explosivos en un puesto de control el 3 de diciembre detonó movilizaciones callejeras y advertencias del líder de Hizbulá el 5 de diciembre contra el Ejecutivo libanés.",
+  "informative_summary": "Un incidente con explosivos en un puesto de control el 3 de diciembre detonó movilizaciones callejeras y advertencias del líder de Hizbulá el 5 de diciembre contra el Ejecutivo libanés.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-03T19:22:03Z",
   "published_at": "2026-12-03T19:22:03Z",
-  "updated_at": "2026-12-03T19:22:03Z",
+  "updated_at": "2026-12-15T16:20:23Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -196,13 +196,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 8_9032a764-824",
+      "event_id": "9032a764-824c-5100-8a1e-401f12cf060f",
+      "date_utc": "2026-12-15T16:20:23Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 8) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Guardian World, Euronews, The Hindu International, Al Jazeera, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La detención de un cargamento con explosivos en un puesto de control y el posterior estallido de protestas callejeras llevaron a Hizbulá a prometer movilizaciones \"indefinidas\" contra el Gobierno de Líbano, según informan The Guardian World, The Hindu International, Al Jazeera, Middle East Eye y Euronews entre el jueves 3 y el sábado 5 de diciembre. El líder de la organización chií advirtió además que impulsará una campaña política sostenida para defender la \"existencia\" del movimiento.",
+    "Las cinco cabeceras internacionales —con redacciones en Reino Unido, India, Catar y Francia sin dependencia editorial compartida verificada— reconstruyen la rápida escalada entre el aparato estatal libanés y Hizbulá. The Guardian rastrea el origen de la crisis en el hallazgo de explosivos y los choques vinculados al traslado de armas, mientras Al Jazeera, Euronews, Middle East Eye y The Hindu recogen la ofensiva discursiva y callejera anunciada por la cúpula del grupo.",
+    "El pulso abierto entre Beirut y Hizbulá coloca al Estado libanés ante el dilema de hacer cumplir el control interno de armamento sin desencadenar una parálisis institucional o un conflicto civil."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

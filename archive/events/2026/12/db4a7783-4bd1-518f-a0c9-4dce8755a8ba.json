@@ -3,9 +3,9 @@
   "slug": "2026-12-12-colombia-cerca-i-responsabili-dellattentato-a-de-la-espriella-con-lappog",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Colombia cerca i responsabili dell'attentato a De la Espriella con l'appoggio degli Stati Uniti",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Colombia busca a los responsables del atentado contra De la Espriella con apoyo de Estados Unidos",
+  "event_summary": "Las autoridades colombianas rastrean con respaldo estadounidense a los autores del ataque contra De la Espriella reportado el 10 de diciembre, en paralelo a un bombardeo contra un campamento rebelde.",
+  "informative_summary": "Las autoridades colombianas rastrean con respaldo estadounidense a los autores del ataque contra De la Espriella reportado el 10 de diciembre, en paralelo a un bombardeo contra un campamento rebelde.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Colombia cerca i responsabili dell'attentato a De la Espriella con l'appoggio degli Stati Uniti",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T17:19:08Z",
   "published_at": "2026-12-10T17:19:08Z",
-  "updated_at": "2026-12-10T17:19:08Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_db4a7783-4bd",
+      "event_id": "db4a7783-4bd1-518f-a0c9-4dce8755a8ba",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las autoridades de Colombia buscan con apoyo de Estados Unidos a los responsables del atentado perpetrado contra De la Espriella, en el marco de una ofensiva de seguridad en la que un bombardeo contra un campamento insurgente dejó al menos 20 muertos, según informan Euronews Italiano y ANSA Mondo entre el 10 y el 11 de diciembre.",
+    "Los dos medios europeos, con redacciones en Francia e Italia sin dependencia editorial compartida verificada, cubren dos momentos consecutivos de la escalada armada en territorio colombiano. Euronews Italiano destaca la cooperación bilateral entre Bogotá y Washington para identificar y capturar a los autores del atentado, mientras ANSA Mondo reporta el saldo de al menos veinte bajas tras el ataque aéreo contra un enclave rebelde.",
+    "La asistencia estadounidense en la investigación y la respuesta militar en el terreno refuerzan la coordinación operativa entre Bogotá y Washington frente a los grupos armados ilegales en Colombia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

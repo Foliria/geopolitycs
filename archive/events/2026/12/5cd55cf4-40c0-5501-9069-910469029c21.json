@@ -3,9 +3,9 @@
   "slug": "2026-12-08-china-urges-poland-to-help-bridge-divide-with-eu-in-era-of-global-uncert",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "China urges Poland to help bridge divide with EU in era of global uncertainty",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "China insta a Polonia a tender puentes con la Unión Europea mientras Varsovia advierte de la amenaza rusa",
+  "event_summary": "Pekín pidió el 8 de diciembre mediación polaca para reducir fricciones con Bruselas, en la misma jornada en que el líder polaco Donald Tusk alertó a China sobre el peligro que representa Rusia para Europa.",
+  "informative_summary": "Pekín pidió el 8 de diciembre mediación polaca para reducir fricciones con Bruselas, en la misma jornada en que el líder polaco Donald Tusk alertó a China sobre el peligro que representa Rusia para Europa.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "China urges Poland to help bridge divide with EU in era of global uncertainty",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-02T09:00:00Z",
   "published_at": "2026-12-02T09:00:00Z",
-  "updated_at": "2026-12-02T09:00:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -263,13 +263,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_5cd55cf4-40c",
+      "event_id": "5cd55cf4-40c0-5501-9069-910469029c21",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, Foreign Affairs, Euronews, Meduza, SCMP Asia, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "China instó el martes 8 de diciembre a Polonia a ayudar a tender puentes y reducir las divisiones con la Unión Europea en una era de incertidumbre global, en la misma jornada en que el primer ministro polaco Donald Tusk advirtió en Pekín que Rusia supone una amenaza directa para toda Europa, según informan SCMP Asia y The New York Times. El registro agrupa además piezas sobre la seguridad europea frente a Moscú y la disputa entre el Kremlin y la CIA por la inteligencia sobre Ucrania.",
+    "Las siete cabeceras —con redacciones en Hong Kong, Estados Unidos, Francia, Letonia, India y República del Congo sin vínculos editoriales comunes verificados— muestran el cruce de agendas diplomáticas entre Europa y Asia. Mientras el South China Morning Post destaca el interés de Pekín en usar a Varsovia como interlocutor pragmático ante Bruselas, The New York Times enfatiza la exigencia polaca para que China limite su respaldo indirecto a la maquinaria bélica rusa.",
+    "El diálogo entre Pekín y Varsovia revela que China busca evitar un bloque comercial hostil en Europa aprovechando la centralidad estratégica de Polonia, pero choca con la prioridad de seguridad europea frente a Moscú."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

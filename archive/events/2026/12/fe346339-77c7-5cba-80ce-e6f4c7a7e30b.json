@@ -3,9 +3,9 @@
   "slug": "2026-12-12-zh-fa92ab034f",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "以色列迎来新总理 中东和平新局可期？",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Israel estrena a Gadi Eisenkot como primer ministro entre expectativas de paz en Oriente Medio",
+  "event_summary": "El exjefe militar asumió la jefatura del Gobierno israelí el 11 de diciembre, despertando interrogantes internacionales sobre la posibilidad de abrir una nueva etapa regional.",
+  "informative_summary": "El exjefe militar asumió la jefatura del Gobierno israelí el 11 de diciembre, despertando interrogantes internacionales sobre la posibilidad de abrir una nueva etapa regional.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "以色列迎来新总理 中东和平新局可期？",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T09:00:00Z",
   "published_at": "2026-12-11T09:00:00Z",
-  "updated_at": "2026-12-11T09:00:00Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_fe346339-77c",
+      "event_id": "fe346339-77c7-5cba-80ce-e6f4c7a7e30b",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Gadi Eisenkot asumió como nuevo primer ministro de Israel el viernes 11 de diciembre, marcando el tránsito de exjefe militar a jefe de Gobierno en medio de expectativas internacionales sobre la apertura de una nueva etapa para la paz en Oriente Medio, según informan DW Chinese y RFI Chinese.",
+    "Los dos servicios en lengua china, con sedes en Alemania y Francia sin dependencia editorial compartida verificada, abordan el relevo en Jerusalén desde ángulos complementarios. DW Chinese traza el perfil político y castrense de Eisenkot tras su paso por la cúpula de las Fuerzas de Defensa, mientras RFI Chinese examina el impacto diplomático de su llegada al poder y las posibilidades reales de desbloquear el escenario regional.",
+    "El relevo en el liderazgo ejecutivo ofrece a Israel una ventana para recomponer su interlocución exterior, aunque el margen para avanzar hacia la estabilidad regional dependerá de sus primeras decisiones en Gaza y Cisjordania."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

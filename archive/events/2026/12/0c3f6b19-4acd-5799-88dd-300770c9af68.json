@@ -3,9 +3,9 @@
   "slug": "2026-12-10-marco-rubio-afirma-que-en-venezuela-comienzan-a-verse-semillas-de-democr",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Marco Rubio afirma que en Venezuela comienzan a verse “semillas” de democracia",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Marco Rubio afirma que en Venezuela comienzan a verse \"semillas\" de democracia durante la transición",
+  "event_summary": "El jefe de la diplomacia estadounidense destacó avances políticos en Venezuela el 9 de diciembre, mientras en el Senado de EE. UU. crecen las voces que respaldan a María Corina Machado para elecciones en 2027.",
+  "informative_summary": "El jefe de la diplomacia estadounidense destacó avances políticos en Venezuela el 9 de diciembre, mientras en el Senado de EE. UU. crecen las voces que respaldan a María Corina Machado para elecciones en 2027.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Marco Rubio afirma que en Venezuela comienzan a verse “semillas” de democracia",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T05:01:05Z",
   "published_at": "2026-12-09T05:01:05Z",
-  "updated_at": "2026-12-09T05:01:05Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_0c3f6b19-4ac",
+      "event_id": "0c3f6b19-4acd-5799-88dd-300770c9af68",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Agencia EFE, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El secretario de Estado de Estados Unidos, Marco Rubio, afirmó el miércoles 9 de diciembre que en Venezuela comienzan a verse \"semillas\" de democracia bajo el actual esquema de transición, en la misma jornada en que un senador demócrata estadounidense expresó su respaldo a María Corina Machado y proyectó elecciones para 2027, según informan El Comercio Mundo y Agencia EFE.",
+    "Las dos fuentes, procedentes de Perú y España sin vínculos editoriales comunes verificados, reflejan el debate en Washington sobre los tiempos y liderazgos de la apertura política venezolana. El Comercio recoge el balance optimista de Rubio respecto a la evolución institucional en Caracas bajo la gestión de Delcy Rodríguez, mientras Agencia EFE subraya la presión desde el Capitolio para fijar un horizonte electoral en 2027 con protagonismo de Machado.",
+    "Las declaraciones evidencian que la Casa Blanca y el Congreso estadounidense coinciden en tutelar la transición venezolana, aunque mantienen matices sobre el ritmo de la normalización democrática en el país."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

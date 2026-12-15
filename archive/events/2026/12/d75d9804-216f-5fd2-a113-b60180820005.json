@@ -3,9 +3,9 @@
   "slug": "2026-12-10-australia-fines-tiktok-us240000-in-first-penalty-under-teen-social-media",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Australia multa a TikTok con 240.000 dólares en la primera sanción bajo su veto de redes sociales para menores",
+  "event_summary": "Las autoridades australianas aplicaron el 9 de diciembre la primera sanción económica contra la plataforma china por incumplir la prohibición de acceso a adolescentes.",
+  "informative_summary": "Las autoridades australianas aplicaron el 9 de diciembre la primera sanción económica contra la plataforma china por incumplir la prohibición de acceso a adolescentes.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T11:01:36Z",
   "published_at": "2026-12-09T11:01:36Z",
-  "updated_at": "2026-12-09T11:01:36Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_d75d9804-216",
+      "event_id": "d75d9804-216f-5fd2-a113-b60180820005",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Australia impuso el miércoles 9 de diciembre una multa de 240.000 dólares estadounidenses a TikTok, convirtiéndola en la primera empresa tecnológica sancionada bajo la ley australiana que prohíbe el acceso de menores de edad a las redes sociales, según informan SCMP Asia y BBC World.",
+    "Los dos medios internacionales, con redacciones en Hong Kong y Reino Unido sin dependencia editorial compartida verificada, coinciden en el carácter pionero de la sanción administrativa ejecutada por Canberra. BBC World destaca que TikTok inaugura el historial punitivo de una normativa seguida de cerca por otros gobiernos occidentales, mientras el South China Morning Post precisa el monto exacto de la multa aplicada a la compañía de matriz china.",
+    "La decisión australiana sienta un precedente regulatorio concreto sobre la responsabilidad legal de las plataformas digitales globales y añade un nuevo punto de fricción normativa en torno a las aplicaciones tecnológicas de origen chino."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

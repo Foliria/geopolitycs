@@ -3,9 +3,9 @@
   "slug": "2026-12-10-fsb-says-ukrainian-intelligence-tried-to-hijack-mi-8-helicopter-from-rus",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "FSB says Ukrainian intelligence tried to hijack Mi-8 helicopter from Russian airfield",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El FSB ruso denuncia un intento ucraniano de secuestrar un helicóptero Mi-8 mientras Moscú y Meduza chocan sobre el frente",
+  "event_summary": "Servicios rusos reportaron una operación frustrada sobre una aeronave militar, en un registro agrupado con reportes del 9 de diciembre que contrastan los avances anunciados por Rusia en Zaporiyia.",
+  "informative_summary": "Servicios rusos reportaron una operación frustrada sobre una aeronave militar, en un registro agrupado con reportes del 9 de diciembre que contrastan los avances anunciados por Rusia en Zaporiyia.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "FSB says Ukrainian intelligence tried to hijack Mi-8 helicopter from Russian airfield",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T09:14:37Z",
   "published_at": "2026-12-09T09:14:37Z",
-  "updated_at": "2026-12-09T09:14:37Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_12ff6422-ba4",
+      "event_id": "12ff6422-ba49-5e49-a766-3b6c07996e37",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Servicio Federal de Seguridad de Rusia afirmó que la inteligencia militar ucraniana intentó secuestrar un helicóptero Mi-8 desde un aeródromo ruso, según el titular principal de esta ficha fechada el 10 de diciembre, mientras los despachos agrupados de Associated Press World y Meduza del miércoles 9 de diciembre contrastan las afirmaciones del Estado Mayor ruso sobre su supuesta inminente llegada a la ciudad ucraniana de Zaporiyia.",
+    "Las dos publicaciones, radicadas en Estados Unidos y Letonia sin dependencia editorial compartida verificada, exponen la brecha entre la propaganda oficial de Moscú y la situación verificada sobre el terreno. Associated Press recoge las declaraciones del mando militar ruso y las promesas de Vladímir Putin de lograr nuevos avances territoriales, en tanto que Meduza demuestra mediante videos geolocalizados del frente que las tropas de Valeri Guerásimov están lejos de alcanzar Zaporiyia.",
+    "La divergencia entre los partes triunfalistas del Kremlin y la evidencia visual del terreno confirma que Moscú utiliza la guerra informativa para proyectar superioridad antes de eventuales negociaciones."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

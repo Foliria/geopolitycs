@@ -3,9 +3,9 @@
   "slug": "2026-12-10-ar-286de26647",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "آيزنكوت رئيسا للحكومة الإسرائيلية منهيا حقبة نتنياهو",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Eisenkot gana la confianza de la Knéset y asume como primer ministro de Israel, cerrando la era Netanyahu",
+  "event_summary": "El Parlamento israelí otorgó su voto de confianza a Gadi Eisenkot el 10 de diciembre, formalizando su llegada a la jefatura del Gobierno y el fin del mandato de Benjamín Netanyahu.",
+  "informative_summary": "El Parlamento israelí otorgó su voto de confianza a Gadi Eisenkot el 10 de diciembre, formalizando su llegada a la jefatura del Gobierno y el fin del mandato de Benjamín Netanyahu.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "آيزنكوت رئيسا للحكومة الإسرائيلية منهيا حقبة نتنياهو",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T17:18:53Z",
   "published_at": "2026-12-10T17:18:53Z",
-  "updated_at": "2026-12-10T17:18:53Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_45c304f5-bae",
+      "event_id": "45c304f5-bae6-5805-8632-49f4b3682967",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Al Jazeera Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Gadi Eisenkot obtuvo el jueves 10 de diciembre el voto de confianza del Parlamento israelí y asumió como nuevo primer ministro de Israel, poniendo fin a la prolongada era política de Benjamín Netanyahu, según informan Al Jazeera Arabic y France 24 Arabic. La sesión legislativa en la Knéset selló la mayoría necesaria para el traspaso de poder ejecutivo en Jerusalén.",
+    "Las dos cadenas en lengua árabe, con redacciones en Catar y Francia sin dependencia editorial compartida verificada, coinciden en señalar la trascendencia regional del relevo gubernamental. Al Jazeera Arabic subraya el cierre histórico del ciclo de Netanyahu tras la votación parlamentaria, mientras France 24 Arabic sigue la investidura de Eisenkot como jefe del Ejecutivo israelí.",
+    "El respaldo de la Knéset otorga legitimidad institucional al nuevo Gobierno israelí y abre una etapa de observación en Oriente Medio sobre sus próximas decisiones en Gaza y Líbano."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

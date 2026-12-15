@@ -3,9 +3,9 @@
   "slug": "2026-12-10-iran-shuts-government-offices-and-businesses-to-save-fuel-as-war-strains",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Irán cierra oficinas públicas, bancos y escuelas para ahorrar combustible ante el desgaste de la guerra",
+  "event_summary": "Las autoridades iraníes paralizaron actividades el 9 de diciembre para contener el consumo energético y enfrentar un brote de gripe en medio de la presión bélica con EE. UU. e Israel.",
+  "informative_summary": "Las autoridades iraníes paralizaron actividades el 9 de diciembre para contener el consumo energético y enfrentar un brote de gripe en medio de la presión bélica con EE. UU. e Israel.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T12:31:40Z",
   "published_at": "2026-12-09T12:31:40Z",
-  "updated_at": "2026-12-09T12:31:40Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -171,13 +171,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_75b20fa6-4e6",
+      "event_id": "75b20fa6-4e62-5d8e-a3d3-c13e6a44bde0",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, The Guardian World, Euronews, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Irán ordenó el miércoles 9 de diciembre el cierre de oficinas públicas, bancos, escuelas y comercios con el objetivo de ahorrar combustible ante la fuerte presión que la guerra con Estados Unidos e Israel ejerce sobre sus suministros energéticos, según informan The Guardian World, SCMP Asia, Euronews y The New York Times. Las autoridades vincularon además la paralización administrativa con la necesidad de contener un brote estacional de gripe en el país.",
+    "Las cuatro cabeceras internacionales —radicadas en Reino Unido, Hong Kong, Francia y Estados Unidos sin vínculos editoriales comunes verificados— coinciden en la magnitud del racionamiento decretado desde Teherán. Mientras The Guardian y el South China Morning Post subrayan el impacto directo del conflicto militar sobre la disponibilidad de combustible, The New York Times incorpora el componente sanitario y Euronews recoge las reacciones cotidianas de los habitantes de la capital iraní.",
+    "La suspensión simultánea de servicios estatales y financieros confirma el severo estrés que las hostilidades y las sanciones provocan sobre la infraestructura energética interna de Irán."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

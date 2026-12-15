@@ -3,9 +3,9 @@
   "slug": "2026-12-10-mauritius-hosts-18th-us-africa-business-summit-with-focus-on-stronger-ti",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Mauritius hosts 18th US-Africa Business Summit with focus on stronger ties",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Mauricio acoge la 18.ª Cumbre Empresarial Estados Unidos-África con el foco en recomponer los lazos económicos",
+  "event_summary": "Representantes gubernamentales y empresariales se reunieron en Mauricio entre el 8 y el 9 de diciembre para debatir el futuro de la inversión y el comercio entre Washington y el continente africano.",
+  "informative_summary": "Representantes gubernamentales y empresariales se reunieron en Mauricio entre el 8 y el 9 de diciembre para debatir el futuro de la inversión y el comercio entre Washington y el continente africano.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Mauritius hosts 18th US-Africa Business Summit with focus on stronger ties",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T08:56:15Z",
   "published_at": "2026-12-09T08:56:15Z",
-  "updated_at": "2026-12-09T08:56:15Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "africa",
   "region_label": "África",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_77185ce9-45e",
+      "event_id": "77185ce9-45ea-5248-88fa-1462afb93b3a",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Foreign Policy, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Mauricio acogió entre el martes 8 y el miércoles 9 de diciembre la decimoctava edición de la Cumbre Empresarial Estados Unidos-África, centrada en fortalecer los vínculos comerciales y de inversión en un momento en que analistas cuestionan si el foro basta para reparar el desgaste económico bilateral, según informan Africanews y Foreign Policy.",
+    "Los dos medios, radicados en República del Congo y Estados Unidos sin vínculos editoriales comunes verificados, ofrecen una cobertura complementaria del encuentro empresarial en el océano Índico. Africanews destaca el enfoque oficial de los anfitriones y delegaciones en ampliar las oportunidades de negocio, mientras Foreign Policy introduce una mirada crítica sobre los obstáculos estructurales que dificultan recomponer la influencia económica estadounidense en África.",
+    "La cumbre en Mauricio refleja el esfuerzo de Washington por sostener su presencia comercial en África frente a la creciente competencia de otros actores globales en infraestructura y mercados emergentes."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

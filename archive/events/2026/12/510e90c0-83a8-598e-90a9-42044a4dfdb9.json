@@ -3,9 +3,9 @@
   "slug": "2026-12-05-open-source-analysts-have-found-that-russia-is-building-roads-and-cleari",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Open-source analysts have found that Russia is building roads and clearing forests and old airfields near its borders with Estonia and Finland. Here’s what satellite images can — and can’t — tell us.",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Imágenes satelitales revelan que Rusia construye carreteras y despeja aeródromos junto a Finlandia y Estonia",
+  "event_summary": "Analistas de fuentes abiertas detectaron entre el 4 y el 5 de diciembre obras de infraestructura militar rusa cerca de las fronteras báltica y finlandesa en medio de la tensión con Europa.",
+  "informative_summary": "Analistas de fuentes abiertas detectaron entre el 4 y el 5 de diciembre obras de infraestructura militar rusa cerca de las fronteras báltica y finlandesa en medio de la tensión con Europa.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Open-source analysts have found that Russia is building roads and clearing forests and old airfields near its borders with Estonia and Finland. Here’s what satellite images can — and can’t — tell us.",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-04T17:12:35Z",
   "published_at": "2026-12-04T17:12:35Z",
-  "updated_at": "2026-12-04T17:12:35Z",
+  "updated_at": "2026-12-15T16:20:23Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -118,13 +118,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 8_510e90c0-83a",
+      "event_id": "510e90c0-83a8-598e-90a9-42044a4dfdb9",
+      "date_utc": "2026-12-15T16:20:23Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 8) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Analistas de inteligencia de fuentes abiertas detectaron mediante imágenes satelitales que Rusia está construyendo nuevas carreteras y despejando bosques y antiguos aeródromos cerca de sus fronteras con Estonia y Finlandia, en paralelo a la expansión de emplazamientos militares frente al territorio finlandés, según informan Meduza y The Japan Times entre el viernes 4 y el sábado 5 de diciembre.",
+    "Las dos publicaciones, radicadas en Letonia y Japón sin dependencia editorial compartida verificada, coinciden en señalar la reactivación logística en el flanco noroccidental ruso tras la ampliación de la OTAN. Meduza examina con cautela tanto lo que las fotografías orbitales confirman sobre los trabajos de ingeniería terrestre como los límites para inferir despliegues inmediatos, mientras The Japan Times encuadra las obras dentro del rearme ruso frente a Helsinki.",
+    "La rehabilitación de accesos y pistas cerca de Finlandia y Estonia indica que Moscú prepara infraestructura de proyección a mediano plazo para sostener una presencia militar permanente frente al flanco norte de la Alianza Atlántica."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

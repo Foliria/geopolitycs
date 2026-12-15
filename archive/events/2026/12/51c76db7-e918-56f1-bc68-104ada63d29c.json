@@ -3,9 +3,9 @@
   "slug": "2026-12-08-zhuhai-air-show-flying-blade-highlights-chinas-push-for-modular-naval-dr",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Salón aéreo de Zhuhai: el sistema \"Flying Blade\" destaca la apuesta china por drones navales modulares",
+  "event_summary": "Pekín exhibió entre el 7 y el 8 de diciembre vehículos navales no tripulados modulares y sistemas antisubmarinos para proyectar poder marítimo y proteger sus portaaviones.",
+  "informative_summary": "Pekín exhibió entre el 7 y el 8 de diciembre vehículos navales no tripulados modulares y sistemas antisubmarinos para proyectar poder marítimo y proteger sus portaaviones.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-07T09:04:00Z",
   "published_at": "2026-12-07T09:04:00Z",
-  "updated_at": "2026-12-07T09:04:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -141,13 +141,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_51c76db7-e91",
+      "event_id": "51c76db7-e918-56f1-bc68-104ada63d29c",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La exhibición del sistema \"Flying Blade\" en el salón aeronáutico de Zhuhai puso de relieve la apuesta estratégica de China por desarrollar drones navales modulares, junto a nuevas capacidades antisubmarinas destinadas a proteger sus portaaviones, según informan SCMP Asia, The Hindu International y Associated Press World entre el lunes 7 y el martes 8 de diciembre.",
+    "Las tres cabeceras —radicadas en Hong Kong, India y Estados Unidos sin dependencia editorial compartida verificada— destacan distintos componentes del salto tecnológico presentado por el complejo militar-industrial chino. SCMP Asia se enfoca en el diseño modular de los drones marítimos de Zhuhai, The Hindu subraya la doctrina de escolta submarina para los portaaviones y Associated Press contextualiza la muestra como el mayor escaparate militar de Pekín.",
+    "La integración de plataformas navales no tripuladas y modulares refuerza la estrategia china de negación de acceso en los mares adyacentes y eleva la complejidad operativa para las armadas occidentales en el Indo-Pacífico."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

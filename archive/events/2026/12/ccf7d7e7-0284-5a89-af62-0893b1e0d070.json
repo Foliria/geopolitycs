@@ -3,9 +3,9 @@
   "slug": "2026-12-10-nueva-era-en-israel-eisenkot-fue-votado-primer-ministro-tras-una-agitada",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Nueva era en Israel: Eisenkot fue votado primer ministro tras una agitada sesión parlamentaria y destronó a Netanyahu",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Gadi Eisenkot es elegido primer ministro de Israel tras una agitada sesión parlamentaria y destrona a Netanyahu",
+  "event_summary": "El Parlamento israelí investió a Gadi Eisenkot el 10 de diciembre poniendo fin al mandato de Benjamín Netanyahu, mientras Donald Trump elogió al nuevo jefe de Gobierno.",
+  "informative_summary": "El Parlamento israelí investió a Gadi Eisenkot el 10 de diciembre poniendo fin al mandato de Benjamín Netanyahu, mientras Donald Trump elogió al nuevo jefe de Gobierno.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Nueva era en Israel: Eisenkot fue votado primer ministro tras una agitada sesión parlamentaria y destronó a Netanyahu",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T17:10:17Z",
   "published_at": "2026-12-10T17:10:17Z",
-  "updated_at": "2026-12-10T17:10:17Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_ccf7d7e7-028",
+      "event_id": "ccf7d7e7-0284-5a89-af62-0893b1e0d070",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Parlamento de Israel eligió el jueves 10 de diciembre a Gadi Eisenkot como nuevo primer ministro tras una agitada sesión legislativa que puso fin a la era de Benjamín Netanyahu en el poder, al tiempo que Donald Trump afirmó que el dirigente israelí será un \"excelente\" jefe de Gobierno, según informan La Nación Mundo y El Comercio Mundo.",
+    "Los dos diarios sudamericanos, radicados en Argentina y Perú sin vínculos editoriales comunes verificados, cubren tanto la votación parlamentaria en Jerusalén como su inmediata resonancia en Washington. Mientras La Nación destaca la votación en la Knéset que destronó a Netanyahu y abrió una nueva etapa política en Israel, El Comercio recoge el respaldo explícito expresado por el presidente estadounidense hacia Eisenkot.",
+    "La combinación de mayoría parlamentaria en Jerusalén y aval inmediato desde la Casa Blanca otorga a Eisenkot un punto de partida sólido para redefinir la relación bilateral entre Israel y Estados Unidos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

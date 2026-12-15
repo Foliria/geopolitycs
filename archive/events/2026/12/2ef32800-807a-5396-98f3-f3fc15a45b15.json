@@ -3,9 +3,9 @@
   "slug": "2026-12-10-tres-anos-de-milei-en-la-casa-rosada-aciertos-y-errores-de-un-libertario",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Tres años de Milei en la Casa Rosada: aciertos y errores de un libertario en busca de la reelección",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Javier Milei cumple tres años en la Casa Rosada con la mira en la reelección y presiones económicas",
+  "event_summary": "Al iniciar su cuarto año de mandato entre el 9 y el 10 de diciembre, el presidente argentino proyecta su carrera hacia la reelección en medio de fuertes tensiones económicas internas.",
+  "informative_summary": "Al iniciar su cuarto año de mandato entre el 9 y el 10 de diciembre, el presidente argentino proyecta su carrera hacia la reelección en medio de fuertes tensiones económicas internas.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Tres años de Milei en la Casa Rosada: aciertos y errores de un libertario en busca de la reelección",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T15:38:53Z",
   "published_at": "2026-12-09T15:38:53Z",
-  "updated_at": "2026-12-09T15:38:53Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_2ef32800-807",
+      "event_id": "2ef32800-807a-5396-98f3-f3fc15a45b15",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ABC Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente argentino Javier Milei cumple tres años en la Casa Rosada y entra en su cuarto año de gestión con la vista puesta en la reelección, en medio de un balance marcado por reformas de choque y crecientes señales de desgaste económico, según reportan El Comercio Mundo y ABC Internacional entre el 9 y el 10 de diciembre.",
+    "Ambos medios, radicados en Perú y España sin dependencia editorial compartida verificada, coinciden en señalar la ambición reeleccionista del mandatario libertario como eje de su nueva etapa política, aunque difieren en el énfasis del diagnóstico. ABC Internacional propone una lectura equilibrada sobre los aciertos y errores acumulados tras tres años de reformas, mientras El Comercio subraya las dificultades financieras y advierte que la economía argentina muestra signos de fragilidad.",
+    "La capacidad de Milei para sostener la estabilidad macroeconómica en su cuarto año será determinante tanto para sus aspiraciones electorales como para la credibilidad financiera de Argentina ante los mercados internacionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

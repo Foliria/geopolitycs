@@ -3,9 +3,9 @@
   "slug": "2026-12-12-israele-cosa-cambia-ora-con-il-governo-eisenkot-dai-coloni-alliran-a-gaz",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Qué cambia en Israel con el gobierno de Eisenkot frente a los colonos, Irán y Gaza",
+  "event_summary": "El relevo en el Ejecutivo israelí abre expectativas internacionales de paz en Oriente Medio, mientras analistas evalúan su margen de acción en Gaza, Cisjordania e Irán el 11 de diciembre.",
+  "informative_summary": "El relevo en el Ejecutivo israelí abre expectativas internacionales de paz en Oriente Medio, mientras analistas evalúan su margen de acción en Gaza, Cisjordania e Irán el 11 de diciembre.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T16:11:13Z",
   "published_at": "2026-12-11T16:11:13Z",
-  "updated_at": "2026-12-11T16:11:13Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_f8bd252b-1d3",
+      "event_id": "f8bd252b-1d39-5f47-97b2-dd564fd503cd",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La llegada de Gadi Eisenkot a la jefatura del Gobierno de Israel abre interrogantes sobre el rumbo que tomará el país en tres frentes clave —los asentamientos de colonos, la confrontación con Irán y la guerra en Gaza—, al tiempo que la presidenta de México, Claudia Sheinbaum, expresó su deseo de que el nuevo Ejecutivo favorezca el retorno de la paz en Oriente Medio, según informan La Repubblica Esteri y ANSA Mondo el 11 de diciembre.",
+    "Las dos cabeceras italianas abordan el cambio político en Jerusalén desde planos distintos, aunque su independencia editorial de origen permanece sin verificar al tratarse de medios del mismo país. La Repubblica plantea una lectura estratégica sobre las transformaciones concretas que puede introducir el gabinete de Eisenkot en la agenda regional israelí, mientras ANSA recoge la reacción diplomática desde América Latina celebrando el relevo gubernamental.",
+    "El nuevo liderazgo israelí inicia su gestión bajo una fuerte expectativa internacional de distensión en Gaza y Cisjordania, aunque condicionado por las exigencias de seguridad frente a Irán."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

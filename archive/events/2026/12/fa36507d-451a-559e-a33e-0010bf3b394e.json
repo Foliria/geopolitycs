@@ -3,9 +3,9 @@
   "slug": "2026-12-10-quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Quién es Abelardo de la Espriella, el presidente de Colombia que denunció un atentado con dron",
+  "event_summary": "Tras el ataque aéreo denunciado en medio de la escalada de violencia en Colombia entre el 9 y el 10 de diciembre, reportes internacionales trazan el perfil político del mandatario.",
+  "informative_summary": "Tras el ataque aéreo denunciado en medio de la escalada de violencia en Colombia entre el 9 y el 10 de diciembre, reportes internacionales trazan el perfil político del mandatario.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T20:55:01Z",
   "published_at": "2026-12-09T20:55:01Z",
-  "updated_at": "2026-12-09T20:55:01Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_fa36507d-451",
+      "event_id": "fa36507d-451a-559e-a33e-0010bf3b394e",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Colombia, Abelardo de la Espriella, denunció haber sido blanco de un atentado ejecutado con un dron en medio del recrudecimiento de la violencia armada en el país, un episodio que ha llevado a la prensa internacional a repasar su trayectoria política y su llegada al poder, según informan G1 Mundo y DW Brasil entre el 9 y el 10 de diciembre.",
+    "Los dos medios en lengua portuguesa, radicados en Brasil y Alemania sin dependencia editorial compartida verificada, abordan el suceso desde ángulos complementarios. DW Brasil encuadra la denuncia del ataque con dron dentro del deterioro general de la seguridad en Colombia, mientras G1 Mundo ofrece un perfil explicativo sobre la figura de De la Espriella y el contexto político en el que se produce la agresión.",
+    "El uso de drones en ataques dirigidos contra la jefatura del Estado ilustra la sofisticación tecnológica de los grupos armados ilegales en Colombia y eleva la presión sobre la estrategia de seguridad del Ejecutivo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

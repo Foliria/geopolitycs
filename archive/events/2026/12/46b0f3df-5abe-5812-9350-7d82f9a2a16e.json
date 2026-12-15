@@ -3,9 +3,9 @@
   "slug": "2026-12-12-2022",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "В Киеве при взрыве автомобиля погибли четверо военных. Главное. Среди них — генерал Сергей Сирченко. Против него в РФ еще в 2022 году завели дело из-за обстрелов гражданской инфраструктуры самопровозглашенных ДНР и ЛНР",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cuatro militares ucranianos, incluido el general Serhiy Sirchenko, mueren en la explosión de un coche en Kiev",
+  "event_summary": "La detonación de un vehículo en la capital ucraniana el 11 de diciembre mató a cuatro uniformados, entre ellos el general Serhiy Sirchenko, sobre quien pesaba una causa penal en Rusia desde 2022.",
+  "informative_summary": "La detonación de un vehículo en la capital ucraniana el 11 de diciembre mató a cuatro uniformados, entre ellos el general Serhiy Sirchenko, sobre quien pesaba una causa penal en Rusia desde 2022.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "В Киеве при взрыве автомобиля погибли четверо военных. Главное. Среди них — генерал Сергей Сирченко. Против него в РФ еще в 2022 году завели дело из-за обстрелов гражданской инфраструктуры самопровозглашенных ДНР и ЛНР",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T09:25:02Z",
   "published_at": "2026-12-11T09:25:02Z",
-  "updated_at": "2026-12-11T09:25:02Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_46b0f3df-5ab",
+      "event_id": "46b0f3df-5abe-5812-9350-7d82f9a2a16e",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Cuatro militares ucranianos —entre ellos el general de las Fuerzas Armadas Serhiy Sirchenko— murieron el viernes 11 de diciembre al estallar un automóvil en Kiev, según informan Meduza Russian y BBC Russian. De acuerdo con los datos recogidos por Meduza, las autoridades rusas habían abierto en 2022 una causa penal contra Sirchenko acusándolo de ordenar bombardeos contra infraestructura civil en las autoproclamadas repúblicas de Donetsk y Lugansk.",
+    "Ambos medios independientes en lengua rusa, con sedes en Letonia y Reino Unido sin dependencia editorial compartida verificada, coinciden en el balance de cuatro fallecidos y en la relevancia castrense del general abatido. Mientras BBC Russian centra su reporte en la confirmación de las bajas militares dentro del vehículo, Meduza añade el antecedente judicial abierto por Moscú contra Sirchenko desde el primer año de la invasión.",
+    "La eliminación de un alto oficial ucraniano en el corazón de Kiev apunta a operaciones de sabotaje selectivo en la retaguardia y añade un factor de tensión crítica en medio de los contactos diplomáticos promovidos por Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

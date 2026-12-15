@@ -3,9 +3,9 @@
   "slug": "2026-12-10-hi-a5d0c58ceb",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "'उन्होंने कभी हां नहीं कहा': पीएम मोदी के कार्यक्रम में मार्क कार्नी को लेकर कनाडा में भारत के उच्चायुक्त",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El alto comisionado de India aclara que Mark Carney nunca confirmó asistir a un acto de Modi en Canadá",
+  "event_summary": "El representante diplomático indio en Ottawa explicó el 10 de diciembre la ausencia del primer ministro canadiense en el evento comunitario, mientras la diáspora sij expresa inquietud por la visita.",
+  "informative_summary": "El representante diplomático indio en Ottawa explicó el 10 de diciembre la ausencia del primer ministro canadiense en el evento comunitario, mientras la diáspora sij expresa inquietud por la visita.",
   "original_language": "hi",
   "route_to_global": true,
   "original_headline": "'उन्होंने कभी हां नहीं कहा': पीएम मोदी के कार्यक्रम में मार्क कार्नी को लेकर कनाडा में भारत के उच्चायुक्त",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T09:59:05Z",
   "published_at": "2026-12-09T09:59:05Z",
-  "updated_at": "2026-12-09T09:59:05Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_50ed61c0-98e",
+      "event_id": "50ed61c0-98e8-542c-826f-77238b2fdd87",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Hindi, NDTV Hindi World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El alto comisionado de India en Canadá declaró el jueves 10 de diciembre que el primer ministro canadiense, Mark Carney, nunca había confirmado su asistencia al acto público del mandatario indio Narendra Modi en territorio canadiense, en una jornada marcada también por las preocupaciones expresadas por activistas sijs ante el viaje oficial, según informan NDTV Hindi World y BBC Hindi.",
+    "Los dos servicios en lengua hindi, con redacciones en India y Reino Unido sin vínculos editoriales comunes verificados, abordan dos aristas sensibles de la visita de Modi a Canadá. NDTV Hindi recoge la aclaración diplomática de Nueva Delhi para restar carácter de desplante a la ausencia de Carney en el evento masivo, mientras BBC Hindi examina los recelos de los sectores activistas sijs frente al acercamiento entre ambos gobiernos.",
+    "La gestión diplomática de ambos gobiernos busca evitar que las tensiones internas de la diáspora y el protocolo de los actos públicos descarrilen el proceso de normalización bilateral entre Ottawa y Nueva Delhi."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

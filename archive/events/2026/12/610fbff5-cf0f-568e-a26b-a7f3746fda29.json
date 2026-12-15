@@ -3,9 +3,9 @@
   "slug": "2026-12-12-governo-trump-pressiona-lideres-de-cuba-a-deixar-ilha-e-se-exilar-na-tur",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Gobierno de Trump presiona a dirigentes de Cuba para que se exilien en Turquía y evalúa acción militar",
+  "event_summary": "Washington impulsa la salida al exilio de la cúpula cubana mientras una posible operación militar en la isla aguarda aprobación presidencial antes de Año Nuevo, según reportes de prensa.",
+  "informative_summary": "Washington impulsa la salida al exilio de la cúpula cubana mientras una posible operación militar en la isla aguarda aprobación presidencial antes de Año Nuevo, según reportes de prensa.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T17:45:00Z",
   "published_at": "2026-12-11T17:45:00Z",
-  "updated_at": "2026-12-11T17:45:00Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -117,13 +117,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_610fbff5-cf0",
+      "event_id": "610fbff5-cf0f-568e-a26b-a7f3746fda29",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Administración de Donald Trump presiona a altos dirigentes de Cuba para que abandonen la isla y se exilien en Turquía, al tiempo que una eventual acción militar estadounidense contra el país caribeño aguarda la aprobación presidencial y podría ejecutarse antes de Año Nuevo, según informan DW Brasil y G1 Mundo entre el 11 y el 12 de diciembre. Ambas publicaciones citan revelaciones de la prensa estadounidense sobre el doble carril de presión política y preparación castrense activado desde Washington.",
+    "Los dos medios, con redacciones en Alemania y Brasil sin vínculos editoriales comunes verificados, cubren dos vertientes de la misma escalada sobre La Habana. DW Brasil pone el foco en la oferta diplomática de exilio en Turquía planteada a la dirigencia cubana como vía de salida pactada, mientras G1 Mundo destaca el componente coercitivo y la inminencia de los planes militares puestos sobre el escritorio de Trump.",
+    "La combinación de ultimátum diplomático y amenaza militar directa sitúa la crisis entre Estados Unidos y Cuba en un umbral crítico de cambio de régimen en el Caribe."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

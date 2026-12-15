@@ -3,9 +3,9 @@
   "slug": "2026-12-12-nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El jefe de Nvidia promete reformar la venta de chips de IA para frenar su desvío hacia China",
+  "event_summary": "Jensen Huang anunció medidas divulgadas el 11 de diciembre para reestructurar la distribución de procesadores avanzados de inteligencia artificial y evitar que lleguen a China.",
+  "informative_summary": "Jensen Huang anunció medidas divulgadas el 11 de diciembre para reestructurar la distribución de procesadores avanzados de inteligencia artificial y evitar que lleguen a China.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-09T21:38:26Z",
   "published_at": "2026-12-09T21:38:26Z",
-  "updated_at": "2026-12-09T21:38:26Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_e33e1f59-d34",
+      "event_id": "e33e1f59-d349-5fa7-a165-f22da1f3c6dc",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Foreign Policy, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El director ejecutivo de Nvidia, Jensen Huang, prometió una reforma integral en los mecanismos de venta de chips de inteligencia artificial con el fin de impedir el desvío de estos componentes hacia China, según reportan The Hindu International y Foreign Policy entre el 9 y el 11 de diciembre.",
+    "Las dos publicaciones, radicadas en Estados Unidos e India sin dependencia editorial compartida verificada, enmarcan el anuncio empresarial dentro de la disputa tecnológica entre Washington y Pekín. While The Hindu recoge el compromiso operativo de la cúpula de Nvidia para endurecer los controles sobre su cadena comercial, Foreign Policy analiza los argumentos estratégicos que impulsan la regulación de exportaciones de semiconductores avanzados.",
+    "El giro de Nvidia confirma cómo los gigantes tecnológicos estadounidenses ajustan su arquitectura comercial a las exigencias de seguridad nacional de Washington para contener las capacidades chinas en inteligencia artificial."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

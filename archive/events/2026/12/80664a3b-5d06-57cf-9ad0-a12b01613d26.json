@@ -3,9 +3,9 @@
   "slug": "2026-12-10-bei-moglichem-shutdown-trump-droht-mit-truppenabzug-aus-europa",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump amenaza con retirar tropas de Europa si se produce un cierre del Gobierno en Estados Unidos",
+  "event_summary": "En medio de la disputa presupuestaria en Washington divulgada el 8 de diciembre, el presidente estadounidense advirtió que replicará fuerzas del continente europeo si se paraliza la Administración.",
+  "informative_summary": "En medio de la disputa presupuestaria en Washington divulgada el 8 de diciembre, el presidente estadounidense advirtió que replicará fuerzas del continente europeo si se paraliza la Administración.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T04:14:24Z",
   "published_at": "2026-12-08T04:14:24Z",
-  "updated_at": "2026-12-08T04:14:24Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -106,13 +106,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_80664a3b-5d0",
+      "event_id": "80664a3b-5d06-57cf-9ad0-a12b01613d26",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump amenazó el martes 8 de diciembre con ordenar una retirada de tropas estadounidenses de Europa si el bloqueo legislativo en Washington desemboca en un cierre parcial del Gobierno federal, según informan Tagesschau Ausland y SRF International. La advertencia eleva la presión política sobre el Congreso estadounidense utilizando el despliegue atlántico como moneda de cambio en la negociación fiscal.",
+    "Los dos medios públicos en lengua alemana, con redacciones en Alemania y Suiza sin dependencia editorial compartida verificada, coinciden en señalar la conexión directa entre la disputa presupuestaria doméstica y la amenaza de repliegue militar. Ambas cabeceras subrayan la alarma que provoca en las capitales europeas que la presencia castrense de Estados Unidos quede supeditada a los plazos legislativos del Capitolio.",
+    "Vincular la arquitectura de seguridad de la OTAN a una crisis fiscal interna confirma que el compromiso militar de Washington con Europa está sujeto a condiciones políticas cada vez más volátiles."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

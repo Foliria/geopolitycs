@@ -3,9 +3,9 @@
   "slug": "2026-12-10-politica-migratoria-de-eeuu-podria-incurrir-en-graves-violaciones-del-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Política migratoria de EE.UU. podría incurrir en “graves violaciones” del derecho internacional, alerta la ONU",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La ONU alerta que la política migratoria de EE. UU. puede incurrir en graves violaciones del derecho internacional",
+  "event_summary": "Naciones Unidas advirtió el 9 de diciembre sobre posibles vulneraciones legales en las medidas migratorias de Washington, en un flujo agrupado junto a una defensa del derecho internacional en la ONU.",
+  "informative_summary": "Naciones Unidas advirtió el 9 de diciembre sobre posibles vulneraciones legales en las medidas migratorias de Washington, en un flujo agrupado junto a una defensa del derecho internacional en la ONU.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Política migratoria de EE.UU. podría incurrir en “graves violaciones” del derecho internacional, alerta la ONU",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T03:09:41Z",
   "published_at": "2026-12-08T03:09:41Z",
-  "updated_at": "2026-12-08T03:09:41Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -115,13 +115,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_32af7644-870",
+      "event_id": "32af7644-870e-58ef-93ff-be90e3c7895c",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Naciones Unidas alertó el miércoles 9 de diciembre que la política migratoria de Estados Unidos bajo la Administración de Donald Trump puede incurrir en \"graves violaciones\" del derecho internacional, según reporta El Comercio Mundo. El despacho aparece agrupado junto a una información publicada el 8 de diciembre por La Vanguardia Internacional sobre la intervención en la ONU del presidente catalán Salvador Illa reivindicando el legado pacifista de Pau Casals y la primacía del derecho internacional frente a cualquier guerra.",
+    "Las dos cabeceras, radicadas en Perú y España sin vínculos editoriales comunes verificados, abordan episodios distintos unidos por la referencia al sistema de Naciones Unidas y al marco jurídico global. El Comercio se centra en la advertencia directa de la ONU respecto al impacto de los controles y deportaciones estadounidenses sobre los derechos fundamentales de los migrantes, mientras La Vanguardia recoge el mensaje institucional europeo en favor del multilateralismo.",
+    "El señalamiento de Naciones Unidas eleva el costo reputacional y jurídico de la estrategia fronteriza de Washington, tensionando aún más la relación entre la Casa Blanca y los organismos internacionales de derechos humanos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-10-o-que-a-direita-radical-pode-fazer-com-seu-novo-poder-na-alemanha-e-ate",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Qué puede hacer la derecha radical con su nuevo poder en Alemania y hasta dónde puede llegar",
+  "event_summary": "Tras la llegada de AfD al gobierno regional de Sajonia-Anhalt, análisis divulgados el 10 de diciembre examinan las competencias reales de la ultraderecha alemana y su proyección nacional.",
+  "informative_summary": "Tras la llegada de AfD al gobierno regional de Sajonia-Anhalt, análisis divulgados el 10 de diciembre examinan las competencias reales de la ultraderecha alemana y su proyección nacional.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T11:37:34Z",
   "published_at": "2026-12-10T11:37:34Z",
-  "updated_at": "2026-12-10T11:37:34Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_78b7369d-008",
+      "event_id": "78b7369d-008a-5e60-bfcc-4b84f2bc8ec8",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El acceso de la formación ultraderechista Alternativa para Alemania a su primer gobierno regional ha abierto el debate sobre qué medidas concretas puede ejecutar desde el poder institucional y hasta dónde puede extender su influencia política en el país, según analizan BBC News Brasil y G1 Mundo el jueves 10 de diciembre.",
+    "Ambos medios en lengua portuguesa, radicados en Reino Unido y Brasil sin vínculos editoriales comunes verificados, coinciden en evaluar el alcance real del precedente sentado por la derecha radical alemana. Los reportes examinan tanto las herramientas administrativas disponibles en áreas como educación, seguridad interna y gestión migratoria a nivel estadual como los límites constitucionales y federales que acotan su margen de maniobra.",
+    "El desempeño institucional de AfD en su primer ejecutivo regional servirá como laboratorio político para medir su capacidad de gestión y su potencial de crecimiento hacia futuras elecciones federales en Alemania."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-12-japan-puts-long-range-missiles-in-hokkaido-as-russia-threatens-counterme",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Japón despliega misiles de largo alcance en Hokkaido mientras Rusia amenaza con contramedidas",
+  "event_summary": "Tokio instaló baterías de largo alcance en su isla norteña de Hokkaido el 11 de diciembre frente al territorio ruso, provocando advertencias inmediatas de represalias por parte de Moscú.",
+  "informative_summary": "Tokio instaló baterías de largo alcance en su isla norteña de Hokkaido el 11 de diciembre frente al territorio ruso, provocando advertencias inmediatas de represalias por parte de Moscú.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T09:14:30Z",
   "published_at": "2026-12-11T09:14:30Z",
-  "updated_at": "2026-12-11T09:14:30Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_50850df9-4b1",
+      "event_id": "50850df9-4b1e-588c-8346-f94f5e4307ab",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Japón desplegó misiles de largo alcance en su isla septentrional de Hokkaido el viernes 11 de diciembre, una medida ejecutada en plena escalada de tensiones con Moscú que llevó a Rusia a amenazar con contramedidas militares, según informan SCMP Asia, Euronews y The Hindu International.",
+    "Las tres cabeceras —radicadas en Hong Kong, Francia e India sin vínculos editoriales comunes verificados— coinciden en la proximidad geográfica del despliegue respecto al territorio ruso y en el deterioro de las relaciones bilaterales. Euronews y The Hindu subrayan la instalación de armamento de largo alcance cerca de Rusia, mientras el South China Morning Post enfatiza la advertencia explícita del Kremlin de responder con medidas recíprocas.",
+    "Al situar vectores de ataque profundo en Hokkaido, Japón consolida su giro hacia una disuasión activa en el Pacífico norte y abre un nuevo foco de fricción militar con Rusia en Asia oriental."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

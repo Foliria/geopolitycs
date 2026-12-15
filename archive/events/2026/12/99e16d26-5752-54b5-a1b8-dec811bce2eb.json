@@ -3,9 +3,9 @@
   "slug": "2026-12-10-capturaron-en-bogota-a-la-exfiscal-angelica-monsalve-tenia-circular-roja",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Capturaron en Bogotá a la exfiscal Angélica Monsalve; tenía circular roja de Interpol",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Capturan en Bogotá a la exfiscal Angélica Monsalve en cumplimiento de una circular roja de Interpol",
+  "event_summary": "Las autoridades detuvieron en Bogotá a la exfiscal colombiana Angélica Monsalve por una notificación roja internacional divulgada el 9 de diciembre, en un flujo agrupado junto a ataques con drones en Colombia.",
+  "informative_summary": "Las autoridades detuvieron en Bogotá a la exfiscal colombiana Angélica Monsalve por una notificación roja internacional divulgada el 9 de diciembre, en un flujo agrupado junto a ataques con drones en Colombia.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Capturaron en Bogotá a la exfiscal Angélica Monsalve; tenía circular roja de Interpol",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T19:42:55Z",
   "published_at": "2026-12-09T19:42:55Z",
-  "updated_at": "2026-12-09T19:42:55Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_99e16d26-575",
+      "event_id": "99e16d26-5752-54b5-a1b8-dec811bce2eb",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Español, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las autoridades colombianas capturaron en Bogotá a la exfiscal Angélica Monsalve en cumplimiento de una circular roja de Interpol, según reporta El Colombiano Internacional en una información difundida el 9 de diciembre. El registro aparece agrupado junto a un despacho publicado el 10 de diciembre por RFI Español sobre ataques con drones explosivos en Colombia que dejaron cinco personas muertas.",
+    "Las dos fuentes, radicadas en Colombia y Francia sin dependencia editorial compartida verificada, abordan hechos de naturaleza distinta dentro de la coyuntura judicial y de seguridad del país andino. El Colombiano se centra en la detención de Monsalve y los motivos judiciales detrás de la orden internacional de captura, mientras RFI Español documenta el impacto letal del uso de drones explosivos por parte de actores armados ilegales en territorio colombiano.",
+    "Ambos reportes ilustran la doble presión que enfrentan las instituciones colombianas: la ejecución de requerimientos judiciales transfronterizos en la capital y la expansión de ataques tecnológicos no convencionales en las zonas de conflicto."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

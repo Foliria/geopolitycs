@@ -3,9 +3,9 @@
   "slug": "2026-12-10-marco-rubio-espera-un-reajuste-de-las-relaciones-con-el-nuevo-gobierno-d",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Marco Rubio espera una \"recalibración\" de las relaciones entre Estados Unidos y el nuevo Gobierno de España",
+  "event_summary": "El secretario de Estado estadounidense expresó entre el 9 y el 10 de diciembre su expectativa de reiniciar y mejorar los vínculos bilaterales con Madrid tras el relevo político en España.",
+  "informative_summary": "El secretario de Estado estadounidense expresó entre el 9 y el 10 de diciembre su expectativa de reiniciar y mejorar los vínculos bilaterales con Madrid tras el relevo político en España.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T19:53:47Z",
   "published_at": "2026-12-09T19:53:47Z",
-  "updated_at": "2026-12-09T19:53:47Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -142,13 +142,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_172fdb7c-dfe",
+      "event_id": "172fdb7c-dfe2-5634-b72e-daf1129ac529",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS Internacional, 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El secretario de Estado de Estados Unidos, Marco Rubio, manifestó entre el miércoles 9 y el jueves 10 de diciembre su expectativa de llevar a cabo una \"recalibración\" y mejora de las relaciones bilaterales con el nuevo Gobierno de España tras las elecciones, según reportan EL PAÍS Internacional, El Comercio Mundo y 20minutos Internacional.",
+    "Los tres medios, publicados en España y Perú sin vínculos editoriales comunes verificados, coinciden en el tono conciliador de la diplomacia estadounidense ante el cambio de ciclo político en Madrid. Mientras EL PAÍS recoge el término \"recalibración\" para definir el ajuste esperado tras las urnas, 20minutos y El Comercio enfatizan la voluntad del Departamento de Estado de reiniciar los canales de interlocución con el Ejecutivo liderado por Alberto Núñez Feijóo.",
+    "Las declaraciones de Rubio confirman el interés de Washington por recomponer la sintonía estratégica y de defensa con Madrid después de un periodo marcado por sucesivos desencuentros diplomáticos entre ambas capitales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

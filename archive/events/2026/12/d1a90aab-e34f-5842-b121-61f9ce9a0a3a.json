@@ -3,9 +3,9 @@
   "slug": "2026-12-12-fa-8fc109f186",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "واکنش‌های بین‌المللی به انتخاب گادی آیزنکوت به نخست‌وزیری اسرائیل؛ استقبال غرب، بی‌اعتنایی تهران",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Reacciones internacionales ante la elección de Eisenkot en Israel: respaldo occidental e indiferencia de Teherán",
+  "event_summary": "La llegada de Gadi Eisenkot al poder en Israel divulgada el 11 de diciembre cosechó apoyo en capitales occidentales, mientras Irán optó por restar trascendencia al relevo.",
+  "informative_summary": "La llegada de Gadi Eisenkot al poder en Israel divulgada el 11 de diciembre cosechó apoyo en capitales occidentales, mientras Irán optó por restar trascendencia al relevo.",
   "original_language": "fa",
   "route_to_global": true,
   "original_headline": "واکنش‌های بین‌المللی به انتخاب گادی آیزنکوت به نخست‌وزیری اسرائیل؛ استقبال غرب، بی‌اعتنایی تهران",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T20:58:04Z",
   "published_at": "2026-12-10T20:58:04Z",
-  "updated_at": "2026-12-10T20:58:04Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_d1a90aab-e34",
+      "event_id": "d1a90aab-e34f-5842-b121-61f9ce9a0a3a",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La elección de Gadi Eisenkot como nuevo primer ministro de Israel generó reacciones contrastadas en el plano internacional el viernes 11 de diciembre, con mensajes de bienvenida desde capitales occidentales frente a una postura de abierta indiferencia por parte de Teherán, según informan RFI Persian y BBC Persian.",
+    "Los dos servicios en lengua persa, radicados en Francia y Reino Unido sin vínculos editoriales comunes verificados, abordan el impacto regional del relevo político israelí desde ángulos complementarios. RFI Persian contrapone el acogimiento favorable en Occidente con el desdén oficial iraní, mientras BBC Persian examina hasta qué punto Eisenkot cuenta con margen real para modificar las políticas estructurales de Israel.",
+    "La brecha entre la recepción occidental y la frialdad de Teherán sugiere que, si bien el cambio de Gobierno alivia tensiones diplomáticas con aliados tradicionales, la rivalidad estratégica con Irán permanece inalterada."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

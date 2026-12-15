@@ -3,9 +3,9 @@
   "slug": "2026-12-10-crece-la-tension-entre-pakistan-y-afganistan-los-talibanes-bombardearon",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Crece la tensión entre Pakistán y Afganistán: los talibanes bombardearon la provincia de Baluchistán tras el ataque de Islamabad contra Nimroz",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Escala la tensión entre Pakistán y Afganistán con bombardeos cruzados en Baluchistán y Nimroz",
+  "event_summary": "Fuerzas talibanes bombardearon la provincia pakistaní de Baluchistán el 9 de diciembre en represalia por un ataque de Islamabad en Nimroz que dejó más de 30 militantes muertos.",
+  "informative_summary": "Fuerzas talibanes bombardearon la provincia pakistaní de Baluchistán el 9 de diciembre en represalia por un ataque de Islamabad en Nimroz que dejó más de 30 militantes muertos.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Crece la tensión entre Pakistán y Afganistán: los talibanes bombardearon la provincia de Baluchistán tras el ataque de Islamabad contra Nimroz",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T15:11:01Z",
   "published_at": "2026-12-08T15:11:01Z",
-  "updated_at": "2026-12-08T15:11:01Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_13a7921a-e23",
+      "event_id": "13a7921a-e233-5f56-a95e-d23dba55a16c",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Agencia EFE, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La tensión militar entre Pakistán y Afganistán escaló entre el martes 8 y el miércoles 9 de diciembre luego de que las fuerzas talibanes bombardearan la provincia pakistaní de Baluchistán en respuesta a un ataque ejecutado por Islamabad contra la provincia afgana de Nimroz, según informan Agencia EFE e Infobae Mundo. De acuerdo con el despacho de EFE, la ofensiva pakistaní previa dejó más de 30 militantes muertos en territorio afgano tras un atentado contra la mina de Reko Diq.",
+    "Las dos cabeceras, con redacciones en España y Argentina sin vínculos editoriales comunes verificados, permiten reconstruir la cadena completa de acción y represalia a ambos lados de la frontera. Mientras Agencia EFE vincula la incursión inicial de Islamabad con la protección de intereses mineros estratégicos en Reko Diq, Infobae Mundo documenta el contraataque talibán sobre Baluchistán y el consiguiente deterioro de la seguridad fronteriza.",
+    "El intercambio de bombardeos confirma el colapso de la cooperación de seguridad entre Islamabad y el régimen talibán de Kabul, poniendo en riesgo proyectos extractivos clave y la estabilidad del suroeste asiático."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

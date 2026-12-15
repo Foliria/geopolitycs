@@ -3,9 +3,9 @@
   "slug": "2026-12-10-sheinbaum-reitera-su-rechazo-a-la-injerencia-extranjera-antes-de-su-reun",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Sheinbaum reitera su rechazo a la injerencia extranjera antes de su reunión con Trump",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Sheinbaum rechaza la injerencia extranjera y busca un acuerdo de beneficio mutuo antes de reunirse con Trump",
+  "event_summary": "La presidenta de México fijó límites de soberanía entre el 8 y el 9 de diciembre en la antesala de su cita bilateral con Donald Trump durante la cumbre del G20.",
+  "informative_summary": "La presidenta de México fijó límites de soberanía entre el 8 y el 9 de diciembre en la antesala de su cita bilateral con Donald Trump durante la cumbre del G20.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Sheinbaum reitera su rechazo a la injerencia extranjera antes de su reunión con Trump",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T22:58:30Z",
   "published_at": "2026-12-08T22:58:30Z",
-  "updated_at": "2026-12-08T22:58:30Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_c1b46080-6bd",
+      "event_id": "c1b46080-6bd8-585f-81c6-01c63b43fb40",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La presidenta de México, Claudia Sheinbaum, reiteró su rechazo a cualquier forma de injerencia extranjera al tiempo que expresó su voluntad de alcanzar un acuerdo de \"beneficio mutuo\" con Estados Unidos antes de su reunión bilateral con Donald Trump en el marco del G20, según reportan El Comercio Mundo y RPP Perú Mundo entre el 8 y el 9 de diciembre.",
+    "Ambos medios peruanos, aunque publicados por dos empresas distintas dentro del mismo país, ofrecen una lectura complementaria del mensaje diplomático enviado desde Ciudad de México. El Comercio enfatiza la defensa de la soberanía nacional frente a posibles presiones externas, mientras RPP destaca la disposición pragmática de Sheinbaum para negociar compromisos bilaterales en materia económica y fronteriza.",
+    "Con esta doble señal, México busca llegar a la mesa con Trump marcando líneas rojas políticas sin cerrar la puerta a entendimientos comerciales y de seguridad en América del Norte."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

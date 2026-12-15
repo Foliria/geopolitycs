@@ -3,9 +3,9 @@
   "slug": "2026-12-10-israele-proteste-della-destra-contro-il-governo-eisenkot-sostenuto-dai-p",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israele, proteste della destra contro il governo Eisenkot sostenuto dai partiti arabi",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Protestas de la derecha en Israel contra el Gobierno de Eisenkot tras el voto de confianza en la Knéset",
+  "event_summary": "El Parlamento israelí investió a Gadi Eisenkot el 10 de diciembre relegando a Benjamín Netanyahu a la oposición, desatando manifestaciones de sectores derechistas por el respaldo de partidos árabes.",
+  "informative_summary": "El Parlamento israelí investió a Gadi Eisenkot el 10 de diciembre relegando a Benjamín Netanyahu a la oposición, desatando manifestaciones de sectores derechistas por el respaldo de partidos árabes.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Israele, proteste della destra contro il governo Eisenkot sostenuto dai partiti arabi",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T15:05:25Z",
   "published_at": "2026-12-09T15:05:25Z",
-  "updated_at": "2026-12-09T15:05:25Z",
+  "updated_at": "2026-12-15T15:58:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 6_40a20fbe-525",
+      "event_id": "40a20fbe-525f-569b-be28-d29d91f5244e",
+      "date_utc": "2026-12-15T15:58:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 6) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Sectores de la derecha israelí protagonizaron protestas el jueves 10 de diciembre contra el nuevo Gobierno encabezado por Gadi Eisenkot, luego de que la Knéset aprobara la moción de confianza que desplazó a Benjamín Netanyahu a la oposición, según informan Euronews Italiano y La Repubblica Esteri. El nuevo primer ministro presentó un programa centrado en la reforma de la justicia y en un plan de gestión para Gaza respaldado por una amplia mayoría parlamentaria que incluye apoyo de formaciones árabes.",
+    "Los dos medios europeos, con redacciones en Francia e Italia sin vínculos editoriales comunes verificados, cubren tanto la formalización institucional del relevo como las tensiones políticas que despierta en la calle. Mientras Euronews Italiano detalla la agenda programática expuesta ante el Parlamento sobre justicia y Gaza, La Repubblica enfatiza el paso de Netanyahu a las filas de la oposición tras años al frente del Ejecutivo.",
+    "El estreno del gabinete de Eisenkot abre una etapa de fuerte polarización interna en Israel, donde la viabilidad de su plan para Gaza dependerá de contener la presión callejera y parlamentaria de la derecha nacionalista."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
