@@ -3,9 +3,9 @@
   "slug": "2026-12-10-in-a-first-canada-has-secretly-launched-its-own-overseas-spy-service-pm",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "In a first, Canada has secretly launched its own overseas spy service, PM Mark Carney says",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Canadá crea en secreto su propio servicio de espionaje exterior por primera vez, anuncia Mark Carney",
+  "event_summary": "El primer ministro canadiense reveló el 10 de diciembre el lanzamiento reservado de una agencia de inteligencia exterior, en una jornada marcada también por la gira internacional de Narendra Modi.",
+  "informative_summary": "El primer ministro canadiense reveló el 10 de diciembre el lanzamiento reservado de una agencia de inteligencia exterior, en una jornada marcada también por la gira internacional de Narendra Modi.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "In a first, Canada has secretly launched its own overseas spy service, PM Mark Carney says",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T00:48:00Z",
   "published_at": "2026-12-10T00:48:00Z",
-  "updated_at": "2026-12-10T00:48:00Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -144,13 +144,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_f5a10208-d5a",
+      "event_id": "f5a10208-d5ac-56c6-9dd8-1976b1d5039e",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro de Canadá, Mark Carney, reveló el jueves 10 de diciembre que su país ha puesto en marcha en secreto y por primera vez en su historia un servicio propio de espionaje en el exterior, según reporta SCMP Asia. El registro agrupa esta noticia junto a dos despachos publicados la misma fecha por Associated Press World y The Hindu International sobre la ausencia de Carney en un acto comunitario en Toronto durante la gira de cuatro naciones del primer ministro indio Narendra Modi.",
+    "Las tres cabeceras —radicadas en Hong Kong, Estados Unidos e India sin dependencia editorial compartida verificada— abordan hechos distintos dentro de la agenda diplomática y de seguridad de Ottawa. Mientras el South China Morning Post destaca el giro histórico de Canadá al dotarse de capacidad autónoma de inteligencia exterior, Associated Press y The Hindu siguen los equilibrios políticos de Carney ante la visita oficial de Modi tras las pasadas fricciones bilaterales.",
+    "La creación de un servicio de inteligencia exterior reduce la histórica dependencia de Canadá respecto a sus socios de la alianza de los Cinco Ojos y refuerza su autonomía estratégica en un entorno internacional más volátil."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

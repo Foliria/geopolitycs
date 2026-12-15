@@ -3,9 +3,9 @@
   "slug": "2026-12-10-nobel-peace-prize-winner-pillay-urges-europe-support-for-icc-facing-us-s",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Nobel de la Paz Navi Pillay insta a Europa a respaldar a la CPI frente a las sanciones de Estados Unidos",
+  "event_summary": "La jurista sudafricana pidió apoyo práctico europeo para el tribunal internacional el 10 de diciembre ante las represalias de Washington, en un flujo agrupado junto a declaraciones sobre la guerra en Sudán.",
+  "informative_summary": "La jurista sudafricana pidió apoyo práctico europeo para el tribunal internacional el 10 de diciembre ante las represalias de Washington, en un flujo agrupado junto a declaraciones sobre la guerra en Sudán.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T13:45:32Z",
   "published_at": "2026-12-10T13:45:32Z",
-  "updated_at": "2026-12-10T13:45:32Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "africa",
   "region_label": "África",
@@ -173,13 +173,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_4aca4321-ebb",
+      "event_id": "4aca4321-ebb9-5a53-95ad-f8b51177f694",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, France 24 English, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La ganadora del Premio Nobel de la Paz, Navi Pillay, instó el jueves 10 de diciembre a los países europeos a brindar respaldo práctico a la Corte Penal Internacional frente a las sanciones impuestas por Estados Unidos, según informan SCMP Asia, The New York Times y The Hindu International. El registro incluye además un reporte publicado la misma noche por France 24 English en el que el líder de las Fuerzas de Apoyo Rápido de Sudán niega su responsabilidad en una guerra que ya supera los tres años y medio.",
+    "Los cuatro medios —de Hong Kong, Estados Unidos, India y Francia sin vínculos editoriales comunes verificados— reflejan dos expedientes distintos dentro de la agenda de justicia y conflictos internacionales. Mientras SCMP, The New York Times y The Hindu convergen en el llamamiento de Pillay a Europa para blindar operativamente a la CPI ante las medidas punitivas de Washington, France 24 recoge la defensa pública del jefe paramilitar sudanés frente a las acusaciones por la prolongada guerra civil.",
+    "La petición de Pillay coloca a las capitales europeas ante la disyuntiva de sostener el funcionamiento efectivo de la Corte Penal Internacional aun a costa de profundizar sus roces jurídicos y diplomáticos con Estados Unidos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-10-uk-police-say-no-action-will-be-taken-against-four-men-arrested-near-raf",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "UK police say no action will be taken against four men arrested near RAF Fairford",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La policía británica cierra sin cargos el caso contra cuatro detenidos cerca de la base aérea RAF Fairford",
+  "event_summary": "Las autoridades del Reino Unido anunciaron el 9 de diciembre que no actuarán contra cuatro hombres arrestados junto a la base militar, en un flujo agrupado con un ataque hutí en Riad.",
+  "informative_summary": "Las autoridades del Reino Unido anunciaron el 9 de diciembre que no actuarán contra cuatro hombres arrestados junto a la base militar, en un flujo agrupado con un ataque hutí en Riad.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "UK police say no action will be taken against four men arrested near RAF Fairford",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T16:47:12Z",
   "published_at": "2026-12-09T16:47:12Z",
-  "updated_at": "2026-12-09T16:47:12Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_33757902-471",
+      "event_id": "33757902-471a-5c88-be4b-13442a6c9a97",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Guardian World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La policía del Reino Unido anunció el miércoles 9 de diciembre que no emprenderá acciones legales contra cuatro hombres que habían sido detenidos en las inmediaciones de la base aérea de RAF Fairford, según reporta Middle East Eye. El despacho aparece agrupado en el mismo registro junto a una noticia publicada horas después por The Guardian World sobre el ataque lanzado por los rebeldes hutíes contra el rascacielos Kingdom Tower en Riad, Arabia Saudita.",
+    "Los dos medios radicados en Reino Unido, sin dependencia editorial compartida verificada, informan sobre hechos ocurridos en escenarios distintos de seguridad. Middle East Eye da cuenta del cierre sin cargos del incidente policial alrededor de una instalación estratégica utilizada por fuerzas aéreas aliadas en suelo británico, mientras The Guardian documenta el alcance de los ataques hutíes sobre la capital saudí.",
+    "Ambos reportes reflejan la vigilancia permanente que mantienen tanto las autoridades europeas como las del Golfo en torno a infraestructuras militares y centros neurálgicos frente a amenazas asimétricas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

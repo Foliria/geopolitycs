@@ -3,9 +3,9 @@
   "slug": "2026-12-10-que-esta-ofreciendo-la-extrema-derecha-para-imponerse-en-europa",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Qué ofrece la extrema derecha para llegar al poder en Europa tras el hito de AfD en Alemania",
+  "event_summary": "La investidura de Ulrich Siegmund en Sajonia-Anhalt entre el 8 y el 10 de diciembre marca el primer gobierno regional ultraderechista en Alemania desde 1945 y reabre el debate sobre su avance europeo.",
+  "informative_summary": "La investidura de Ulrich Siegmund en Sajonia-Anhalt entre el 8 y el 10 de diciembre marca el primer gobierno regional ultraderechista en Alemania desde 1945 y reabre el debate sobre su avance europeo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T08:29:38Z",
   "published_at": "2026-12-08T08:29:38Z",
-  "updated_at": "2026-12-08T08:29:38Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -259,13 +259,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_68441cfc-df1",
+      "event_id": "68441cfc-df1b-52f4-bcf5-89182711861c",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, BBC Mundo, DW Español, NPR World, ABC Internacional, Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El acceso de Alternativa para Alemania al poder ejecutivo de Sajonia-Anhalt —el primero encabezado por una fuerza de extrema derecha en Alemania desde la era nazi— ha reavivado el debate sobre las ofertas políticas con las que estas formaciones buscan imponerse en Europa, según informan ABC Internacional, The New York Times, BBC Mundo, DW Español, NPR World, Euronews y Africanews entre el 8 y el 10 de diciembre. La elección y toma de posesión de Ulrich Siegmund se produjo en medio de protestas callejeras y tras haber generado amplia atención internacional.",
+    "Las siete publicaciones, procedentes de España, Estados Unidos, Reino Unido, Alemania, Francia y República del Congo sin dependencia editorial compartida verificada, cubren tanto el hecho institucional como su trasfondo continental. Mientras The New York Times, NPR, BBC Mundo, DW y Euronews documentan el momento histórico en que Siegmund rompe el aislamiento de posguerra, ABC Internacional analiza el discurso con el que la ultraderecha europea capitaliza el malestar económico y migratorio para normalizar su acceso a los gobiernos.",
+    "La caída del cordón sanitario en un estado federado alemán consolida un cambio en los equilibrios políticos europeos y anticipa mayores tensiones sobre la agenda migratoria, fiscal y de integración dentro de la Unión Europea."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

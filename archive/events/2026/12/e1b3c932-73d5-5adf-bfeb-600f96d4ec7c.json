@@ -3,9 +3,9 @@
   "slug": "2026-12-10-uniao-europeia-fecha-acordo-para-criar-euro-digital-e-reduzir-dependenci",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "União Europeia fecha acordo para criar euro digital e reduzir dependência dos EUA",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Unión Europea alcanza un acuerdo para crear el euro digital y reducir su dependencia de Estados Unidos",
+  "event_summary": "Bruselas cerró un pacto el 10 de diciembre para avanzar hacia una moneda digital europea que fortalezca su autonomía financiera, en medio de presiones inflacionarias sobre los bancos centrales.",
+  "informative_summary": "Bruselas cerró un pacto el 10 de diciembre para avanzar hacia una moneda digital europea que fortalezca su autonomía financiera, en medio de presiones inflacionarias sobre los bancos centrales.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "União Europeia fecha acordo para criar euro digital e reduzir dependência dos EUA",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T10:29:32Z",
   "published_at": "2026-12-10T10:29:32Z",
-  "updated_at": "2026-12-10T10:29:32Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -117,13 +117,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_e1b3c932-73d",
+      "event_id": "e1b3c932-73d5-5adf-bfeb-600f96d4ec7c",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Unión Europea alcanzó el jueves 10 de diciembre un acuerdo institucional para crear el euro digital con el objetivo estratégico de reducir su dependencia financiera y tecnológica respecto a Estados Unidos, según reporta G1 Mundo. En la misma jornada, DW Brasil publicó un análisis agrupado en el mismo registro sobre cómo la persistencia de la inflación mantiene bajo presión a los bancos centrales tanto en Europa como en territorio estadounidense.",
+    "Las dos redacciones vinculadas a Brasil, sin dependencia editorial compartida verificada, cubren dos dimensiones complementarias de la coyuntura monetaria occidental. G1 Mundo destaca el avance político europeo hacia una infraestructura propia de pagos digitales soberanos, mientras DW Brasil subraya las restricciones macroeconómicas y de precios que condicionan actualmente la política monetaria en ambas orillas del Atlántico.",
+    "El impulso al euro digital refleja la determinación de Bruselas por blindar su soberanía financiera frente al dominio de los operadores estadounidenses de pagos y reducir vulnerabilidades ante eventuales tensiones transatlánticas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

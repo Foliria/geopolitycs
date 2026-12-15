@@ -3,9 +3,9 @@
   "slug": "2026-12-10-ar-d8c23b233b",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "إسرائيل: ائتلاف متباين وتحديات متراكمة.. حكومة آيزنكوت المنتظرة بين تحديات الداخل وضغوط الخارج",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Una coalición heterogénea y desafíos acumulados marcan el estreno del Gobierno de Eisenkot en Israel",
+  "event_summary": "Tras derrocar a Benjamín Netanyahu el 10 de diciembre, Gadi Eisenkot conforma un gabinete con Lieberman, Lapid y Ben Horin que enfrenta fuertes tensiones internas y presiones externas.",
+  "informative_summary": "Tras derrocar a Benjamín Netanyahu el 10 de diciembre, Gadi Eisenkot conforma un gabinete con Lieberman, Lapid y Ben Horin que enfrenta fuertes tensiones internas y presiones externas.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "إسرائيل: ائتلاف متباين وتحديات متراكمة.. حكومة آيزنكوت المنتظرة بين تحديات الداخل وضغوط الخارج",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T09:07:26Z",
   "published_at": "2026-12-10T09:07:26Z",
-  "updated_at": "2026-12-10T09:07:26Z",
+  "updated_at": "2026-12-15T15:53:36Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 5_8d491071-24e",
+      "event_id": "8d491071-24ed-520f-8d43-bba090a09375",
+      "date_utc": "2026-12-15T15:53:36Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 5) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El nuevo primer ministro de Israel, Gadi Eisenkot, asume el poder tras desplazar a Benjamín Netanyahu al frente de una coalición diversa integrada por figuras como Avigdor Lieberman, Yair Lapid y Liran Avisar Ben Horin, enfrentando desde el primer día una acumulación de desafíos internos y presiones internacionales, según informan BBC Arabic y France 24 Arabic el jueves 10 de diciembre.",
+    "Los dos servicios en lengua árabe, radicados en Reino Unido y Francia sin vínculos editoriales comunes verificados, complementan la cobertura de la transición política en Jerusalén. BBC Arabic pone el acento en el desplazamiento de Netanyahu y la fragilidad estructural de una alianza gubernamental heterogénea, mientras France 24 Arabic desglosa los nombres y perfiles de los principales ministros designados en el nuevo gabinete.",
+    "La supervivencia política del Ejecutivo de Eisenkot dependerá de su habilidad para mantener cohesionados a socios con agendas divergentes mientras gestiona los frentes abiertos en Gaza, Cisjordania y la relación con Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
