@@ -24,7 +24,7 @@ CUERPO_NUEVO: |
 Primer párrafo periodístico con atribución a dos medios europeos.
 lote_02.json
 Segundo párrafo sobre las implicaciones estratégicas y económicas.
-lote_02.json
+2026-12-16-lote_01.json
 Tercer párrafo de cierre sobrio sobre las variables abiertas.
 lote_02.json
 
@@ -37,7 +37,7 @@ lote_02.json
         self.assertEqual(len(entries), 2)
         self.assertEqual(entries[0]["accion"], "REESCRIBIR")
         self.assertEqual(len(entries[0]["cuerpo_nuevo"]), 3)
-        self.assertFalse(any("lote_02.json" in p for p in entries[0]["cuerpo_nuevo"]))
+        self.assertFalse(any("lote_02.json" in p or "lote_01.json" in p for p in entries[0]["cuerpo_nuevo"]))
         self.assertEqual(entries[1]["accion"], "ARCHIVAR")
         self.assertIn("deportiva", entries[1]["motivo_archivado"])
 
@@ -47,7 +47,7 @@ lote_02.json
             "headline_nuevo": "Titular normal",
             "resumen_nuevo": "En el tablero geopolítico, cabe señalar que esto ocurrirá con certeza.",
             "cuerpo_nuevo": [
-                "La persona editora debe revisar esta nota.",
+                "La persona editora debe revisar esta nota con lote_03.json incrustado.",
                 "Segundo párrafo truncado...",
             ],
         }
@@ -56,6 +56,7 @@ lote_02.json
         self.assertIn("Clichés LLM", joined)
         self.assertIn("Fugas internas", joined)
         self.assertIn("predictivo determinista", joined)
+        self.assertIn("Chips de adjunto", joined)
         self.assertIn("elipsis truncada", joined)
 
     def test_apply_batch_updates_archive_preserves_language_routing_and_renders_clean_html(self):

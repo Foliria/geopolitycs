@@ -21,12 +21,15 @@ El workflow `.github/workflows/daily-geopolitics.yml` se ejecuta todos los días
 2. Lee **93 feeds RSS en HTTPS** distribuidos en **15 idiomas** (incluidos 28 en español y 30 en inglés, además de francés, alemán, portugués, italiano, árabe, ruso, ucraniano, chino, japonés, coreano, turco, persa e hindi) configurados en `scripts/update_news.py` (`RSS_FEEDS` y `FEED_PROFILES`), con límite de 2 MB por feed y ventana temporal adaptativa (mínimo 3 días, hasta 14 días en recuperación).
 3. Usa señales temáticas y regionales con coincidencia por límites de palabra para encontrar candidatos. La triangulación es **alta** con dos publicadores de países y orígenes distintos dentro de 48 horas, o un medio y una fuente oficial pertinente. También admite triangulación **media** cuando dos publicadores distintos del mismo país informan dentro de 48 horas y no se detecta un cable compartido; la ficha queda marcada para revisión humana. Si faltan fechas, país/origen identificable o hay una sola fuente o cable compartido, el caso queda pendiente.
 4. Aplica un máximo técnico de **45 noticias por ciclo diario** (hasta **100** en recuperación tras varios días sin fusión), priorizando el castellano y generando slugs transliterados para alfabetos no latinos.
-5. Sincroniza `archive/events/` y `data/articles.json`, genera páginas solo para artículos nuevos, valida enlaces y compila/verifica `dist/` antes de abrir o actualizar el Pull Request (`borrador-diario`) para revisión humana. No publica ni fusiona automáticamente; GitHub Pages publica después de que una persona aprueba y fusiona el PR en `main`.
+5. Sincroniza `archive/events/` y `data/articles.json`, genera páginas solo para artículos nuevos, valida enlaces y emite advertencias no bloqueantes de estilo periodístico (Etapa 9) si quedan borradores RSS pendientes.
+6. Exporta automáticamente los borradores pendientes en **lotes JSON de hasta 20 artículos** (`borradores/lotes_gemini/lote_XX.json` + `INDICE.md`) listos para procesarse con tu suscripción de Gemini (**modo sin API, costo $0**) usando [`prompts/transformacion_periodistica_v1.md`](./prompts/transformacion_periodistica_v1.md), compila/verifica `dist/` y abre o actualiza el Pull Request (`borrador-diario`) para revisión humana. No publica ni fusiona automáticamente; GitHub Pages publica después de que una persona aprueba y fusiona el PR en `main`.
 
 > **Comandos locales útiles (sin consultar RSS):**
 > - `pip install -r requirements.txt`
 > - `python -m unittest discover -s tests -v`
-> - `python scripts/validate_editorial.py`
+> - `python scripts/validate_editorial.py` (incluye auditoría no bloqueante de prosa periodística; usar `--strict-prose` para exigir cero advertencias)
+> - `python scripts/export_pending_editorial_batches.py --batch-size 20 --clean` (genera lotes de 20 borradores RSS pendientes en `borradores/lotes_gemini/`)
+> - `python scripts/apply_gemini_markdown.py borradores/lote_01_gemini.md --batch-label "Lote 1"` (valida con Etapa 9, filtra chips `lote_XX.json`, actualiza `archive/events/` con `CorrectionLog` y recompila los HTML afectados)
 > - `python scripts/build_site.py --dist` (reconstruye el índice SQLite+FTS5, renderiza las vistas Jinja2, incluida `404.html`, y ensambla el artefacto público limpio `dist/`)
 > - `python scripts/validate_archive_sync.py --dist-root dist`
 > - `python scripts/validate_navigation_and_routing.py --root dist`

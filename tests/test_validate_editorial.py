@@ -172,6 +172,53 @@ class EditorialValidationTests(unittest.TestCase):
         self.assertIn("- Feeds con error: 0.", summary)
         self.assertIn("- Artículos RSS válidos ingeridos: 120.", summary)
 
+    def test_prose_audit_detects_robotic_drafts_cliches_chips_and_ellipses(self):
+        clean_article = {
+            "slug": "clean-story",
+            "title": "Acuerdo energético bilateral entre Francia y España",
+            "excerpt": "París y Madrid firmaron un convenio de interconexión eléctrica el 14 de diciembre.",
+            "resumen_neutral": "París y Madrid firmaron un convenio de interconexión eléctrica el 14 de diciembre.",
+            "editorial_schema_version": 2,
+            "date": "2026-12-15",
+            "body": [
+                "Francia y España suscribieron un acuerdo energético el 14 de diciembre, según Reuters.",
+                "Ambos gobiernos resaltaron el impacto en la seguridad de suministro europea.",
+            ],
+        }
+        robotic_article = {
+            "slug": "robotic-story",
+            "title": "Titular RSS",
+            "excerpt": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes.",
+            "resumen_neutral": None,
+            "editorial_schema_version": 2,
+            "date": "2026-12-15",
+            "body": [
+                "Los titulares RSS enlazados de Reuters se agruparon como reportes del mismo acontecimiento.",
+                "Es una interpretación preliminar basada en metadatos RSS.",
+            ],
+        }
+        style_issue_article = {
+            "slug": "cliche-story",
+            "title": "Cumbre internacional",
+            "excerpt": "Resumen con recorte truncado...",
+            "resumen_neutral": "Resumen con recorte truncado...",
+            "editorial_schema_version": 2,
+            "date": "2026-12-15",
+            "body": [
+                "En el complejo tablero geopolítico esto ocurrirá con certeza.",
+                "Referencia filtrada lote_04.json en el texto.",
+            ],
+        }
+
+        audit = validate_editorial.audit_editorial_prose([clean_article, robotic_article, style_issue_article])
+        self.assertEqual([item["slug"] for item in audit["robotic_drafts"]], ["robotic-story"])
+        self.assertEqual([item["slug"] for item in audit["style_warnings"]], ["cliche-story"])
+        issues_blob = " | ".join(audit["style_warnings"][0]["issues"])
+        self.assertIn("clichés LLM", issues_blob)
+        self.assertIn("lenguaje determinista", issues_blob)
+        self.assertIn("chips de adjunto", issues_blob)
+        self.assertIn("truncado con elipsis", issues_blob)
+
 
 if __name__ == "__main__":
     unittest.main()
