@@ -3,9 +3,9 @@
   "slug": "2026-12-12-la-ue-acuerda-su-22o-paquete-de-sanciones-contra-rusia-con-nuevas-restri",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La UE acuerda su 22º paquete de sanciones contra Rusia con nuevas restricciones a soldados, atletas y bancos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La UE acuerda su 22.º paquete de sanciones contra Rusia con vetos a combatientes, atletas y bancos",
+  "event_summary": "Los Estados miembros de la Unión Europea aprobaron el 11 de diciembre nuevas restricciones financieras, culturales y de visados contra Moscú por la invasión de Ucrania.",
+  "informative_summary": "Los Estados miembros de la Unión Europea aprobaron el 11 de diciembre nuevas restricciones financieras, culturales y de visados contra Moscú por la invasión de Ucrania.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La UE acuerda su 22º paquete de sanciones contra Rusia con nuevas restricciones a soldados, atletas y bancos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T16:22:06Z",
   "published_at": "2026-12-11T16:22:06Z",
-  "updated_at": "2026-12-11T16:22:06Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -148,13 +148,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_2e61a8e8-ce5",
+      "event_id": "2e61a8e8-ce54-54ad-ba65-3e8162419359",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, Europa Press Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Los Estados miembros de la Unión Europea acordaron el viernes 11 de diciembre su vigesimosegundo paquete de sanciones contra Rusia por la invasión de Ucrania, según informan Europa Press Internacional, DW Español e Infobae Mundo. Las nuevas disposiciones activan prohibiciones de visado para combatientes y excombatientes rusos, endurecen el cerco sobre el sistema financiero de Moscú y amplían las restricciones a la participación rusa en competiciones deportivas y eventos culturales.",
+    "Los tres medios, de España, Alemania y Argentina, coinciden en el alcance de la decisión comunitaria tras su aprobación en Bruselas, aunque su independencia editorial de origen permanece sin verificar formalmente. Con esta ronda, los Veintisiete buscan cerrar brechas de elusión bancaria y trasladar el costo de la guerra tanto al aparato militar que regresa del frente como a la proyección pública del Estado ruso en Europa.",
+    "Mientras Washington explora treguas temporales con el Kremlin, Bruselas reafirma su propia vía de presión institucional y financiera, dejando claro que el levantamiento de sanciones seguirá condicionado a compromisos verificables en Ucrania."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

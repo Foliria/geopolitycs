@@ -3,9 +3,9 @@
   "slug": "2026-12-12-20-anos-de-guerra-contra-las-drogas-en-mexico-y-una-nueva-ofensiva-frent",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "20 años de guerra contra las drogas en México y una nueva ofensiva frente al poder de los cárteles",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "México cumple 20 años de guerra contra el narco con medio millón de muertos y una nueva ofensiva estatal",
+  "event_summary": "A dos décadas del inicio de la ofensiva militarizada en Michoacán, México acumula medio millón de homicidios y 130.000 desaparecidos mientras redefine su estrategia frente a los cárteles.",
+  "informative_summary": "A dos décadas del inicio de la ofensiva militarizada en Michoacán, México acumula medio millón de homicidios y 130.000 desaparecidos mientras redefine su estrategia frente a los cárteles.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "20 años de guerra contra las drogas en México y una nueva ofensiva frente al poder de los cárteles",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T17:57:10Z",
   "published_at": "2026-12-10T17:57:10Z",
-  "updated_at": "2026-12-10T17:57:10Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -260,13 +260,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_ea4e0433-247",
+      "event_id": "ea4e0433-2471-5c90-834e-384c53743099",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Agencia EFE, BBC Mundo, France 24 Español, EL PAÍS América, EL PAÍS Internacional, BBC Mundo América Latina, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "México cumple en diciembre de 2026 veinte años desde el inicio de la llamada guerra contra el narcotráfico, un periodo marcado por medio millón de muertos, 130.000 personas desaparecidas, la militarización de la seguridad pública y el lanzamiento de una nueva ofensiva estatal contra los cárteles, según reportan BBC Mundo, EL PAÍS América, Agencia EFE y France 24 Español. Los balances publicados entre el 10 y el 12 de diciembre revisan el recorrido iniciado hace dos décadas en Michoacán y examinan los ajustes operativos emprendidos por el actual Gobierno frente al poder territorial del crimen organizado.",
+    "La amplia cobertura internacional —que reúne medios de Reino Unido, España y Francia— converge en señalar que dos décadas de operaciones militares y cambios tácticos no lograron desmantelar las redes criminales ni frenar la violencia crónica en estados clave como Michoacán. Mientras BBC Mundo pone el foco en el saldo humano y la militarización acumulada, EL PAÍS y France 24 analizan la persistencia de las economías ilícitas y las limitaciones de las sucesivas estrategias federales.",
+    "El vigésimo aniversario del conflicto confirma que la crisis de seguridad mexicana sigue siendo un factor estructural de inestabilidad interna y un eje permanente de fricción y cooperación con Estados Unidos en materia fronteriza y de tráfico ilícito."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

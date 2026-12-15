@@ -3,9 +3,9 @@
   "slug": "2026-12-12-japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Japón despliega misiles de largo alcance en Hokkaido pese a las advertencias de Rusia y China",
+  "event_summary": "Tokio instaló el 11 de diciembre baterías de largo alcance en su isla septentrional de Hokkaido, provocando protestas inmediatas de Moscú y recelos en Pekín.",
+  "informative_summary": "Tokio instaló el 11 de diciembre baterías de largo alcance en su isla septentrional de Hokkaido, provocando protestas inmediatas de Moscú y recelos en Pekín.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T03:37:40Z",
   "published_at": "2026-12-11T03:37:40Z",
-  "updated_at": "2026-12-11T03:37:40Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -143,13 +143,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_772f4b29-52c",
+      "event_id": "772f4b29-52c8-5afd-967b-01066b7254a9",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS Internacional, Euronews Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Japón desplegó el viernes 11 de diciembre un sistema de misiles de largo alcance en la isla septentrional de Hokkaido, situada frente a las costas del Lejano Oriente ruso, pese a las protestas formales de Moscú y las advertencias de Pekín, según informan EL PAÍS Internacional, Euronews Español y El Comercio Mundo. La instalación forma parte de la revisión doctrinal con la que Tokio refuerza su capacidad de respuesta militar en el norte del archipiélago.",
+    "Las tres cabeceras —radicadas en España, Francia y Perú— coinciden en la ubicación estratégica del despliegue en Hokkaido y en la reacción hostil del Kremlin, aunque la independencia editorial entre sus fuentes primarias aún requiere verificación. El refuerzo defensivo en el extremo norte complementa el giro de seguridad japonés tras años de restricción constitucional y coloca a las islas Kuriles bajo el radio directo de nuevos vectores terrestres.",
+    "Con esta batería en Hokkaido, Japón consolida su transición hacia una disuasión activa frente a Rusia y China, elevando la tensión militar en los accesos marítimos entre el mar de Ojotsk y el Pacífico norte."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

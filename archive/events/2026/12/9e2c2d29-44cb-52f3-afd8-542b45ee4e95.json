@@ -3,9 +3,9 @@
   "slug": "2026-12-12-al-menos-dos-muertos-incluido-el-atacante-en-un-tiroteo-en-un-centro-isl",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un tiroteo en un centro islámico de Milwaukee deja al menos dos muertos, incluido el agresor",
+  "event_summary": "Un hombre armado atacó una mezquita en Milwaukee el 11 de diciembre y mató al menos a una persona antes de ser abatido por la policía local.",
+  "informative_summary": "Un hombre armado atacó una mezquita en Milwaukee el 11 de diciembre y mató al menos a una persona antes de ser abatido por la policía local.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T21:20:09Z",
   "published_at": "2026-12-11T21:20:09Z",
-  "updated_at": "2026-12-11T21:20:09Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_9e2c2d29-44c",
+      "event_id": "9e2c2d29-44cb-52f3-afd8-542b45ee4e95",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un tiroteo registrado el viernes 11 de diciembre en un centro islámico de Milwaukee, en el norte de Estados Unidos, dejó al menos dos personas muertas —incluido el atacante— y una herida, según reportan France 24 Español y El Comercio Mundo. De acuerdo con la reconstrucción policial recogida por ambos medios, el agresor abrió fuego contra el recinto religioso y mató a una persona antes de ser abatido en el lugar.",
+    "La cobertura coincide en los datos esenciales del suceso desde dos redacciones independientes de Europa y América Latina, aunque todavía falta verificación adicional sobre los móviles exactos del ataque. El incidente vuelve a poner el foco sobre la vulnerabilidad de los centros comunitarios y religiosos frente a la violencia armada interna en Estados Unidos, un fenómeno que suele alimentar debates sobre seguridad doméstica y delitos de odio.",
+    "Más allá de la conmoción local, el episodio no muestra vínculos operativos con actores estatales extranjeros, por lo que su impacto se concentra en el refuerzo policial preventivo alrededor de comunidades musulmanas en territorio estadounidense."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

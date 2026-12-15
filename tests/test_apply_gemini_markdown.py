@@ -1,0 +1,135 @@
+import tempfile
+import unittest
+from pathlib import Path
+
+from eje_global.archive.store import ArchiveStore
+from eje_global.build.renderer import SiteRenderer
+from eje_global.schemas.models import EventRecord, SourceDocument
+from scripts.apply_gemini_markdown import (
+    apply_markdown_batch,
+    parse_markdown_batch,
+    validate_entry_prose,
+)
+
+
+class ApplyGeminiMarkdownTests(unittest.TestCase):
+    def test_parses_plain_and_bullet_markdown_formats(self):
+        sample = """
+ACCION: REESCRIBIR
+EVENT_ID: 11111111-1111-5111-8111-111111111111
+SLUG: 2026-12-12-ejemplo-uno
+HEADLINE_NUEVO: Nuevo titular limpio
+RESUMEN_NUEVO: Resumen claro y directo sobre un acuerdo bilateral.
+CUERPO_NUEVO: |
+Primer párrafo periodístico con atribución a dos medios europeos.
+Segundo párrafo sobre las implicaciones estratégicas y económicas.
+Tercer párrafo de cierre sobrio sobre las variables abiertas.
+
+- **ACCION:** `ARCHIVAR`
+- **EVENT_ID:** `22222222-2222-5222-8222-222222222222`
+- **SLUG:** `2026-12-12-ejemplo-dos`
+- **MOTIVO_ARCHIVADO:** Nota deportiva sin vínculo geopolítico.
+"""
+        entries = parse_markdown_batch(sample)
+        self.assertEqual(len(entries), 2)
+        self.assertEqual(entries[0]["accion"], "REESCRIBIR")
+        self.assertEqual(len(entries[0]["cuerpo_nuevo"]), 3)
+        self.assertEqual(entries[1]["accion"], "ARCHIVAR")
+        self.assertIn("deportiva", entries[1]["motivo_archivado"])
+
+    def test_blocks_llm_cliches_and_internal_leaks(self):
+        bad = {
+            "accion": "REESCRIBIR",
+            "headline_nuevo": "Titular normal",
+            "resumen_nuevo": "En el tablero geopolítico, cabe señalar que esto ocurrirá con certeza.",
+            "cuerpo_nuevo": [
+                "La persona editora debe revisar esta nota.",
+                "Segundo párrafo truncado...",
+            ],
+        }
+        issues = validate_entry_prose(bad)
+        joined = " ".join(issues)
+        self.assertIn("Clichés LLM", joined)
+        self.assertIn("Fugas internas", joined)
+        self.assertIn("predictivo determinista", joined)
+        self.assertIn("elipsis truncada", joined)
+
+    def test_apply_batch_updates_archive_preserves_language_routing_and_renders_clean_html(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            archive_dir = tmp / "archive"
+            store = ArchiveStore(archive_dir)
+            store.ensure_dirs()
+
+            ev = EventRecord(
+                event_id="33333333-3333-5333-8333-333333333333",
+                slug="2026-12-12-fr-test-story",
+                schema_version=2,
+                editorial_status="published",
+                headline="Titre original en français",
+                event_summary="Lectura editorial de los reportes enlazados.",
+                original_language="fr",
+                route_to_global=True,
+                event_date="2026-12-12",
+                captured_at="2026-12-12T00:00:00Z",
+                published_at="2026-12-12T00:00:00Z",
+                updated_at="2026-12-12T00:00:00Z",
+                primary_region="global",
+                region_label="Agenda global",
+                regions=["global"],
+                sources=[
+                    SourceDocument(
+                        source_id="src_1",
+                        publisher_name="Le Monde",
+                        url="https://example.org/fr",
+                        original_title="Titre original en français",
+                    )
+                ],
+                body=["Texto robótico original."],
+                selection_reason="Se propone para revisión por su posible vínculo.",
+                legacy_analysis_lenses={
+                    "realista": "Plantilla realista",
+                    "liberal": "Plantilla liberal",
+                    "sintesis": "Plantilla síntesis",
+                },
+            )
+            store.save_event(ev)
+
+            md = """
+ACCION: REESCRIBIR
+EVENT_ID: 33333333-3333-5333-8333-333333333333
+SLUG: 2026-12-12-fr-test-story
+HEADLINE_NUEVO: El Senado aprueba una prórroga presupuestaria provisional
+RESUMEN_NUEVO: La votación nocturna evita el cierre administrativo antes de Navidad.
+CUERPO_NUEVO: |
+El Senado aprobó en la madrugada una financiación transitoria, según reporta Le Monde.
+La medida garantiza el funcionamiento de las agencias federales durante el cierre del año.
+"""
+            report = apply_markdown_batch(
+                md,
+                batch_label="test_lote",
+                archive_dir=archive_dir,
+                root=tmp,
+                articles_json=tmp / "data" / "articles.json",
+                render=True,
+            )
+            self.assertEqual(report["validation_errors"], [])
+            self.assertEqual(report["rewritten"], ["2026-12-12-fr-test-story"])
+
+            saved = store.load_event_by_id(ev.event_id)
+            assert saved is not None
+            self.assertEqual(saved.original_language, "fr")
+            self.assertTrue(saved.route_to_global)
+            self.assertEqual(saved.original_headline, "Titre original en français")
+            self.assertEqual(saved.informative_summary, "La votación nocturna evita el cierre administrativo antes de Navidad.")
+            self.assertTrue(saved.corrections)
+
+            html_page = (tmp / "articulos" / "2026-12-12-fr-test-story.html").read_text(encoding="utf-8")
+            self.assertIn("El Senado aprobó en la madrugada", html_page)
+            self.assertNotIn("el contenido automatizado parte de titulares y metadatos RSS", html_page)
+            self.assertNotIn("Dos lentes de análisis", html_page)
+            self.assertNotIn("Razón de selección", html_page)
+
+
+if __name__ == "__main__":
+    unittest.main()

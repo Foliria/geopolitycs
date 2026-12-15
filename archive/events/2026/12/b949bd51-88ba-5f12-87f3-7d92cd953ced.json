@@ -3,9 +3,9 @@
   "slug": "2026-12-12-ar-1a0d6199b4",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Putin acepta dos treguas navideñas en Ucrania y Zelenski espera que abran paso a una paz duradera",
+  "event_summary": "Rusia y Ucrania expresaron su disposición a un alto el fuego festivo mediado por Donald Trump entre el 11 y el 12 de diciembre, con la expectativa de Kiev de impulsar negociaciones de fondo.",
+  "informative_summary": "Rusia y Ucrania expresaron su disposición a un alto el fuego festivo mediado por Donald Trump entre el 11 y el 12 de diciembre, con la expectativa de Kiev de impulsar negociaciones de fondo.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T21:45:03Z",
   "published_at": "2026-12-11T21:45:03Z",
-  "updated_at": "2026-12-11T21:45:03Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_b949bd51-88b",
+      "event_id": "b949bd51-88ba-5f12-87f3-7d92cd953ced",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Vladímir Putin aceptó establecer dos treguas en Ucrania durante las festividades de fin de año y el presidente ucraniano, Volodímir Zelenski, expresó su esperanza de que la iniciativa abra el camino hacia una paz duradera, tras la mediación de Donald Trump reportada entre el 11 y el 12 de diciembre por BBC Arabic y France 24 Arabic.",
+    "Las dos redacciones en lengua árabe, radicadas en Reino Unido y Francia, coinciden en destacar tanto el papel intermediario de la Casa Blanca como el contraste entre la aceptación táctica del Kremlin y la expectativa política expresada por Kiev. Mientras Moscú se limita a avalar pausas acotadas a los días festivos, el liderazgo ucraniano intenta proyectar el cese temporal como un primer escalón hacia un arreglo negociado más amplio.",
+    "La mediación estadounidense logra un gesto de desescalada simbólica en fechas navideñas, aunque la distancia entre una tregua limitada y un acuerdo de paz estable sigue condicionada por las exigencias territoriales y de seguridad de ambas partes."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

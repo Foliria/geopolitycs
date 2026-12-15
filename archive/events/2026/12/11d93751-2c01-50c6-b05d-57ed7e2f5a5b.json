@@ -3,9 +3,9 @@
   "slug": "2026-12-12-trump-anuncia-dos-treguas-navidenas-entre-rusia-y-ucrania-y-un-intercamb",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un canje de 3.400 prisioneros",
+  "event_summary": "El presidente estadounidense aseguró que Vladímir Putin aceptó dos altos el fuego festivos y un intercambio masivo de detenidos con Kiev, pese a nuevas advertencias rusas sobre Kaliningrado.",
+  "informative_summary": "El presidente estadounidense aseguró que Vladímir Putin aceptó dos altos el fuego festivos y un intercambio masivo de detenidos con Kiev, pese a nuevas advertencias rusas sobre Kaliningrado.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T19:00:00Z",
   "published_at": "2026-12-11T19:00:00Z",
-  "updated_at": "2026-12-11T19:00:00Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -171,13 +171,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_11d93751-2c0",
+      "event_id": "11d93751-2c01-50c6-b05d-57ed7e2f5a5b",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, El Tiempo Mundo, El Mundo Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump anunció el viernes 11 de diciembre que Vladímir Putin aceptó establecer dos treguas navideñas en la guerra contra Ucrania —una para fin de año y otra por la Navidad ortodoxa— junto con un intercambio de 3.400 prisioneros, según informan DW Español, El Tiempo Mundo y El Mundo Internacional. En paralelo, Infobae Mundo recoge desde la madrugada del sábado una advertencia del propio mandatario ruso prometiendo medidas severas si fuerzas ucranianas atacan el enclave de Kaliningrado.",
+    "Las cuatro publicaciones, procedentes de Alemania, España, Colombia y Argentina, muestran dos planos simultáneos de la misma negociación. Mientras tres medios se centran en el anuncio diplomático realizado desde Washington sobre la pausa temporal y el canje de más de tres mil cautivos, el reporte de Infobae subraya que el Kremlin mantiene intactas sus líneas rojas de disuasión militar mientras negocia gestos humanitarios acotados en el calendario.",
+    "La tregua festiva y el intercambio de prisioneros abren una ventana táctica para reducir la fricción inmediata en el frente, pero la persistencia de amenazas cruzadas demuestra que ni Moscú ni Kiev renuncian a la presión militar como palanca de negociación."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-12-el-argentino-que-dirige-la-agencia-de-control-nuclear-califica-la-guerra",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El argentino que dirige la agencia de control nuclear califica la guerra con Irán de \"pérdida de tiempo\" pero el organismo desmintió la declaración",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Polémica por una frase atribuida a Rafael Grossi sobre la guerra con Irán que el OIEA desmintió",
+  "event_summary": "El organismo nuclear de la ONU rechazó el 11 de diciembre que su director general hubiera calificado de \"pérdida de tiempo\" el conflicto con Irán en una entrevista.",
+  "informative_summary": "El organismo nuclear de la ONU rechazó el 11 de diciembre que su director general hubiera calificado de \"pérdida de tiempo\" el conflicto con Irán en una entrevista.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El argentino que dirige la agencia de control nuclear califica la guerra con Irán de \"pérdida de tiempo\" pero el organismo desmintió la declaración",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T15:06:44Z",
   "published_at": "2026-12-11T15:06:44Z",
-  "updated_at": "2026-12-11T15:06:44Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_e59acce8-1fd",
+      "event_id": "e59acce8-1fd7-5f74-9321-3f8c22f10b94",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Clarín Mundo, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Organismo Internacional de Energía Atómica salió a desmentir el viernes 11 de diciembre unas declaraciones atribuidas a su director general, el diplomático argentino Rafael Grossi, en las que supuestamente calificaba la guerra con Irán como una \"pérdida de tiempo\", según reportan Clarín Mundo y La Nación Mundo. La controversia surgió tras la difusión de una pieza de The New York Times sobre el impacto real de las operaciones militares en el programa nuclear iraní.",
+    "Ambos diarios argentinos cubren el episodio desde ángulos complementarios dentro de las mismas 48 horas, aunque sin independencia editorial verificada entre sus fuentes primarias. Clarín recoge la atribución inicial de la frase y la rectificación inmediata del organismo, mientras La Nación subraya el ruido diplomático generado alrededor de Grossi en un momento sensible para la verificación nuclear en Oriente Medio y para sus propias aspiraciones dentro del sistema de Naciones Unidas.",
+    "La rápida desmentida del OIEA evidencia hasta qué punto el organismo intenta preservar su neutralidad técnica frente a Washington y Teherán para no perder acceso a las inspecciones sobre el terreno."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

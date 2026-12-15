@@ -3,9 +3,9 @@
   "slug": "2026-12-12-cayetana-alvarez-de-toledo-da-las-primeras-senales-de-un-giro-de-fondo-e",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cayetana Álvarez de Toledo da las primeras señales de un giro de fondo en la política exterior de España",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cayetana Álvarez de Toledo viaja a Venezuela y anticipa un giro en la política exterior española",
+  "event_summary": "La diputada del Partido Popular se reunió con María Corina Machado en Caracas el 11 de diciembre y delineó las prioridades exteriores de un eventual gobierno de Feijóo.",
+  "informative_summary": "La diputada del Partido Popular se reunió con María Corina Machado en Caracas el 11 de diciembre y delineó las prioridades exteriores de un eventual gobierno de Feijóo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Cayetana Álvarez de Toledo da las primeras señales de un giro de fondo en la política exterior de España",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T15:49:58Z",
   "published_at": "2026-12-11T15:49:58Z",
-  "updated_at": "2026-12-11T15:49:58Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_14b5082c-6f9",
+      "event_id": "14b5082c-6f9d-5dee-b053-598648fc2555",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de 20minutos Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La diputada del Partido Popular español Cayetana Álvarez de Toledo viajó a Venezuela el viernes 11 de diciembre para reunirse con la dirigente opositora María Corina Machado, anticipando un posible giro en la política exterior de España, según informan 20minutos Internacional y La Nación Mundo. Durante la visita, la parlamentaria trazó las líneas maestras que seguiría un eventual Ejecutivo encabezado por Alberto Núñez Feijóo en sus relaciones atlánticas y hemisféricas.",
+    "El contraste entre los titulares de Madrid y Buenos Aires permite reconstruir tanto el hecho diplomático del encuentro en Caracas como su lectura política. Mientras 20minutos destaca el desplazamiento y la reunión con Machado, La Nación enfatiza que el proyecto exterior del PP pasa por recomponer los lazos con Estados Unidos e Israel, reforzar el respaldo a Ucrania y presionar por elecciones libres en Venezuela frente al rumbo del actual Gobierno de Pedro Sánchez.",
+    "El viaje funciona como una señal anticipada hacia Washington, Tel Aviv y la oposición venezolana de que una alternancia política en Madrid reordenaría las alianzas exteriores de España."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

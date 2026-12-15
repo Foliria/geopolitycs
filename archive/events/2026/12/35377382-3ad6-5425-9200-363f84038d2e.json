@@ -3,9 +3,9 @@
   "slug": "2026-12-12-el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Gobierno de Milei impide entrar a Argentina y deporta a un diputado español",
+  "event_summary": "Las autoridades argentinas rechazaron en frontera el 11 de diciembre al parlamentario español Enrique Santiago, provocando un nuevo roce político entre Buenos Aires y Madrid.",
+  "informative_summary": "Las autoridades argentinas rechazaron en frontera el 11 de diciembre al parlamentario español Enrique Santiago, provocando un nuevo roce político entre Buenos Aires y Madrid.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T09:30:00Z",
   "published_at": "2026-12-11T09:30:00Z",
-  "updated_at": "2026-12-11T09:30:00Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_35377382-3ad",
+      "event_id": "35377382-3ad6-5425-9200-363f84038d2e",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS América, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Javier Milei impidió el viernes 11 de diciembre el ingreso a Argentina de un diputado español y ordenó su deportación, según informan EL PAÍS América y La Nación Mundo. El parlamentario, dirigente del Partido Comunista de España y aliado de la coalición gobernante de Pedro Sánchez, fue retenido al arribar al país antes de poder participar en actividades políticas locales.",
+    "Ambos periódicos, publicados en España y Argentina dentro de la misma jornada, confirman el rechazo migratorio aunque presentan énfasis distintos sobre su alcance político. EL PAÍS subraya la medida de expulsión ejecutada por la Administración Milei y las denuncias de motivación ideológica, mientras La Nación encuadra el episodio dentro de la abierta confrontación política entre la Casa Rosada y los socios parlamentarios del Ejecutivo español.",
+    "La deportación traslada las disputas ideológicas entre Madrid y Buenos Aires al terreno del control fronterizo, profundizando el deterioro institucional de una relación bilateral ya marcada por sucesivas crisis diplomáticas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

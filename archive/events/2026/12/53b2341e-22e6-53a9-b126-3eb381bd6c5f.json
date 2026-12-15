@@ -3,9 +3,9 @@
   "slug": "2026-12-12-el-regimen-de-iran-declaro-otro-feriado-para-ahorrar-energia-ante-la-cri",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Irán declara un nuevo feriado para ahorrar energía ante la crisis provocada por el conflicto regional",
+  "event_summary": "Las autoridades iraníes decretaron el 11 de diciembre otra jornada no laborable para contener el consumo energético tras el desgaste provocado por el conflicto con EE. UU. e Israel.",
+  "informative_summary": "Las autoridades iraníes decretaron el 11 de diciembre otra jornada no laborable para contener el consumo energético tras el desgaste provocado por el conflicto con EE. UU. e Israel.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T12:21:45Z",
   "published_at": "2026-12-11T12:21:45Z",
-  "updated_at": "2026-12-11T12:21:45Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_53b2341e-22e",
+      "event_id": "53b2341e-22e6-53a9-b126-3eb381bd6c5f",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de 20minutos Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Irán declaró el viernes 11 de diciembre un nuevo día feriado con el objetivo de reducir el consumo energético en medio de la crisis de suministro provocada por la confrontación con Estados Unidos e Israel, según reporta Infobae Mundo. En la misma jornada, 20minutos Internacional publicó declaraciones de Donald Trump celebrando la salida del poder de Benjamín Netanyahu en Israel, un reporte agrupado en el mismo flujo pero centrado en otro frente de la crisis regional.",
+    "La lectura de ambas fuentes muestra que solo el despacho de Infobae aborda directamente la emergencia energética interna en Teherán, mientras el medio español recoge las repercusiones políticas en Washington y Jerusalén. El cierre administrativo en Irán refleja la presión acumulada sobre sus redes de gas y electricidad tras los daños bélicos y las sanciones externas, obligando a racionar la demanda doméstica en pleno invierno.",
+    "La necesidad de paralizar la actividad pública para ahorrar combustible expone la vulnerabilidad de la infraestructura energética iraní y limita el margen económico de Teherán para sostener una guerra prolongada."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

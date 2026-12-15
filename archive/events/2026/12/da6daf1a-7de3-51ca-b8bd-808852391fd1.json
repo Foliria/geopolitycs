@@ -3,9 +3,9 @@
   "slug": "2026-12-12-congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Congreso de Estados Unidos aprueba los fondos para evitar el cierre del Gobierno federal",
+  "event_summary": "El legislativo estadounidense sancionó el 12 de diciembre la partida presupuestaria de emergencia que impide la paralización administrativa en Washington.",
+  "informative_summary": "El legislativo estadounidense sancionó el 12 de diciembre la partida presupuestaria de emergencia que impide la paralización administrativa en Washington.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-12T02:16:44Z",
   "published_at": "2026-12-12T02:16:44Z",
-  "updated_at": "2026-12-12T02:16:44Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -106,13 +106,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_da6daf1a-7de",
+      "event_id": "da6daf1a-7de3-51ca-b8bd-808852391fd1",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Congreso de Estados Unidos aprobó el sábado 12 de diciembre los fondos necesarios para impedir el cierre del Gobierno federal, según reportan ANSA Mondo y La Repubblica Esteri. Con el aval definitivo en el Capitolio, Washington desactiva la amenaza de suspensión administrativa antes del receso de fin de año.",
+    "La agencia italiana y el diario romano publicaron el despacho con apenas un minuto de diferencia en la madrugada europea, lo que refleja una coincidencia informativa inmediata aunque sin independencia editorial verificada entre ambas cabeceras. El acuerdo legislativo demuestra que, pese a la polarización interna en Washington, ambas cámaras optaron por evitar el costo político y operativo de un cierre gubernamental en diciembre.",
+    "La continuidad presupuestaria garantiza el funcionamiento regular de las agencias federales estadounidenses en el corto plazo, trasladando la disputa fiscal al próximo ciclo legislativo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

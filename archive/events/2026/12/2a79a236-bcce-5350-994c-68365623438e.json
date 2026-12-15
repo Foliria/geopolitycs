@@ -3,9 +3,9 @@
   "slug": "2026-12-12-haiti-incertidumbre-sobre-la-operacion-salvadorena-en-su-lucha-contra-la",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Crece la incertidumbre sobre la operación militar salvadoreña contra las pandillas en Haití",
+  "event_summary": "Mientras Nayib Bukele exhibió tácticas de sus tropas en Carrefour el 10 de diciembre, reportes desde la región advierten dudas sobre el alcance real de la misión en Haití.",
+  "informative_summary": "Mientras Nayib Bukele exhibió tácticas de sus tropas en Carrefour el 10 de diciembre, reportes desde la región advierten dudas sobre el alcance real de la misión en Haití.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T16:01:51Z",
   "published_at": "2026-12-10T16:01:51Z",
-  "updated_at": "2026-12-10T16:01:51Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_2a79a236-bcc",
+      "event_id": "2a79a236-bcce-5350-994c-68365623438e",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Español, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La intervención de fuerzas salvadoreñas contra las bandas armadas en Haití atraviesa un momento de incertidumbre operativa y política, incluso después de que el presidente Nayib Bukele exhibiera las nuevas tácticas de sus tropas en Carrefour, epicentro de la ofensiva cerca de Puerto Príncipe, según informan La Nación Mundo y RFI Español entre el 10 y el 11 de diciembre.",
+    "Los dos medios, con redacciones en Argentina y Francia, reflejan el contraste entre la escenificación oficial del despliegue y las dudas sobre su sostenibilidad sobre el terreno. Mientras La Nación recoge la difusión de las maniobras salvadoreñas en Carrefour como muestra de proyección exterior de San Salvador, RFI Español subraya los interrogantes en torno al alcance efectivo de la operación frente a unas pandillas que siguen controlando amplias zonas de la capital haitiana.",
+    "El despliegue permite a El Salvador proyectarse como exportador regional de doctrina de seguridad, pero la fragilidad institucional de Haití mantiene abierta la duda sobre si una intervención externa acotada puede consolidar el control territorial a mediano plazo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
