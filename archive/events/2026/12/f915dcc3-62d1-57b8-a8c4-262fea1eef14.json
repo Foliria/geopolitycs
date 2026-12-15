@@ -3,9 +3,9 @@
   "slug": "2026-12-05-syrias-sharaa-says-israel-walked-away-from-deals-at-the-last-moment",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Syria's Sharaa says Israel walked away from deals 'at the last moment'",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El líder sirio Al Sharaa acusa a Israel de retirarse de acuerdos en el último momento mientras Irán fija condiciones en Doha",
+  "event_summary": "El dirigente sirio denunció el 5 de diciembre el fracaso de pactos de última hora con Israel, en una jornada en que Teherán defendió su posición en el Foro de Doha y exigió aceptar sus demandas.",
+  "informative_summary": "El dirigente sirio denunció el 5 de diciembre el fracaso de pactos de última hora con Israel, en una jornada en que Teherán defendió su posición en el Foro de Doha y exigió aceptar sus demandas.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Syria's Sharaa says Israel walked away from deals 'at the last moment'",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2020-08-20T18:32:38Z",
   "published_at": "2020-08-20T18:32:38Z",
-  "updated_at": "2020-08-20T18:32:38Z",
+  "updated_at": "2026-12-15T16:45:04Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -304,13 +304,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 9_f915dcc3-62d",
+      "event_id": "f915dcc3-62d1-57b8-a8c4-262fea1eef14",
+      "date_utc": "2026-12-15T16:45:04Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 9) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Reuters World, Associated Press World, Foreign Policy, Euronews, The Hindu International, Al Jazeera, Middle East Eye, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El dirigente sirio Ahmed al Sharaa aseguró el sábado 5 de diciembre que Israel se retiró \"en el último momento\" de los acuerdos negociados entre ambas partes, según el titular principal de este registro, que agrupa además intervenciones del canciller iraní Abás Araqchi en el Foro de Doha afirmando que la guerra ha fortalecido a Teherán y que está dispuesto a dialogar si Estados Unidos acepta sus exigencias, reportadas por Euronews, Middle East Eye y Al Jazeera.",
+    "Las ocho fuentes vinculadas —entre ellas Reuters World, Associated Press World, Foreign Policy, The Hindu International y Africanews, sin dependencia editorial compartida verificada— retratan un Oriente Medio atravesado por múltiples negociaciones bloqueadas. Mientras los despachos de Doha documentan la postura desafiante de la diplomacia iraní y el desplazamiento de inversiones energéticas del Golfo para cubrir riesgos bélicos, otros enlaces del flujo recogen el siniestro de un F-16 estadounidense en Ormuz y las gestiones fiscales en el Senado de Washington.",
+    "La denuncia de Al Sharaa sobre el repliegue israelí de última hora refleja la extrema desconfianza entre los actores de Oriente Medio y la dificultad para consolidar compromisos bilaterales estables en la región."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

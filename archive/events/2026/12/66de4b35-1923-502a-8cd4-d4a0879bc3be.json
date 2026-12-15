@@ -3,9 +3,9 @@
   "slug": "2026-12-05-its-time-to-settle-with-russia",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "It’s Time to Settle With Russia",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Crece el debate sobre negociar con Rusia mientras Londres cifra en más de 600.000 los muertos rusos en Ucrania",
+  "event_summary": "Análisis divulgados hasta el 5 de diciembre plantean buscar un acuerdo con Moscú en medio de reportes de inteligencia británica sobre las bajas rusas, ataques en Járkov y fricciones diplomáticas con Europa.",
+  "informative_summary": "Análisis divulgados hasta el 5 de diciembre plantean buscar un acuerdo con Moscú en medio de reportes de inteligencia británica sobre las bajas rusas, ataques en Járkov y fricciones diplomáticas con Europa.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "It’s Time to Settle With Russia",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-11-23T09:00:00Z",
   "published_at": "2026-11-23T09:00:00Z",
-  "updated_at": "2026-11-23T09:00:00Z",
+  "updated_at": "2026-12-15T16:45:04Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -358,13 +358,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 9_66de4b35-192",
+      "event_id": "66de4b35-1923-502a-8cd4-d4a0879bc3be",
+      "date_utc": "2026-12-15T16:45:04Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 9) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, France 24 English, Foreign Affairs, Foreign Policy, The Guardian World, Euronews, The Moscow Times, Meduza, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El debate estratégico sobre la necesidad de alcanzar un arreglo negociado con Rusia gana espacio en publicaciones internacionales mientras el jefe de los servicios de inteligencia británicos cifra en más de 600.000 los soldados rusos muertos desde el inicio de la invasión de Ucrania, según reportan Foreign Affairs, Associated Press World y SCMP Asia hasta el sábado 5 de diciembre. En la misma jornada, el Kremlin pidió a los países europeos aclarar su postura sobre las conversaciones de paz, al tiempo que nuevos bombardeos golpearon Járkov y una presa clave en Ucrania, según informan The Moscow Times, The Guardian World y The Hindu International.",
+    "Las diez publicaciones agrupadas —con redacciones en Estados Unidos, Reino Unido, Francia, Bélgica, Letonia, Hong Kong e India sin vínculos editoriales comunes verificados— reflejan la tensión simultánea entre el desgaste bélico y la guerra informativa. Además del frente militar y de los daños causados por un ataque ruso junto a la embajada alemana en Kiev recogidos por Foreign Policy, France 24 English y Meduza documentan el choque diplomático tras la difusión de una falsa transcripción atribuida a Emmanuel Macron y Andy Burnham, mientras Euronews recoge los movimientos de Turquía y Siria en seguridad regional.",
+    "La convergencia de bajas masivas, presión sobre infraestructura energética ucraniana y operaciones de desinformación contra capitales europeas confirma que cualquier salida negociada con Moscú estará condicionada por la correlación de fuerzas sobre el terreno."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-05-who-and-costa-rica-preview-technology-pooling-initiative-to-ensure-acces",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "WHO and Costa Rica preview technology pooling initiative to ensure access to COVID-19 health products for all",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cumbre del Mercosur en Montevideo abre con Lula y Milei en la misma mesa entre advertencias sobre acuerdos bilaterales",
+  "event_summary": "Pese al titular de archivo sobre la OMS y Costa Rica, las fuentes actuales agrupadas reportan la apertura de la cumbre del Mercosur el 4 de diciembre y crisis de seguridad en Pakistán y Sudán del Sur.",
+  "informative_summary": "Pese al titular de archivo sobre la OMS y Costa Rica, las fuentes actuales agrupadas reportan la apertura de la cumbre del Mercosur el 4 de diciembre y crisis de seguridad en Pakistán y Sudán del Sur.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "WHO and Costa Rica preview technology pooling initiative to ensure access to COVID-19 health products for all",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2018-06-02T02:24:07Z",
   "published_at": "2018-06-02T02:24:07Z",
-  "updated_at": "2018-06-02T02:24:07Z",
+  "updated_at": "2026-12-15T16:45:04Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -406,13 +406,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 9_f64950b1-542",
+      "event_id": "f64950b1-542b-5082-b6c8-2df78bb32e01",
+      "date_utc": "2026-12-15T16:45:04Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 9) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Reuters World, OMS Noticias, MercoPress, Foreign Policy, Euronews, SCMP Asia, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La cumbre del Mercosur se inauguró en Montevideo con los presidentes Luiz Inácio Lula da Silva y Javier Milei sentados en la misma mesa y con una advertencia del mandatario brasileño contra la negociación de acuerdos comerciales independientes por parte de los socios del bloque, según informan MercoPress y Euronews el viernes 4 de diciembre. Aunque el registro conserva un encabezado histórico de la OMS y Costa Rica sobre acceso tecnológico sanitario, la cobertura reciente agrupa despachos internacionales ocurridos entre el 2 y el 5 de diciembre.",
+    "Las ocho fuentes vinculadas —radicadas en Uruguay, Francia, Hong Kong, India, Estados Unidos y República del Congo sin vínculos editoriales comunes verificados— muestran además crisis paralelas en otras regiones. SCMP Asia reporta el desenlace mortal de un secuestro minero en Pakistán con ocho rehenes fallecidos, Foreign Policy analiza el despliegue militar pakistaní en Arabia Saudita, The Hindu recoge el pedido de Bangladés a India sobre el tratado del río Ganges y Africanews alerta sobre la crisis humanitaria en Sudán del Sur.",
+    "En el plano sudamericano, el encuentro cara a cara entre Lula y Milei en Montevideo pone a prueba la supervivencia de la unión aduanera del Mercosur frente a las presiones por flexibilizar su política comercial externa."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

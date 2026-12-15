@@ -3,9 +3,9 @@
   "slug": "2026-12-05-naturalised-emirati-to-succeed-guterres-algerian-daily-calls-nusseibehs",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "'Naturalised Emirati to succeed Guterres?': Algerian daily calls Nusseibeh's UN bid 'height of cynicism'",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un diario argelino tilda de \"colmo del cinismo\" la candidatura de la emiratí Lana Nusseibeh para suceder a Guterres",
+  "event_summary": "La prensa de Argelia cuestionó el 5 de diciembre la aspiración de la diplomática emiratí a la Secretaría General de la ONU, en un flujo agrupado con reportes sobre China, Japón y tierras raras.",
+  "informative_summary": "La prensa de Argelia cuestionó el 5 de diciembre la aspiración de la diplomática emiratí a la Secretaría General de la ONU, en un flujo agrupado con reportes sobre China, Japón y tierras raras.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "'Naturalised Emirati to succeed Guterres?': Algerian daily calls Nusseibeh's UN bid 'height of cynicism'",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2025-03-22T07:00:00Z",
   "published_at": "2025-03-22T07:00:00Z",
-  "updated_at": "2025-03-22T07:00:00Z",
+  "updated_at": "2026-12-15T16:45:04Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -152,13 +152,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 9_de7857dc-903",
+      "event_id": "de7857dc-9039-5c31-bbfc-81b7db86f879",
+      "date_utc": "2026-12-15T16:45:04Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 9) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Reuters World, The Diplomat, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un diario argelino calificó como el \"colmo del cinismo\" la candidatura de la diplomática emiratí naturalizada Lana Nusseibeh para suceder a António Guterres al frente de la Secretaría General de Naciones Unidas, según reporta Middle East Eye el sábado 5 de diciembre. El registro agrupa este despacho junto a dos informaciones asiáticas publicadas por The Diplomat sobre el posible deshielo entre China y Japón tras la cumbre APEC de Shenzhen y por Reuters World sobre restricciones chinas de tierras raras hacia Estados Unidos.",
+    "Las tres publicaciones —con sedes en Reino Unido y Estados Unidos sin vínculos editoriales comunes verificados— abordan escenarios geopolíticos distintos dentro de la competencia internacional. Middle East Eye recoge las fricciones políticas en el mundo árabe alrededor de la sucesión en la cúpula de la ONU, mientras The Diplomat y Reuters se centran en los equilibrios comerciales y de recursos críticos entre Pekín, Tokio y Washington.",
+    "La controversia suscitada en Argelia anticipa que la carrera por relevar a Guterres enfrentará fuertes divisiones regionales sobre la legitimidad y los alineamientos diplomáticos de los candidatos en Oriente Medio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
