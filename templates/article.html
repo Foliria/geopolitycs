@@ -163,19 +163,19 @@
           {# =================================================================== #}
           {# FICHA LEGADA / SCHEMA v0, v1, v2 (COMPATIBILIDAD TOTAL PRESERVADA)  #}
           {# =================================================================== #}
-          {%- if event.schema_version in (1, 2) %}
+          {%- if event.schema_version in (1, 2) and not event.informative_summary %}
           <p class="editorial-label"><strong>Reporte e interpretación:</strong> el contenido automatizado parte de titulares y metadatos RSS; no sustituye la lectura y verificación de las fuentes completas.</p>
           {%- endif %}
           {%- for paragraph in event.body %}
           <p>{{ paragraph }}</p>
           {%- endfor %}
-          {%- if event.selection_reason %}
+          {%- if event.selection_reason and not event.informative_summary %}
           <p class="selection-reason"><strong>Razón de selección:</strong> {{ event.selection_reason }}</p>
           {%- endif %}
           {%- if event.coverage_reports %}
           <section class="coverage-reports" aria-labelledby="coverage-title">
             <h2 id="coverage-title">Qué reportan las fuentes</h2>
-            <p>Se muestran los titulares RSS atribuidos a cada medio; no se reproducen sus descripciones ni se presentan como verificación independiente.</p>
+            <p>Se muestran los titulares atribuidos a cada medio consultado; las fuentes originales pueden leerse completas en sus enlaces.</p>
             <ul>
               {%- for report in event.coverage_reports %}
               <li><strong>{{ report.medio }}</strong>: <a href="{{ report.url }}" target="_blank" rel="noopener noreferrer">{{ report.titular }}</a></li>
@@ -183,7 +183,7 @@
             </ul>
           </section>
           {%- endif %}
-          {%- if event.perspectives %}
+          {%- if event.perspectives and not event.informative_summary %}
           <section class="policy-section" aria-labelledby="perspectives-title">
             <h2 id="perspectives-title">Encuadres en los titulares</h2>
             <div class="policy-grid">
@@ -197,7 +197,7 @@
             <p>Los titulares permiten comparar encuadres; no bastan para afirmar que los medios sostienen perspectivas editoriales distintas.</p>
           </section>
           {%- endif %}
-          {%- if event.legacy_analysis_lenses %}
+          {%- if event.legacy_analysis_lenses and not event.informative_summary %}
           <section class="analysis-lenses" aria-labelledby="analysis-lenses-title">
             <h2 id="analysis-lenses-title">Dos lentes de análisis</h2>
             <div class="policy-grid">

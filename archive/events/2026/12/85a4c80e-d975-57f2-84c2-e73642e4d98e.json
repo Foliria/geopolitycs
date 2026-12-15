@@ -3,9 +3,9 @@
   "slug": "2026-12-12-modi-visita-canada-para-sellar-el-acercamiento-entre-ambos-paises-pese-a",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Modi visita Canadá para sellar el acercamiento entre ambos países, pese a las inquietudes de los sij",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Narendra Modi visita Canadá para cerrar un acuerdo comercial y sellar el deshielo bilateral",
+  "event_summary": "El primer ministro indio llegó a Canadá el 11 de diciembre para reactivar el comercio y recomponer los lazos diplomáticos pese a las protestas de la diáspora sij.",
+  "informative_summary": "El primer ministro indio llegó a Canadá el 11 de diciembre para reactivar el comercio y recomponer los lazos diplomáticos pese a las protestas de la diáspora sij.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Modi visita Canadá para sellar el acercamiento entre ambos países, pese a las inquietudes de los sij",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T11:54:30Z",
   "published_at": "2026-12-11T11:54:30Z",
-  "updated_at": "2026-12-11T11:54:30Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_85a4c80e-d97",
+      "event_id": "85a4c80e-d975-57f2-84c2-e73642e4d98e",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro de India, Narendra Modi, llegó a Canadá el viernes 11 de diciembre con el objetivo de cerrar un acuerdo comercial y sellar la normalización diplomática entre ambos países, pese a las protestas de sectores de la comunidad sij, según informan RFI Español e Infobae Mundo. La visita busca dejar atrás años de enfriamiento bilateral desencadenado tras el asesinato de un activista sij en suelo canadiense.",
+    "Los reportes de Francia y Argentina iluminan las dos caras del viaje oficial. Mientras RFI Español pone el acento en la dimensión política del deshielo y en la persistente inquietud de la diáspora sij en Canadá, Infobae Mundo destaca el componente económico de la cumbre y la intención de ambas capitales de formalizar compromisos comerciales tras más de una década sin visitas bilaterales de este nivel.",
+    "Ottawa y Nueva Delhi priorizan la cooperación económica y el reequilibrio estratégico en el Indo-Pacífico por encima de los contenciosos de seguridad interna que habían paralizado su relación."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

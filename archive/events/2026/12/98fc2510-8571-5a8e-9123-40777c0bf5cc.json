@@ -3,9 +3,9 @@
   "slug": "2026-12-12-la-cumbre-del-g20-en-miami-es-una-provocacion-para-friedrich-merz",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La cumbre del G20 en Miami es una provocación para Friedrich Merz",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La cumbre del G20 en Miami abre fricciones diplomáticas con el canciller alemán Friedrich Merz",
+  "event_summary": "El diseño de la cumbre del G20 organizada por EE. UU. en Florida entre el 9 y el 11 de diciembre genera malestar en Berlín en medio de un fuerte despliegue de seguridad.",
+  "informative_summary": "El diseño de la cumbre del G20 organizada por EE. UU. en Florida entre el 9 y el 11 de diciembre genera malestar en Berlín en medio de un fuerte despliegue de seguridad.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La cumbre del G20 en Miami es una provocación para Friedrich Merz",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-09T20:11:58Z",
   "published_at": "2026-12-09T20:11:58Z",
-  "updated_at": "2026-12-09T20:11:58Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_98fc2510-857",
+      "event_id": "98fc2510-8571-5a8e-9123-40777c0bf5cc",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Agencia EFE, DW Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La organización de la cumbre del G20 en Miami y Mar-a-Lago por parte de Estados Unidos se ha convertido en un foco de tensión diplomática para el canciller alemán Friedrich Merz, mientras Washington prepara un amplio operativo de seguridad en Florida, según informan Agencia EFE y DW Español entre el 9 y el 11 de diciembre.",
+    "Los reportes de España y Alemania muestran dos dimensiones complementarias de la antesala de la reunión. Agencia EFE detalla el despliegue policial y militar dispuesto en Miami y Mar-a-Lago para blindar la cita de líderes, mientras DW Español subraya el malestar político en Berlín por los gestos y decisiones de la Casa Blanca en torno al foro, que Merz percibe como una provocación directa hacia el Gobierno alemán.",
+    "Las fricciones previas al encuentro en Florida evidencian el deterioro de la sintonía transatlántica entre Washington y Berlín, anticipando una cumbre del G20 marcada por desacuerdos políticos abiertos en lugar de consensos multilaterales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

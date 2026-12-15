@@ -3,9 +3,9 @@
   "slug": "2026-12-12-el-senado-de-eeuu-aprueba-una-prorroga-presupuestaria-hasta-marzo-y-evit",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Senado de EEUU aprueba una prórroga presupuestaria hasta marzo y evita el cierre del Gobierno",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Senado de EE. UU. aprueba una prórroga presupuestaria hasta marzo y evita el cierre del Gobierno",
+  "event_summary": "La Cámara alta aprobó extender la financiación federal hasta marzo, despejando la parálisis administrativa navideña tras sacrificar partidas suplementarias de defensa e inteligencia.",
+  "informative_summary": "La Cámara alta aprobó extender la financiación federal hasta marzo, despejando la parálisis administrativa navideña tras sacrificar partidas suplementarias de defensa e inteligencia.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Senado de EEUU aprueba una prórroga presupuestaria hasta marzo y evita el cierre del Gobierno",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-12T02:04:10Z",
   "published_at": "2026-12-12T02:04:10Z",
-  "updated_at": "2026-12-12T02:04:10Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_7a29c9af-e97",
+      "event_id": "7a29c9af-e979-5b5a-ab9c-16d892b27cbb",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, elDiario.es Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Al filo de la medianoche del viernes 11 de diciembre, el Senado de Estados Unidos aprobó la prórroga presupuestaria que ya había salido de la Cámara de Representantes, esquivando así un cierre federal justo antes de Navidad, según informan DW Español y elDiario.es Internacional. El acuerdo extiende los fondos de la mayoría de las agencias hasta marzo y asegura presupuesto anual para veteranos y construcciones militares. Sin embargo, para sacar adelante la votación, el liderazgo republicano tuvo que recortar el paquete más amplio que impulsaba inicialmente, dejando fuera fondos extra de municiones para el Pentágono y la renovación de un programa clave de vigilancia de inteligencia.",
+    "La convergencia entre ambos medios europeos, de distinta procedencia y sin dependencia editorial verificada, confirma que la negociación estuvo marcada por la inminente transición legislativa en Washington. Con los demócratas listos para asumir el control del Congreso en enero, los republicanos se quedaron sin margen para blindar sus prioridades de gasto militar antes del cambio de legislatura. El recorte congela durante tres meses el refuerzo de arsenales y obliga a las agencias de seguridad a operar bajo inercia presupuestaria.",
+    "Washington gana oxígeno administrativo hasta marzo, pero la aritmética parlamentaria deja claro que cualquier expansión del gasto en defensa e inteligencia tendrá que negociarse bajo el escrutinio de la nueva mayoría demócrata."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

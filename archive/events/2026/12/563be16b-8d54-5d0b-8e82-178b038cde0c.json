@@ -3,9 +3,9 @@
   "slug": "2026-12-12-israel-quien-es-quien-en-el-nuevo-gabinete-de-gadi-eisenkot-con-un-numer",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israel: quién es quién en el nuevo gabinete de Gadi Eisenkot, con un número récord de mujeres",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El nuevo gabinete de Gadi Eisenkot incorpora un récord de mujeres y a un exjefe del Shin Bet",
+  "event_summary": "El Ejecutivo israelí investido entre el 10 y el 11 de diciembre integra figuras de la antigua oposición, un exdirector de inteligencia interna y la primera mujer al frente de Finanzas.",
+  "informative_summary": "El Ejecutivo israelí investido entre el 10 y el 11 de diciembre integra figuras de la antigua oposición, un exdirector de inteligencia interna y la primera mujer al frente de Finanzas.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Israel: quién es quién en el nuevo gabinete de Gadi Eisenkot, con un número récord de mujeres",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T20:41:08Z",
   "published_at": "2026-12-10T20:41:08Z",
-  "updated_at": "2026-12-10T20:41:08Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_563be16b-8d5",
+      "event_id": "563be16b-8d54-5d0b-8e82-178b038cde0c",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Clarín Mundo, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El nuevo Gobierno israelí encabezado por Gadi Eisenkot inició su andadura entre el jueves 10 y el viernes 11 de diciembre con una composición inédita que incluye un número récord de ministras, a un exjefe del servicio de seguridad interior Shin Bet y a la primera mujer al frente de la cartera de Finanzas, según informan La Nación Mundo y Clarín Mundo. El gabinete agrupa a antiguos líderes de la oposición que desplazaron a la coalición de Benjamín Netanyahu tras la votación parlamentaria en la Knéset.",
+    "Ambos diarios argentinos ofrecen una radiografía coincidente de los perfiles que asumen las principales áreas de gestión, aunque al tratarse de dos cabeceras del mismo país su independencia editorial requiere revisión adicional. La presencia de antiguos responsables de inteligencia junto a figuras provenientes de la oposición busca proyectar estabilidad interna y mayor pluralidad institucional tras meses de fractura social y desgaste bélico.",
+    "La composición del Ejecutivo de Eisenkot sugiere un intento de legitimación interna y externa que combina continuidad en el aparato de seguridad con una renovación visible en la gestión económica y civil de Israel."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

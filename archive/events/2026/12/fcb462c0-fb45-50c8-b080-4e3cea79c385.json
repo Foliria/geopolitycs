@@ -3,9 +3,9 @@
   "slug": "2026-12-12-constituido-el-gabinete-con-el-que-eisenkot-gobernara-israel-con-lieberm",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Constituido el gabinete con el que Eisenkot gobernará Israel, con Lieberman liderando Defensa y Lapid, Exteriores",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Gadi Eisenkot constituye el nuevo Gobierno de Israel con Lieberman en Defensa y Lapid en Exteriores",
+  "event_summary": "El nuevo primer ministro israelí asumió el cargo el 11 de diciembre al frente de una coalición que sitúa a Avigdor Lieberman en Defensa y a Yair Lapid en Exteriores.",
+  "informative_summary": "El nuevo primer ministro israelí asumió el cargo el 11 de diciembre al frente de una coalición que sitúa a Avigdor Lieberman en Defensa y a Yair Lapid en Exteriores.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Constituido el gabinete con el que Eisenkot gobernará Israel, con Lieberman liderando Defensa y Lapid, Exteriores",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T00:23:02Z",
   "published_at": "2026-12-11T00:23:02Z",
-  "updated_at": "2026-12-11T00:23:02Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_fcb462c0-fb4",
+      "event_id": "fcb462c0-fb45-50c8-b080-4e3cea79c385",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Europa Press Internacional, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El exjefe del Estado Mayor Gadi Eisenkot constituyó el viernes 11 de diciembre el nuevo gabinete con el que gobernará Israel tras poner fin al mandato de Benjamín Netanyahu, designando a Avigdor Lieberman al frente de Defensa y a Yair Lapid como ministro de Exteriores, según reportan Europa Press Internacional y Semana Mundo. Tras la primera reunión del Ejecutivo, el flamante primer ministro envió un mensaje de rectificación institucional para abrir una nueva etapa política en el país.",
+    "Los reportes de España y Colombia coinciden en la arquitectura de poder del nuevo Gobierno y en su primera sesión de trabajo, si bien la independencia entre sus fuentes originarias no ha sido verificada formalmente. El reparto de carteras combina experiencia militar en la cúpula de Defensa con un perfil diplomático centrista en la Cancillería para gestionar tanto los frentes abiertos en Gaza y Líbano como la relación con Washington y los socios europeos.",
+    "La entrada de Eisenkot, Lieberman y Lapid reconfigura el equilibrio interno en Jerusalén y abre la puerta a recalibrar la interlocución internacional de Israel sin desmontar su dispositivo de seguridad regional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

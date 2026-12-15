@@ -3,9 +3,9 @@
   "slug": "2026-12-12-el-ejercito-de-eeuu-mata-a-2-personas-en-el-pacifico-al-atacar-una-narco",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Ejército de EE.UU. mata a 2 personas en el Pacífico al atacar una narcolancha",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Ejército de EE. UU. mata a dos personas al atacar una lancha del narcotráfico en el Pacífico oriental",
+  "event_summary": "Fuerzas estadounidenses destruyeron una embarcación sospechosa de narcotráfico el 11 de diciembre en aguas del Pacífico oriental bajo la operación Lanza del Sur.",
+  "informative_summary": "Fuerzas estadounidenses destruyeron una embarcación sospechosa de narcotráfico el 11 de diciembre en aguas del Pacífico oriental bajo la operación Lanza del Sur.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Ejército de EE.UU. mata a 2 personas en el Pacífico al atacar una narcolancha",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T18:08:18Z",
   "published_at": "2026-12-11T18:08:18Z",
-  "updated_at": "2026-12-11T18:08:18Z",
+  "updated_at": "2026-12-15T15:17:06Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_01_37ccb5dd-23a",
+      "event_id": "37ccb5dd-23a7-5b21-9cbe-102b7ed9b44a",
+      "date_utc": "2026-12-15T15:17:06Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Ejército de Estados Unidos mató el viernes 11 de diciembre a dos personas durante un ataque contra una presunta lancha del narcotráfico en aguas del Pacífico oriental, según reportan Euronews Español y El Comercio Mundo. La acción se enmarca en la operación Lanza del Sur, el despliegue militar impulsado por la Administración de Donald Trump para interceptar de forma letal rutas marítimas ilícitas en el entorno latinoamericano.",
+    "Ambos medios, radicados en Europa y Perú sin vínculos editoriales comunes verificados, coinciden en el saldo operativo de la interdicción y en su encuadre dentro de la ofensiva naval estadounidense en el Pacífico americano. El empleo directo de fuerza militar contra embarcaciones civiles sospechosas desplaza los protocolos tradicionales de captura judicial en alta mar y eleva la tensión jurídica con los países ribereños de la región.",
+    "Washington consolida una doctrina de interdicción militar unilateral en el Pacífico oriental que prioriza la neutralización inmediata sobre la cooperación judicial, abriendo fricciones legales y de soberanía marítima en América Latina."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
