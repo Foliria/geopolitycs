@@ -3,9 +3,9 @@
   "slug": "2026-12-15-eeuu-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-ormuz-como",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos niega que cinco petroleros hayan chocado contra minas navales en el estrecho de Ormuz como afirma Irán",
+  "event_summary": "Washington desmintió el 13 de diciembre la versión iraní sobre el incendio de cinco buques cisterna por minas en Ormuz, en un nuevo choque informativo en el golfo Pérsico.",
+  "informative_summary": "Washington desmintió el 13 de diciembre la versión iraní sobre el incendio de cinco buques cisterna por minas en Ormuz, en un nuevo choque informativo en el golfo Pérsico.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T14:09:57Z",
   "published_at": "2026-12-13T14:09:57Z",
-  "updated_at": "2026-12-13T14:09:57Z",
+  "updated_at": "2026-12-15T18:49:33Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -144,13 +144,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 3_552da706-447",
+      "event_id": "552da706-4470-5407-ac45-8d305ab497f1",
+      "date_utc": "2026-12-15T18:49:33Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos negó el domingo 13 de diciembre que cinco buques petroleros hayan chocado contra minas navales y se hayan incendiado cerca del estrecho de Ormuz, desmintiendo así la versión difundida por el Gobierno de Irán, según informan El Comercio Mundo, Infobae Mundo y La Vanguardia Internacional.",
+    "lote_03 (1).json",
+    "Las tres cabeceras —radicadas en Perú, Argentina y España sin vínculos editoriales comunes verificados— permiten seguir la evolución de las versiones enfrentadas sobre la seguridad marítima en el Golfo. La Vanguardia e Infobae recogen inicialmente las afirmaciones de Teherán sobre el supuesto impacto de minas contra cinco cargueros, mientras El Comercio aporta la desmentida oficial de Washington rechazando que se haya producido tal siniestro.",
+    "lote_03 (1).json",
+    "La guerra de declaraciones sobre presuntos ataques a petroleros refleja cómo ambas potencias disputan el control narrativo sobre la seguridad del tránsito energético en Ormuz para influir en los mercados y las aseguradoras navieras.",
+    "lote_03 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

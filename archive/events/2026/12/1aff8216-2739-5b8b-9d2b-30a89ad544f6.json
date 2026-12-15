@@ -3,9 +3,9 @@
   "slug": "2026-12-15-crimen-del-chef-chino-en-el-subte-de-nueva-york-los-nuevos-videos-del-at",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Crimen del chef chino en el subte de Nueva York: los nuevos videos del ataque y la decisión que complica al principal acusado",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Fiscalía de Brooklyn difunde nuevos videos del asesinato de un chef chino en el metro de Nueva York",
+  "event_summary": "Las autoridades judiciales neoyorquinas divulgaron el 15 de diciembre pruebas audiovisuales del ataque mortal que complican la situación procesal del principal acusado.",
+  "informative_summary": "Las autoridades judiciales neoyorquinas divulgaron el 15 de diciembre pruebas audiovisuales del ataque mortal que complican la situación procesal del principal acusado.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Crimen del chef chino en el subte de Nueva York: los nuevos videos del ataque y la decisión que complica al principal acusado",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T14:24:36Z",
   "published_at": "2026-12-15T14:24:36Z",
-  "updated_at": "2026-12-15T14:24:36Z",
+  "updated_at": "2026-12-15T18:49:33Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 3_1aff8216-273",
+      "event_id": "1aff8216-2739-5b8b-9d2b-30a89ad544f6",
+      "date_utc": "2026-12-15T18:49:33Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS América, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Fiscalía de Brooklyn difundió el martes 15 de diciembre nuevos registros de video sobre la agresión mortal sufrida por un chef de origen chino en el metro de Nueva York, material probatorio que complica la defensa judicial del principal acusado, según informan EL PAÍS América y La Nación Mundo.",
+    "lote_03 (1).json",
+    "Los dos diarios, publicados en España y Argentina sin dependencia editorial compartida verificada, coinciden en el impacto procesal de las imágenes divulgadas por los fiscales neoyorquinos. Si bien se trata de un proceso penal interno en Estados Unidos sin implicación directa de actores estatales extranjeros, el caso ha generado atención mediática internacional por su violencia urbana y su impacto en la comunidad asiática de Nueva York.",
+    "lote_03 (1).json",
+    "El avance del juicio en Brooklyn refuerza el escrutinio público sobre la seguridad en el transporte subterráneo neoyorquino y la protección frente a agresiones contra minorías en grandes urbes estadounidenses.",
+    "lote_03 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

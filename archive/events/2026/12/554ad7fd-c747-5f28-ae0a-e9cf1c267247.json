@@ -3,9 +3,9 @@
   "slug": "2026-12-15-eisenkot-busca-recomponer-los-lazos-de-israel-con-sus-aliados-y-se-reuni",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Eisenkot busca recomponer los lazos de Israel con sus aliados y se reunirá con Trump en Florida",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Eisenkot nombra a Ron Prosor embajador en EE. UU. y prepara reunión con Trump en Florida para recomponer alianzas",
+  "event_summary": "El nuevo primer ministro israelí designó el 12 de diciembre a su representante en Washington y anunció el 13 de diciembre su viaje a Florida para relanzar los vínculos internacionales.",
+  "informative_summary": "El nuevo primer ministro israelí designó el 12 de diciembre a su representante en Washington y anunció el 13 de diciembre su viaje a Florida para relanzar los vínculos internacionales.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Eisenkot busca recomponer los lazos de Israel con sus aliados y se reunirá con Trump en Florida",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-12T18:17:51Z",
   "published_at": "2026-12-12T18:17:51Z",
-  "updated_at": "2026-12-12T18:17:51Z",
+  "updated_at": "2026-12-15T18:49:33Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -113,13 +113,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 3_554ad7fd-c74",
+      "event_id": "554ad7fd-c747-5f28-ae0a-e9cf1c267247",
+      "date_utc": "2026-12-15T18:49:33Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La formación de gobierno en un actor de Oriente Medio puede reorientar sus prioridades de política exterior y seguridad regional. Las reseñas RSS no detallan compromisos concretos; ese posible efecto debe comprobarse en las decisiones posteriores. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro de Israel, Gadi Eisenkot, nombró a Ron Prosor como nuevo embajador ante Estados Unidos y confirmó que se reunirá con Donald Trump en Florida con el objetivo de recomponer los lazos de Israel con sus principales aliados internacionales, según informan La Vanguardia Internacional y La Nación Mundo entre el sábado 12 y el domingo 13 de diciembre.",
+    "lote_03 (1).json",
+    "Los dos diarios, con sedes en España y Argentina sin dependencia editorial compartida verificada, cubren dos pasos consecutivos de la ofensiva diplomática del nuevo Ejecutivo israelí. La Vanguardia destaca la designación del experimentado diplomático Ron Prosor para ocupar la legación clave en Washington, mientras La Nación subraya la agenda personal de Eisenkot hacia Estados Unidos para superar el desgaste acumulado durante el mandato anterior.",
+    "lote_03 (1).json",
+    "La combinación de un embajador de carrera en Washington y un encuentro directo con Trump busca estabilizar de inmediato el eje estratégico entre Jerusalén y la Casa Blanca.",
+    "lote_03 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

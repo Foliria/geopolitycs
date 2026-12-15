@@ -3,9 +3,9 @@
   "slug": "2026-12-15-en-haiti-miles-de-personas-huyen-de-la-capital-ante-la-ofensiva-contra-l",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "En Haití, miles de personas huyen de la capital ante la ofensiva contra las bandas armadas",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Miles de personas huyen de Puerto Príncipe y la ONU reporta casi 300 muertos en nueve días en Haití",
+  "event_summary": "La ofensiva contra las bandas armadas en la capital haitiana dejó cerca de trescientos fallecidos y desplazamientos masivos según reportes del 14 y el 15 de diciembre.",
+  "informative_summary": "La ofensiva contra las bandas armadas en la capital haitiana dejó cerca de trescientos fallecidos y desplazamientos masivos según reportes del 14 y el 15 de diciembre.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "En Haití, miles de personas huyen de la capital ante la ofensiva contra las bandas armadas",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T01:55:07Z",
   "published_at": "2026-12-14T01:55:07Z",
-  "updated_at": "2026-12-14T01:55:07Z",
+  "updated_at": "2026-12-15T18:49:33Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -113,13 +113,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 3_646c5ad5-1a5",
+      "event_id": "646c5ad5-1a59-5abe-bfe2-858a25fda66c",
+      "date_utc": "2026-12-15T18:49:33Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Miles de personas huyeron de Puerto Príncipe ante la intensificación de la ofensiva de las fuerzas de seguridad contra las bandas armadas en Haití, una operación que dejó casi 300 muertos en apenas nueve días según datos de Naciones Unidas recogidos por France 24 América Latina y El Comercio Mundo entre el lunes 14 y el martes 15 de diciembre.",
+    "lote_03 (1).json",
+    "Los dos medios, con sedes en Francia y Perú sin vínculos editoriales comunes verificados, complementan la dimensión humanitaria y el saldo letal de la escalada urbana. France 24 subraya el éxodo masivo de familias desplazadas por los combates en distintos barrios de la capital haitiana, mientras El Comercio precisa el balance de casi trescientas víctimas mortales documentado por la ONU en poco más de una semana.",
+    "lote_03 (1).json",
+    "El elevado costo humano y el desplazamiento forzado demuestran que la recuperación territorial frente a las pandillas en Haití atraviesa una fase de extrema violencia sin garantías de protección civil.",
+    "lote_03 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

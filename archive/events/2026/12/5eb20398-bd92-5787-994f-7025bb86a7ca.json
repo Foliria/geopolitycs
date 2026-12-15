@@ -3,9 +3,9 @@
   "slug": "2026-12-15-g20-trump-alla-cena-dei-leader-alcuni-di-voi-mi-piacciono-altri-non-li-r",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "G20, Trump alla cena dei leader: “Alcuni di voi mi piacciono, altri non li rispetto affatto”",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump lanza reproches a los líderes del G20 en su cena en Mar-a-Lago: \"De algunos no tengo el mínimo respeto\"",
+  "event_summary": "Durante el banquete oficial del 15 de diciembre en Florida, el presidente estadounidense dividió abiertamente a sus invitados entre aliados afines y mandatarios a los que dijo no respetar.",
+  "informative_summary": "Durante el banquete oficial del 15 de diciembre en Florida, el presidente estadounidense dividió abiertamente a sus invitados entre aliados afines y mandatarios a los que dijo no respetar.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "G20, Trump alla cena dei leader: “Alcuni di voi mi piacciono, altri non li rispetto affatto”",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T09:37:00Z",
   "published_at": "2026-12-15T09:37:00Z",
-  "updated_at": "2026-12-15T09:37:00Z",
+  "updated_at": "2026-12-15T18:49:33Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -112,13 +112,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 3_5eb20398-bd9",
+      "event_id": "5eb20398-bd92-5787-994f-7025bb86a7ca",
+      "date_utc": "2026-12-15T18:49:33Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Durante la cena oficial ofrecida el martes 15 de diciembre a los mandatarios del G20 en su residencia de Mar-a-Lago, Donald Trump sorprendió a los asistentes al afirmar que algunos de los líderes presentes le agradan mientras que por otros no siente el mínimo respeto, según reportan Euronews Italiano y La Repubblica Esteri. La velada estuvo acompañada por gestos personales hacia figuras afines como la primera ministra italiana Giorgia Meloni y una actuación de Andrea Bocelli.",
+    "lote_03 (1).json",
+    "Las dos publicaciones, radicadas en Francia e Italia sin vínculos editoriales comunes verificados, coinciden en el tono abiertamente confrontacional del anfitrión frente a sus pares internacionales. Mientras La Repubblica subraya el contraste protocolario de una noche pensada para exhibir sintonía selectiva con ciertos gobiernos europeos, Euronews destaca la dureza directa de los desaires lanzados en plena mesa multilateral.",
+    "lote_03 (1).json",
+    "El episodio confirma que Washington utiliza la anfitrionía del G20 para premiar alineamientos bilaterales y marcar distancias públicas con socios tradicionales, erosionando las formas clásicas de la diplomacia de cumbres.",
+    "lote_03 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

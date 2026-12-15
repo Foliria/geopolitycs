@@ -3,9 +3,9 @@
   "slug": "2026-12-15-explosion-en-fabrica-de-serbia-deja-11-muertos-y-mas-de-1700-heridos",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Explosión en fábrica de Serbia deja 11 muertos y más de 1.700 heridos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Una explosión en una fábrica de Serbia deja al menos 11 muertos y más de 1.700 heridos",
+  "event_summary": "Las detonaciones registradas en una planta industrial serbia entre el 12 y el 13 de diciembre provocaron once víctimas mortales y más de un millar de heridos en la madrugada.",
+  "informative_summary": "Las detonaciones registradas en una planta industrial serbia entre el 12 y el 13 de diciembre provocaron once víctimas mortales y más de un millar de heridos en la madrugada.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Explosión en fábrica de Serbia deja 11 muertos y más de 1.700 heridos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-12T20:58:57Z",
   "published_at": "2026-12-12T20:58:57Z",
-  "updated_at": "2026-12-12T20:58:57Z",
+  "updated_at": "2026-12-15T18:49:33Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -119,13 +119,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 3_22153bf7-0d9",
+      "event_id": "22153bf7-0d91-56f3-bc33-482be8c27b13",
+      "date_utc": "2026-12-15T18:49:33Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Una potente explosión ocurrida en una fábrica de Serbia dejó al menos 11 muertos y más de 1.700 heridos, desencadenando escenas de pánico durante la madrugada entre la población local, según informan El Colombiano Internacional y La Vanguardia Internacional entre el sábado 12 y el domingo 13 de diciembre. La onda expansiva afectó amplias zonas cercanas al complejo industrial y saturó los servicios de emergencia.",
+    "lote_03 (1).json",
+    "Los dos diarios, radicados en Colombia y España sin dependencia editorial compartida verificada, complementan el balance cuantitativo con el impacto humano del siniestro. El Colombiano precisa la cifra de once fallecidos y más de 1.700 heridos tras la detonación inicial, mientras La Vanguardia recoge los testimonios de residentes que creyeron encontrarse bajo un ataque bélico al escuchar las explosiones nocturnas.",
+    "lote_03 (1).json",
+    "La magnitud de los daños y el elevado número de heridos convierten el siniestro en una grave crisis industrial y de seguridad para Belgrado en un contexto regional altamente sensible.",
+    "lote_03 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

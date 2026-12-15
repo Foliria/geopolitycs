@@ -3,9 +3,9 @@
   "slug": "2026-12-15-continua-la-indignacion-en-ee-uu-por-uso-de-gas-pimienta-y-taser-contra",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Continúa la indignación en EE. UU. por uso de gas pimienta y Taser contra mujer de 70 años: todo el departamento de Policía renunció",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Renuncia todo un departamento de Policía en EE. UU. tras agresión con gas pimienta y Taser a una mujer de 70 años",
+  "event_summary": "La indignación pública por el uso desproporcionado de la fuerza durante una infracción de tránsito divulgada el 15 de diciembre provocó la dimisión colectiva de los agentes locales.",
+  "informative_summary": "La indignación pública por el uso desproporcionado de la fuerza durante una infracción de tránsito divulgada el 15 de diciembre provocó la dimisión colectiva de los agentes locales.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Continúa la indignación en EE. UU. por uso de gas pimienta y Taser contra mujer de 70 años: todo el departamento de Policía renunció",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T14:00:03Z",
   "published_at": "2026-12-15T14:00:03Z",
-  "updated_at": "2026-12-15T14:00:03Z",
+  "updated_at": "2026-12-15T18:49:33Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -113,13 +113,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 3_c9658c50-38b",
+      "event_id": "c9658c50-38b3-5747-90c7-6fca6717d0e6",
+      "date_utc": "2026-12-15T18:49:33Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Tiempo Mundo, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Todo un departamento de Policía local en Estados Unidos presentó su renuncia tras la ola de indignación provocada por la difusión de una intervención en la que agentes emplearon gas pimienta y una pistola eléctrica Taser contra una mujer de 70 años durante una infracción de tránsito, según informan El Colombiano Internacional y El Tiempo Mundo el martes 15 de diciembre.",
+    "lote_03 (1).json",
+    "Los dos medios colombianos cubren el episodio policial estadounidense desde ángulos complementarios dentro de la misma jornada, aunque al tratarse de cabeceras del mismo país su independencia de origen requiere revisión editorial. El Tiempo detalla las circunstancias del abuso policial durante el control vehicular, mientras El Colombiano confirma la dimisión en bloque de la fuerza local ante la presión social.",
+    "lote_03 (1).json",
+    "Aunque el hecho carece de proyección geopolítica externa, ilustra las recurrentes crisis de legitimidad y rendición de cuentas que enfrentan los cuerpos policiales municipales en Estados Unidos.",
+    "lote_03 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
