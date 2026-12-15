@@ -1,0 +1,858 @@
+{
+  "lote": 6,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 20,
+  "instruccion_breve": "Lote 6 de 10 (20 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "81be0b82-a1e4-5dc5-a5db-1759e4945b5e",
+      "slug": "2026-12-10-canada-unveils-new-north-star-foreign-policy-plan-to-reduce-reliance-on",
+      "event_date": "2026-12-10",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, The Guardian World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_ed58196d854f",
+          "medio": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObjh1YjVTT3ZBQXJYRkoybHBqYmxaOGRxdVF4UnJkRG51MXB3OWg4NWdMaWVVUWlSVndGUnhmVmVVVk5BdWlnaXdKY0dEcElEMThpMmFsU3IxQWFWZDI3UUEyWDlSZWhqM3NKU2l1b1VwbjVTVkZ4R1lHVHN0STBfLTNISC1fdHdyRERHaDhqRkJSbWdNR2RWYnRwYy1hZzhiSmc4dno4LWxEVndGLWQwb29Ed1ZiU2x1eVBDVkFZRVN2ZFBhQlNYNWdoMNIBywFBVV95cUxPc0d3OUJ2RDBaTmIyTlZfOC1MNkNYanNEanVsSEI2MUNjX2pTS3ZIZTNybWZlcGdpMEFfU29HclJHOVZQUXlfTUFxUTBXeDJCa2p5a2ZaRTNSWmpMSUU0WmM1c0JBRjZXUWh4NHBJLVBNMTR3U01Sc1VLOXB3RVhJcWtSMzg4TTBXTE4yTWpQbnBuWXp1OU4wZXBHYWt4Y00waFEySVVvM2ExT0RlTnpUNXN2ejdfYllmWkN2YkJfc2lRczgwcnprRHVKVQ?oc=5",
+          "original_title": "Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years - South China Morning Post",
+          "published_at": "2026-12-09T15:34:43Z"
+        },
+        {
+          "source_id": "src_d71347bca21a",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+          "original_title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+          "published_at": "2026-12-09T19:04:07Z"
+        },
+        {
+          "source_id": "src_46c89feaa83b",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years",
+          "original_title": "Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years",
+          "published_at": "2026-12-09T15:34:43Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "40a20fbe-525f-569b-be28-d29d91f5244e",
+      "slug": "2026-12-10-israele-proteste-della-destra-contro-il-governo-eisenkot-sostenuto-dai-p",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "it",
+      "route_to_global": true,
+      "headline": "Israele, proteste della destra contro il governo Eisenkot sostenuto dai partiti arabi",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_32f42de85bc3",
+          "medio": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/10/knesset-eisenkot-presenta-il-programma-riforma-della-giustizia-e-piano-per-gaza",
+          "original_title": "Eisenkot è il nuovo primo ministro israeliano, la Knesset vota la fiducia: fuori Netanyahu",
+          "published_at": "2026-12-10T17:18:18Z"
+        },
+        {
+          "source_id": "src_b8be1be92bd5",
+          "medio": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+          "original_title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
+          "published_at": "2026-12-10T21:15:05Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "17ba29c9-04f7-58c0-a7ec-20953e87c1a9",
+      "slug": "2026-12-10-uk-a2a18481c6",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "uk",
+      "route_to_global": true,
+      "headline": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_c38a4342db5a",
+          "medio": "BBC Ukrainian",
+          "url": "https://www.bbc.com/ukrainian/articles/cq62pr1gkv7do?at_medium=RSS&at_campaign=rss",
+          "original_title": "\"Вони не хочуть перемоги України\". Як Зеленський дедалі різкіше критикує політику Трампа",
+          "published_at": "2026-12-09T14:35:00Z"
+        },
+        {
+          "source_id": "src_3dfb3bbddc52",
+          "medio": "DW Ukrainian",
+          "url": "https://www.dw.com/uk/рубіо-назвав-невдячною-заяву-зеленського-про-позицію-сша/a-80185205?maca=ukr-rss-ukr-all-1496-xml-mrss",
+          "original_title": "Рубіо назвав \"невдячною\" заяву Зеленського про позицію США",
+          "published_at": "2026-12-09T19:59:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "75b20fa6-4e62-5d8e-a3d3-c13e6a44bde0",
+      "slug": "2026-12-10-iran-shuts-government-offices-and-businesses-to-save-fuel-as-war-strains",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, The Guardian World, Euronews, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_839e1a6b3d20",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+          "original_title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+          "published_at": "2026-12-09T16:46:34Z"
+        },
+        {
+          "source_id": "src_7462f04a9ff7",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+          "original_title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+          "published_at": "2026-12-09T12:32:30Z"
+        },
+        {
+          "source_id": "src_5b7289370765",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/tehran-residents-react-as-iran-shuts-schools-and-banks-to-save-fuel",
+          "original_title": "Tehran residents react as Iran shuts schools and banks to save fuel",
+          "published_at": "2026-12-09T15:45:51Z"
+        },
+        {
+          "source_id": "src_34deb24a93e4",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies",
+          "original_title": "Iran shuts government to conserve fuel as war strains energy supplies",
+          "published_at": "2026-12-09T12:31:40Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "2c352e53-3d97-53df-a503-bbd53e009de1",
+      "slug": "2026-12-10-coca-cola-2026",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "ru",
+      "route_to_global": true,
+      "headline": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_40f65c9ff08e",
+          "medio": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/10/rossiya-naraschivaet-voennuyu-gruppirovku-v-kaliningrade-zayavil-zelenskiy",
+          "original_title": "Россия наращивает военную группировку в Калининграде, заявил Зеленский",
+          "published_at": "2026-12-10T15:38:44Z"
+        },
+        {
+          "source_id": "src_1a6189bb5eaf",
+          "medio": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cmx20j7zlwx2o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Война, «стенограмма», Сталин и Coca-Cola. О чем говорил Владимир Путин на «прямой линии» 2026 года",
+          "published_at": "2026-12-10T16:06:25Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "9ccd6bd2-291b-5c67-ae41-c6d4fc5e60f7",
+      "slug": "2026-12-10-highly-likely-iran-was-behind-cyber-attack-on-uk-firm-says-security-mini",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_1a921304f31d",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+          "original_title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+          "published_at": "2026-12-09T11:45:11Z"
+        },
+        {
+          "source_id": "src_2a7d2dc27485",
+          "medio": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+          "original_title": "Iran war live: Rubio says economic pressure against Iran will continue",
+          "published_at": "2026-12-10T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "d75d9804-216f-5fd2-a113-b60180820005",
+      "slug": "2026-12-10-australia-fines-tiktok-us240000-in-first-penalty-under-teen-social-media",
+      "event_date": "2026-12-10",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_9c48e4c91b4f",
+          "medio": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "original_title": "TikTok first company to be fined under Australia's social media ban",
+          "published_at": "2026-12-09T11:01:36Z"
+        },
+        {
+          "source_id": "src_15d8c67d3da0",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban",
+          "original_title": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
+          "published_at": "2026-12-09T15:02:14Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "a6ee52e8-c8d7-5431-9d09-3502d99e67f8",
+      "slug": "2026-12-10-nancy-pelosi-deixa-congresso-dos-eua-apos-40-anos-democrata-foi-1o-mulhe",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "pt",
+      "route_to_global": true,
+      "headline": "Nancy Pelosi deixa Congresso dos EUA após 40 anos; democrata foi 1º mulher a presidir a Casa",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_16bd13b4c991",
+          "medio": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/a-guerra-ao-narcotráfico-no-méxico-20-anos-depois/a-80190875?maca=bra-rss-br-all-1030-xml-mrss",
+          "original_title": "A guerra ao narcotráfico no México, 20 anos depois",
+          "published_at": "2026-12-10T21:04:00Z"
+        },
+        {
+          "source_id": "src_43458de22056",
+          "medio": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/09/nancy-pelosi-deixa-congresso-dos-eua-apos-40-anos-democrata-foi-1o-mulher-a-presidir-a-casa.ghtml",
+          "original_title": "Nancy Pelosi deixa Congresso dos EUA após 40 anos; democrata foi 1º mulher a presidir a Casa",
+          "published_at": "2026-12-09T10:55:32Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "b82c15c2-8a33-5411-a732-9a750630bbca",
+      "slug": "2026-12-10-iranian-embassy-in-london-slams-uk-accusations-of-spying",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Iranian embassy in London slams UK accusations of spying",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de SCMP Asia, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_5eae871ab143",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/europe/article/3377450/uk-charges-man-spying-iran-summons-iranian-ambassador",
+          "original_title": "UK charges man with spying for Iran, summons Iranian ambassador",
+          "published_at": "2026-12-09T10:26:46Z"
+        },
+        {
+          "source_id": "src_368a7a16ebc3",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying",
+          "original_title": "Iranian embassy in London slams UK accusations of spying",
+          "published_at": "2026-12-09T23:08:54Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 10,
+      "event_id": "50ed61c0-98e8-542c-826f-77238b2fdd87",
+      "slug": "2026-12-10-hi-a5d0c58ceb",
+      "event_date": "2026-12-10",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "hi",
+      "route_to_global": true,
+      "headline": "'उन्होंने कभी हां नहीं कहा': पीएम मोदी के कार्यक्रम में मार्क कार्नी को लेकर कनाडा में भारत के उच्चायुक्त",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Hindi, NDTV Hindi World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_bc684a096e48",
+          "medio": "BBC Hindi",
+          "url": "https://www.bbc.com/hindi/articles/c8p3v6nnq5l3o?at_medium=RSS&at_campaign=rss",
+          "original_title": "पीएम मोदी के कनाडा दौरे से वहां के ख़ालिस्तानी एक्टिविस्ट क्यों चिंतित हैं?",
+          "published_at": "2026-12-10T15:57:27Z"
+        },
+        {
+          "source_id": "src_106eaf12fc37",
+          "medio": "NDTV Hindi World",
+          "url": "https://ndtv.in/world-news/indian-high-commissioner-to-canada-on-mark-carney-attending-pm-modis-event-he-never-said-yes-12447045#publisher=newsstand",
+          "original_title": "'उन्होंने कभी हां नहीं कहा': पीएम मोदी के कार्यक्रम में मार्क कार्नी को लेकर कनाडा में भारत के उच्चायुक्त",
+          "published_at": "2026-12-10T19:10:45Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 11,
+      "event_id": "12ff6422-ba49-5e49-a766-3b6c07996e37",
+      "slug": "2026-12-10-fsb-says-ukrainian-intelligence-tried-to-hijack-mi-8-helicopter-from-rus",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "FSB says Ukrainian intelligence tried to hijack Mi-8 helicopter from Russian airfield",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_bd8317166ba1",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NCbDhHSGUyUkRfOGNRcFVna2o5OWo4bFdaNjY4cEg5S0twTU9OVWl3bHRWYWJOWDlNQVg5eEZiZXBhbHc0VlNCUG5NdF9IRzFpdWhMY2lGMFl1ZjdtT2VyUzV6Qk5wWU1qV3NQMHdFQjdRbnhzMWgyTF9ualRrSXY2RmpLQTBmX1ZzZ0R0UTBpOU1veF81Yk5KN24zYjFvX3I1dGxtQ3UzX3FnNGlV?oc=5",
+          "original_title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - AP News",
+          "published_at": "2026-12-09T18:20:00Z"
+        },
+        {
+          "source_id": "src_b3e2b7484ce2",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/09/russian-general-staff-chief-valery-gerasimov-says-his-troops-are-about-to-reach-the-ukrainian-city-of-zaporizhzhia-front-line-videos-tell-a-different-story",
+          "original_title": "Russian General Staff chief Valery Gerasimov says his troops are about to reach the Ukrainian city of Zaporizhzhia. Front-line videos tell a different story.",
+          "published_at": "2026-12-09T17:27:55Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 12,
+      "event_id": "77185ce9-45ea-5248-88fa-1462afb93b3a",
+      "slug": "2026-12-10-mauritius-hosts-18th-us-africa-business-summit-with-focus-on-stronger-ti",
+      "event_date": "2026-12-10",
+      "primary_region": "africa",
+      "region_label": "África",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Mauritius hosts 18th US-Africa Business Summit with focus on stronger ties",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Foreign Policy, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_3a2bf4775d84",
+          "medio": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/09/us-africa-business-summit-mauritius-trade-economic-ties/",
+          "original_title": "Can the U.S.-Africa Business Summit Mend Economic Ties?",
+          "published_at": "2026-12-09T20:45:15Z"
+        },
+        {
+          "source_id": "src_f4eb681ba2e5",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/08/mauritius-hosts-18th-us-africa-business-summit-with-focus-on-stronger-ties/",
+          "original_title": "Mauritius hosts 18th US-Africa Business Summit with focus on stronger ties",
+          "published_at": "2026-12-09T08:56:15Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 13,
+      "event_id": "fa001d47-23de-50f7-be8e-2687c81cfd01",
+      "slug": "2026-12-10-north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-say",
+      "event_date": "2026-12-10",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, SCMP Asia, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_0cf65c926674",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkNzZDIweGxlZlFuaF9zZlp3RFU4cjVPbnFrMmM5ZWp1V3JpYjdyVjZKUDdPRTdLZy1aYUFrdkFPdXl6LVZfbU9lRTl4cWdkYVVKTUkwX1NQYmxwNjRTcnFjajNNbktzcmVYU3Z0dThTOWhENXRwVjJIa1JsVDlOWklfT04yTFZ3S0dJamJLUWwwN29rMElwYmtINA?oc=5",
+          "original_title": "North Korea resumes missile tests, days after leader Kim’s visit to China - AP News",
+          "published_at": "2026-12-09T11:50:00Z"
+        },
+        {
+          "source_id": "src_a9abdf86059e",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
+          "original_title": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
+          "published_at": "2026-12-09T09:57:41Z"
+        },
+        {
+          "source_id": "src_6e66395f5d82",
+          "medio": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+          "original_title": "North Korea launches ‘multiple’ short-range ballistic missiles",
+          "published_at": "2026-12-09T08:49:00Z"
+        },
+        {
+          "source_id": "src_4ccd64ec781a",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/south-korea-says-north-korea-launched-unidentified-projectile-toward-sea/article71794791.ece",
+          "original_title": "South Korea says North Korea launched unidentified projectile toward sea",
+          "published_at": "2026-12-09T09:57:59Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 14,
+      "event_id": "50285d2b-7524-5676-8f1f-c88c993a6e58",
+      "slug": "2026-12-10-zelensky-says-trump-administration-doesnt-want-ukraine-to-win-the-war-be",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, New York Times World, BBC World, Euronews, Meduza, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_ea09327f7c47",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
+          "original_title": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war - AP News",
+          "published_at": "2026-12-09T12:20:27Z"
+        },
+        {
+          "source_id": "src_bb1bffedab55",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+          "original_title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+          "published_at": "2026-12-09T03:38:55Z"
+        },
+        {
+          "source_id": "src_93d435af5717",
+          "medio": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "published_at": "2026-12-09T19:25:51Z"
+        },
+        {
+          "source_id": "src_4f57d0e5ed53",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins",
+          "original_title": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+          "published_at": "2026-12-09T08:13:31Z"
+        },
+        {
+          "source_id": "src_449d4961d000",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
+          "original_title": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+          "published_at": "2026-12-09T13:14:34Z"
+        },
+        {
+          "source_id": "src_24ce98477af1",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/russian-military-claims-troops-are-closing-in-on-major-ukrainian-city-as-putin-vows-more-advances/article71797017.ece",
+          "original_title": "Russian military claims troops are closing in on major Ukrainian city as Putin vows more advances",
+          "published_at": "2026-12-09T17:40:11Z"
+        },
+        {
+          "source_id": "src_7249b7b408f3",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins/",
+          "original_title": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+          "published_at": "2026-12-09T08:13:37Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 15,
+      "event_id": "efc5ce37-93a2-5d9e-91ed-994ea701a036",
+      "slug": "2026-12-10-cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Cuba calls on U.S. to prevent unauthorised incursions into its airspace",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_58b64151130d",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdC1BczZCT1p4TGVudUgwMUFCc1hmYldFcFpfbHBObzZYbFJHT0FsMWNWdFNyazlFc2g2TWxfelZsc1FGelVkcEhsMnExbXRIZkFhT255RGh5VDhDQzItdHhEOV85cVBSVTRsTFc0SGFzQWhZUGtRUzVubjVtVWtmYV9n?oc=5",
+          "original_title": "Cuba calls on US to prevent unauthorized incursions into its airspace - AP News",
+          "published_at": "2026-12-08T19:45:00Z"
+        },
+        {
+          "source_id": "src_865c9db0b388",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace/article71793281.ece",
+          "original_title": "Cuba calls on U.S. to prevent unauthorised incursions into its airspace",
+          "published_at": "2026-12-08T22:48:51Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 16,
+      "event_id": "da58d6b0-07d2-5d11-9790-db8e523f8702",
+      "slug": "2026-12-10-gaza-le-piogge-invernali-allagano-i-campi-profughi-14-milioni-a-rischio",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "it",
+      "route_to_global": true,
+      "headline": "Gaza, le piogge invernali allagano i campi profughi: 1,4 milioni a rischio",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_7372a3ad742b",
+          "medio": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html",
+          "original_title": "Crolla muro su una tenda a Gaza, morto un bambino",
+          "published_at": "2026-12-10T05:39:50Z"
+        },
+        {
+          "source_id": "src_2e924fc9a675",
+          "medio": "Euronews Italiano",
+          "url": "https://it.euronews.com/video/2026/12/09/gaza-le-piogge-invernali-allagano-i-campi-profughi-14-milioni-a-rischio",
+          "original_title": "Gaza, le piogge invernali allagano i campi profughi: 1,4 milioni a rischio",
+          "published_at": "2026-12-09T07:43:16Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 17,
+      "event_id": "f8dbf200-e9c1-5a64-9dad-e83626cd67a9",
+      "slug": "2026-12-10-fa-56817df8bd",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "fa",
+      "route_to_global": true,
+      "headline": "حزب‌الله با تشدید اعتراضات خیابانی، دولت لبنان را برای عقب‌نشینی تحت فشار می‌گذارد",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_512e66870bdf",
+          "medio": "BBC Persian",
+          "url": "https://www.bbc.com/persian/articles/ckz742v291xqo?at_medium=RSS&at_campaign=rss",
+          "original_title": "خلع سلاح و ممنوعيت فشفشه؛ کشمکش دولت لبنان و حزب‌الله",
+          "published_at": "2026-12-08T18:09:21Z"
+        },
+        {
+          "source_id": "src_2896613fc89c",
+          "medio": "RFI Persian",
+          "url": "https://www.rfi.fr/fa/%D8%AC%D9%87%D8%A7%D9%86/20261210-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D8%A7-%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D8%A7%D8%AA-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86%DB%8C-%D8%AF%D9%88%D9%84%D8%AA-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%AA%D8%AD%D8%AA-%D9%81%D8%B4%D8%A7%D8%B1-%D9%85%DB%8C-%DA%AF%D8%B0%D8%A7%D8%B1%D8%AF",
+          "original_title": "حزب‌الله با تشدید اعتراضات خیابانی، دولت لبنان را برای عقب‌نشینی تحت فشار می‌گذارد",
+          "published_at": "2026-12-10T14:01:09Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 18,
+      "event_id": "afed18a4-7d3b-5f0d-99f5-a5b4d25c6b8a",
+      "slug": "2026-12-10-estonian-defense-minister-warns-no-european-country-could-withstand-russ",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Estonian defense minister warns no European country could withstand Russian drone and missile strikes for more than a week",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_2a0f1a58dc38",
+          "medio": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+          "original_title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "published_at": "2026-12-08T17:18:43Z"
+        },
+        {
+          "source_id": "src_934c21b8c896",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/09/estonian-defense-minister-warns-no-european-country-could-withstand-russian-drone-and-missile-strikes-for-more-than-a-week",
+          "original_title": "Estonian defense minister warns no European country could withstand Russian drone and missile strikes for more than a week",
+          "published_at": "2026-12-09T15:52:25Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 19,
+      "event_id": "90380aa1-2f90-5a4c-ba11-c0654a75aa55",
+      "slug": "2026-12-10-eu-reaktionen-auf-siegmund-wahl-zweifellos-die-letzte-warnstufe",
+      "event_date": "2026-12-10",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "de",
+      "route_to_global": true,
+      "headline": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_cb85ffcd3408",
+          "medio": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
+          "original_title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+          "published_at": "2026-12-08T18:42:12Z"
+        },
+        {
+          "source_id": "src_1b15f7a6ddc6",
+          "medio": "SRF International",
+          "url": "https://www.srf.ch/news/international/nach-wahl-in-sachsen-anhalt-historisch-entsetzlich-reaktionen-auf-siegmund-wahl",
+          "original_title": "Nach Wahl in Sachsen-Anhalt – «Historisch» – «entsetzlich»: Reaktionen auf Siegmund-Wahl",
+          "published_at": "2026-12-08T14:04:01Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 20,
+      "event_id": "ca702ee3-a9f2-5266-8885-5008920714af",
+      "slug": "2026-12-10-sanctions-hit-russia-looks-to-expand-reach-in-chinas-rescue-helicopter-m",
+      "event_date": "2026-12-10",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Sanctions-hit Russia looks to expand reach in China’s rescue helicopter market",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Moscow Times, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_cc49e3e2b135",
+          "medio": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/08/russia-shows-off-weapons-and-upgraded-helicopter-at-chinese-air-show-a812475",
+          "original_title": "Russia Shows Off Weapons and Upgraded Helicopter at Chinese Air Show",
+          "published_at": "2026-12-08T13:59:02Z"
+        },
+        {
+          "source_id": "src_b018c48f4902",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/china/military/article/3377449/sanctions-hit-russia-looks-expand-reach-chinas-rescue-helicopter-market",
+          "original_title": "Sanctions-hit Russia looks to expand reach in China’s rescue helicopter market",
+          "published_at": "2026-12-09T13:00:11Z"
+        }
+      ]
+    }
+  ]
+}

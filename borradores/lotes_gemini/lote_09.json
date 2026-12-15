@@ -1,0 +1,928 @@
+{
+  "lote": 9,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 20,
+  "instruccion_breve": "Lote 9 de 10 (20 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "e3b3cc66-77b6-5221-b69b-80f29f38af63",
+      "slug": "2026-12-05-us-f-16-fighter-jet-pilot-rescued-after-crashing-near-strait-of-hormuz",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, BBC World, France 24 English, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_7045504038d2",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
+          "original_title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot - AP News",
+          "published_at": "2026-12-03T08:00:00Z"
+        },
+        {
+          "source_id": "src_796a49dbbd70",
+          "medio": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "published_at": "2026-12-05T12:28:39Z"
+        },
+        {
+          "source_id": "src_0c4348f37b14",
+          "medio": "France 24 English",
+          "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+          "original_title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+          "published_at": "2026-12-05T14:37:16Z"
+        },
+        {
+          "source_id": "src_28d462df1467",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "original_title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+          "published_at": "2026-12-05T07:24:13Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "66de4b35-1923-502a-8cd4-d4a0879bc3be",
+      "slug": "2026-12-05-its-time-to-settle-with-russia",
+      "event_date": "2026-12-05",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "It’s Time to Settle With Russia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, France 24 English, Foreign Affairs, Foreign Policy, The Guardian World, Euronews, The Moscow Times, Meduza, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_266c6c5d0d12",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
+          "original_title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says - AP News",
+          "published_at": "2026-12-05T15:28:31Z"
+        },
+        {
+          "source_id": "src_721cdbe53a2a",
+          "medio": "France 24 English",
+          "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+          "original_title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+          "published_at": "2026-12-05T15:55:18Z"
+        },
+        {
+          "source_id": "src_2c9961ad68fa",
+          "medio": "Foreign Affairs",
+          "url": "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro",
+          "original_title": "Europe’s Path to Peace With Russia",
+          "published_at": "2026-12-02T09:00:00Z"
+        },
+        {
+          "source_id": "src_5e92d43a78d0",
+          "medio": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
+          "original_title": "Russian Strike on Kyiv Damages German Embassy",
+          "published_at": "2026-12-03T22:08:05Z"
+        },
+        {
+          "source_id": "src_0ad1a983b384",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+          "original_title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+          "published_at": "2026-12-05T10:00:24Z"
+        },
+        {
+          "source_id": "src_f4663748386e",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
+          "original_title": "Al-Sharaa says Syria is an 'investment opportunity,' as Turkey urges new regional security ownership",
+          "published_at": "2026-12-05T20:21:20Z"
+        },
+        {
+          "source_id": "src_a97e3d15f208",
+          "medio": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+          "original_title": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
+          "published_at": "2026-12-05T15:15:02Z"
+        },
+        {
+          "source_id": "src_1be7358fce9f",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/france-and-britain-say-russia-s-fake-transcript-of-a-call-between-macron-and-burnham-marks-a-new-low-for-the-kremlin",
+          "original_title": "France and Britain say Russia’s fake transcript of a call between Macron and Burnham marks ‘a new low for the Kremlin’",
+          "published_at": "2026-12-04T19:22:32Z"
+        },
+        {
+          "source_id": "src_8193d0add8b0",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+          "original_title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+          "published_at": "2026-12-05T12:11:43Z"
+        },
+        {
+          "source_id": "src_f8b1e377d7b3",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/article71781750.ece",
+          "original_title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+          "published_at": "2026-12-05T16:25:31Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "65056a8f-b20f-58b4-8f0f-ed9e72ffbc89",
+      "slug": "2026-12-05-iran-may-reopen-strait-of-hormuz-if-us-accepts-its-nuclear-rights-says-u",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, France 24 English, The Guardian World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_d923bfd551d7",
+          "medio": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVh5OXJ6V1dfODJGSl9EY2x1ampveWlUNkZMbjNmcFhxcUdrSUVoSm5mVk1HcU5FV0UxTC1KSGt5QVdGVzRtUVAxZ1F3TEVGWjZYeGRKdi11S3h5ZEE1ZFh0blhLQkZrTWtlWG1QMmFNLVJMRE5qU3h3V2lRT0VZazcxZnVhMDhhZ3N2cmxOSk5zdGluQTNrUXhaUnVKYnBOVVZubHd1VmxHQW83cHFQZk9OOExHd28?oc=5",
+          "original_title": "Iran says nuclear talks with US are a 'genuine' chance for diplomacy - France 24",
+          "published_at": "2025-04-11T07:00:00Z"
+        },
+        {
+          "source_id": "src_2e32d452ef5c",
+          "medio": "France 24 English",
+          "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+          "original_title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+          "published_at": "2026-12-05T14:34:00Z"
+        },
+        {
+          "source_id": "src_9a8136735f1d",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "original_title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+          "published_at": "2026-12-05T11:39:34Z"
+        },
+        {
+          "source_id": "src_b481e9907e7a",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+          "original_title": "US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
+          "published_at": "2026-12-05T00:46:02Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "de7857dc-9039-5c31-bbfc-81b7db86f879",
+      "slug": "2026-12-05-naturalised-emirati-to-succeed-guterres-algerian-daily-calls-nusseibehs",
+      "event_date": "2026-12-05",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "'Naturalised Emirati to succeed Guterres?': Algerian daily calls Nusseibeh's UN bid 'height of cynicism'",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Reuters World, The Diplomat, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_b18c509af0eb",
+          "medio": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDN1dWNKT01aNWd3OWc5WGpVc2FRYk5TTEpfUXdHRkFxeEwyYmxlRGxtQUtXRlVkbHZzbkFOd1VndGxSMWh4anJ3RDc0eFRVNjlEM3ZJZGRKUEsxQ1V5bWtPNUdjNG9ocGhmRXVMcnhNZ1pkSnBmbDRBcjlfdXJGWGJ3ZngzaTVzNFIwem1FQ0tPUUdkc3F6WEdNS3dGSDkxOVFHRVAtR2wzajR5bndEbjNWRlhTU2JhcDAwUzFBbjBVdTZNQmZyZHQ4c3hnWEhpV3hpTm1lNnVWdw?oc=5",
+          "original_title": "China rare earth firms halt some US shipments over geopolitical worries, sources say - Reuters",
+          "published_at": "2026-09-04T07:00:00Z"
+        },
+        {
+          "source_id": "src_978c34cea2ec",
+          "medio": "The Diplomat",
+          "url": "https://thediplomat.com/2026/12/can-china-and-japan-reset-relations-after-the-shenzhen-apec-summit/",
+          "original_title": "Can China and Japan Reset Relations after the Shenzhen APEC Summit?",
+          "published_at": "2026-12-04T14:08:00Z"
+        },
+        {
+          "source_id": "src_c4723794d725",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/naturalised-emirati-succeed-guterres-algerian-daily-calls-nusseibehs-un",
+          "original_title": "'Naturalised Emirati to succeed Guterres?': Algerian daily calls Nusseibeh's UN bid 'height of cynicism'",
+          "published_at": "2026-12-05T11:59:03Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "f915dcc3-62d1-57b8-a8c4-262fea1eef14",
+      "slug": "2026-12-05-syrias-sharaa-says-israel-walked-away-from-deals-at-the-last-moment",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Syria's Sharaa says Israel walked away from deals 'at the last moment'",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Reuters World, Associated Press World, Foreign Policy, Euronews, The Hindu International, Al Jazeera, Middle East Eye, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_fd94d71f2782",
+          "medio": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODdURi1GMU9mbmZlMURjQlJCbm1VNUVmV2lsZkVHYVIyUHdNSEdUVHNoUmRPTDJ2dDc2TVpnVDM3NWlxbU05elRjbVNjVmo5WTdqNkpEUV9wX2gtb0dONmdwbmgwY1RlMTZESk9UWWdROGswbWVlV1VuRGxodGhDWlgxc3l5QU1pVGJPSUxtTXNBN1kwQUVEdHlyQkhzWklZQ1JiU0ZpYkhUbmEzeWpKc1U3Vk0zSVRScV9JamIxcw?oc=5",
+          "original_title": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks - Reuters",
+          "published_at": "2026-12-03T07:30:59Z"
+        },
+        {
+          "source_id": "src_a755c78656d2",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBDN3lZVFNqZFYweXk0alB5QjFaRmRNM19UM1JnTjFMMWFlTmxWdENnb25wQ005aDZ2bGtNYTRsaTI?oc=5",
+          "original_title": "Iran war - AP News",
+          "published_at": "2020-08-20T18:32:38Z"
+        },
+        {
+          "source_id": "src_37c37b91ecab",
+          "medio": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/02/latin-america-right-wing-iran-war-economics-diesel-trump/",
+          "original_title": "The Iran War Is Weakening Trump’s Top Allies",
+          "published_at": "2026-12-02T18:18:16Z"
+        },
+        {
+          "source_id": "src_f8609070c423",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
+          "original_title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
+          "published_at": "2026-12-05T17:55:21Z"
+        },
+        {
+          "source_id": "src_ec58564f0954",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece",
+          "original_title": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
+          "published_at": "2026-12-04T03:02:07Z"
+        },
+        {
+          "source_id": "src_1f2dd8815c0c",
+          "medio": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+          "original_title": "Doha Forum 2026: Can global trust be rebuilt?",
+          "published_at": "2026-12-05T19:34:10Z"
+        },
+        {
+          "source_id": "src_8eff6ce20dd9",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-ready-diplomacy-if-us-agrees-tehrans-demands-araghchi-says",
+          "original_title": "Iran ready for diplomacy if US agrees to Tehran's demands, Araghchi says",
+          "published_at": "2026-12-05T16:59:34Z"
+        },
+        {
+          "source_id": "src_4bf5a3835346",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+          "original_title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+          "published_at": "2026-12-05T17:02:04Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "f64950b1-542b-5082-b6c8-2df78bb32e01",
+      "slug": "2026-12-05-who-and-costa-rica-preview-technology-pooling-initiative-to-ensure-acces",
+      "event_date": "2026-12-05",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "WHO and Costa Rica preview technology pooling initiative to ensure access to COVID-19 health products for all",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Reuters World, OMS Noticias, MercoPress, Foreign Policy, Euronews, SCMP Asia, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_182b4f189e21",
+          "medio": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcWdIXzJOT3pCUGtWUjdGUGJUdHZmNjNsTzR2RWtmRDFRU2JPTlBNaEF5ZTV6c0hKeDZRcjFZbFJhTU50MnZsNnZKd3d0VllPXzhrQkdWRndLQ2VwdnFwMkNNaHJRZ282enBONU01VHQyRWMyTFA5aWJZNDk2SXVvZ3hVQUxPdGZla0dieENYYy1ISVlZbG9YNk9EUkpwd2JySVY2UUdSMDc5RzN2T0E?oc=5",
+          "original_title": "Canadian dollar hits two-month low as geopolitics dominates trading - Reuters",
+          "published_at": "2026-03-24T07:00:00Z"
+        },
+        {
+          "source_id": "src_87bae39d4f65",
+          "medio": "OMS Noticias",
+          "url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries",
+          "original_title": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries",
+          "published_at": "2020-09-28T18:37:30Z"
+        },
+        {
+          "source_id": "src_ee67604502ba",
+          "medio": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "original_title": "Mercosur summit opens in Montevideo with Lula and Milei at the same table",
+          "published_at": "2026-12-04T14:37:00Z"
+        },
+        {
+          "source_id": "src_0ccf50725c71",
+          "medio": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/",
+          "original_title": "Pakistan’s Careful Middle East Deployment",
+          "published_at": "2026-12-02T22:46:49Z"
+        },
+        {
+          "source_id": "src_67e7c4481def",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/brazilian-president-warns-mercosur-allies-over-independent-trade-deals",
+          "original_title": "Brazilian president warns Mercosur allies over independent trade deals",
+          "published_at": "2026-12-04T18:49:26Z"
+        },
+        {
+          "source_id": "src_9793d8c98d54",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+          "original_title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+          "published_at": "2026-12-05T17:42:49Z"
+        },
+        {
+          "source_id": "src_8f6471d2249f",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
+          "original_title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+          "published_at": "2026-12-04T04:43:49Z"
+        },
+        {
+          "source_id": "src_e1c7e0bbbbf3",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/04/drought-and-insecurity-deepen-humanitarian-crisis-in-south-sudans-warrap-state/",
+          "original_title": "Drought and insecurity deepen humanitarian crisis in South Sudan’s Warrap State",
+          "published_at": "2026-12-04T14:45:33Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "f886dc4e-a26a-5b96-a214-9d6373e137cb",
+      "slug": "2026-12-05-172-countries-and-multiple-candidate-vaccines-engaged-in-covid-19-vaccin",
+      "event_date": "2026-12-05",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Reuters World, OMS Noticias, The Guardian World, Politico Europe, The Moscow Times, Meduza, The Diplomat, SCMP Asia, The Japan Times, The Hindu International, Al Jazeera, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, instituciones, normas o acuerdos, recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_b18c509af0eb",
+          "medio": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDN1dWNKT01aNWd3OWc5WGpVc2FRYk5TTEpfUXdHRkFxeEwyYmxlRGxtQUtXRlVkbHZzbkFOd1VndGxSMWh4anJ3RDc0eFRVNjlEM3ZJZGRKUEsxQ1V5bWtPNUdjNG9ocGhmRXVMcnhNZ1pkSnBmbDRBcjlfdXJGWGJ3ZngzaTVzNFIwem1FQ0tPUUdkc3F6WEdNS3dGSDkxOVFHRVAtR2wzajR5bndEbjNWRlhTU2JhcDAwUzFBbjBVdTZNQmZyZHQ4c3hnWEhpV3hpTm1lNnVWdw?oc=5",
+          "original_title": "China rare earth firms halt some US shipments over geopolitical worries, sources say - Reuters",
+          "published_at": "2026-09-04T07:00:00Z"
+        },
+        {
+          "source_id": "src_8a2d3ec69eb2",
+          "medio": "OMS Noticias",
+          "url": "https://www.who.int/news/item/24-08-2020-172-countries-and-multiple-candidate-vaccines-engaged-in-covid-19-vaccine-global-access-facility",
+          "original_title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+          "published_at": "2020-08-24T16:44:16Z"
+        },
+        {
+          "source_id": "src_e7ee78092768",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+          "original_title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+          "published_at": "2026-12-03T19:22:03Z"
+        },
+        {
+          "source_id": "src_3775d2f23494",
+          "medio": "Politico Europe",
+          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "original_title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+          "published_at": "2026-12-04T18:13:57Z"
+        },
+        {
+          "source_id": "src_211531f36ac4",
+          "medio": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442",
+          "original_title": "Germany Summons Russian Ambassador After ‘Provocative’ Attack Near Embassy in Kyiv",
+          "published_at": "2026-12-03T13:45:22Z"
+        },
+        {
+          "source_id": "src_1be7358fce9f",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/04/france-and-britain-say-russia-s-fake-transcript-of-a-call-between-macron-and-burnham-marks-a-new-low-for-the-kremlin",
+          "original_title": "France and Britain say Russia’s fake transcript of a call between Macron and Burnham marks ‘a new low for the Kremlin’",
+          "published_at": "2026-12-04T19:22:32Z"
+        },
+        {
+          "source_id": "src_a9cd58fbff02",
+          "medio": "The Diplomat",
+          "url": "https://thediplomat.com/2026/11/why-has-a-pakistani-series-on-netflix-caused-a-furor-in-india/",
+          "original_title": "Why Has a Pakistani Series on Netflix Caused a Furor in India?",
+          "published_at": "2026-11-30T04:55:00Z"
+        },
+        {
+          "source_id": "src_8193d0add8b0",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+          "original_title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+          "published_at": "2026-12-05T12:11:43Z"
+        },
+        {
+          "source_id": "src_ddd407687fb7",
+          "medio": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/russia-military-finland-analysis/",
+          "original_title": "Russia expands military sites near Finland as tensions with Europe mount",
+          "published_at": "2026-12-05T02:54:00Z"
+        },
+        {
+          "source_id": "src_a45d7a64db4b",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/kremlin-says-it-is-hard-to-imagine-negotiating-with-europeans-as-transcript-dispute-escalates-with-uk-and-france/article71778462.ece",
+          "original_title": "Kremlin says it is hard to imagine negotiating with Europeans as 'transcript' dispute escalates with U.K. and France",
+          "published_at": "2026-12-04T17:37:29Z"
+        },
+        {
+          "source_id": "src_85eb0feb213b",
+          "medio": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+          "original_title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+          "published_at": "2026-12-05T11:11:23Z"
+        },
+        {
+          "source_id": "src_a3fe45096916",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/04/new-cultural-row-between-morocco-and-algeria-over-unesco-ceramic-art-listing/",
+          "original_title": "New cultural row between Morocco and Algeria over UNESCO ceramic art listing",
+          "published_at": "2026-12-04T10:32:11Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "0d326301-90f6-5d76-8bf2-c72752233809",
+      "slug": "2026-12-04-rusia-utiliza-una-conversacion-falsa-entre-macron-y-burnham-para-amenaza",
+      "event_date": "2026-12-04",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Rusia utiliza una conversación falsa entre Macron y Burnham para amenazar a Europa",
+      "event_summary": "Rusia ha aprovechado la difusión de una conversación falsa entre los líderes francés y británico para elevar el tono de sus amenazas contra Europa y abrir un nuevo frente de confrontación diplomática con París y...",
+      "body": [
+        "Resumen de la reseña RSS de ABC Internacional: Rusia ha aprovechado la difusión de una conversación falsa entre los líderes francés y británico para elevar el tono de sus amenazas contra Europa y abrir un nuevo frente de confrontación diplomática con París y Londres. El Ministerio de Asuntos Exteriores ruso convocó a los embajadores de Francia y Reino Unido en Moscú después de que varios funcionarios denunciaran el contenido de una presunta transcripción de una...",
+        "Contraste de cobertura: se encontraron reportes en France 24 Español, ABC Internacional. La agrupación es automática y se basa en similitudes entre titulares y resúmenes; consulta cada enlace para comprobar el contexto y los detalles.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en información RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_04dc35c32ad4",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/europa/20261204-la-comisi%C3%B3n-europea-acusa-a-rusia-de-usar-propaganda-para-desviar-la-atenci%C3%B3n-de-la-guerra-en-ucrania",
+          "original_title": "",
+          "published_at": ""
+        },
+        {
+          "source_id": "src_abd246cddb83",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html",
+          "original_title": "",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "e1eced9c-65f4-569f-a494-9c3ad5a82a9d",
+      "slug": "2026-12-04-jensen-huang-de-nvidia-admite-que-chips-de-ia-probablemente-ingresaron-d",
+      "event_date": "2026-12-04",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China",
+      "event_summary": "El director ejecutivo de Nvidia, Jensen Huang, reconoció este 3 de diciembre, ante el Comité de Banca del Senado de Estados Unidos, que los chips de inteligencia artificial de su compañía probablemente ingresaron de...",
+      "body": [
+        "Resumen de la reseña RSS de France 24 Español: El director ejecutivo de Nvidia, Jensen Huang, reconoció este 3 de diciembre, ante el Comité de Banca del Senado de Estados Unidos, que los chips de inteligencia artificial de su compañía probablemente ingresaron de contrabando a China. Se trata de su primera declaración pública bajo juramento desde que la junta directiva lo restituyó en el cargo, tras su renuncia y la intervención del presidente estadounidense,...",
+        "Contraste de cobertura: se encontraron reportes en BBC Mundo, France 24 Español. La agrupación es automática y se basa en similitudes entre titulares y resúmenes; consulta cada enlace para comprobar el contexto y los detalles.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en información RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_98b3c564fa53",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+          "original_title": "",
+          "published_at": ""
+        },
+        {
+          "source_id": "src_cf967912ac9d",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261204-jensen-huang-de-nvidia-admite-que-chips-de-ia-probablemente-ingresaron-de-contrabando-a-china",
+          "original_title": "",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 10,
+      "event_id": "b4672be4-a0db-57ca-8811-fff25080139a",
+      "slug": "2026-12-04-edmundo-gonzalez-regresa-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-e",
+      "event_date": "2026-12-04",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
+      "event_summary": "El excandidato presidencial venezolano Edmundo González Urrutia regresó este jueves a Venezuela, más de dos años después de abandonar el país y refugiarse en España ante el riesgo de ser detenido por el Gobierno de...",
+      "body": [
+        "Resumen de la reseña RSS de France 24 Español: El excandidato presidencial venezolano Edmundo González Urrutia regresó este jueves a Venezuela, más de dos años después de abandonar el país y refugiarse en España ante el riesgo de ser detenido por el Gobierno de Nicolás Maduro.",
+        "Contraste de cobertura: se encontraron reportes en France 24 Español, EL PAÍS Internacional. La agrupación es automática y se basa en similitudes entre titulares y resúmenes; consulta cada enlace para comprobar el contexto y los detalles.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en información RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_788e3d4f26fd",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
+          "original_title": "",
+          "published_at": ""
+        },
+        {
+          "source_id": "src_204a29ad4856",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+          "original_title": "",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 11,
+      "event_id": "58891f96-230c-5505-b8e9-932087ce2636",
+      "slug": "2026-12-04-al-menos-cinco-muertos-por-un-incidente-en-un-centro-de-investigacion-nu",
+      "event_date": "2026-12-04",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+      "event_summary": "Al menos cinco personas han muerto a causa de «un incidente» en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, según las autoridades, que han especificado que el suceso ha tenido...",
+      "body": [
+        "Resumen de la reseña RSS de ABC Internacional: Al menos cinco personas han muerto a causa de «un incidente» en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, según las autoridades, que han especificado que el suceso ha tenido lugar en «un centro industrial implicado en producción no nuclear», sin una amenaza para materiales fisibles o para la población. El Ministerio de Situaciones de Emergencia ha afirmado que cinco...",
+        "Contraste de cobertura: se encontraron reportes en EL PAÍS Internacional, ABC Internacional. La agrupación es automática y se basa en similitudes entre titulares y resúmenes; consulta cada enlace para comprobar el contexto y los detalles.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en información RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_9919847297b4",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+          "original_title": "",
+          "published_at": ""
+        },
+        {
+          "source_id": "src_99d9d0f94b9a",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
+          "original_title": "",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 12,
+      "event_id": "e7fad977-3e99-54ab-a0ca-2089c76cd2b4",
+      "slug": "2026-12-03-vaca-muerta-y-el-gran-desafio-argentino-puede-una-megainversion-transfor",
+      "event_date": "2026-12-03",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Vaca Muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía?",
+      "event_summary": "El megaproyecto liderado por YPF promete impulsar las exportaciones de gas y el ingreso de divisas a Argentina. Especialistas consultados por DW señalan que aún persisten dudas sobre su viabilidad y su impacto económico.",
+      "body": [
+        "El megaproyecto liderado por YPF promete impulsar las exportaciones de gas y el ingreso de divisas a Argentina. Especialistas consultados por DW señalan que aún persisten dudas sobre su viabilidad y su impacto económico.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en América Latina.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_538e6c1cff5d",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/vaca-muerta-y-el-gran-desafío-argentino-¿puede-una-megainversión-transformar-la-economía/a-80122574?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Vaca Muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía?",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 13,
+      "event_id": "5d902038-79e1-5d77-bc37-489a2451a2db",
+      "slug": "2026-12-03-un-exito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un",
+      "event_date": "2026-12-03",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un",
+      "event_summary": "China dio por concluida la visita del líder norcoreano, Kim Jong-un, tras dos días de conversaciones con el presidente chino, Xi Jinping, y dispuesta a impulsar las relaciones bilaterales \"a un nivel más alto\".",
+      "body": [
+        "China dio por concluida la visita del líder norcoreano, Kim Jong-un, tras dos días de conversaciones con el presidente chino, Xi Jinping, y dispuesta a impulsar las relaciones bilaterales \"a un nivel más alto\".",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Indo-Pacífico.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_e993de800552",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/un-éxito-rotundo-china-confirma-el-fin-de-la-visita-de-kim-jong-un/a-80126080?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Un \"éxito rotundo\": China confirma el fin de la visita de Kim Jong-un",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 14,
+      "event_id": "81525d36-bbe7-579c-b7a8-f2b8d222e831",
+      "slug": "2026-12-03-trump-dice-que-esta-muy-contento-con-el-trabajo-de-hegseth",
+      "event_date": "2026-12-03",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Trump dice que está \"muy contento con el trabajo\" de Hegseth",
+      "event_summary": "\"Ganamos la guerra en Venezuela en un día y le estamos dando una gran paliza a Irán\", recordó el líder de la Casa Blanca.",
+      "body": [
+        "\"Ganamos la guerra en Venezuela en un día y le estamos dando una gran paliza a Irán\", recordó el líder de la Casa Blanca.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Norteamérica.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_38a89744fb51",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/trump-dice-que-está-muy-contento-con-el-trabajo-de-hegseth/a-80134658?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Trump dice que está \"muy contento con el trabajo\" de Hegseth",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 15,
+      "event_id": "b4cfecaa-f379-58bd-bf9c-00ec9976c6eb",
+      "slug": "2026-12-03-tecnologicas-piden-adoptar-criptografia-postcuantica-frente-a-la-ia",
+      "event_date": "2026-12-03",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+      "event_summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan las directrices del Gobierno de EE. UU. para adoptar algoritmos de los estándares de criptografía postcuántica (PQC) ante la IA cuántica.",
+      "body": [
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan las directrices del Gobierno de EE. UU. para adoptar algoritmos de los estándares de criptografía postcuántica (PQC) ante la IA cuántica.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Norteamérica.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_39d4344745df",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 16,
+      "event_id": "22b50dc9-945c-5f0e-85d5-9962ec45769b",
+      "slug": "2026-12-03-se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-merc",
+      "event_date": "2026-12-03",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
+      "event_summary": "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
+      "body": [
+        "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en América Latina.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_695637ec7361",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 17,
+      "event_id": "39a1b4f0-dbc6-5389-9344-935597fbf4a2",
+      "slug": "2026-12-03-rusia-mata-a-cuatro-personas-en-kiev-y-alemania-convoca-al-embajador-rus",
+      "event_date": "2026-12-03",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+      "event_summary": "Un ataque ruso contra Kiev, la capital de Ucrania, mató a cuatro personas este jueves, informó el alcalde, Vitali Klitschko. El ministerio de Defensa ruso afirmó que sus fuerzas derribaron unos 918 drones lanzados por...",
+      "body": [
+        "Un ataque ruso contra Kiev, la capital de Ucrania, mató a cuatro personas este jueves, informó el alcalde, Vitali Klitschko. El ministerio de Defensa ruso afirmó que sus fuerzas derribaron unos 918 drones lanzados por Ucrania durante la noche y que atacaron dos buques de carga que, según aseguró, transportaban material militar con destino a Odesa.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Europa y Eurasia.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (France 24 Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_03a27635c733",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/europa/20261203-un-ataque-ruso-mata-a-cuatro-personas-en-kiev-mientras-ucrania-lanza-un-ataque-masivo-con-drones",
+          "original_title": "Rusia mata a cuatro personas en Kiev y Alemania convoca al embajador ruso tras los daños en su sede diplomática",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 18,
+      "event_id": "58a9e7a2-d754-5caf-b52b-d46f3dd1f478",
+      "slug": "2026-12-03-puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnologico",
+      "event_date": "2026-12-03",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "¿Puede Musk unir Tesla y SpaceX en un solo gigante tecnológico?",
+      "event_summary": "La posible fusión entre SpaceX y Tesla crearía un gigante tecnológico valorado en 3,4 billones de dólares. Sin embargo, la operación plantea dudas sobre el poder de Musk y despierta inquietudes geopolíticas.",
+      "body": [
+        "La posible fusión entre SpaceX y Tesla crearía un gigante tecnológico valorado en 3,4 billones de dólares. Sin embargo, la operación plantea dudas sobre el poder de Musk y despierta inquietudes geopolíticas.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Europa y Eurasia.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_2def4644d2bb",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/¿puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnológico/a-80132260?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "¿Puede Musk unir Tesla y SpaceX en un solo gigante tecnológico?",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 19,
+      "event_id": "609743cb-d1ed-58fc-9cdd-17eafdc52e01",
+      "slug": "2026-12-03-papa-tengo-miedo-como-se-vive-en-arabia-saudita-la-intensificacion-de-lo",
+      "event_date": "2026-12-03",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+      "event_summary": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
+      "body": [
+        "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Oriente Medio.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (BBC Mundo); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La dimensión económica puede repercutir en cadenas de suministro y convertirse en una herramienta de negociación; conviene seguir las medidas concretas y las respuestas de los socios. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_f06fe41c156a",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+          "original_title": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 20,
+      "event_id": "1ff4ed41-689c-5a5b-8502-648f5cf6c0ee",
+      "slug": "2026-12-03-netanyahu-mueve-sus-ultimas-piezas-para-frenar-la-formacion-de-gobierno",
+      "event_date": "2026-12-03",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Netanyahu mueve sus últimas piezas para frenar la formación de gobierno de Eisenkot en Israel",
+      "event_summary": "La confusión crece en Israel conforme se aproxima el domingo, cuando expira el plazo de Gadi Eisenkot para formar gobierno. El ex jefe del Ejército no quiere pedir una prórroga, aunque la ley le permite extender el...",
+      "body": [
+        "Resumen de la reseña RSS de ABC Internacional: La confusión crece en Israel conforme se aproxima el domingo, cuando expira el plazo de Gadi Eisenkot para formar gobierno. El ex jefe del Ejército no quiere pedir una prórroga, aunque la ley le permite extender el plazo otras dos semanas, y tras anunciar el acuerdo con sus aliados del bloque de la oposición intensifica los contactos para sumar el apoyo de los diputados ultraortodoxos de Judaísmo Unido de la Torá....",
+        "Contraste de cobertura: el registro conserva enlaces a EL PAÍS Internacional, ABC Internacional. Estos enlaces permiten cotejar los reportes, pero no constituyen una verificación independiente realizada para esta actualización.",
+        "Relevancia geopolítica: La formación de gobierno en un actor de Oriente Medio puede reorientar sus prioridades de política exterior y seguridad regional. Las reseñas RSS no detallan compromisos concretos; ese posible efecto debe comprobarse en las decisiones posteriores. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_8d863d2cee8d",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html",
+          "original_title": "",
+          "published_at": ""
+        },
+        {
+          "source_id": "src_415ae1ad7ae9",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/recta-final-negociaciones-formar-gobierno-israel-20261202203527-nt.html",
+          "original_title": "",
+          "published_at": ""
+        }
+      ]
+    }
+  ]
+}

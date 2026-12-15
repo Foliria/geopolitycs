@@ -1,0 +1,942 @@
+{
+  "lote": 4,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 20,
+  "instruccion_breve": "Lote 4 de 10 (20 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "21ef449c-a2e2-5686-ae67-d366013760ac",
+      "slug": "2026-12-10-donald-trump-dice-que-prolongara-su-tregua-comercial-con-china-antes-de",
+      "event_date": "2026-12-10",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Donald Trump dice que prolongará su tregua comercial con China antes de reunirse con Xi Jinping en Miami",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Infobae Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_9916ef5ad272",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/10/trump-anuncio-que-extendera-la-tregua-comercial-con-china-antes-de-reunirse-con-xi-jinping-en-el-g20/",
+          "original_title": "Trump anunció que extenderá la tregua comercial con China antes de reunirse con Xi Jinping en el G20",
+          "published_at": "2026-12-10T18:30:17Z"
+        },
+        {
+          "source_id": "src_f28d6f74aa32",
+          "medio": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/actualidad/donald-trump-dice-que-prolongara-su-tregua-comercial-con-china-antes-de-reunirse-con-xi-jinping-en-miami-noticia-1722115",
+          "original_title": "Donald Trump dice que prolongará su tregua comercial con China antes de reunirse con Xi Jinping en Miami",
+          "published_at": "2026-12-10T16:16:05Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "800f21fc-0ac4-539d-a85c-f79be72e0883",
+      "slug": "2026-12-10-navi-pillay-recibe-el-nobel-de-la-paz-y-hace-un-llamado-a-defender-el-de",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Navi Pillay recibe el Nobel de la Paz y hace un llamado a defender el derecho internacional",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, El Tiempo Mundo, La Vanguardia Internacional, 20minutos Internacional, Clarín Mundo, La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_6c215020aba9",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261210-navi-pillay-recibe-el-nobel-de-la-paz-y-hace-un-llamado-a-defender-el-derecho-internacional",
+          "original_title": "Navi Pillay recibe el Nobel de la Paz y hace un llamado a defender el derecho internacional",
+          "published_at": "2026-12-10T19:53:52Z"
+        },
+        {
+          "source_id": "src_db416c1f1860",
+          "medio": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/navi-pillay-alerta-del-desprecio-de-las-potencias-al-derecho-internacional-y-reivindica-su-trabajo-sobre-gaza-al-recibir-el-nobel-de-paz-3608363",
+          "original_title": "‘Navi’ Pillay alerta del desprecio de las potencias al derecho internacional y reivindica su trabajo sobre Gaza al recibir el Nobel de Paz",
+          "published_at": "2026-12-10T14:48:59Z"
+        },
+        {
+          "source_id": "src_bbb3b69b444b",
+          "medio": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261210/11705259/pillay-denuncia-ataques-vergonzosos-justicia-internacional-recoger-premio-nobel.html",
+          "original_title": "Pillay denuncia los «ataques vergonzosos» a la justicia internacional al recoger el premio Nobel",
+          "published_at": "2026-12-10T17:58:11Z"
+        },
+        {
+          "source_id": "src_09dab855ba97",
+          "medio": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/jueza-sudafricana-navi-pillay-recibe-nobel-paz-afrontamos-un-desprecio-abierto-por-derecho-internacional_7071773_0.html",
+          "original_title": "La jueza sudafricana Navi Pillay recibe el Nobel de Paz: \"Afrontamos un desprecio abierto por el derecho internacional\"",
+          "published_at": "2026-12-10T13:18:12Z"
+        },
+        {
+          "source_id": "src_3bad4e4ae6f6",
+          "medio": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/jueza-sudafricana-navi-pillay-recibe-nobel-paz-lanza-duras-criticas-estados-unidos-rusia_0_EsYyq3dZEX.html",
+          "original_title": "La jueza sudafricana Navi Pillay recibe el Nobel de la Paz y lanza duras críticas a Estados Unidos y Rusia",
+          "published_at": "2026-12-10T14:27:59Z"
+        },
+        {
+          "source_id": "src_2335e688bcb8",
+          "medio": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/navi-pillay-recibio-el-nobel-de-la-paz-arremetio-contra-trump-y-defendio-su-denuncia-de-genocidio-en-nid10122026/",
+          "original_title": "Navi Pillay recibió el Nobel de la Paz: arremetió contra Trump y defendió su denuncia de genocidio en Gaza",
+          "published_at": "2026-12-10T14:17:06Z"
+        },
+        {
+          "source_id": "src_4db6fb7a0261",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/navi-pillay-recibe-el-premio-nobel-de-la-paz-y-condena-acciones-vergonzosas-de-estados-unidos-y-rusia-contra-la-corte-penal-internacional-donald-trump-cpi-noticia/",
+          "original_title": "Navi Pillay recibe el Nobel de la Paz, alerta sobre el creciente desprecio al derecho internacional y defiende a la CPI",
+          "published_at": "2026-12-10T13:54:27Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "4155b41c-1828-5790-bf9e-a643625624bb",
+      "slug": "2026-12-10-putin-acusa-a-europa-de-arrastrar-a-sus-pueblos-a-una-guerra-de-aniquila",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, Europa Press Internacional, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_2ad2f685fe4a",
+          "medio": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b1a792e21efa095508b4571.html",
+          "original_title": "Vladimir Putin promete blindar Kaliningrado y alimenta el bulo de un complot franco-británico contra Rusia",
+          "published_at": "2026-12-10T15:25:45Z"
+        },
+        {
+          "source_id": "src_474c883c51d8",
+          "medio": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-putin-acusa-europa-arrastrar-pueblos-guerra-aniquilacion-ucrania-motivo-alguno-20261210143214.html",
+          "original_title": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
+          "published_at": "2026-12-10T13:32:14Z"
+        },
+        {
+          "source_id": "src_c324c4ddde22",
+          "medio": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/actualidad/zelenski-denuncia-que-rusia-planea-desplegar-40-000-soldados-en-kaliningrado-noticia-1722130",
+          "original_title": "Zelenski denuncia que Rusia planea desplegar 40 000 soldados en Kaliningrado",
+          "published_at": "2026-12-10T17:07:47Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "ca660992-889d-5042-ad63-6012ff4eb8e4",
+      "slug": "2026-12-10-trump-condeno-atentado-contra-de-la-espriella-no-me-gusta-eso-porque-yo",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Trump condenó atentado contra De la Espriella: “No me gusta eso, porque yo apoyé a ‘El Tigre’”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, Euronews Español, El Mundo Internacional, La Vanguardia Internacional, El Comercio Mundo, RPP Perú Mundo, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, poder, alianzas o soberanía, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_7b8e7751de32",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/espriella-denuncia-intento-atentado-drones-disidencias-farc-20261210074014-nt.html",
+          "original_title": "De la Espriella denuncia un intento de atentado con drones por disidencias de las FARC",
+          "published_at": "2026-12-10T06:40:14Z"
+        },
+        {
+          "source_id": "src_a952c0d8aaee",
+          "medio": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/10/atentado-de-la-espriella-colombia-disidencias-farc-pasto",
+          "original_title": "Colombia busca a los responsables del atentado contra De la Espriella con el apoyo de EE.UU.",
+          "published_at": "2026-12-10T16:03:43Z"
+        },
+        {
+          "source_id": "src_cf16883683ac",
+          "medio": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ab53bfc6c8390728b4591.html",
+          "original_title": "\"Los cazaremos y los mataremos\", advierte Pete Hegseth a los autores del atentado contra Abelardo de la Espriella",
+          "published_at": "2026-12-10T14:50:01Z"
+        },
+        {
+          "source_id": "src_14c037b56992",
+          "medio": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261209/11704460/presidente-colombiano-denuncia-haber-sufrido-intento-atentado-dron-pasto.html",
+          "original_title": "El presidente colombiano denuncia haber sufrido un intento de atentado con dron en Pasto",
+          "published_at": "2026-12-09T22:03:55Z"
+        },
+        {
+          "source_id": "src_c4a44bdd0ca5",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/abelardo-de-la-espriella-presidente-de-colombia-dice-que-un-atentado-dirigido-contra-su-helicoptero-dejo-un-muerto-pasto-farc-ultimas-noticia/",
+          "original_title": "Presidente de Colombia dice que un atentado con dron dirigido contra su helicóptero dejó un muerto",
+          "published_at": "2026-12-09T21:34:40Z"
+        },
+        {
+          "source_id": "src_f8022c2c5b71",
+          "medio": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/colombia/tension-en-colombia-una-mujer-murio-en-un-ataque-que-presuntamente-estaba-dirigido-al-presidente-abelardo-de-la-espriella-noticia-1722022",
+          "original_title": "Tensión en Colombia: una mujer murió en un ataque que presuntamente estaba dirigido al presidente Abelardo de la Espriella",
+          "published_at": "2026-12-09T21:36:38Z"
+        },
+        {
+          "source_id": "src_c83fdd3432c5",
+          "medio": "El Colombiano Internacional",
+          "url": "https://www.elcolombiano.com/internacional/atentado-abelardo-de-la-espriella-donald-trump-GB44675407",
+          "original_title": "Trump condenó atentado contra De la Espriella: “No me gusta eso, porque yo apoyé a ‘El Tigre’”",
+          "published_at": "2026-12-10T16:18:54Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "172fdb7c-dfe2-5634-b72e-daf1129ac529",
+      "slug": "2026-12-10-marco-rubio-espera-un-reajuste-de-las-relaciones-con-el-nuevo-gobierno-d",
+      "event_date": "2026-12-10",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS Internacional, 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_59f2a26e7c58",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-09/marco-rubio-espera-una-recalibracion-de-las-relaciones-de-ee-uu-con-espana-tras-las-elecciones.html",
+          "original_title": "Marco Rubio espera una “recalibración” de las relaciones de EE UU con España tras las elecciones",
+          "published_at": "2026-12-09T19:53:47Z"
+        },
+        {
+          "source_id": "src_d70440fe3ea7",
+          "medio": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/marco-rubio-espera-reiniciar-mejorar-las-relaciones-con-nuevo-gobierno-espana_7071542_0.html",
+          "original_title": "Marco Rubio espera \"reiniciar y mejorar las relaciones\" de EEUU con el nuevo Gobierno de España",
+          "published_at": "2026-12-10T08:24:45Z"
+        },
+        {
+          "source_id": "src_a7d25b8d81e6",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/marco-rubio-espera-un-reajuste-de-las-relaciones-con-el-nuevo-gobierno-de-espana-estados-unidos-alberto-nunez-feijoo-partido-popular-ultimas-noticia/",
+          "original_title": "Marco Rubio espera “un reajuste de las relaciones” con el nuevo Gobierno de España",
+          "published_at": "2026-12-09T22:17:24Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "99e16d26-5752-54b5-a1b8-dec811bce2eb",
+      "slug": "2026-12-10-capturaron-en-bogota-a-la-exfiscal-angelica-monsalve-tenia-circular-roja",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Capturaron en Bogotá a la exfiscal Angélica Monsalve; tenía circular roja de Interpol",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, instituciones, normas o acuerdos, poder, alianzas o soberanía, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_b8a52807797c",
+          "medio": "RFI Español",
+          "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261210-colombia-ataques-con-drones-explosivos-dejan-cinco-muertos",
+          "original_title": "Colombia: Ataques con drones explosivos dejan cinco muertos",
+          "published_at": "2026-12-10T09:45:49Z"
+        },
+        {
+          "source_id": "src_eccb771f0c8b",
+          "medio": "El Colombiano Internacional",
+          "url": "https://www.elcolombiano.com/internacional/angelica-monsalve-por-que-fue-capturada-en-bogota-tenia-circular-roja-EE44627892",
+          "original_title": "Capturaron en Bogotá a la exfiscal Angélica Monsalve; tenía circular roja de Interpol",
+          "published_at": "2026-12-09T19:42:55Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "09c3e230-b53c-59b2-b12e-e33e6472649c",
+      "slug": "2026-12-10-paraguay-declara-un-mes-de-emergencia-nacional-por-temporal-que-deja-al",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Paraguay declara un mes de emergencia nacional por temporal que deja al menos 11 muertos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_2e229527659e",
+          "medio": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html",
+          "original_title": "Paraguay, en estado de emergencia tras un feroz temporal que ha dejado 12 muertos: \"El panorama es desolador\"",
+          "published_at": "2026-12-09T23:32:39Z"
+        },
+        {
+          "source_id": "src_72c1aade4229",
+          "medio": "France 24 América Latina",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-paraguay-declara-un-mes-de-emergencia-nacional-por-temporal-que-deja-al-menos-11-muertos",
+          "original_title": "Paraguay declara un mes de emergencia nacional por temporal que deja al menos 11 muertos",
+          "published_at": "2026-12-09T17:53:34Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "2ef32800-807a-5396-98f3-f3fc15a45b15",
+      "slug": "2026-12-10-tres-anos-de-milei-en-la-casa-rosada-aciertos-y-errores-de-un-libertario",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Tres años de Milei en la Casa Rosada: aciertos y errores de un libertario en busca de la reelección",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_001909f69130",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/tres-anos-javier-milei-casa-rosada-aciertos-20261210010937-nt.html",
+          "original_title": "Tres años de Milei en la Casa Rosada: aciertos y errores de un libertario en busca de la reelección",
+          "published_at": "2026-12-10T00:09:37Z"
+        },
+        {
+          "source_id": "src_f2b9228934a1",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/javier-milei-entra-en-su-cuarto-ano-con-la-mira-en-la-reeleccion-y-una-economia-que-hace-aguas-argentina-ultimas-noticia/",
+          "original_title": "Argentina: Milei entra en su cuarto año con la mira en la reelección y una economía que hace aguas",
+          "published_at": "2026-12-09T15:38:53Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "f94abbd8-d196-569a-900f-6361b36d6dde",
+      "slug": "2026-12-10-iberoamerica-el-lugar-mas-peligroso-para-informar-18-periodistas-asesina",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, EL PAÍS América, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a poder, alianzas o soberanía, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_97f0a7b951ca",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261209-am%C3%A9rica-latina-es-la-regi%C3%B3n-m%C3%A1s-peligrosa-del-mundo-para-los-periodistas-seg%C3%BAn-rsf",
+          "original_title": "América Latina es la región más peligrosa del mundo para los periodistas, según RSF",
+          "published_at": "2026-12-09T18:55:29Z"
+        },
+        {
+          "source_id": "src_cf3e611ec259",
+          "medio": "EL PAÍS América",
+          "url": "https://elpais.com/mexico/2026-12-09/mexico-el-pais-mas-peligroso-para-la-prensa-con-nueve-periodistas-asesinados-en-2026.html",
+          "original_title": "México, el país más peligroso para la prensa con nueve periodistas asesinados en 2026",
+          "published_at": "2026-12-09T09:30:00Z"
+        },
+        {
+          "source_id": "src_e87a372b3c3e",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/iberoamerica-region-peligrosa-periodistas-asesinatos-2026-20261209184421-nt.html",
+          "original_title": "Iberoamérica, el lugar más peligroso para informar: 18 periodistas asesinados en 2026",
+          "published_at": "2026-12-09T17:44:21Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 10,
+      "event_id": "a12cd1d8-4820-5225-9d84-eb43ce1bed8a",
+      "slug": "2026-12-10-el-regimen-de-corea-del-norte-disparo-varios-misiles-de-corto-alcance-po",
+      "event_date": "2026-12-10",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Español, Infobae Mundo, El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_87ccd4a2e6e7",
+          "medio": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/09/corea-del-norte-lanza-al-menos-un-misil-no-identificado-al-mar-de-japon-segun-seul",
+          "original_title": "Corea del Norte lanza al menos un misil no identificado al mar de Japón, según Seúl",
+          "published_at": "2026-12-09T08:54:00Z"
+        },
+        {
+          "source_id": "src_1334246007eb",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/10/el-regimen-de-corea-del-norte-disparo-varios-misiles-de-corto-alcance-por-segundo-dia-consecutivo/",
+          "original_title": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
+          "published_at": "2026-12-10T13:18:15Z"
+        },
+        {
+          "source_id": "src_ef12a6176ff6",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/asia/corea-del-norte-afirma-que-conservara-sus-armas-nucleares-en-cualquier-circunstancia-kim-yo-jong-kim-jong-un-noticia/",
+          "original_title": "Corea del Norte afirma que conservará sus armas nucleares “en cualquier circunstancia”",
+          "published_at": "2026-12-10T14:50:56Z"
+        },
+        {
+          "source_id": "src_d9476821bbc1",
+          "medio": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/asia/corea-del-norte-lanzo-varios-misiles-balisticos-de-corto-alcance-hacia-el-mar-de-japon-noticia-1721979",
+          "original_title": "Corea del Norte lanzó varios misiles balísticos de corto alcance hacia el mar de Japón",
+          "published_at": "2026-12-09T16:11:51Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 11,
+      "event_id": "3c7534f6-5117-5611-87c4-e3122553e9ab",
+      "slug": "2026-12-10-al-menos-13-heridos-en-un-ataque-huti-contra-el-rascacielos-kingdom-cent",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Al menos 13 heridos en un ataque hutí contra el rascacielos Kingdom Centre en el centro financiero de Riad",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, EL PAÍS América, EL PAÍS Internacional, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_9af39ccd429c",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261209-ataque-de-los-hut%C3%ADes-contra-la-emblem%C3%A1tica-kingdom-tower-de-riad-deja-al-menos-13-heridos",
+          "original_title": "Ataque de los hutíes contra la emblemática Kingdom Tower de Riad deja al menos 13 heridos",
+          "published_at": "2026-12-09T16:12:54Z"
+        },
+        {
+          "source_id": "src_994b2ac4512f",
+          "medio": "EL PAÍS América",
+          "url": "https://elpais.com/internacional/2026-12-09/al-menos-13-heridos-en-un-ataque-de-los-huties-contra-la-torre-del-kingdom-center-de-riad-la-capital-de-arabia-saudi.html",
+          "original_title": "Al menos 13 heridos en un ataque de los hutíes contra la torre del Kingdom Center de Riad, la capital de Arabia Saudí",
+          "published_at": "2026-12-09T08:33:16Z"
+        },
+        {
+          "source_id": "src_994b2ac4512f",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-09/al-menos-13-heridos-en-un-ataque-de-los-huties-contra-la-torre-del-kingdom-center-de-riad-la-capital-de-arabia-saudi.html",
+          "original_title": "Al menos 13 heridos en un ataque de los hutíes contra la torre del Kingdom Center de Riad, la capital de Arabia Saudí",
+          "published_at": "2026-12-09T08:33:16Z"
+        },
+        {
+          "source_id": "src_a7c9f3e0efb7",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/trece-heridos-ataque-huti-rascacielos-kingdom-centre-20261209080919-nt.html",
+          "original_title": "Al menos 13 heridos en un ataque hutí contra el rascacielos Kingdom Centre en el centro financiero de Riad",
+          "published_at": "2026-12-09T07:09:19Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 12,
+      "event_id": "0c3f6b19-4acd-5799-88dd-300770c9af68",
+      "slug": "2026-12-10-marco-rubio-afirma-que-en-venezuela-comienzan-a-verse-semillas-de-democr",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Marco Rubio afirma que en Venezuela comienzan a verse “semillas” de democracia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_53bb45b0b283",
+          "medio": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUl90cTkwS2JUWGdfMHJQbWtoQUc4X2xRT0pKWXVOMzdWQkRwbWdBSkZsRGhxSzVCLVJXemIyVUtwU0RmRmNqa3JIYmc3MGZNZ0hMdXBEa1VPZmVCRU4wcWIzX3dLTkF2STlYRFlGNGpfS0FUQThKSUp0Y2xvYUVST1hIOFI?oc=5",
+          "original_title": "Senador demócrata de EE.UU. respalda a María Corina Machado y espera elecciones en Venezuela en 2027 - EFE - Agencia de noticias",
+          "published_at": "2026-12-09T05:01:05Z"
+        },
+        {
+          "source_id": "src_b023ea8dc09b",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/marco-rubio-afirma-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-delcy-rodriguez-estados-unidos-noticia/",
+          "original_title": "Marco Rubio afirma que en Venezuela comienzan a verse “semillas” de democracia",
+          "published_at": "2026-12-09T19:10:32Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 13,
+      "event_id": "c1b46080-6bd8-585f-81c6-01c63b43fb40",
+      "slug": "2026-12-10-sheinbaum-reitera-su-rechazo-a-la-injerencia-extranjera-antes-de-su-reun",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Sheinbaum reitera su rechazo a la injerencia extranjera antes de su reunión con Trump",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, cooperación o diplomacia, comercio o interdependencia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a comercio o interdependencia, cooperación o diplomacia, instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_e3a0509ab638",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/mexico/mexico-claudia-sheinbaum-reitera-su-rechazo-a-la-injerencia-extranjera-antes-de-su-reunion-con-donald-trump-estados-unidos-cumbre-del-g20-ultimas-noticia/",
+          "original_title": "Sheinbaum reitera su rechazo a la injerencia extranjera antes de su reunión con Trump",
+          "published_at": "2026-12-08T22:58:30Z"
+        },
+        {
+          "source_id": "src_3afe3c68c8ab",
+          "medio": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/actualidad/claudia-sheinbaum-busca-un-acuerdo-de-beneficio-mutuo-con-eeuu-antes-de-reunion-con-donald-trump-noticia-1721992",
+          "original_title": "Claudia Sheinbaum busca un acuerdo de \"beneficio mutuo\" con EE.UU. antes de reunión con Donald Trump",
+          "published_at": "2026-12-09T17:52:08Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 14,
+      "event_id": "fb724b41-02ec-5064-8f90-c07bdc9151b7",
+      "slug": "2026-12-10-quien-es-ulrich-siegmund-el-primer-politico-de-extrema-derecha-en-gobern",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Mundo, BBC Mundo América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre comercio o interdependencia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a comercio o interdependencia. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_492d61470916",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+          "published_at": "2026-12-08T21:10:21Z"
+        },
+        {
+          "source_id": "src_492d61470916",
+          "medio": "BBC Mundo América Latina",
+          "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+          "published_at": "2026-12-08T21:10:21Z"
+        },
+        {
+          "source_id": "src_9c39f108c3e5",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/quien-es-ulrich-siegmund-el-primer-politico-de-extrema-derecha-en-gobernar-un-estado-aleman-desde-1945-alemania-afd-sajonia-anhalt-noticia/",
+          "original_title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+          "published_at": "2026-12-09T12:00:48Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 15,
+      "event_id": "f525de53-0ce5-57a4-993f-c7822582dda0",
+      "slug": "2026-12-10-presidente-paraguayo-asegura-que-no-tuvo-injerencia-en-escandalo-bancari",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_ef6db2f1162a",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/presidente-paraguayo-pedro-alliana-asegura-que-no-tuvo-injerencia-en-escandalo-bancario-en-medio-de-abucheos-ultimas-noticia/",
+          "original_title": "Presidente paraguayo asegura que no tuvo “injerencia” en escándalo bancario, en medio de abucheos",
+          "published_at": "2026-12-08T23:40:00Z"
+        },
+        {
+          "source_id": "src_dbb1d15e15c5",
+          "medio": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/latinoamerica/el-presidente-de-paraguay-pide-perdon-por-el-caso-ueno-bank-y-promete-soluciones-noticia-1721849",
+          "original_title": "El presidente de Paraguay pide \"perdón\" por el caso Ueno bank y promete soluciones",
+          "published_at": "2026-12-08T19:00:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 16,
+      "event_id": "31fd77c1-c0da-56c2-8afe-0c0b63fdfd54",
+      "slug": "2026-12-10-la-onu-pide-a-ecuador-restituir-los-derechos-politicos-de-rafael-correa",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 América Latina, La Nación Mundo, El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_d4dc51bdb8be",
+          "medio": "France 24 América Latina",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-rafael-correa-un-dictamen-de-la-onu-le-permitir%C3%A1-volver-al-frente-pol%C3%ADtico-en-ecuador",
+          "original_title": "Rafael Correa: ¿un dictamen de la ONU le permitirá volver al frente político en Ecuador?",
+          "published_at": "2026-12-09T00:42:01Z"
+        },
+        {
+          "source_id": "src_e2118a59960e",
+          "medio": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/ecuador-la-onu-pidio-revisar-la-sentencia-contra-el-expresidente-rafael-correa-y-restablecer-sus-nid09122026/",
+          "original_title": "Ecuador: la ONU pidió revisar la sentencia contra el expresidente Rafael Correa y restablecer sus derechos políticos",
+          "published_at": "2026-12-09T14:39:45Z"
+        },
+        {
+          "source_id": "src_9eba43c842a1",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/ecuador-onu-falla-a-favor-del-expresidente-rafael-correa-quien-celebra-el-recuperar-sus-derechos-ultimas-noticia/",
+          "original_title": "ONU falla a favor del expresidente Rafael Correa, quien celebra el recuperar sus derechos",
+          "published_at": "2026-12-09T00:26:00Z"
+        },
+        {
+          "source_id": "src_b799a99b01f8",
+          "medio": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/latinoamerica/onu-falla-a-favor-del-expresidente-rafael-correa-y-ordena-a-ecuador-restituir-sus-derechos-politicos-noticia-1721845",
+          "original_title": "ONU falla a favor del expresidente Rafael Correa y ordena a Ecuador restituir sus derechos políticos",
+          "published_at": "2026-12-08T18:40:23Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 17,
+      "event_id": "5d339674-63fc-557f-9592-29b9fc0a706d",
+      "slug": "2026-12-10-a-meses-de-las-elecciones-el-gobierno-frances-se-expone-a-una-mocion-de",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras imponer sin votos el presupuesto",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_b9a99ad558ed",
+          "medio": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261208/11703297/mociones-censura-gobierno-frances.html",
+          "original_title": "Mociones de censura contra el Gobierno francés",
+          "published_at": "2026-12-08T16:10:09Z"
+        },
+        {
+          "source_id": "src_b0347215b034",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/08/a-meses-de-las-elecciones-el-gobierno-frances-se-expone-a-una-mocion-de-censura-tras-imponer-sin-votos-el-presupuesto/",
+          "original_title": "A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras imponer sin votos el presupuesto",
+          "published_at": "2026-12-08T23:48:50Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 18,
+      "event_id": "13a7921a-e233-5f56-a95e-d23dba55a16c",
+      "slug": "2026-12-10-crece-la-tension-entre-pakistan-y-afganistan-los-talibanes-bombardearon",
+      "event_date": "2026-12-10",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Crece la tensión entre Pakistán y Afganistán: los talibanes bombardearon la provincia de Baluchistán tras el ataque de Islamabad contra Nimroz",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_fec837b7f65f",
+          "medio": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xRnZmTXY5cDRPeW5DV3J0S01wLTdlcWhUWkVqXzFFaXNwbmM1THRDbW9XS1cwR3VzaEZuV0dsSlRKLXdUY0ZCMy00dGJxeXhjR0NKeHZ6UW9SSVlVNVZNS3BmSVRLTWpGZFoyX05yVElpNFNuVEE?oc=5",
+          "original_title": "Pakistán mata a más de 30 militantes en Afganistán tras al ataque a la mina de Reko Diq - EFE - Agencia de noticias",
+          "published_at": "2026-12-08T15:11:01Z"
+        },
+        {
+          "source_id": "src_01f904d2ed6b",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/09/crece-la-tension-entre-pakistan-y-afganistan-los-talibanes-bombardearon-la-provincia-de-baluchistan-tras-el-ataque-de-islamabad-contra-nimroz/",
+          "original_title": "Crece la tensión entre Pakistán y Afganistán: los talibanes bombardearon la provincia de Baluchistán tras el ataque de Islamabad contra Nimroz",
+          "published_at": "2026-12-09T00:48:40Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 19,
+      "event_id": "9161e188-b385-57b6-9dab-fd26d50f18ab",
+      "slug": "2026-12-10-steven-cheung-el-polemico-director-de-comunicaciones-de-la-casa-blanca-d",
+      "event_date": "2026-12-10",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Steven Cheung, el polémico director de Comunicaciones de la Casa Blanca, deja el puesto tras dos años",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS Internacional, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_c66d05140d4b",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/us/2026-11-08/once-candidatos-para-la-casa-blanca-posibles-contendientes-en-2028.html",
+          "original_title": "Diez candidatos para la Casa Blanca: posibles contendientes en 2028",
+          "published_at": "2026-12-08T14:36:38Z"
+        },
+        {
+          "source_id": "src_a5d0ba1975e6",
+          "medio": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b1868d9e9cf4a380b8b4570.html",
+          "original_title": "Steven Cheung, el polémico director de Comunicaciones de la Casa Blanca, deja el puesto tras dos años",
+          "published_at": "2026-12-08T20:33:02Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 20,
+      "event_id": "59d3ab45-020a-5b53-ae83-202ee3889620",
+      "slug": "2026-12-10-ulrich-siegmund-de-afd-es-elegido-y-jura-como-jefe-de-gobierno-de-sajoni",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Ulrich Siegmund, de AfD, es elegido y jura como jefe de Gobierno de Sajonia-Anhalt",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, Euronews Español, El Mundo Internacional, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_6626ea077470",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945",
+          "published_at": "2026-12-08T20:00:00Z"
+        },
+        {
+          "source_id": "src_e98badf7e85b",
+          "medio": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/08/ulrich-siegmund-de-afd-es-elegido-y-jura-como-jefe-de-gobierno-en-sajonia-anhalt",
+          "original_title": "Ulrich Siegmund, de AfD, es elegido y jura como jefe de Gobierno de Sajonia-Anhalt",
+          "published_at": "2026-12-08T13:16:23Z"
+        },
+        {
+          "source_id": "src_9c94a95c882a",
+          "medio": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
+          "original_title": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+          "published_at": "2026-12-08T15:42:34Z"
+        },
+        {
+          "source_id": "src_9af7f5da8c46",
+          "medio": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html",
+          "original_title": "La extrema derecha alcanza el poder en Alemania por primera vez desde 1945 al lograr el gobierno de Sajonia-Anhalt",
+          "published_at": "2026-12-08T09:45:39Z"
+        }
+      ]
+    }
+  ]
+}

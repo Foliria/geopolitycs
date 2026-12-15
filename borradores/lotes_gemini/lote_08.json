@@ -1,0 +1,893 @@
+{
+  "lote": 8,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 20,
+  "instruccion_breve": "Lote 8 de 10 (20 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "394f8c3f-d67c-5e34-9710-771a2575d0ba",
+      "slug": "2026-12-05-trump-elige-a-su-nuevo-portavoz-mike-waltz-el-embajador-de-eeuu-ante-la",
+      "event_date": "2026-12-05",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_aed1a71d19fd",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/mike-waltz-es-nombrado-nuevo-portavoz-de-la-casa-blanca/a-80147791?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Mike Waltz es nombrado nuevo portavoz de la Casa Blanca",
+          "published_at": "2026-12-05T06:16:00Z"
+        },
+        {
+          "source_id": "src_2fc28efed7f5",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html",
+          "original_title": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
+          "published_at": "2026-12-05T07:01:10Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "48dd9006-d869-5cc1-8c2e-41503317fb0b",
+      "slug": "2026-12-05-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "En directo: un piloto estadounidense es rescatado tras estrellarse un avión de combate en Ormuz",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, France 24 Español, El Tiempo Mundo, EL PAÍS Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_5f2f28710071",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Irán atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
+          "published_at": "2026-12-05T10:04:00Z"
+        },
+        {
+          "source_id": "src_a3b37a728633",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/medio-oriente/20261205-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi%C3%B3n-de-combate-en-ormuz",
+          "original_title": "En directo: un piloto estadounidense es rescatado tras estrellarse un avión de combate en Ormuz",
+          "published_at": "2026-12-05T13:20:04Z"
+        },
+        {
+          "source_id": "src_ced2d6f27635",
+          "medio": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/medio-oriente/piloto-estadounidense-de-un-f-16-es-rescatado-tras-emergencia-en-el-estrecho-de-ormuz-cerca-de-iran-habria-sido-impactado-por-fuego-amigo-3607236",
+          "original_title": "Piloto estadounidense de un F-16 es rescatado tras emergencia en el estrecho de Ormuz, cerca de Irán: habría sido impactado por fuego amigo",
+          "published_at": "2026-12-05T13:28:05Z"
+        },
+        {
+          "source_id": "src_9d698c4763f2",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+          "original_title": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+          "published_at": "2026-12-04T23:26:32Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "6f62cdd2-bcae-5df5-87f2-a0dba90d6eee",
+      "slug": "2026-12-05-john-bolton-antiguo-asesor-de-trump-y-hoy-uno-de-sus-mayores-criticos-co",
+      "event_date": "2026-12-05",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "John Bolton, antiguo asesor de Trump y hoy uno de sus mayores críticos, condenado a seis meses de cárcel",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_aed1a71d19fd",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/mike-waltz-es-nombrado-nuevo-portavoz-de-la-casa-blanca/a-80147791?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Mike Waltz es nombrado nuevo portavoz de la Casa Blanca",
+          "published_at": "2026-12-05T06:16:00Z"
+        },
+        {
+          "source_id": "src_2fc28efed7f5",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html",
+          "original_title": "Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU",
+          "published_at": "2026-12-05T07:01:10Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "500514b4-37f2-5f8e-89af-fe12ff65bf8a",
+      "slug": "2026-12-05-una-avioneta-lanza-panfletos-sobre-la-habana-pidiendo-el-fin-del-regimen",
+      "event_date": "2026-12-05",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Una avioneta lanza panfletos sobre La Habana pidiendo el fin del régimen comunista",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Mundo, EL PAÍS América se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_c96fff21536a",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
+          "published_at": "2026-12-04T22:40:11Z"
+        },
+        {
+          "source_id": "src_b5a8a1da1920",
+          "medio": "EL PAÍS América",
+          "url": "https://elpais.com/america/2026-12-04/diaz-canel-denuncia-que-una-avioneta-violo-el-espacio-aereo-de-cuba-y-lanzo-panfletos-sobre-la-habana.html",
+          "original_title": "Una avioneta lanza panfletos sobre La Habana pidiendo el fin del régimen comunista",
+          "published_at": "2026-12-04T18:40:43Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "1a5076d6-2d1d-5814-bf99-9ba6f0b362ef",
+      "slug": "2026-12-05-una-avioneta-de-eeuu-se-cuela-hasta-la-habana-y-lanza-octavillas-contra",
+      "event_date": "2026-12-05",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Una avioneta de EE.UU. se cuela hasta La Habana y lanza octavillas contra el régimen castrista",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Mundo, EL PAÍS América, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_c96fff21536a",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
+          "published_at": "2026-12-04T22:40:11Z"
+        },
+        {
+          "source_id": "src_b5a8a1da1920",
+          "medio": "EL PAÍS América",
+          "url": "https://elpais.com/america/2026-12-04/diaz-canel-denuncia-que-una-avioneta-violo-el-espacio-aereo-de-cuba-y-lanzo-panfletos-sobre-la-habana.html",
+          "original_title": "Una avioneta lanza panfletos sobre La Habana pidiendo el fin del régimen comunista",
+          "published_at": "2026-12-04T18:40:43Z"
+        },
+        {
+          "source_id": "src_efeaa58ad2e3",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/avioneta-sobrevuela-capitolio-habana-lanza-octavillas-regimen-20261204162752-nt.html",
+          "original_title": "Una avioneta de EE.UU. se cuela hasta La Habana y lanza octavillas contra el régimen castrista",
+          "published_at": "2026-12-04T15:27:53Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "e3fd4756-4772-5eb4-a459-38a27692d1e5",
+      "slug": "2026-12-05-francia-rinde-homenaje-a-las-victimas-del-atentado-racista-del-23-de-oct",
+      "event_date": "2026-12-05",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, EL PAÍS Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_91875c0df1b9",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
+          "original_title": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
+          "published_at": "2026-12-05T02:44:04Z"
+        },
+        {
+          "source_id": "src_a17057fed7c0",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-04/la-presencia-del-partido-de-le-pen-en-el-homenaje-a-las-victimas-del-atentado-racista-de-trappes-indigna-a-los-familiares.html",
+          "original_title": "La presencia del partido de Le Pen en el homenaje a las víctimas del atentado racista de Trappes indigna a los familiares",
+          "published_at": "2026-12-04T18:07:12Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "dcf34f1c-1148-5870-8957-2461a8cea491",
+      "slug": "2026-12-05-at-least-two-australians-among-miners-taken-hostage-in-pakistan",
+      "event_date": "2026-12-05",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "At least two Australians among miners taken hostage in Pakistan",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de NPR World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_9e43cbe2ab82",
+          "medio": "NPR World",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "original_title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "published_at": "2026-12-05T10:43:08Z"
+        },
+        {
+          "source_id": "src_764401de10fe",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+          "original_title": "At least two Australians among miners taken hostage in Pakistan",
+          "published_at": "2026-12-05T04:46:18Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "62de347c-b45a-5eec-9483-cf1005edcaac",
+      "slug": "2026-12-05-trump-uses-reagan-library-speech-to-defend-foreign-policy-that-caused-hi",
+      "event_date": "2026-12-05",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Trump uses Reagan Library speech to defend foreign policy that caused him electoral headaches",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_b5175417d7a5",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5",
+          "original_title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News",
+          "published_at": "2026-12-05T17:39:15Z"
+        },
+        {
+          "source_id": "src_c825dab2b4b0",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trump-uses-reagan-library-speech-to-defend-foreign-policy-that-caused-him-electoral-headaches/article71779949.ece",
+          "original_title": "Trump uses Reagan Library speech to defend foreign policy that caused him electoral headaches",
+          "published_at": "2026-12-05T04:25:21Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "495659a8-df8f-5d18-aef5-a00c5e9d43b3",
+      "slug": "2026-12-05-putin-set-to-skip-trump-hosted-g20-summit-in-florida",
+      "event_date": "2026-12-05",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Putin set to skip Trump-hosted G20 summit in Florida",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_1aeff3767eda",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5",
+          "original_title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - AP News",
+          "published_at": "2026-12-04T20:17:00Z"
+        },
+        {
+          "source_id": "src_8d8257b6e016",
+          "medio": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
+          "original_title": "Putin set to skip Trump-hosted G20 summit in Florida",
+          "published_at": "2026-12-04T23:15:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 10,
+      "event_id": "576592ea-367b-5735-8320-74c333ccc836",
+      "slug": "2026-12-05-canadian-pilot-angers-cuba-by-dropping-freedom-leaflets-over-havana",
+      "event_date": "2026-12-05",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, New York Times World, New York Times Americas, NPR World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_b2fe3ab06c4c",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnU4eHhQdDFnSURqMWpQUWc2cjdGZjRhVjFkZlZSOE5fWFJNV3I2ZlJhb0F1QkpnVndJSUtOWDRkWlAxSHpUZXctbDdkUTBOaXFRZ3Q4Z0tDZTFqRFdGUTlSSjdKN2NFZHA2UU02RW1sRjRUdUZuMXF0WUthUm1OcUN0NFB3VG9CemFmRVIzdjZUSHRkb0E0?oc=5",
+          "original_title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections - AP News",
+          "published_at": "2026-12-05T01:09:00Z"
+        },
+        {
+          "source_id": "src_90e2fbec7c1f",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+          "original_title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+          "published_at": "2026-12-05T00:49:20Z"
+        },
+        {
+          "source_id": "src_90e2fbec7c1f",
+          "medio": "New York Times Americas",
+          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+          "original_title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+          "published_at": "2026-12-05T00:49:20Z"
+        },
+        {
+          "source_id": "src_b5403c22ce1a",
+          "medio": "NPR World",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "original_title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "published_at": "2026-12-04T17:45:22Z"
+        },
+        {
+          "source_id": "src_7f7d3abefac1",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+          "original_title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+          "published_at": "2026-12-05T06:33:58Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 11,
+      "event_id": "510e90c0-83a8-598e-90a9-42044a4dfdb9",
+      "slug": "2026-12-05-open-source-analysts-have-found-that-russia-is-building-roads-and-cleari",
+      "event_date": "2026-12-05",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Open-source analysts have found that Russia is building roads and clearing forests and old airfields near its borders with Estonia and Finland. Here’s what satellite images can — and can’t — tell us.",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_664563d9ebac",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us",
+          "original_title": "Open-source analysts have found that Russia is building roads and clearing forests and old airfields near its borders with Estonia and Finland. Here’s what satellite images can — and can’t — tell us.",
+          "published_at": "2026-12-04T19:17:05Z"
+        },
+        {
+          "source_id": "src_ddd407687fb7",
+          "medio": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/russia-military-finland-analysis/",
+          "original_title": "Russia expands military sites near Finland as tensions with Europe mount",
+          "published_at": "2026-12-05T02:54:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 12,
+      "event_id": "aded3492-eb17-57ab-bcea-48f3ed60718d",
+      "slug": "2026-12-05-eisenkot-says-he-hopes-to-have-new-israel-government-in-place-in-the-nex",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, Euronews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_b5eaa9af6dd8",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+          "original_title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+          "published_at": "2026-12-04T17:47:35Z"
+        },
+        {
+          "source_id": "src_43c076c85d2d",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
+          "original_title": "Eisenkot promises new Israel government next week without Netanyahu",
+          "published_at": "2026-12-04T16:47:59Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 13,
+      "event_id": "da97d410-4057-5196-a917-333a1e789441",
+      "slug": "2026-12-05-unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moro",
+      "event_date": "2026-12-05",
+      "primary_region": "africa",
+      "region_label": "África",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 English, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La cultura puede proyectar identidad e influencia y abrir espacios de diplomacia pública; el artículo no demuestra por sí solo un cambio de alineamientos, por lo que conviene observar la recepción y los acuerdos concretos. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_4e208f99d0fe",
+          "medio": "France 24 English",
+          "url": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions",
+          "original_title": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
+          "published_at": "2026-12-05T15:57:18Z"
+        },
+        {
+          "source_id": "src_a3fe45096916",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/04/new-cultural-row-between-morocco-and-algeria-over-unesco-ceramic-art-listing/",
+          "original_title": "New cultural row between Morocco and Algeria over UNESCO ceramic art listing",
+          "published_at": "2026-12-04T10:32:11Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 14,
+      "event_id": "2ffb6c84-7029-5e8a-aeb8-83e9b5d693bf",
+      "slug": "2026-12-05-munitions-blast-kills-five-at-russian-nuclear-research-centre",
+      "event_date": "2026-12-05",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Munitions blast kills five at Russian nuclear research centre",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, Euronews, Politico Europe, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_cc32665ed60e",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "original_title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "published_at": "2026-12-04T18:14:42Z"
+        },
+        {
+          "source_id": "src_5025b21b8cef",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+          "original_title": "Munitions blast kills five at Russian nuclear research centre",
+          "published_at": "2026-12-04T09:16:00Z"
+        },
+        {
+          "source_id": "src_3775d2f23494",
+          "medio": "Politico Europe",
+          "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "original_title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+          "published_at": "2026-12-04T18:13:57Z"
+        },
+        {
+          "source_id": "src_7f2961c8547b",
+          "medio": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+          "original_title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+          "published_at": "2026-12-04T11:04:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 15,
+      "event_id": "a5ce3b35-bdd1-5cb8-a967-1ff1463895f6",
+      "slug": "2026-12-05-emergency-at-russias-main-nuclear-research-centre-leaves-five-dead",
+      "event_date": "2026-12-05",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Emergency at Russia's main nuclear research centre leaves five dead",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, BBC World, Euronews, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_cc32665ed60e",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "original_title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "published_at": "2026-12-04T18:14:42Z"
+        },
+        {
+          "source_id": "src_eed61d06ca08",
+          "medio": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "published_at": "2026-12-04T18:19:52Z"
+        },
+        {
+          "source_id": "src_5025b21b8cef",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+          "original_title": "Munitions blast kills five at Russian nuclear research centre",
+          "published_at": "2026-12-04T09:16:00Z"
+        },
+        {
+          "source_id": "src_7f2961c8547b",
+          "medio": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+          "original_title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+          "published_at": "2026-12-04T11:04:00Z"
+        },
+        {
+          "source_id": "src_71b3dede2c8c",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+          "original_title": "Emergency at Russia's main nuclear research centre leaves five dead",
+          "published_at": "2026-12-04T10:59:23Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 16,
+      "event_id": "e2d8215f-46a7-5a8a-b0eb-07591f737e59",
+      "slug": "2026-12-05-houthis-strike-saudi-red-sea-port-as-attacks-on-kingdoms-infrastructure",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_cabf02dc7a71",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+          "original_title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+          "published_at": "2026-12-04T06:28:42Z"
+        },
+        {
+          "source_id": "src_503f75b49d2e",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate",
+          "original_title": "Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate",
+          "published_at": "2026-12-05T12:22:20Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 17,
+      "event_id": "42dee244-c02c-5c45-a083-8fa3263f0213",
+      "slug": "2026-12-05-venezuela-opposition-figure-edmundo-gonzalez-returns-from-exile-after-es",
+      "event_date": "2026-12-05",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_02b035ffe16f",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+          "original_title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "published_at": "2026-12-04T14:14:50Z"
+        },
+        {
+          "source_id": "src_41c0387cdee1",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+          "original_title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+          "published_at": "2026-12-04T02:58:02Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 18,
+      "event_id": "5beb359d-d571-500e-9716-0047d10d2249",
+      "slug": "2026-12-05-ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to",
+      "event_date": "2026-12-05",
+      "primary_region": "africa",
+      "region_label": "África",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 English, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_6f7da9663a72",
+          "medio": "France 24 English",
+          "url": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
+          "original_title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
+          "published_at": "2026-12-05T15:30:46Z"
+        },
+        {
+          "source_id": "src_9727deb12081",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/03/constitutional-changes-could-see-abiy-ahmed-become-ethiopias-president/",
+          "original_title": "Constitutional changes could see Abiy Ahmed become Ethiopia’s president",
+          "published_at": "2026-12-03T20:30:37Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 19,
+      "event_id": "9032a764-824c-5100-8a1e-401f12cf060f",
+      "slug": "2026-12-05-a-checkpoint-stop-explosives-and-street-protests-are-hezbollah-and-leban",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, Euronews, The Hindu International, Al Jazeera, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_e7ee78092768",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+          "original_title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+          "published_at": "2026-12-03T19:22:03Z"
+        },
+        {
+          "source_id": "src_6a235af843ae",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+          "original_title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+          "published_at": "2026-12-05T20:24:09Z"
+        },
+        {
+          "source_id": "src_0faa3e8311d0",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
+          "original_title": "Hezbollah leader vows more protests against Lebanese government",
+          "published_at": "2026-12-05T17:04:58Z"
+        },
+        {
+          "source_id": "src_13719b3e7e9d",
+          "medio": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+          "original_title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+          "published_at": "2026-12-05T17:15:37Z"
+        },
+        {
+          "source_id": "src_60c8bdd3708c",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-chief-vows-more-protests-against-lebanese-government",
+          "original_title": "Hezbollah chief vows more protests against Lebanese government",
+          "published_at": "2026-12-05T19:06:32Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 20,
+      "event_id": "e76a6a0d-85e6-5f0c-8467-f204985f1fd3",
+      "slug": "2026-12-05-israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coal",
+      "event_date": "2026-12-05",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, New York Times World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_218bb2352be9",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjk1bVdpVUFvM2U3bDBnQk5wUDVvYWZRUjFnZHloaGw5S1hGNlRmenlIVmFlcFpxMnloM2NaWWVWSUxXZUJkenk1cG5JTGN1eFVPUHpQcnV5TWxDQ1FNTTY5dlpnT1dsVDRSRUR5N0NObWJPWUNyVXBWeGVYSi1ZUERDa3dsaFpnTjJoX01haTl2WDMzUFEtZmJfTU9TOVZLRG9ST2E3UmN1Q3EyM2hlQVgyTlNEeW9TVWc?oc=5",
+          "original_title": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government - AP News",
+          "published_at": "2026-12-04T11:06:00Z"
+        },
+        {
+          "source_id": "src_b7a8a9efd332",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+          "original_title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+          "published_at": "2026-12-03T21:02:45Z"
+        },
+        {
+          "source_id": "src_ea5613512e4b",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+          "original_title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "published_at": "2026-12-03T16:56:50Z"
+        }
+      ]
+    }
+  ]
+}

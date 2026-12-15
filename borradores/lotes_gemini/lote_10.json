@@ -1,0 +1,274 @@
+{
+  "lote": 10,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 9,
+  "instruccion_breve": "Lote 10 de 10 (9 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "4521ddd2-bfc2-5587-82e8-733d1400bd63",
+      "slug": "2026-12-03-mi-familia-fue-asesinada-en-ucrania-mi-madre-culpa-a-las-tropas-de-zelen",
+      "event_date": "2026-12-03",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+      "event_summary": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
+      "body": [
+        "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Europa y Eurasia.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (BBC Mundo); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_2bb3bcf318d6",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
+          "original_title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "c96d49d8-f74e-5067-95df-15fe38495d86",
+      "slug": "2026-12-03-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukel",
+      "event_date": "2026-12-03",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Macrojuicio contra las maras en El Salvador: ¿se consolida el modelo Bukele?",
+      "event_summary": "En medio de una audiencia masiva contra 563 cabecillas y pandilleros de Barrio 18 en el CECOT -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el...",
+      "body": [
+        "En medio de una audiencia masiva contra 563 cabecillas y pandilleros de Barrio 18 en el CECOT -acusados de más de 14.000 delitos entre 2012 y 2026 bajo un régimen de excepción vigente por más de cuatro años y medio-, el debate gira en torno a si se consolida el modelo de seguridad de Nayib Bukele, por qué su réplica enfrenta límites fuera de El Salvador y qué impacto tiene en el Estado de derecho y los derechos humanos ante el horizonte electoral de 2027. Lo analizamos en El Debate de France 24.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Europa y Eurasia.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (France 24 Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: El debate sobre la posible réplica de un modelo de seguridad convierte una política doméstica en referencia regional; su influencia dependerá de límites legales, resultados verificables y decisiones de otros gobiernos. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_33313da91689",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/programas/el-debate/20261203-macrojuicio-contra-las-maras-en-el-salvador-se-consolida-el-modelo-bukele",
+          "original_title": "Macrojuicio contra las maras en El Salvador: ¿se consolida el modelo Bukele?",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "7c3e99d3-0de3-5814-99e4-7e794c8ee583",
+      "slug": "2026-12-03-la-nasa-destruira-la-estacion-espacial-internacional-asi-sera-el-final",
+      "event_date": "2026-12-03",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "La NASA destruirá la Estación Espacial Internacional: así será el final",
+      "event_summary": "Durante más de 25 años con tripulación permanente, la Estación Espacial Internacional ha sido el gran símbolo de la cooperación científica entre potencias. Pero tiene fecha de caducidad: la NASA prevé retirarla en 2030...",
+      "body": [
+        "Durante más de 25 años con tripulación permanente, la Estación Espacial Internacional ha sido el gran símbolo de la cooperación científica entre potencias. Pero tiene fecha de caducidad: la NASA prevé retirarla en 2030 y guiarla hacia el océano Pacífico a principios de 2031. Mientras tanto, China opera su propia estación, la Tiangong, que acaba de recibir a su primer astronauta extranjero. ¿Qué deja la EEI y qué viene después? Lo analizamos con Pablo de León, ingeniero aeroespacial de la Universidad de Dakota del Norte.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Indo-Pacífico.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (France 24 Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_adb1fe6d646d",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/programas/ciencia-y-tecnolog%C3%ADa/20261203-la-nasa-destruir%C3%A1-la-estaci%C3%B3n-espacial-internacional-as%C3%AD-ser%C3%A1-el-final",
+          "original_title": "La NASA destruirá la Estación Espacial Internacional: así será el final",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "78f60ef2-76c8-5c1a-8b99-af7a09cb7a51",
+      "slug": "2026-12-03-japon-y-china-despliegan-patrullas-aereas-cazas-y-acusaciones-mutuas",
+      "event_date": "2026-12-03",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Japón y China despliegan patrullas aéreas, cazas y acusaciones mutuas",
+      "event_summary": "Japón y China movilizaron mutuamente aviones de combate, entre acusaciones de \"provocaciones\" cerca de la costa japonesa y en aguas disputadas.",
+      "body": [
+        "Japón y China movilizaron mutuamente aviones de combate, entre acusaciones de \"provocaciones\" cerca de la costa japonesa y en aguas disputadas.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Indo-Pacífico.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_f10c08c2cc0a",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/japón-y-china-despliegan-patrullas-aéreas-cazas-y-acusaciones-mutuas/a-80126044?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Japón y China despliegan patrullas aéreas, cazas y acusaciones mutuas",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "5b822e01-9dcc-53e4-98ff-87fa70b9386c",
+      "slug": "2026-12-03-india-la-potencia-espacial-que-hace-mas-con-menos",
+      "event_date": "2026-12-03",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "India, la potencia espacial que hace más con menos",
+      "event_summary": "India se ha consolidado como potencia espacial con misiones de bajo coste a la Luna y a Marte: fue el primer país en llegar a la órbita marciana al primer intento y el primero en alunizar cerca del polo sur lunar. Lo...",
+      "body": [
+        "India se ha consolidado como potencia espacial con misiones de bajo coste a la Luna y a Marte: fue el primer país en llegar a la órbita marciana al primer intento y el primero en alunizar cerca del polo sur lunar. Lo que nació como un programa científico en un país en desarrollo es hoy un activo estratégico que impulsa la economía, refuerza la seguridad y aporta soluciones a problemas globales, desde el pronóstico de inundaciones hasta la pesca. Ahora, la apertura al sector privado multiplica empresas emergentes y constelaciones de satélites.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Indo-Pacífico.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (France 24 Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_7c9c63a813b4",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/programas/as%C3%AD-es-asia/20261203-india-la-potencia-espacial-que-hace-m%C3%A1s-con-menos",
+          "original_title": "India, la potencia espacial que hace más con menos",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "bda6ccba-a6b0-5c1f-bdd4-cb6511c986b9",
+      "slug": "2026-12-03-extremistas-israelies-incendian-dos-iglesias-cristianas-en-cisjordania-s",
+      "event_date": "2026-12-03",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
+      "event_summary": "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
+      "body": [
+        "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Oriente Medio.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (BBC Mundo); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_f6f6039c4b8d",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "8e04d000-ec04-52e6-bdab-c9c1bc0287c9",
+      "slug": "2026-12-03-el-pais-cuya-revolucion-solar-ha-sido-tan-exitosa-que-su-red-electrica-s",
+      "event_date": "2026-12-03",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+      "event_summary": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
+      "body": [
+        "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en Europa y Eurasia.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (BBC Mundo); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_55eeec7e1b9b",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
+          "original_title": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "1c280fee-923d-59df-8457-b65ddc7e51a2",
+      "slug": "2026-12-03-dinamarca-busca-proteccion-bajo-el-paraguas-nuclear-de-francia-ante-la-a",
+      "event_date": "2026-12-03",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
+      "event_summary": "El deterioro de las relaciones transatlánticas, las dudas por el compromiso de Estados Unidos con la seguridad de Europa y la guerra híbrida abierta de Rusia ha hecho que los países del Viejo Continente busquen reforzar...",
+      "body": [
+        "Resumen de la reseña RSS de ABC Internacional: El deterioro de las relaciones transatlánticas, las dudas por el compromiso de Estados Unidos con la seguridad de Europa y la guerra híbrida abierta de Rusia ha hecho que los países del Viejo Continente busquen reforzar su autonomía militar. Dinamarca dio este jueves un nuevo paso en esa dirección al sumarse formalmente a la iniciativa de disuasión nuclear promovida por Francia. La primera ministra danesa, Mette...",
+        "Contraste de cobertura: el registro conserva enlaces a France 24 Español, ABC Internacional. Estos enlaces permiten cotejar los reportes, pero no constituyen una verificación independiente realizada para esta actualización.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Los cambios en los compromisos de disuasión pueden redefinir las garantías de seguridad entre aliados y el equilibrio estratégico europeo; habrá que comprobar qué compromisos concretos se acuerdan. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_60276ea566aa",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/europa/20261203-dinamarca-se-une-al-plan-de-disuasi%C3%B3n-nuclear-de-francia-que-ya-re%C3%BAne-a-un-tercio-de-los-pa%C3%ADses-de-la-ue",
+          "original_title": "",
+          "published_at": ""
+        },
+        {
+          "source_id": "src_4d83e22a344d",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/dinamarca-busca-proteccion-bajo-paraguas-nuclear-francia-20261203172509-nt.html",
+          "original_title": "",
+          "published_at": ""
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "b9125655-5d0d-587c-9b3f-3eec3b2b30fb",
+      "slug": "2026-12-03-china-extiende-hasta-finales-de-2028-la-exencion-de-visado-para-ciudadan",
+      "event_date": "2026-12-03",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "China extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países",
+      "event_summary": "China prolongará hasta el 31 de diciembre de 2028 su política unilateral de exención de visado para una lista de países por aclarar, que podría podría incluir a España, Argentina, Brasil, Chile, Perú y Uruguay.",
+      "body": [
+        "China prolongará hasta el 31 de diciembre de 2028 su política unilateral de exención de visado para una lista de países por aclarar, que podría podría incluir a España, Argentina, Brasil, Chile, Perú y Uruguay.",
+        "Este reporte forma parte del monitoreo diario automatizado de EJE GLOBAL sobre acontecimientos estratégicos en América Latina.",
+        "Puedes consultar la cobertura completa en la fuente original enlazada al pie de este análisis.",
+        "Contraste de cobertura: se conserva una fuente enlazada (DW Español); el archivo no permite confirmar una segunda cobertura independiente.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una lectura editorial basada en el contenido archivado, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {},
+      "sources": [
+        {
+          "source_id": "src_08b0c5469de4",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/china-extiende-hasta-finales-de-2028-la-exención-de-visado-para-ciudadanos-de-49-países/a-80107332?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "China extiende hasta finales de 2028 la exención de visado para ciudadanos de 49 países",
+          "published_at": ""
+        }
+      ]
+    }
+  ]
+}

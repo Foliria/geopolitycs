@@ -1,0 +1,851 @@
+{
+  "lote": 1,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 20,
+  "instruccion_breve": "Lote 1 de 10 (20 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "7a29c9af-e979-5b5a-ab9c-16d892b27cbb",
+      "slug": "2026-12-12-el-senado-de-eeuu-aprueba-una-prorroga-presupuestaria-hasta-marzo-y-evit",
+      "event_date": "2026-12-12",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "El Senado de EEUU aprueba una prórroga presupuestaria hasta marzo y evita el cierre del Gobierno",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, elDiario.es Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_d9c4eaf3d3dd",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/congreso-eeuu-aprueba-fondos-para-evitar-cierre-de-gobierno-en-navidad/a-80206523?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Congreso EEUU aprueba fondos para evitar cierre de gobierno en Navidad",
+          "published_at": "2026-12-12T03:43:00Z"
+        },
+        {
+          "source_id": "src_1d219afc0c65",
+          "medio": "elDiario.es Internacional",
+          "url": "https://www.eldiario.es/internacional/senado-eeuu-aprueba-prorroga-presupuestaria-marzo-evita-cierre-gobierno_1_13730734.html",
+          "original_title": "El Senado de EEUU aprueba una prórroga presupuestaria hasta marzo y evita el cierre del Gobierno",
+          "published_at": "2026-12-12T02:04:10Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "9e2c2d29-44cb-52f3-afd8-542b45ee4e95",
+      "slug": "2026-12-12-al-menos-dos-muertos-incluido-el-atacante-en-un-tiroteo-en-un-centro-isl",
+      "event_date": "2026-12-12",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_f5ded378af72",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261212-un-hombre-mata-a-dos-personas-y-hiere-a-otra-en-un-ataque-a-una-mezquita-de-milwaukee",
+          "original_title": "Al menos dos muertos, incluido el atacante, en un tiroteo en un centro islámico de EE. UU.",
+          "published_at": "2026-12-12T01:10:40Z"
+        },
+        {
+          "source_id": "src_f132470a5455",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/autor-de-tiroteo-en-centro-islamico-de-eeuu-mata-a-una-persona-antes-de-ser-abatido-ultimas-noticia/",
+          "original_title": "Autor de tiroteo en centro islámico de EE.UU. mata a una persona antes de ser abatido",
+          "published_at": "2026-12-12T00:13:12Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "11d93751-2c01-50c6-b05d-57ed7e2f5a5b",
+      "slug": "2026-12-12-trump-anuncia-dos-treguas-navidenas-entre-rusia-y-ucrania-y-un-intercamb",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, El Tiempo Mundo, El Mundo Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_92e2433e1195",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/trump-putin-aceptó-treguas-e-intercambio-de-prisioneros-con-ucrania/a-80205351?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Trump: Putin aceptó treguas e intercambio de prisioneros con Ucrania",
+          "published_at": "2026-12-11T19:00:00Z"
+        },
+        {
+          "source_id": "src_ca4b951eed65",
+          "medio": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/europa/donald-trump-anuncia-que-vladimir-putin-accedio-a-dos-treguas-entre-rusia-y-ucrania-en-diciembre-y-enero-y-a-un-canje-de-3-400-presos-3608693",
+          "original_title": "Donald Trump anuncia que Vladimir Putin aceptó dos treguas en la guerra de Rusia contra Ucrania y a un canje de más de 3.000 prisioneros",
+          "published_at": "2026-12-11T20:35:04Z"
+        },
+        {
+          "source_id": "src_9bdc41dfb31c",
+          "medio": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html",
+          "original_title": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+          "published_at": "2026-12-11T20:55:16Z"
+        },
+        {
+          "source_id": "src_ee805c6e9dd4",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/12/putin-advirtio-que-tomara-duras-medidas-si-ucrania-ataca-kaliningrado/",
+          "original_title": "Putin advirtió que tomará “duras medidas” si Ucrania ataca Kaliningrado",
+          "published_at": "2026-12-12T00:49:10Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "37ccb5dd-23a7-5b21-9cbe-102b7ed9b44a",
+      "slug": "2026-12-12-el-ejercito-de-eeuu-mata-a-2-personas-en-el-pacifico-al-atacar-una-narco",
+      "event_date": "2026-12-12",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "El Ejército de EE.UU. mata a 2 personas en el Pacífico al atacar una narcolancha",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_af5c70add6c4",
+          "medio": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/11/ejercito-eeuu-mata-2-personas-pacifico-narcolancha",
+          "original_title": "El Ejército de EE.UU. mata a 2 personas en el Pacífico al atacar una narcolancha",
+          "published_at": "2026-12-11T19:34:57Z"
+        },
+        {
+          "source_id": "src_b389ecdfeecb",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-mata-a-dos-personas-en-ataque-a-lancha-del-narcotrafico-en-el-pacifico-oriental-operacion-lanza-del-sur-donald-trump-ultimas-noticia/",
+          "original_title": "EE.UU. mata a dos personas en ataque a lancha del narcotráfico en el Pacífico oriental",
+          "published_at": "2026-12-11T18:08:18Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "2e61a8e8-ce54-54ad-ba65-3e8162419359",
+      "slug": "2026-12-12-la-ue-acuerda-su-22o-paquete-de-sanciones-contra-rusia-con-nuevas-restri",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "La UE acuerda su 22º paquete de sanciones contra Rusia con nuevas restricciones a soldados, atletas y bancos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, Europa Press Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, recursos o dependencias estratégicas, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_d3ffa6c6b7f5",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/ue-aprueba-un-nuevo-paquete-de-sanciones-contra-rusia/a-80205272?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "UE aprueba un nuevo paquete de sanciones contra Rusia",
+          "published_at": "2026-12-11T18:38:00Z"
+        },
+        {
+          "source_id": "src_7500726f8018",
+          "medio": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-ue-acuerda-22-paquete-sanciones-contra-rusia-nuevas-restricciones-soldados-atletas-bancos-20261211172206.html",
+          "original_title": "La UE acuerda su 22º paquete de sanciones contra Rusia con nuevas restricciones a soldados, atletas y bancos",
+          "published_at": "2026-12-11T16:22:06Z"
+        },
+        {
+          "source_id": "src_10676fd42421",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/12/la-union-europea-acordo-un-nuevo-paquete-de-sanciones-contra-rusia-que-endurece-las-restricciones-contra-el-sistema-financiero-de-moscu/",
+          "original_title": "La Unión Europea acordó un nuevo paquete de sanciones contra Rusia que endurece las restricciones contra el sistema financiero de Moscú",
+          "published_at": "2026-12-12T00:37:11Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "14b5082c-6f9d-5dee-b053-598648fc2555",
+      "slug": "2026-12-12-cayetana-alvarez-de-toledo-da-las-primeras-senales-de-un-giro-de-fondo-e",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Cayetana Álvarez de Toledo da las primeras señales de un giro de fondo en la política exterior de España",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de 20minutos Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_7ddb4d901f22",
+          "medio": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/cayetana-alvarez-toledo-viaja-venezuela-para-reunirse-con-maria-corina-machado_7072403_0.html",
+          "original_title": "Cayetana Álvarez de Toledo viaja a Venezuela para reunirse con María Corina Machado",
+          "published_at": "2026-12-11T15:49:58Z"
+        },
+        {
+          "source_id": "src_8fe52d34bd31",
+          "medio": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/cayetana-alvarez-de-toledo-da-las-primeras-senales-de-un-giro-de-fondo-en-la-politica-exterior-de-nid11122026/",
+          "original_title": "Cayetana Álvarez de Toledo da las primeras señales de un giro de fondo en la política exterior de España",
+          "published_at": "2026-12-11T19:02:59Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "e59acce8-1fd7-5f74-9321-3f8c22f10b94",
+      "slug": "2026-12-12-el-argentino-que-dirige-la-agencia-de-control-nuclear-califica-la-guerra",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "El argentino que dirige la agencia de control nuclear califica la guerra con Irán de \"pérdida de tiempo\" pero el organismo desmintió la declaración",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Clarín Mundo, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_960ece09a06c",
+          "medio": "Clarín Mundo",
+          "url": "https://www.clarin.com/new-york-times-international-weekly/argentino-dirige-agencia-control-nuclear-califica-guerra-iran-perdida-tiempo-organismo-desmintio-declaracion_0_M41b79KorK.html",
+          "original_title": "El argentino que dirige la agencia de control nuclear califica la guerra con Irán de \"pérdida de tiempo\" pero el organismo desmintió la declaración",
+          "published_at": "2026-12-11T15:38:00Z"
+        },
+        {
+          "source_id": "src_be5f7d58ce21",
+          "medio": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/polemica-por-la-frase-sobre-iran-que-the-new-york-times-atribuyo-a-rafael-grossi-y-que-el-oiea-salio-nid11122026/",
+          "original_title": "Polémica por la frase sobre Irán que The New York Times atribuyó a Rafael Grossi y que el OIEA salió a desmentir",
+          "published_at": "2026-12-11T15:06:44Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "53b2341e-22e6-53a9-b126-3eb381bd6c5f",
+      "slug": "2026-12-12-el-regimen-de-iran-declaro-otro-feriado-para-ahorrar-energia-ante-la-cri",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de 20minutos Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_3dd4044745a9",
+          "medio": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/trump-dice-ya-era-hora-que-netanyahu-abandonara-poder-tras-dejar-reputacion-israel-bajo-minimos_7072421_0.html",
+          "original_title": "Trump dice ya \"era hora\" de que Netanyahu abandonara el poder tras dejar la reputación de Israel \"bajo mínimos\"",
+          "published_at": "2026-12-11T17:15:23Z"
+        },
+        {
+          "source_id": "src_d092993dfc18",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-de-iran-declaro-otro-feriado-para-ahorrar-energia-ante-la-crisis-provocada-por-las-medidas-de-estados-unidos/",
+          "original_title": "El régimen de Irán declaró otro feriado para ahorrar energía ante la crisis provocada por el conflicto con Estados Unidos e Israel",
+          "published_at": "2026-12-11T12:21:45Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "85a4c80e-d975-57f2-84c2-e73642e4d98e",
+      "slug": "2026-12-12-modi-visita-canada-para-sellar-el-acercamiento-entre-ambos-paises-pese-a",
+      "event_date": "2026-12-12",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Modi visita Canadá para sellar el acercamiento entre ambos países, pese a las inquietudes de los sij",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, comercio o interdependencia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a comercio o interdependencia, instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_62c9d8f3ee38",
+          "medio": "RFI Español",
+          "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261211-modi-visita-canad%C3%A1-para-sellar-el-acercamiento-entre-ambos-pa%C3%ADses-pese-a-las-inquietudes-de-los-sij",
+          "original_title": "Modi visita Canadá para sellar el acercamiento entre ambos países, pese a las inquietudes de los sij",
+          "published_at": "2026-12-11T11:54:30Z"
+        },
+        {
+          "source_id": "src_39271ef0c5e4",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/11/el-primer-ministro-indio-narendra-modi-llego-a-canada-para-cerrar-un-acuerdo-comercial-entre-ambos-paises/",
+          "original_title": "El primer ministro indio Narendra Modi llegó a Canadá para cerrar un acuerdo comercial entre ambos países",
+          "published_at": "2026-12-11T23:07:08Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 10,
+      "event_id": "35377382-3ad6-5425-9200-363f84038d2e",
+      "slug": "2026-12-12-el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar",
+      "event_date": "2026-12-12",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS América, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_01acf4956467",
+          "medio": "EL PAÍS América",
+          "url": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
+          "original_title": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
+          "published_at": "2026-12-11T17:39:37Z"
+        },
+        {
+          "source_id": "src_63b6a0d61ca0",
+          "medio": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/un-integrante-del-partido-comunista-de-espana-denuncio-que-el-gobierno-no-lo-dejo-entrar-al-pais-nid11122026/",
+          "original_title": "El Gobierno no le permitió entrar al país a un diputado español aliado de Pedro Sánchez",
+          "published_at": "2026-12-11T15:13:35Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 11,
+      "event_id": "772f4b29-52c8-5afd-967b-01066b7254a9",
+      "slug": "2026-12-12-japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese",
+      "event_date": "2026-12-12",
+      "primary_region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS Internacional, Euronews Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_ae1da8e2c3f7",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-11/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-las-advertencias-de-rusia-y-china.html",
+          "original_title": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a las advertencias de Rusia y China",
+          "published_at": "2026-12-11T11:21:33Z"
+        },
+        {
+          "source_id": "src_c08504630ad6",
+          "medio": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/11/japon-despliega-misiles-de-largo-alcance-en-hokkaido-junto-a-rusia",
+          "original_title": "Japón despliega misiles de largo alcance en Hokkaido, junto a Rusia",
+          "published_at": "2026-12-11T12:20:37Z"
+        },
+        {
+          "source_id": "src_d92186935c1b",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/asia/japon-despliega-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-pese-a-protestas-de-rusia-vladimir-putin-kamifurano-shizuoka-ultimas-noticia/",
+          "original_title": "Japón despliega un sistema de misiles de largo alcance en Hokkaido pese a protestas rusas",
+          "published_at": "2026-12-11T03:37:40Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 12,
+      "event_id": "fcb462c0-fb45-50c8-b080-4e3cea79c385",
+      "slug": "2026-12-12-constituido-el-gabinete-con-el-que-eisenkot-gobernara-israel-con-lieberm",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Constituido el gabinete con el que Eisenkot gobernará Israel, con Lieberman liderando Defensa y Lapid, Exteriores",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Europa Press Internacional, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_e2ee9982bac9",
+          "medio": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-constituido-gabinete-eisenkot-gobernara-israel-lieberman-liderando-defensa-lapid-exteriores-20261211012302.html",
+          "original_title": "Constituido el gabinete con el que Eisenkot gobernará Israel, con Lieberman liderando Defensa y Lapid, Exteriores",
+          "published_at": "2026-12-11T00:23:02Z"
+        },
+        {
+          "source_id": "src_1439939e7754",
+          "medio": "Semana Mundo",
+          "url": "https://www.semana.com/mundo/articulo/eisenkot-envia-un-importante-mensaje-tras-primera-reunion-de-su-nuevo-gobierno-en-israel/202636/",
+          "original_title": "Eisenkot envía un importante mensaje tras la primera reunión de su nuevo gobierno en Israel",
+          "published_at": "2026-12-11T11:29:36Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 13,
+      "event_id": "563be16b-8d54-5d0b-8e82-178b038cde0c",
+      "slug": "2026-12-12-israel-quien-es-quien-en-el-nuevo-gabinete-de-gadi-eisenkot-con-un-numer",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Israel: quién es quién en el nuevo gabinete de Gadi Eisenkot, con un número récord de mujeres",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Clarín Mundo, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_d8789f8d2679",
+          "medio": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/israel-nuevo-gabinete-gadi-eisenkot-numero-record-mujeres_0_ncghj48y9F.html",
+          "original_title": "Israel: quién es quién en el nuevo gabinete de Gadi Eisenkot, con un número récord de mujeres",
+          "published_at": "2026-12-11T13:43:54Z"
+        },
+        {
+          "source_id": "src_72e9d07eb1c7",
+          "medio": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/quien-es-quien-en-el-nuevo-gobierno-de-israel-un-exjefe-del-shin-bet-figuras-de-la-oposicion-y-la-nid10122026/",
+          "original_title": "Quién es quién en el nuevo gobierno de Israel: un exjefe del Shin Bet, figuras de la oposición y la primera mujer en Finanzas",
+          "published_at": "2026-12-10T20:41:08Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 14,
+      "event_id": "ea4e0433-2471-5c90-834e-384c53743099",
+      "slug": "2026-12-12-20-anos-de-guerra-contra-las-drogas-en-mexico-y-una-nueva-ofensiva-frent",
+      "event_date": "2026-12-12",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "20 años de guerra contra las drogas en México y una nueva ofensiva frente al poder de los cárteles",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, BBC Mundo, France 24 Español, EL PAÍS América, EL PAÍS Internacional, BBC Mundo América Latina, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_b8dc0fa4076b",
+          "medio": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTRXQlZfY3lmbG5DeWZzS1p3QW1uZGh1MzZ2U2Z2VnNTamZBM1hQdzRNaEE2SUd3NDUyejN6RjlDSk0xaHBKcDJzN0dKU2FXRTBkR2U4dkV0QnZRNnVNcnR0dTRMTVhVUzV3cHZKZDh3c05keExiRWRYMFBWY0xfalluTlduZjZSRDNnandOWnQ4TV9k?oc=5",
+          "original_title": "México cumple 20 años de la guerra contra el narco entre cambios de estrategia y violencia - EFE - Agencia de noticias",
+          "published_at": "2026-12-11T10:23:01Z"
+        },
+        {
+          "source_id": "src_4d8c9fa2c215",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
+          "original_title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+          "published_at": "2026-12-10T17:57:10Z"
+        },
+        {
+          "source_id": "src_d31c30783b74",
+          "medio": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261212-20-a%C3%B1os-de-guerra-contra-las-drogas-en-m%C3%A9xico-y-una-nueva-ofensiva-frente-al-poder-de-los-c%C3%A1rteles",
+          "original_title": "20 años de guerra contra las drogas en México y una nueva ofensiva frente al poder de los cárteles",
+          "published_at": "2026-12-12T00:33:34Z"
+        },
+        {
+          "source_id": "src_428fa66f7b7a",
+          "medio": "EL PAÍS América",
+          "url": "https://elpais.com/mexico/2026-12-11/michoacan-y-la-guerra-de-los-20-anos-en-mexico.html",
+          "original_title": "Michoacán y la guerra de los 20 años en México",
+          "published_at": "2026-12-11T09:30:00Z"
+        },
+        {
+          "source_id": "src_428fa66f7b7a",
+          "medio": "EL PAÍS Internacional",
+          "url": "https://elpais.com/mexico/2026-12-11/michoacan-y-la-guerra-de-los-20-anos-en-mexico.html",
+          "original_title": "Michoacán y la guerra de los 20 años en México",
+          "published_at": "2026-12-11T09:30:00Z"
+        },
+        {
+          "source_id": "src_4d8c9fa2c215",
+          "medio": "BBC Mundo América Latina",
+          "url": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
+          "original_title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+          "published_at": "2026-12-10T17:57:10Z"
+        },
+        {
+          "source_id": "src_991624087021",
+          "medio": "France 24 América Latina",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261211-a-20-a%C3%B1os-de-la-guerra-contra-el-narco-en-m%C3%A9xico-las-estrategias-cambian-pero-la-violencia-persiste",
+          "original_title": "A 20 años de la 'guerra contra el narco' en México, las estrategias cambian pero la violencia persiste",
+          "published_at": "2026-12-11T18:55:05Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 15,
+      "event_id": "2a79a236-bcce-5350-994c-68365623438e",
+      "slug": "2026-12-12-haiti-incertidumbre-sobre-la-operacion-salvadorena-en-su-lucha-contra-la",
+      "event_date": "2026-12-12",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a poder, alianzas o soberanía. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_a75975aba726",
+          "medio": "RFI Español",
+          "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261211-hait%C3%AD-incertidumbre-sobre-la-operaci%C3%B3n-salvadore%C3%B1a-en-su-lucha-contra-las-bandas-criminales",
+          "original_title": "Haití: Incertidumbre sobre la operación salvadoreña en su lucha contra las bandas criminales",
+          "published_at": "2026-12-11T13:50:12Z"
+        },
+        {
+          "source_id": "src_aa4f3e567106",
+          "medio": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/bukele-mostro-las-nuevas-tecnicas-de-sus-tropas-en-carrefour-epicentro-de-la-ofensiva-contra-las-nid10122026/",
+          "original_title": "Bukele mostró las “nuevas técnicas” de sus tropas en Carrefour, epicentro de la ofensiva contra las pandillas en Haití",
+          "published_at": "2026-12-10T16:01:51Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 16,
+      "event_id": "4f41bfe3-5409-5fe7-83e8-0371c31fab42",
+      "slug": "2026-12-12-rusia-lanzo-una-ataque-con-drones-contra-un-centro-comercial-en-chernigo",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Rusia lanzó una ataque con drones contra un centro comercial en Chernígov: al menos una niña muerta y 33 heridos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_881875dde6f6",
+          "medio": "Euronews Español",
+          "url": "https://es.euronews.com/video/2026/12/10/ataque-ruso-a-centro-comercial-de-chernihiv-deja-1-mujer-muerta-y-33-heridos",
+          "original_title": "Ataque ruso a centro comercial de Chernihiv deja 1 mujer muerta y 33 heridos",
+          "published_at": "2026-12-10T08:04:16Z"
+        },
+        {
+          "source_id": "src_cb5b8525a652",
+          "medio": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/10/rusia-lanzo-una-ataque-con-drones-contra-un-centro-comercial-en-chernigov-al-menos-una-nina-muerta-y-33-heridos/",
+          "original_title": "Rusia lanzó una ataque con drones contra un centro comercial en Chernígov: al menos una niña muerta y 33 heridos",
+          "published_at": "2026-12-10T07:07:11Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 17,
+      "event_id": "98fc2510-8571-5a8e-9123-40777c0bf5cc",
+      "slug": "2026-12-12-la-cumbre-del-g20-en-miami-es-una-provocacion-para-friedrich-merz",
+      "event_date": "2026-12-12",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "La cumbre del G20 en Miami es una provocación para Friedrich Merz",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, DW Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_81c3b4afa837",
+          "medio": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZN0tJR3RkNUFrbDdpemF4emNDX19rWF9EbHZ2MEU4WXlxVDRqSE03c3RldGNaTExaV0owc0ZNRWl5X1p4TGFVYVh6eFpRX0xfSUdHRTB1bktBNjQwaUlmeGxDVWZJbVBiMFd1eG1kNXkyTmUweFE1Mg?oc=5",
+          "original_title": "EE.UU. alista un gran despliegue de seguridad en Miami y Mar-a-Lago por la Cumbre del G20 - EFE - Agencia de noticias",
+          "published_at": "2026-12-09T20:11:58Z"
+        },
+        {
+          "source_id": "src_4e03dcfaef53",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/la-cumbre-del-g20-en-miami-es-una-provocación-para-friedrich-merz/a-80204845?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "La cumbre del G20 en Miami es una provocación para Friedrich Merz",
+          "published_at": "2026-12-11T18:42:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 18,
+      "event_id": "08ee35f5-12f8-5519-9a78-71c6e6d9a746",
+      "slug": "2026-12-12-aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-ladoption-a",
+      "event_date": "2026-12-12",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "fr",
+      "route_to_global": true,
+      "headline": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_9789893335e1",
+          "medio": "RFI Français",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-%C3%A9tats-unis-le-congr%C3%A8s-adopte-un-budget-et-%C3%A9vite-la-paralysie-de-l-%C3%A9tat-f%C3%A9d%C3%A9ral-avant-no%C3%ABl",
+          "original_title": "États-Unis: le Congrès adopte un budget et évite la paralysie de l'État fédéral avant Noël",
+          "published_at": "2026-12-12T03:30:12Z"
+        },
+        {
+          "source_id": "src_6e821ba08ed3",
+          "medio": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
+          "original_title": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
+          "published_at": "2026-12-12T02:43:12Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 19,
+      "event_id": "da6daf1a-7de3-51ca-b8bd-808852391fd1",
+      "slug": "2026-12-12-congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo",
+      "event_date": "2026-12-12",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "it",
+      "route_to_global": true,
+      "headline": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_f4090b981bd5",
+          "medio": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+          "original_title": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+          "published_at": "2026-12-12T02:17:35Z"
+        },
+        {
+          "source_id": "src_a3b02886f83a",
+          "medio": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+          "original_title": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+          "published_at": "2026-12-12T02:16:44Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 20,
+      "event_id": "b949bd51-88ba-5f12-87f3-7d92cd953ced",
+      "slug": "2026-12-12-ar-1a0d6199b4",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "ar",
+      "route_to_global": true,
+      "headline": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_f2d10b308900",
+          "medio": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/c6wy4m1x2mwpo?at_medium=RSS&at_campaign=rss",
+          "original_title": "روسيا وأوكرانيا تبديان موافقتهما على وقف لإطلاق النار خلال فترة عيد الميلاد بوساطة من ترامب",
+          "published_at": "2026-12-12T00:38:57Z"
+        },
+        {
+          "source_id": "src_b5a9a4c37020",
+          "medio": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261211-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%A3%D9%85%D9%84%D9%87%D9%85%D8%A7-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+          "original_title": "بوتين يوافق على هدنتين في أوكرانيا خلال الأعياد وزيلينسكي يأمل أن تفتحا الطريق أمام سلام دائم",
+          "published_at": "2026-12-11T21:45:03Z"
+        }
+      ]
+    }
+  ]
+}

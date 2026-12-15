@@ -1,0 +1,844 @@
+{
+  "lote": 5,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 20,
+  "instruccion_breve": "Lote 5 de 10 (20 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "68441cfc-df1b-52f4-bcf5-89182711861c",
+      "slug": "2026-12-10-que-esta-ofreciendo-la-extrema-derecha-para-imponerse-en-europa",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, BBC Mundo, DW Español, NPR World, ABC Internacional, Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre comercio o interdependencia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a comercio o interdependencia, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_40692ca0a072",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "original_title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+          "published_at": "2026-12-08T17:18:32Z"
+        },
+        {
+          "source_id": "src_492d61470916",
+          "medio": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+          "published_at": "2026-12-08T21:10:21Z"
+        },
+        {
+          "source_id": "src_6626ea077470",
+          "medio": "DW Español",
+          "url": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-xml-mrss",
+          "original_title": "Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945",
+          "published_at": "2026-12-08T20:00:00Z"
+        },
+        {
+          "source_id": "src_c2c51929d682",
+          "medio": "NPR World",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "original_title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "published_at": "2026-12-08T12:29:28Z"
+        },
+        {
+          "source_id": "src_958f386d4602",
+          "medio": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/pedro-rodriguez-ofreciendo-extrema-derecha-imponerse-europa-20261210010904-nt.html",
+          "original_title": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+          "published_at": "2026-12-10T00:09:04Z"
+        },
+        {
+          "source_id": "src_e2d3b7c4b556",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier",
+          "original_title": "Moment AfD's Siegmund is elected and sworn in as German state premier",
+          "published_at": "2026-12-08T13:15:26Z"
+        },
+        {
+          "source_id": "src_12d154aa0e86",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government/",
+          "original_title": "Germany: Hundreds rally against prospect of first AfD-led state government",
+          "published_at": "2026-12-08T08:39:28Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "32af7644-870e-58ef-93ff-be90e3c7895c",
+      "slug": "2026-12-10-politica-migratoria-de-eeuu-podria-incurrir-en-graves-violaciones-del-de",
+      "event_date": "2026-12-10",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "es",
+      "route_to_global": false,
+      "headline": "Política migratoria de EE.UU. podría incurrir en “graves violaciones” del derecho internacional, alerta la ONU",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_8e13fe31c63e",
+          "medio": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/politica/20261208/11703120/illa-reivindica-onu-legado-pacifista-pau-casals-guerra-derecho-internacional.html",
+          "original_title": "Illa reivindica en la ONU el legado pacifista de Pau Casals: “Ante cualquier guerra, derecho internacional”",
+          "published_at": "2026-12-08T03:09:41Z"
+        },
+        {
+          "source_id": "src_221d2445b365",
+          "medio": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/politica-migratoria-de-estados-unidos-podria-incurrir-en-graves-violaciones-del-derecho-internacional-alerta-la-onu-donald-trump-naciones-unidas-ultimas-noticia/",
+          "original_title": "Política migratoria de EE.UU. podría incurrir en “graves violaciones” del derecho internacional, alerta la ONU",
+          "published_at": "2026-12-09T16:20:51Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "3e862659-3351-5b7c-a43f-b00252712b36",
+      "slug": "2026-12-10-ru-64058b2e99",
+      "event_date": "2026-12-10",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "ru",
+      "route_to_global": true,
+      "headline": "Гади Айзенкот стал новым премьером Израиля. Нетаниягу в правительстве не будет",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_0e46eed9c0b9",
+          "medio": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/10/gadi-ayzenkot-stal-novym-premierom-izrailya-netaniyagu-v-pravitelstve-ne-budet",
+          "original_title": "Гади Айзенкот стал новым премьером Израиля. Нетаниягу в правительстве не будет",
+          "published_at": "2026-12-10T20:29:11Z"
+        },
+        {
+          "source_id": "src_a19cbf6dc692",
+          "medio": "DW Russian",
+          "url": "https://www.dw.com/ru/гади-айзенкот-стал-новым-премьер-министром-израиля/a-80195580?maca=rus-rss-ru-all-1126-xml-mrss",
+          "original_title": "Гади Айзенкот стал новым премьер-министром Израиля",
+          "published_at": "2026-12-10T22:18:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "356a42ff-567f-5d76-97e2-a35f14d77b5f",
+      "slug": "2026-12-10-israilin-yeni-hukumetinde-kimler-yer-alyor",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "tr",
+      "route_to_global": true,
+      "headline": "İsrail'in yeni hükümetinde kimler yer alıyor?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_b833b2e028b5",
+          "medio": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+          "original_title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+          "published_at": "2026-12-10T21:14:12Z"
+        },
+        {
+          "source_id": "src_e84b81f427aa",
+          "medio": "Euronews Türkçe",
+          "url": "https://tr.euronews.com/2026/12/10/netanyahunun-yerini-alabilecek-yeni-hukumet-icin-israil-parlamentosunda-guven-oylamasi-bas",
+          "original_title": "İsrail parlamentosunda Eisenkot hükümeti için güven oylaması",
+          "published_at": "2026-12-10T17:32:39Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "45c304f5-bae6-5805-8632-49f4b3682967",
+      "slug": "2026-12-10-ar-286de26647",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "ar",
+      "route_to_global": true,
+      "headline": "آيزنكوت رئيسا للحكومة الإسرائيلية منهيا حقبة نتنياهو",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Al Jazeera Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_6c80dfbcc237",
+          "medio": "Al Jazeera Arabic",
+          "url": "https://www.aljazeera.net/news/2026/12/10/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d9%83%d9%86%d9%8a%d8%b3%d8%aa-%d9%8a%d8%b5%d9%88%d8%aa-%d8%a8%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9?traffic_source=rss",
+          "original_title": "آيزنكوت رئيسا للحكومة الإسرائيلية منهيا حقبة نتنياهو",
+          "published_at": "2026-12-10T17:18:53Z"
+        },
+        {
+          "source_id": "src_3b79c4e34ac4",
+          "medio": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D9%88%D9%84%D9%8A-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+          "original_title": "🔴 غادي آيزنكوت يفوز بثقة الكنيست الإسرائيلي ويصبح رئيسا للوزراء",
+          "published_at": "2026-12-10T20:22:56Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "ef781e81-48d3-5c3a-9778-1df31f351644",
+      "slug": "2026-12-10-nobel-de-la-paix-navi-pillay-denonce-les-attaques-honteuses-des-grandes",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "fr",
+      "route_to_global": true,
+      "headline": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_9ad00d9782d5",
+          "medio": "RFI Français",
+          "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi",
+          "original_title": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
+          "published_at": "2026-12-10T15:40:56Z"
+        },
+        {
+          "source_id": "src_df1618f0fa18",
+          "medio": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/la-nobel-de-la-paix-navanethem-pillay-rappelle-aux-chefs-d-etats-qu-il-n-y-a-pas-d-immunite-pour-les-crimes-de-guerre-et-les-genocides_6820371_3210.html",
+          "original_title": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etat qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
+          "published_at": "2026-12-10T17:47:56Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "1e334152-ca7e-5443-a2fe-0efe5c360260",
+      "slug": "2026-12-10-israel-les-reactions-au-nouveau-gouvernement-de-gadi-eisenkot",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "fr",
+      "route_to_global": true,
+      "headline": "Israël: les réactions au nouveau gouvernement de Gadi Eisenkot",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_726f78aec897",
+          "medio": "France 24 Français",
+          "url": "https://www.france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
+          "original_title": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu contraint au retrait",
+          "published_at": "2026-12-10T22:30:03Z"
+        },
+        {
+          "source_id": "src_0ea632a5d558",
+          "medio": "RFI Français",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261210-isra%C3%ABl-les-r%C3%A9actions-au-nouveau-gouvernement-de-gadi-eisenkot",
+          "original_title": "Israël: les réactions au nouveau gouvernement de Gadi Eisenkot",
+          "published_at": "2026-12-10T22:03:24Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "47d369f4-b84c-53c8-8ce7-7aa414c1e522",
+      "slug": "2026-12-10-coree-du-sud-jo-hee-de-le-president-de-la-cour-supreme-suspendu-de-ses-f",
+      "event_date": "2026-12-10",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "fr",
+      "route_to_global": true,
+      "headline": "Corée du Sud: Jo Hee-de, le président de la Cour suprême, suspendu de ses fonctions",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_f6e0c4163b0e",
+          "medio": "RFI Français",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261210-cor%C3%A9e-du-sud-jo-hee-de-le-pr%C3%A9sident-de-la-cour-supr%C3%AAme-suspendu-de-ses-fonctions",
+          "original_title": "Corée du Sud: Jo Hee-de, le président de la Cour suprême, suspendu de ses fonctions",
+          "published_at": "2026-12-10T14:39:41Z"
+        },
+        {
+          "source_id": "src_c8533b57921c",
+          "medio": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/coree-du-sud-le-vote-d-une-motion-de-destitution-du-president-de-la-cour-supreme-menace-de-tourner-a-la-crise-politique_6820351_3210.html",
+          "original_title": "Corée du Sud : le vote d’une motion de destitution du président de la Cour suprême menace de tourner à la crise politique",
+          "published_at": "2026-12-10T16:22:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "4aca4321-ebb9-5a53-95ad-f8b51177f694",
+      "slug": "2026-12-10-nobel-peace-prize-winner-pillay-urges-europe-support-for-icc-facing-us-s",
+      "event_date": "2026-12-10",
+      "primary_region": "africa",
+      "region_label": "África",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, France 24 English, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_bb233156c963",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+          "original_title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+          "published_at": "2026-12-10T16:43:10Z"
+        },
+        {
+          "source_id": "src_76f44dd7742b",
+          "medio": "France 24 English",
+          "url": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
+          "original_title": "Sudan RSF chief says three and a half year war isn't his fault",
+          "published_at": "2026-12-10T21:46:58Z"
+        },
+        {
+          "source_id": "src_c69db62a21b7",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
+          "original_title": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
+          "published_at": "2026-12-10T13:45:32Z"
+        },
+        {
+          "source_id": "src_babfabd20e81",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
+          "original_title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
+          "published_at": "2026-12-10T17:20:28Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 10,
+      "event_id": "1870c1f8-f864-5de4-8669-e9745421375f",
+      "slug": "2026-12-10-france-emmanuel-macron-appelle-a-un-effort-existentiel-pour-les-armees-f",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "fr",
+      "route_to_global": true,
+      "headline": "France: Emmanuel Macron appelle à un «effort existentiel» pour les armées face à l'intelligence artificielle",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_3393aa955465",
+          "medio": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-intelligence-artificielle-macron-%C3%A9voque-l-entr%C3%A9e-dans-le-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
+          "original_title": "Intelligence artificielle : Macron évoque l'entrée dans le \"cinquième âge de la guerre\"",
+          "published_at": "2026-12-10T15:58:12Z"
+        },
+        {
+          "source_id": "src_bd686da7dfbb",
+          "medio": "RFI Français",
+          "url": "https://www.rfi.fr/fr/europe/20261210-france-emmanuel-macron-appelle-%C3%A0-un-effort-existentiel-pour-les-arm%C3%A9es-face-%C3%A0-l-intelligence-artificielle",
+          "original_title": "France: Emmanuel Macron appelle à un «effort existentiel» pour les armées face à l'intelligence artificielle",
+          "published_at": "2026-12-10T13:38:29Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 11,
+      "event_id": "8f6db052-51eb-5f0e-a596-d06799942e82",
+      "slug": "2026-12-10-bloomberg-2029-55",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "ru",
+      "route_to_global": true,
+      "headline": "Bloomberg: К 2029 году выплаты ветеранам в РФ получат 5,5 млн человек",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_9e2c9694a53c",
+          "medio": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/10/bloomberg-k-2029-godu-ezhemesyachnye-veteranskie-vyplaty-budut-poluchat-5-5-milliona-rossiyan-prichinu-vy-znaete-sami",
+          "original_title": "Bloomberg: к 2029 году ежемесячные ветеранские выплаты будут получать 5,5 миллиона россиян (причину вы знаете сами)",
+          "published_at": "2026-12-10T11:47:49Z"
+        },
+        {
+          "source_id": "src_4a6c9d612bf9",
+          "medio": "DW Russian",
+          "url": "https://www.dw.com/ru/bloomberg-к-2029-году-выплаты-ветеранам-в-рф-получат-5-5-млн-человек/a-80195105?maca=rus-rss-ru-all-1126-xml-mrss",
+          "original_title": "Bloomberg: К 2029 году выплаты ветеранам в РФ получат 5,5 млн человек",
+          "published_at": "2026-12-10T20:37:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 12,
+      "event_id": "78b7369d-008a-5e60-bfcc-4b84f2bc8ec8",
+      "slug": "2026-12-10-o-que-a-direita-radical-pode-fazer-com-seu-novo-poder-na-alemanha-e-ate",
+      "event_date": "2026-12-10",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "pt",
+      "route_to_global": true,
+      "headline": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_f6184401b13d",
+          "medio": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cq4gnye02344o?at_medium=RSS&at_campaign=rss",
+          "original_title": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+          "published_at": "2026-12-10T11:37:34Z"
+        },
+        {
+          "source_id": "src_a544a2b5bdc4",
+          "medio": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/10/o-que-a-direita-radical-pode-fazer-com-seu-novo-poder-na-alemanha-e-ate-onde-pode-chegar.ghtml",
+          "original_title": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+          "published_at": "2026-12-10T11:45:24Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 13,
+      "event_id": "e1b3c932-73d5-5adf-bfeb-600f96d4ec7c",
+      "slug": "2026-12-10-uniao-europeia-fecha-acordo-para-criar-euro-digital-e-reduzir-dependenci",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "pt",
+      "route_to_global": true,
+      "headline": "União Europeia fecha acordo para criar euro digital e reduzir dependência dos EUA",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, poder, alianzas o soberanía. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_a1c3bd1eda6f",
+          "medio": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/inflação-pressiona-bancos-centrais-na-europa-e-nos-eua/a-80192488?maca=bra-rss-br-all-1030-xml-mrss",
+          "original_title": "Inflação pressiona bancos centrais na Europa e nos EUA",
+          "published_at": "2026-12-10T19:42:00Z"
+        },
+        {
+          "source_id": "src_0ad83c16c5cd",
+          "medio": "G1 Mundo",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/10/ue-alcanca-acordo-sobre-o-euro-digital.ghtml",
+          "original_title": "União Europeia fecha acordo para criar euro digital e reduzir dependência dos EUA",
+          "published_at": "2026-12-10T10:29:32Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 14,
+      "event_id": "8d491071-24ed-520f-8d43-bba090a09375",
+      "slug": "2026-12-10-ar-d8c23b233b",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "ar",
+      "route_to_global": true,
+      "headline": "إسرائيل: ائتلاف متباين وتحديات متراكمة.. حكومة آيزنكوت المنتظرة بين تحديات الداخل وضغوط الخارج",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_1ac9bc3ee4f7",
+          "medio": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/c38x021ykrp7o?at_medium=RSS&at_campaign=rss",
+          "original_title": "غادي آيزنكوت يطيح بنتنياهو ويتولى رئاسة وزراء إسرائيل",
+          "published_at": "2026-12-10T22:21:13Z"
+        },
+        {
+          "source_id": "src_c2481e6555dd",
+          "medio": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261210-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%84%D8%A7%D8%A8%D9%8A%D8%AF-%D8%A8%D9%86-%D8%AD%D9%88%D8%B1%D9%8A%D9%86-%D9%85%D9%86-%D9%87%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+          "original_title": "ليبرمان ولابيد وبن حورين... من هم أبرز وزراء الحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت؟",
+          "published_at": "2026-12-10T20:10:52Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 15,
+      "event_id": "f5a10208-d5ac-56c6-9dd8-1976b1d5039e",
+      "slug": "2026-12-10-in-a-first-canada-has-secretly-launched-its-own-overseas-spy-service-pm",
+      "event_date": "2026-12-10",
+      "primary_region": "norteamerica",
+      "region_label": "Norteamérica",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "In a first, Canada has secretly launched its own overseas spy service, PM Mark Carney says",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_3f31c2b707a1",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjdmX2dLX0dmZHZ5dVdVQUYtOUJWenIwZS03V2pmTDRTdWp2bGM2VlhtTjdpUmZEQXR6ei14cWlGcVRKUHowSFhtdGdCNVp6ZlNzM1QtMk9HWm81ellKM3NzVERZQ1dSTnZIbFAwT0JUTWtkTS1kTm1nMjVPSkNFel9zdEVfaTUtQ1JTSFJkckxDMml3R3Z0cVFKSTYtWW84VGRra0RZU0I1UEJ1TWc?oc=5",
+          "original_title": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi - AP News",
+          "published_at": "2026-12-10T00:48:00Z"
+        },
+        {
+          "source_id": "src_e34a4e571e65",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
+          "original_title": "In a first, Canada has secretly launched its own overseas spy service, PM Mark Carney says",
+          "published_at": "2026-12-10T21:37:27Z"
+        },
+        {
+          "source_id": "src_e64f95254bc2",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
+          "original_title": "PM Modi four-nation tour updates: India and Czech Republic are committed to strengthen democratic values, global peace, stability, says PM Modi",
+          "published_at": "2026-12-10T21:30:36Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 16,
+      "event_id": "032e2a6c-9a11-51ee-a847-a753855e09c8",
+      "slug": "2026-12-10-hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_18ffd2779e4f",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+          "original_title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+          "published_at": "2026-12-09T22:21:04Z"
+        },
+        {
+          "source_id": "src_c4482e69bd89",
+          "medio": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+          "original_title": "Haiti gang violence drives families from their homes in Carrefour",
+          "published_at": "2026-12-09T22:10:12Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 17,
+      "event_id": "fa36507d-451a-559e-a33e-0010bf3b394e",
+      "slug": "2026-12-10-quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido",
+      "event_date": "2026-12-10",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "pt",
+      "route_to_global": true,
+      "headline": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_5bde7038f7ce",
+          "medio": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/presidente-denuncia-atentado-a-drone-em-meio-à-violência-na-colômbia/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
+          "original_title": "Presidente denuncia atentado a drone em meio à violência na Colômbia",
+          "published_at": "2026-12-10T11:17:00Z"
+        },
+        {
+          "source_id": "src_db8c1b35cb09",
+          "medio": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
+          "original_title": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
+          "published_at": "2026-12-09T21:14:48Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 18,
+      "event_id": "09471343-072e-504c-a854-088b574b168e",
+      "slug": "2026-12-10-kash-patel-makes-unannounced-moscow-trip-first-by-an-fbi-director-since",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_419a384d697c",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+          "original_title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+          "published_at": "2026-12-09T22:38:09Z"
+        },
+        {
+          "source_id": "src_fb5d4e1379b7",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports",
+          "original_title": "FBI Director Kash Patel made a secret trip to Moscow and met the head of Russia’s FSB security service, Alexander Bortnikov, Axios reports",
+          "published_at": "2026-12-09T18:58:46Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 19,
+      "event_id": "33757902-471a-5c88-be4b-13442a6c9a97",
+      "slug": "2026-12-10-uk-police-say-no-action-will-be-taken-against-four-men-arrested-near-raf",
+      "event_date": "2026-12-10",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "UK police say no action will be taken against four men arrested near RAF Fairford",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_a2887e87560c",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "original_title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+          "published_at": "2026-12-09T19:00:14Z"
+        },
+        {
+          "source_id": "src_82bbf11cee10",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-police-say-no-action-will-be-taken-against-four-men-arrested-near-raf",
+          "original_title": "UK police say no action will be taken against four men arrested near RAF Fairford",
+          "published_at": "2026-12-09T16:47:12Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 20,
+      "event_id": "af8ccd30-813d-5378-91dd-d50a4f170dd5",
+      "slug": "2026-12-10-protesters-throw-molotov-cocktails-at-police-during-anti-government-prot",
+      "event_date": "2026-12-10",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Protesters throw Molotov cocktails at police during anti-government protest in Albania",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_f1367033c84e",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania",
+          "original_title": "Protesters throw Molotov cocktails at police during anti-government protest in Albania",
+          "published_at": "2026-12-09T15:54:55Z"
+        },
+        {
+          "source_id": "src_24c04677d1d8",
+          "medio": "Africanews",
+          "url": "http://www.africanews.com/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania/",
+          "original_title": "Protesters throw Molotov cocktails at police during anti-government protest in Albania",
+          "published_at": "2026-12-09T15:55:03Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,823 @@
+{
+  "lote": 2,
+  "total_lotes": 10,
+  "total_articulos_en_lote": 20,
+  "instruccion_breve": "Lote 2 de 10 (20 artículos de archive/events/). Genera el informe Markdown (.md) completo siguiendo la plantilla con las etiquetas ACCION, EVENT_ID, SLUG, HEADLINE_NUEVO, RESUMEN_NUEVO y CUERPO_NUEVO.",
+  "articulos": [
+    {
+      "numero_en_lote": 1,
+      "event_id": "ffe17582-d40b-5065-863d-687571ca7c87",
+      "slug": "2026-12-12-four-killed-in-taiz-as-un-says-3600-wounded-taken-to-hospitals-since-fig",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Four killed in Taiz as UN says 3,600 wounded taken to hospitals since fighting surged",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_de31b83ac62f",
+          "medio": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVExQaFRMVTRlUWdjbUVJa0RWTDhOTTZURGxGdC1rRXVBa2VySmNkY0RHdXA4UnlrOFlaa3VndHhnal9fbTlIZ0VVenU0dlV6ZEtZU0ZLMTNiNzBBWi1tQjNLQnpNNlhmcTBKbTd0ZzNxVmtBMkhiOHN3UlVsMFc3SE1vbTlMNVdCOThiTw?oc=5",
+          "original_title": "A Houthi official says an airstrike killed 32 prisoners in Yemen, and more Mideast news - AP News",
+          "published_at": "2026-12-11T21:31:00Z"
+        },
+        {
+          "source_id": "src_187309972b33",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-civilians-killed-several-wounded-houthi-attacks-taiz",
+          "original_title": "Four killed in Taiz as UN says 3,600 wounded taken to hospitals since fighting surged",
+          "published_at": "2026-12-12T01:39:44Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 2,
+      "event_id": "0a322895-9213-5cb5-93b1-4f328d309109",
+      "slug": "2026-12-12-liberian-delegation-visits-gaza-stabilisation-force-headquarters",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Liberian delegation visits Gaza stabilisation force headquarters",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Al Jazeera, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_5cf2e1df73ce",
+          "medio": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+          "original_title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+          "published_at": "2026-12-11T21:11:36Z"
+        },
+        {
+          "source_id": "src_eb0b8a9f6093",
+          "medio": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/liberian-delegation-visits-gaza-stabilisation-force-headquarters-says",
+          "original_title": "Liberian delegation visits Gaza stabilisation force headquarters",
+          "published_at": "2026-12-12T03:56:22Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 3,
+      "event_id": "d094b55a-1cf2-5d29-be54-455fa5c006d6",
+      "slug": "2026-12-12-uk-1135fac33a",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "uk",
+      "route_to_global": true,
+      "headline": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_73f4262a204e",
+          "medio": "BBC Ukrainian",
+          "url": "https://www.bbc.com/ukrainian/articles/cr2kl7jqpg74o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Трамп поговорив із Путіним, а потім із Зеленським. Буде \"святкове перемир'я\" і великий обмін?",
+          "published_at": "2026-12-11T21:04:53Z"
+        },
+        {
+          "source_id": "src_c308601ee8ef",
+          "medio": "DW Ukrainian",
+          "url": "https://www.dw.com/uk/зеленський-поговорив-з-трампом-підтримує-три-святкові-перемир-я/a-80205858?maca=ukr-rss-ukr-all-1496-xml-mrss",
+          "original_title": "Зеленський поговорив з Трампом: підтримує три \"святкові\" перемир'я",
+          "published_at": "2026-12-11T21:09:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 4,
+      "event_id": "78e90b5d-cccd-5515-8c1e-0979c514f1a3",
+      "slug": "2026-12-12-etats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-a",
+      "event_date": "2026-12-12",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "fr",
+      "route_to_global": true,
+      "headline": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_62d1c03bcf86",
+          "medio": "France 24 Français",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+          "original_title": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+          "published_at": "2026-12-11T20:27:13Z"
+        },
+        {
+          "source_id": "src_2c0dc145ca21",
+          "medio": "RFI Français",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+          "original_title": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+          "published_at": "2026-12-11T23:03:40Z"
+        },
+        {
+          "source_id": "src_35e7a59fe8a5",
+          "medio": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
+          "original_title": "Etats-Unis : un tireur a fait un mort et un blessé dans une fusillade au centre islamique de Milwaukee",
+          "published_at": "2026-12-11T23:23:28Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 5,
+      "event_id": "07e7935c-d17c-5042-b16b-141f53130d9a",
+      "slug": "2026-12-12-telefonata-trump-putin-tregua-per-le-feste-e-scambio-di-prigionieri",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "it",
+      "route_to_global": true,
+      "headline": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_819ffad80942",
+          "medio": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
+          "original_title": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+          "published_at": "2026-12-11T18:12:27Z"
+        },
+        {
+          "source_id": "src_1af3bdfee6ba",
+          "medio": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+          "original_title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
+          "published_at": "2026-12-12T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 6,
+      "event_id": "610fbff5-cf0f-568e-a26b-a7f3746fda29",
+      "slug": "2026-12-12-governo-trump-pressiona-lideres-de-cuba-a-deixar-ilha-e-se-exilar-na-tur",
+      "event_date": "2026-12-12",
+      "primary_region": "america-latina",
+      "region_label": "América Latina",
+      "original_language": "pt",
+      "route_to_global": true,
+      "headline": "Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía, recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+        "liberal": "Los metadatos RSS contienen señales sobre actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+        "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, poder, alianzas o soberanía, recursos o dependencias estratégicas, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+      },
+      "sources": [
+        {
+          "source_id": "src_937f25a2eb79",
+          "medio": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/eua-pressionam-líderes-de-cuba-a-deixar-ilha-e-se-exilar-diz-jornal/a-80204047?maca=bra-rss-br-all-1030-xml-mrss",
+          "original_title": "EUA pressionam líderes de Cuba a deixar ilha e se exilar, diz jornal",
+          "published_at": "2026-12-11T17:45:00Z"
+        },
+        {
+          "source_id": "src_dc5f3009a94f",
+          "medio": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml",
+          "original_title": "Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
+          "published_at": "2026-12-12T00:27:56Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 7,
+      "event_id": "3234df66-202f-519b-b7c3-47561991fb59",
+      "slug": "2026-12-12-ar-623ef0fd32",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "ar",
+      "route_to_global": true,
+      "headline": "في أول يوم له رئيسا لوزراء إسرائيل... آيزنكوت يتعهد بتطوير الجيش ويجتمع مع نتانياهو",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Al Jazeera Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_5d587debf323",
+          "medio": "Al Jazeera Arabic",
+          "url": "https://www.aljazeera.net/news/2026/12/12/%d8%ba%d8%b2%d8%a9-%d9%88%d8%ae%d8%b7%d8%a9-%d8%aa%d8%b1%d9%85%d8%a8-%d9%81%d9%8a-%d8%a3%d9%88%d9%84-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%a8%d9%8a%d9%86-%d8%b9%d8%a8%d8%af?traffic_source=rss",
+          "original_title": "غزة وخطة ترمب في أول اتصال بين عبد العاطي ولابيد",
+          "published_at": "2026-12-12T00:17:54Z"
+        },
+        {
+          "source_id": "src_6daf4544edc8",
+          "medio": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D9%88%D9%84-%D9%8A%D9%88%D9%85-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+          "original_title": "في أول يوم له رئيسا لوزراء إسرائيل... آيزنكوت يتعهد بتطوير الجيش ويجتمع مع نتانياهو",
+          "published_at": "2026-12-11T20:31:43Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 8,
+      "event_id": "0a79bea9-34c2-5092-8558-d43e2c135dbd",
+      "slug": "2026-12-12-enrico-letta-cette-philosophie-deurope-des-nations-ca-va-etre-un-brexit",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "fr",
+      "route_to_global": true,
+      "headline": "Enrico Letta : \"Cette philosophie d'Europe des nations, ça va être un Brexit masqué\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_207c704e8b29",
+          "medio": "France 24 Français",
+          "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+          "original_title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+          "published_at": "2026-12-11T21:35:28Z"
+        },
+        {
+          "source_id": "src_4be7e04aa7c7",
+          "medio": "RFI Français",
+          "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+          "original_title": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+          "published_at": "2026-12-11T22:12:42Z"
+        },
+        {
+          "source_id": "src_651f0aee4bf7",
+          "medio": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
+          "original_title": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
+          "published_at": "2026-12-12T04:00:33Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 9,
+      "event_id": "a148fefe-60ce-505f-a95f-1e47654338bc",
+      "slug": "2026-12-12-2",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "ko",
+      "route_to_global": true,
+      "headline": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_533d09fc684a",
+          "medio": "BBC Korean",
+          "url": "https://www.bbc.com/korean/articles/cmjwjx280xgvo?at_medium=RSS&at_campaign=rss",
+          "original_title": "'연말 휴전 성사될까?', 우크라이나와 러시아, 트럼프 휴전안에 지지 표명",
+          "published_at": "2026-12-12T03:00:27Z"
+        },
+        {
+          "source_id": "src_af3fdd487e99",
+          "medio": "Yonhap World KO",
+          "url": "https://www.yna.co.kr/view/AKR20261212003952071",
+          "original_title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+          "published_at": "2026-12-11T18:42:33Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 10,
+      "event_id": "1c932684-6609-55cd-9e18-54390922f82c",
+      "slug": "2026-12-12-russian-law-limits-central-bank-chief-elvira-nabiullina-to-three-terms-b",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Russian law limits central bank chief Elvira Nabiullina to three terms, but Putin has already promised to back her for a fourth. A new documentary premiering on Meduza tells her story.",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Politico Europe, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_56aa35b885ed",
+          "medio": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "original_title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+          "published_at": "2026-12-11T16:17:30Z"
+        },
+        {
+          "source_id": "src_088be6f7dbfb",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/12/russian-law-limits-central-bank-chief-elvira-nabiullina-to-three-terms-but-putin-has-already-promised-to-back-her-for-a-fourth-a-new-documentary-premiering-on-meduza-tells-her-story",
+          "original_title": "Russian law limits central bank chief Elvira Nabiullina to three terms, but Putin has already promised to back her for a fourth. A new documentary premiering on Meduza tells her story.",
+          "published_at": "2026-12-11T23:03:23Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 11,
+      "event_id": "f8bd252b-1d39-5f47-97b2-dd564fd503cd",
+      "slug": "2026-12-12-israele-cosa-cambia-ora-con-il-governo-eisenkot-dai-coloni-alliran-a-gaz",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "it",
+      "route_to_global": true,
+      "headline": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_b826fb1f100f",
+          "medio": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/sheinbaum-auspica-ritorno-della-pace-in-medio-oriente-con-il-nuovo-governo_6161964d-f79e-413a-b0f2-c379bedb93af.html",
+          "original_title": "Sheinbaum auspica ritorno della pace in Medio Oriente con il nuovo governo in Israele",
+          "published_at": "2026-12-11T17:46:47Z"
+        },
+        {
+          "source_id": "src_71ee5a001444",
+          "medio": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/11/news/israele_cosa_cambia_con_il_governo_eisenkot_dai_coloni_all_iran_a_gaza-425787892/?rss",
+          "original_title": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+          "published_at": "2026-12-11T16:11:13Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 12,
+      "event_id": "4f6b3740-fd45-5383-adaa-62ef350aee7f",
+      "slug": "2026-12-12-israele-il-nuovo-premier-gadi-eisenkot-promette-una-nuova-era-politica-l",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "it",
+      "route_to_global": true,
+      "headline": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_ff8b01c41e61",
+          "medio": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_4020acc7-b53d-4f36-b137-0cf65b6fdac5.html",
+          "original_title": "Axios, 'si è dimesso l'ambasciatore di Israele negli Usa'",
+          "published_at": "2026-12-11T14:16:18Z"
+        },
+        {
+          "source_id": "src_a32ccc769a1e",
+          "medio": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/11/israele-il-nuovo-premier-gadi-eisenkot-promette-una-nuova-era-politica-linvito-di-trump-ne",
+          "original_title": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
+          "published_at": "2026-12-11T17:11:13Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 13,
+      "event_id": "685075af-6e9f-55d4-8bcf-1bd21bcb8b92",
+      "slug": "2026-12-12-russian-strike-on-ukraine-bus-kills-20-as-senior-general-dies-in-kyiv-ca",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, The Guardian World, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_959640d6ed96",
+          "medio": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "original_title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "published_at": "2026-12-11T16:43:48Z"
+        },
+        {
+          "source_id": "src_df5ddf18476b",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+          "original_title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+          "published_at": "2026-12-11T15:48:47Z"
+        },
+        {
+          "source_id": "src_d2a73cab8248",
+          "medio": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/11/car-bomb-in-kyiv-kills-senior-military-officers-including-ukrainian-brigadier-general-serhiy-sirchenko",
+          "original_title": "Car bomb in Kyiv kills senior military officers, including Ukrainian Brigadier General Serhiy Sirchenko",
+          "published_at": "2026-12-11T14:00:52Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 14,
+      "event_id": "94a00072-9717-53e3-a0c0-ef5ad181c3ff",
+      "slug": "2026-12-12-g20",
+      "event_date": "2026-12-12",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "zh",
+      "route_to_global": true,
+      "headline": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_344661fe0946",
+          "medio": "DW Chinese",
+          "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-xml-mrss",
+          "original_title": "习近平将再会特朗普 本届G20有哪些看点？",
+          "published_at": "2026-12-11T13:53:00Z"
+        },
+        {
+          "source_id": "src_cb0dcd688e20",
+          "medio": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E7%BE%8E%E8%BF%88%E9%98%BF%E5%AF%86g20%E5%B3%B0%E4%BC%9A-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD-%E6%99%AE%E4%BA%AC%E7%BC%BA%E5%B8%AD%EF%BC%8C%E6%9C%89%E5%93%AA%E4%BA%9B%E7%9C%8B%E7%82%B9",
+          "original_title": "美迈阿密G20峰会：习近平出席、普京缺席，有哪些看点？",
+          "published_at": "2026-12-11T12:26:03Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 15,
+      "event_id": "48c2b444-7689-5b2d-899e-0671938405bf",
+      "slug": "2026-12-12-fa-98e2636a2e",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "fa",
+      "route_to_global": true,
+      "headline": "هک سامانه‌های مهاجرتی شش کشور و افشای اطلاعات گذرنامۀ هری، مگان مارکل و بیل گیتس",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_9ee9186cef3a",
+          "medio": "BBC Persian",
+          "url": "https://www.bbc.com/persian/articles/c6wy90zrzg4qo?at_medium=RSS&at_campaign=rss",
+          "original_title": "هک سامانه‌های مهاجرتی شش کشور؛ افشای احتمالی اسناد شخصی شاهزاده هری، مگان و رهبران جهان",
+          "published_at": "2026-12-11T12:14:36Z"
+        },
+        {
+          "source_id": "src_b45415b67de8",
+          "medio": "RFI Persian",
+          "url": "https://www.rfi.fr/fa/%D8%AC%D9%87%D8%A7%D9%86/20261211-%D9%87%DA%A9-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%AA%DB%8C-%D8%B4%D8%B4-%DA%A9%D8%B4%D9%88%D8%B1-%D9%88-%D8%A7%D9%81%D8%B4%D8%A7%DB%8C-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%DA%AF%D8%B0%D8%B1%D9%86%D8%A7%D9%85%DB%80-%D9%87%D8%B1%DB%8C-%D9%85%DA%AF%D8%A7%D9%86-%D9%85%D8%A7%D8%B1%DA%A9%D9%84-%D9%88-%D8%A8%DB%8C%D9%84-%DA%AF%DB%8C%D8%AA%D8%B3",
+          "original_title": "هک سامانه‌های مهاجرتی شش کشور و افشای اطلاعات گذرنامۀ هری، مگان مارکل و بیل گیتس",
+          "published_at": "2026-12-11T15:24:27Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 16,
+      "event_id": "58b694d5-2d7c-5601-af1b-c08ed5d3a239",
+      "slug": "2026-12-12-us-shipped-more-than-half-a-billion-in-cash-to-venezuela-after-maduro-se",
+      "event_date": "2026-12-12",
+      "primary_region": "global",
+      "region_label": "Agenda global",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, New York Times Americas, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_a934efb1271a",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+          "original_title": "Here’s How the United States Is Ruling Venezuela",
+          "published_at": "2026-12-11T23:54:12Z"
+        },
+        {
+          "source_id": "src_a934efb1271a",
+          "medio": "New York Times Americas",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+          "original_title": "Here’s How the United States Is Ruling Venezuela",
+          "published_at": "2026-12-11T23:54:12Z"
+        },
+        {
+          "source_id": "src_da0eafc63e56",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "original_title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "published_at": "2026-12-11T12:00:06Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 17,
+      "event_id": "77dc8c84-2111-5ba7-855d-6edaf3d27e5f",
+      "slug": "2026-12-12-germanys-christian-democrats-vote-to-expel-member-for-taking-role-under",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_9fb43ad55061",
+          "medio": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+          "original_title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+          "published_at": "2026-12-11T10:34:23Z"
+        },
+        {
+          "source_id": "src_fd848c5e62fe",
+          "medio": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+          "original_title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+          "published_at": "2026-12-11T17:26:22Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 18,
+      "event_id": "46b0f3df-5abe-5812-9350-7d82f9a2a16e",
+      "slug": "2026-12-12-2022",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "ru",
+      "route_to_global": true,
+      "headline": "В Киеве при взрыве автомобиля погибли четверо военных. Главное. Среди них — генерал Сергей Сирченко. Против него в РФ еще в 2022 году завели дело из-за обстрелов гражданской инфраструктуры самопровозглашенных ДНР и ЛНР",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_b23805af7c15",
+          "medio": "Meduza Russian",
+          "url": "https://meduza.io/feature/2026/12/11/v-kieve-pri-vzryve-avtomobilya-pogibli-chetvero-voennyh-glavnoe",
+          "original_title": "В Киеве при взрыве автомобиля погибли четверо военных. Главное. Среди них — генерал Сергей Сирченко. Против него в РФ еще в 2022 году завели дело из-за обстрелов гражданской инфраструктуры самопровозглашенных ДНР и ЛНР",
+          "published_at": "2026-12-11T16:30:42Z"
+        },
+        {
+          "source_id": "src_ab2833cd543c",
+          "medio": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cwd01mx91kv0o?at_medium=RSS&at_campaign=rss",
+          "original_title": "При взрыве машины в Киеве погиб генерал ВСУ Сергей Сирченко и еще три человека",
+          "published_at": "2026-12-11T21:53:33Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 19,
+      "event_id": "50850df9-4b1e-588c-8346-f94f5e4307ab",
+      "slug": "2026-12-12-japan-puts-long-range-missiles-in-hokkaido-as-russia-threatens-counterme",
+      "event_date": "2026-12-12",
+      "primary_region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "original_language": "en",
+      "route_to_global": true,
+      "headline": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_55a28659730c",
+          "medio": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+          "original_title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+          "published_at": "2026-12-11T09:58:26Z"
+        },
+        {
+          "source_id": "src_6ec5e00b9240",
+          "medio": "SCMP Asia",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+          "original_title": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+          "published_at": "2026-12-11T09:14:30Z"
+        },
+        {
+          "source_id": "src_20a6c9cd71f6",
+          "medio": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+          "original_title": "Japan deploys long-range missiles near Russia",
+          "published_at": "2026-12-11T17:22:36Z"
+        }
+      ]
+    },
+    {
+      "numero_en_lote": 20,
+      "event_id": "fe346339-77c7-5cba-80ce-e6f4c7a7e30b",
+      "slug": "2026-12-12-zh-fa92ab034f",
+      "event_date": "2026-12-12",
+      "primary_region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "original_language": "zh",
+      "route_to_global": true,
+      "headline": "以色列迎来新总理 中东和平新局可期？",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "legacy_analysis_lenses": {
+        "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+        "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+      },
+      "sources": [
+        {
+          "source_id": "src_a84588e59ca1",
+          "medio": "DW Chinese",
+          "url": "https://www.dw.com/zh/加迪·艾森科特：从将军到以色列总理/a-80162033?maca=chi-rss-chi-all-1127-xml-mrss",
+          "original_title": "加迪·艾森科特：从将军到以色列总理",
+          "published_at": "2026-12-11T09:00:00Z"
+        },
+        {
+          "source_id": "src_6304cf6ea11e",
+          "medio": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261211-%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E6%88%90%E4%B8%BA%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86-%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E6%9C%9F%E5%BE%85%E4%B8%AD%E4%B8%9C%E8%BF%8E%E6%9D%A5%E5%92%8C%E5%B9%B3%E6%96%B0%E5%B1%80",
+          "original_title": "以色列迎来新总理 中东和平新局可期？",
+          "published_at": "2026-12-11T12:42:59Z"
+        }
+      ]
+    }
+  ]
+}
