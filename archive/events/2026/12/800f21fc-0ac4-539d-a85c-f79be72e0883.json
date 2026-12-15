@@ -3,9 +3,9 @@
   "slug": "2026-12-10-navi-pillay-recibe-el-nobel-de-la-paz-y-hace-un-llamado-a-defender-el-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Navi Pillay recibe el Nobel de la Paz y hace un llamado a defender el derecho internacional",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Navi Pillay recibe el Nobel de la Paz con duras críticas a EE. UU. y Rusia por el desprecio al derecho internacional",
+  "event_summary": "La jurista sudafricana recogió el galardón el 10 de diciembre denunciando los ataques contra la Corte Penal Internacional y reivindicando su labor sobre Gaza frente a las grandes potencias.",
+  "informative_summary": "La jurista sudafricana recogió el galardón el 10 de diciembre denunciando los ataques contra la Corte Penal Internacional y reivindicando su labor sobre Gaza frente a las grandes potencias.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Navi Pillay recibe el Nobel de la Paz y hace un llamado a defender el derecho internacional",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T11:46:56Z",
   "published_at": "2026-12-10T11:46:56Z",
-  "updated_at": "2026-12-10T11:46:56Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -267,13 +267,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_800f21fc-0ac",
+      "event_id": "800f21fc-0ac4-539d-a85c-f79be72e0883",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, El Tiempo Mundo, La Vanguardia Internacional, 20minutos Internacional, Clarín Mundo, La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La jueza sudafricana Navi Pillay recibió el jueves 10 de diciembre el Premio Nobel de la Paz con un discurso en el que alertó sobre el abierto desprecio al derecho internacional por parte de las grandes potencias y lanzó duras críticas contra Estados Unidos y Rusia, según reportan El Tiempo Mundo, La Nación Mundo, El Comercio Mundo, Clarín Mundo, La Vanguardia Internacional, 20minutos Internacional y France 24 Español. Durante la ceremonia, la ex alta comisionada de la ONU defendió el papel de la Corte Penal Internacional y reivindicó sus denuncias sobre Gaza frente a los ataques políticos recibidos.",
+    "Los siete medios de España, Francia, Colombia, Argentina y Perú muestran una amplia convergencia informativa dentro de las mismas 24 horas, aunque la independencia entre sus fuentes originarias de agencia requiere verificación editorial. Mientras cabeceras como 20minutos y France 24 destacan su llamado general a proteger el orden jurídico global, El Tiempo, La Nación, Clarín y El Comercio ponen el acento en sus señalamientos directos contra la Administración de Donald Trump, Moscú y las presiones sobre la justicia internacional.",
+    "El mensaje de Pillay en la tribuna del Nobel expone la profunda crisis de legitimidad que atraviesan los tribunales internacionales cuando sus resoluciones chocan con los intereses estratégicos de los miembros permanentes del Consejo de Seguridad."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

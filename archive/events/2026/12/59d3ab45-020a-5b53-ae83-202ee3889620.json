@@ -3,9 +3,9 @@
   "slug": "2026-12-10-ulrich-siegmund-de-afd-es-elegido-y-jura-como-jefe-de-gobierno-de-sajoni",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Ulrich Siegmund, de AfD, es elegido y jura como jefe de Gobierno de Sajonia-Anhalt",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ulrich Siegmund de AfD jura como jefe de Gobierno de Sajonia-Anhalt y rompe el cordón sanitario alemán",
+  "event_summary": "El dirigente ultraderechista asumió la presidencia regional el 8 de diciembre tras una segunda votación, convirtiéndose en el primer mandatario estatal de extrema derecha en Alemania desde 1945.",
+  "informative_summary": "El dirigente ultraderechista asumió la presidencia regional el 8 de diciembre tras una segunda votación, convirtiéndose en el primer mandatario estatal de extrema derecha en Alemania desde 1945.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Ulrich Siegmund, de AfD, es elegido y jura como jefe de Gobierno de Sajonia-Anhalt",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T09:45:39Z",
   "published_at": "2026-12-08T09:45:39Z",
-  "updated_at": "2026-12-08T09:45:39Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -170,13 +170,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_59d3ab45-020",
+      "event_id": "59d3ab45-020a-5b53-ae83-202ee3889620",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, Euronews Español, El Mundo Internacional, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El dirigente de Alternativa para Alemania Ulrich Siegmund fue elegido y juró el martes 8 de diciembre como jefe de Gobierno del estado federado de Sajonia-Anhalt, rompiendo por primera vez desde 1945 el cordón sanitario que excluía a la extrema derecha del poder ejecutivo en Alemania, según informan DW Español, Euronews Español, El Mundo Internacional y La Vanguardia Internacional.",
+    "Los cuatro medios —publicados en Alemania, Francia y España sin dependencia editorial compartida verificada— coinciden en la magnitud histórica de la investidura y en sus implicaciones institucionales. La Vanguardia precisa que Siegmund superó el bloqueo inicial tras haber sido rechazado en una primera votación por un solo voto, mientras DW, Euronews y El Mundo subrayan el quiebre del consenso democrático de posguerra en la política alemana.",
+    "El acceso de AfD a un Gobierno regional transforma el mapa político interno de Alemania y somete a una fuerte presión la gobernabilidad federal y la cohesión europea de Berlín."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

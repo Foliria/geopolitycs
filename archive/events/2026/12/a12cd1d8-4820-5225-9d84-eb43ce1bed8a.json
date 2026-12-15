@@ -3,9 +3,9 @@
   "slug": "2026-12-10-el-regimen-de-corea-del-norte-disparo-varios-misiles-de-corto-alcance-po",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Corea del Norte lanza misiles balísticos por segundo día consecutivo y reafirma su arsenal nuclear",
+  "event_summary": "Pionyang disparó varios proyectiles hacia el mar de Japón entre el 9 y el 10 de diciembre y advirtió que conservará sus armas nucleares bajo cualquier circunstancia.",
+  "informative_summary": "Pionyang disparó varios proyectiles hacia el mar de Japón entre el 9 y el 10 de diciembre y advirtió que conservará sus armas nucleares bajo cualquier circunstancia.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El régimen de Corea del Norte disparó varios misiles de corto alcance por segundo día consecutivo",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T08:54:00Z",
   "published_at": "2026-12-09T08:54:00Z",
-  "updated_at": "2026-12-09T08:54:00Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -176,13 +176,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_a12cd1d8-482",
+      "event_id": "a12cd1d8-4820-5225-9d84-eb43ce1bed8a",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Español, Infobae Mundo, El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Corea del Norte disparó varios misiles balísticos de corto alcance hacia el mar de Japón por segundo día consecutivo entre el miércoles 9 y el jueves 10 de diciembre, al tiempo que reafirmó que conservará su arsenal nuclear \"en cualquier circunstancia\", según informan Euronews Español, RPP Perú Mundo, Infobae Mundo y El Comercio Mundo.",
+    "Los cuatro medios —publicados en Francia, Perú y Argentina sin dependencia editorial compartida verificada— reconstruyen la secuencia completa de la demostración militar norcoreana. Euronews y RPP documentan la primera tanda de lanzamientos detectada por Seúl hacia el mar de Japón, Infobae confirma la reiteración de los disparos al día siguiente y El Comercio recoge la declaración doctrinal de la cúpula de Pionyang blindando su programa atómico.",
+    "La combinación de pruebas balísticas reiteradas y retórica nuclear irreductible busca elevar el costo estratégico para Washington, Seúl y Tokio en el noreste asiático, cerrando la puerta a cualquier negociación de desnuclearización."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-10-al-menos-13-heridos-en-un-ataque-huti-contra-el-rascacielos-kingdom-cent",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Al menos 13 heridos en un ataque hutí contra el rascacielos Kingdom Centre en el centro financiero de Riad",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un ataque hutí contra el rascacielos Kingdom Centre de Riad deja al menos 13 heridos en Arabia Saudita",
+  "event_summary": "Fuerzas hutíes golpearon el 9 de diciembre el emblemático complejo financiero Kingdom Centre en la capital saudí, causando al menos trece heridos y reavivando la amenaza sobre el reino.",
+  "informative_summary": "Fuerzas hutíes golpearon el 9 de diciembre el emblemático complejo financiero Kingdom Centre en la capital saudí, causando al menos trece heridos y reavivando la amenaza sobre el reino.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Al menos 13 heridos en un ataque hutí contra el rascacielos Kingdom Centre en el centro financiero de Riad",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T07:09:19Z",
   "published_at": "2026-12-09T07:09:19Z",
-  "updated_at": "2026-12-09T07:09:19Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -167,13 +167,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_3c7534f6-511",
+      "event_id": "3c7534f6-5117-5611-87c4-e3122553e9ab",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, EL PAÍS América, EL PAÍS Internacional, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Al menos 13 personas resultaron heridas el miércoles 9 de diciembre tras un ataque lanzado por los rebeldes hutíes contra el rascacielos Kingdom Centre, ubicado en pleno centro financiero de Riad, la capital de Arabia Saudita, según reportan ABC Internacional, EL PAÍS América, EL PAÍS Internacional y France 24 Español.",
+    "Las cuatro cabeceras, radicadas en España y Francia aunque con duplicación de despacho entre las ediciones de EL PAÍS, coinciden plenamente en el objetivo simbólico alcanzado en el corazón económico saudí y en el balance inicial de trece heridos. Golpear una infraestructura emblemática en Riad demuestra que las milicias yemeníes mantienen capacidad operativa para proyectar ataques de largo alcance sobre territorio saudí pese a los esfuerzos previos de contención.",
+    "El impacto en el centro financiero de Riad expone la vulnerabilidad de las grandes urbes del Golfo y amenaza con reabrir un frente bélico directo entre Arabia Saudita y el movimiento hutí."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

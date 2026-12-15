@@ -3,9 +3,9 @@
   "slug": "2026-12-10-donald-trump-dice-que-prolongara-su-tregua-comercial-con-china-antes-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Donald Trump dice que prolongará su tregua comercial con China antes de reunirse con Xi Jinping en Miami",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Donald Trump anuncia que prolongará la tregua comercial con China antes de reunirse con Xi en Miami",
+  "event_summary": "El presidente estadounidense confirmó el 10 de diciembre que extenderá la pausa arancelaria con Pekín en la antesala de su encuentro bilateral con Xi Jinping durante la cumbre del G20.",
+  "informative_summary": "El presidente estadounidense confirmó el 10 de diciembre que extenderá la pausa arancelaria con Pekín en la antesala de su encuentro bilateral con Xi Jinping durante la cumbre del G20.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Donald Trump dice que prolongará su tregua comercial con China antes de reunirse con Xi Jinping en Miami",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T16:16:05Z",
   "published_at": "2026-12-10T16:16:05Z",
-  "updated_at": "2026-12-10T16:16:05Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_21ef449c-a2e",
+      "event_id": "21ef449c-a2e2-5686-ae67-d366013760ac",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump anunció el jueves 10 de diciembre que Estados Unidos prolongará la tregua comercial con China antes de reunirse con el presidente Xi Jinping en el marco de la cumbre del G20 en Miami, según informan RPP Perú Mundo e Infobae Mundo. El anuncio busca despejar el calendario bilateral justo antes del encuentro cara a cara entre los líderes de las dos mayores economías del mundo en Florida.",
+    "Las dos redacciones sudamericanas, radicadas en Perú y Argentina sin vínculos editoriales comunes verificados, coinciden tanto en el compromiso de extender la pausa arancelaria como en vincular directamente la medida con la cita multilateral en Miami. Al adelantar la prórroga antes de sentarse a la mesa, la Casa Blanca reduce el riesgo de una escalada inmediata de tarifas que habría condicionado la agenda de la reunión bilateral.",
+    "La extensión de la tregua otorga aire táctico a las cadenas de suministro globales, aunque deja intacta la competencia estratégica de fondo entre Washington y Pekín por el comercio, la tecnología y el liderazgo económico."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

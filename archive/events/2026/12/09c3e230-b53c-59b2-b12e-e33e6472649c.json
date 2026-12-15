@@ -3,9 +3,9 @@
   "slug": "2026-12-10-paraguay-declara-un-mes-de-emergencia-nacional-por-temporal-que-deja-al",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Paraguay declara un mes de emergencia nacional por temporal que deja al menos 11 muertos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Paraguay declara un mes de emergencia nacional por un temporal que deja entre 11 y 12 muertos",
+  "event_summary": "El Gobierno paraguayo decretó el estado de emergencia por treinta días tras un severo temporal entre el 9 y el 10 de diciembre que causó al menos once víctimas mortales y graves daños.",
+  "informative_summary": "El Gobierno paraguayo decretó el estado de emergencia por treinta días tras un severo temporal entre el 9 y el 10 de diciembre que causó al menos once víctimas mortales y graves daños.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Paraguay declara un mes de emergencia nacional por temporal que deja al menos 11 muertos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T17:53:34Z",
   "published_at": "2026-12-09T17:53:34Z",
-  "updated_at": "2026-12-09T17:53:34Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_09c3e230-b53",
+      "event_id": "09c3e230-b53c-59b2-b12e-e33e6472649c",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Mundo Internacional, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Paraguay declaró un mes de emergencia nacional tras el paso de un feroz temporal que dejó al menos once muertos —y hasta doce víctimas según actualizaciones posteriores—, según informan France 24 América Latina y El Mundo Internacional entre el 9 y el 10 de diciembre. La medida busca agilizar la movilización de recursos estatales para asistir a las poblaciones afectadas por las inundaciones y ráfagas de viento.",
+    "Las dos redacciones europeas, con sedes en Francia y España sin vínculos editoriales comunes verificados, coinciden en la gravedad de los destrozos y en la declaración excepcional del Ejecutivo en Asunción. France 24 precisa la duración de treinta días de la emergencia nacional con un balance inicial de once fallecidos, mientras El Mundo eleva la cifra a doce muertos y recoge el diagnóstico oficial sobre un panorama desolador en las zonas golpeadas.",
+    "La emergencia climática obliga al Ejecutivo paraguayo a reorientar partidas presupuestarias y capacidades logísticas hacia la reconstrucción interna, tensionando la gestión pública en el cierre del año."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

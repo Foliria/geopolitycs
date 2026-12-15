@@ -3,9 +3,9 @@
   "slug": "2026-12-10-putin-acusa-a-europa-de-arrastrar-a-sus-pueblos-a-una-guerra-de-aniquila",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Putin acusa a Europa de buscar una guerra en Ucrania y promete blindar Kaliningrado ante denuncias de Kiev",
+  "event_summary": "El mandatario ruso acusó a Europa el 10 de diciembre de empujar a una \"guerra de aniquilación\" y prometió reforzar Kaliningrado, mientras Zelenski alertaba del despliegue de 40.000 soldados rusos en el enclave.",
+  "informative_summary": "El mandatario ruso acusó a Europa el 10 de diciembre de empujar a una \"guerra de aniquilación\" y prometió reforzar Kaliningrado, mientras Zelenski alertaba del despliegue de 40.000 soldados rusos en el enclave.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Putin acusa a Europa de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-10T10:45:09Z",
   "published_at": "2026-12-10T10:45:09Z",
-  "updated_at": "2026-12-10T10:45:09Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -145,13 +145,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_4155b41c-182",
+      "event_id": "4155b41c-1828-5790-bf9e-a643625624bb",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Mundo Internacional, Europa Press Internacional, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Vladímir Putin acusó el jueves 10 de diciembre a los países europeos de arrastrar a sus pueblos a una \"guerra de aniquilación\" sobre Ucrania sin motivo alguno y prometió blindar el enclave báltico de Kaliningrado, mientras el presidente ucraniano Volodímir Zelenski denunciaba que Moscú planea desplegar allí 40.000 soldados, según informan Europa Press Internacional, El Mundo Internacional y RPP Perú Mundo.",
+    "Las tres publicaciones, radicadas en España y Perú sin dependencia editorial compartida verificada, permiten reconstruir el cruce de acusaciones y movimientos militares en el flanco báltico. Europa Press recoge la retórica confrontacional del presidente ruso contra las capitales europeas, El Mundo apunta que Putin alimentó la tesis de un supuesto complot franco-británico para justificar el refuerzo de Kaliningrado, y RPP aporta la cifra de 40.000 efectivos denunciada por Kiev.",
+    "La militarización del exclave ruso entre Polonia y Lituania eleva la presión estratégica sobre el flanco oriental de la OTAN y convierte el Báltico en un punto de fricción directa entre Moscú y las potencias europeas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

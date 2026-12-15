@@ -3,9 +3,9 @@
   "slug": "2026-12-10-la-onu-pide-a-ecuador-restituir-los-derechos-politicos-de-rafael-correa",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La ONU pide a Ecuador revisar la condena contra Rafael Correa y restituir sus derechos políticos",
+  "event_summary": "Un dictamen de Naciones Unidas divulgado entre el 8 y el 9 de diciembre instó al Estado ecuatoriano a restablecer los derechos políticos del expresidente Rafael Correa.",
+  "informative_summary": "Un dictamen de Naciones Unidas divulgado entre el 8 y el 9 de diciembre instó al Estado ecuatoriano a restablecer los derechos políticos del expresidente Rafael Correa.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T18:37:05Z",
   "published_at": "2026-12-08T18:37:05Z",
-  "updated_at": "2026-12-08T18:37:05Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -171,13 +171,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_31fd77c1-c0d",
+      "event_id": "31fd77c1-c0da-56c2-8afe-0c0b63fdfd54",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 América Latina, La Nación Mundo, El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un órgano de Naciones Unidas pidió a Ecuador revisar la sentencia condenatoria contra el expresidente Rafael Correa y restituir sus derechos políticos, una resolución celebrada de inmediato por el exmandatario desde el exilio, según informan RPP Perú Mundo, El Comercio Mundo, France 24 América Latina y La Nación Mundo entre el 8 y el 9 de diciembre.",
+    "Las cuatro publicaciones, procedentes de Perú, Francia y Argentina sin vínculos editoriales comunes verificados, coinciden en el contenido central del pronunciamiento internacional y en su potencial impacto electoral. Mientras RPP y El Comercio destacan la exigencia de restituir sus derechos y la reacción celebratoria de Correa, France 24 y La Nación analizan si el dictamen abre realmente la puerta para su regreso al frente político en Ecuador.",
+    "El fallo de Naciones Unidas introduce un nuevo elemento de presión jurídica y diplomática sobre Quito, reavivando la polarización interna en torno a la eventual habilitación electoral del correísmo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

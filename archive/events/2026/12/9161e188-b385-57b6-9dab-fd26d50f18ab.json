@@ -3,9 +3,9 @@
   "slug": "2026-12-10-steven-cheung-el-polemico-director-de-comunicaciones-de-la-casa-blanca-d",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Steven Cheung, el polémico director de Comunicaciones de la Casa Blanca, deja el puesto tras dos años",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Steven Cheung deja la dirección de Comunicaciones de la Casa Blanca tras dos años en el cargo",
+  "event_summary": "El estratega comunicacional de Donald Trump abandonó su puesto el 8 de diciembre luego de dos años al frente de la maquinaria mediática presidencial.",
+  "informative_summary": "El estratega comunicacional de Donald Trump abandonó su puesto el 8 de diciembre luego de dos años al frente de la maquinaria mediática presidencial.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Steven Cheung, el polémico director de Comunicaciones de la Casa Blanca, deja el puesto tras dos años",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T14:36:38Z",
   "published_at": "2026-12-08T14:36:38Z",
-  "updated_at": "2026-12-08T14:36:38Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_9161e188-b38",
+      "event_id": "9161e188-b385-57b6-9dab-fd26d50f18ab",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS Internacional, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El director de Comunicaciones de la Casa Blanca, Steven Cheung, dejó su puesto el martes 8 de diciembre tras permanecer dos años al frente de la estrategia mediática del presidente Donald Trump, según reporta El Mundo Internacional. En el flujo informativo aparece agrupado junto a un artículo publicado por EL PAÍS Internacional sobre posibles candidatos presidenciales de Estados Unidos de cara a las elecciones de 2028.",
+    "Los dos diarios españoles abordan asuntos distintos dentro de la dinámica política de Washington, aunque al tratarse de medios del mismo país su independencia de origen requiere revisión editorial. El Mundo confirma la salida de una de las figuras más cercanas y combativas del entorno comunicacional de Trump, mientras EL PAÍS proyecta el tablero sucesorio estadounidense hacia el próximo ciclo presidencial.",
+    "La salida de Cheung abre una fase de reajuste en el equipo político de la Casa Blanca a mitad de mandato, en un momento en que la Administración enfrenta un Congreso dividido y múltiples frentes exteriores."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

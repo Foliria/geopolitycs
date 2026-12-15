@@ -3,9 +3,9 @@
   "slug": "2026-12-10-trump-condeno-atentado-contra-de-la-espriella-no-me-gusta-eso-porque-yo",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump condenó atentado contra De la Espriella: “No me gusta eso, porque yo apoyé a ‘El Tigre’”",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump condena el atentado con dron contra el presidente colombiano De la Espriella en Pasto",
+  "event_summary": "Tras el ataque atribuido a disidencias de las FARC en Pasto que dejó una mujer muerta el 9 de diciembre, Donald Trump condenó el atentado y Washington ofreció apoyo militar a Bogotá.",
+  "informative_summary": "Tras el ataque atribuido a disidencias de las FARC en Pasto que dejó una mujer muerta el 9 de diciembre, Donald Trump condenó el atentado y Washington ofreció apoyo militar a Bogotá.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump condenó atentado contra De la Espriella: “No me gusta eso, porque yo apoyé a ‘El Tigre’”",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-09T21:17:43Z",
   "published_at": "2026-12-09T21:17:43Z",
-  "updated_at": "2026-12-09T21:17:43Z",
+  "updated_at": "2026-12-15T15:47:59Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -261,13 +261,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 4_ca660992-889",
+      "event_id": "ca660992-889d-5042-ad63-6012ff4eb8e4",
+      "date_utc": "2026-12-15T15:47:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 4) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ABC Internacional, Euronews Español, El Mundo Internacional, La Vanguardia Internacional, El Comercio Mundo, RPP Perú Mundo, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump condenó el jueves 10 de diciembre el atentado con dron perpetrado contra el presidente colombiano Abelardo de la Espriella en Pasto —un ataque atribuido a disidencias de las FARC que dejó al menos una mujer muerta—, recordando su respaldo político al mandatario sudamericano, según informan El Colombiano Internacional, El Comercio Mundo, RPP Perú Mundo y La Vanguardia Internacional. En paralelo, el secretario de Defensa estadounidense Pete Hegseth advirtió que cazarán a los responsables y Bogotá activó la búsqueda con respaldo de Washington, según reportan El Mundo Internacional, Euronews Español y ABC Internacional.",
+    "Las siete cabeceras de Colombia, Perú, España y Francia coinciden en la secuencia del ataque aéreo contra el helicóptero presidencial en el sur de Colombia y en la rápida reacción política y militar de la Casa Blanca. Mientras los medios andinos documentan el fallecimiento de una mujer durante la agresión en Pasto y las declaraciones directas de Trump, los despachos europeos subrayan la cooperación operativa entre Estados Unidos y Colombia para perseguir a las estructuras disidentes.",
+    "El respaldo explícito de Trump y la advertencia del Pentágono consolidan un alineamiento estrecho de seguridad entre Washington y el Gobierno de De la Espriella frente a los grupos armados ilegales en la frontera sur colombiana."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
