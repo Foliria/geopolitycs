@@ -3,9 +3,9 @@
   "slug": "2026-12-15-il-est-temps-dagir-maintenant-sous-sanctions-americaines-la-cpi-implore",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "\"Il est temps d'agir maintenant\" : sous sanctions américaines, la CPI implore l'UE de la protéger",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Sometida a sanciones de Estados Unidos, la CPI implora a la Unión Europea medidas tangibles para protegerla",
+  "event_summary": "La Corte Penal Internacional advirtió el 15 de diciembre que es momento de actuar de inmediato y urgió a Bruselas a adoptar mecanismos concretos frente a las represalias estadounidenses.",
+  "informative_summary": "La Corte Penal Internacional advirtió el 15 de diciembre que es momento de actuar de inmediato y urgió a Bruselas a adoptar mecanismos concretos frente a las represalias estadounidenses.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "\"Il est temps d'agir maintenant\" : sous sanctions américaines, la CPI implore l'UE de la protéger",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T11:51:19Z",
   "published_at": "2026-12-15T11:51:19Z",
-  "updated_at": "2026-12-15T11:51:19Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -110,13 +110,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_8bb64581-521",
+      "event_id": "8bb64581-521b-5bf4-aad1-0aacbebcdc47",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Sometida a sanciones impuestas por Estados Unidos, la Corte Penal Internacional imploró el martes 15 de diciembre a la Unión Europea que adopte \"medidas tangibles\" de inmediato para proteger el funcionamiento del tribunal, advirtiendo que \"es hora de actuar ahora\", según informan Le Monde International y France 24 Français.",
+    "lote_02 (1).json",
+    "Los dos medios franceses publicaron sus reportes con dos horas de diferencia, aunque al tratarse de cabeceras del mismo país la independencia entre sus fuentes primarias requiere revisión editorial. France 24 recoge el tono de urgencia existencial del llamamiento emitido desde La Haya, mientras Le Monde subraya la exigencia de mecanismos prácticos y vinculantes por parte de los Veintisiete para neutralizar el impacto financiero y operativo de las sanciones estadounidenses.",
+    "lote_02 (1).json",
+    "La petición coloca a la Unión Europea ante la prueba de defender en la práctica las instituciones de justicia penal internacional frente a la coerción extraterritorial de Washington.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

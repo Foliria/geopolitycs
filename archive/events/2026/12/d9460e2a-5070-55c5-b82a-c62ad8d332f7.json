@@ -3,9 +3,9 @@
   "slug": "2026-12-15-morocco-appoints-first-ambassador-to-israel-to-deepen-ties",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Morocco appoints first ambassador to Israel to deepen ties",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Marruecos nombra a Zineb Bentahila como su primera embajadora en Israel para profundizar la relación",
+  "event_summary": "Rabat designó por primera vez a una embajadora plenipotenciaria ante Israel el 14 de diciembre, elevando el rango diplomático de sus vínculos bilaterales.",
+  "informative_summary": "Rabat designó por primera vez a una embajadora plenipotenciaria ante Israel el 14 de diciembre, elevando el rango diplomático de sus vínculos bilaterales.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Morocco appoints first ambassador to Israel to deepen ties",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T20:13:27Z",
   "published_at": "2026-12-14T20:13:27Z",
-  "updated_at": "2026-12-14T20:13:27Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -113,13 +113,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_d9460e2a-507",
+      "event_id": "d9460e2a-5070-55c5-b82a-c62ad8d332f7",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 English, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Marruecos nombró el lunes 14 de diciembre a Zineb Bentahila como su primera embajadora ante Israel con el propósito de profundizar las relaciones bilaterales entre ambos países, según informan France 24 English y The Guardian World. La decisión del monarca marroquí formaliza al más alto nivel diplomático la representación permanente de Rabat en territorio israelí.",
+    "lote_02 (1).json",
+    "Los dos medios europeos, con redacciones en Francia y Reino Unido sin vínculos editoriales comunes verificados, coinciden en el carácter histórico del nombramiento y en su alcance estratégico. France 24 precisa la identidad de la diplomática designada por el rey de Marruecos, mientras The Guardian destaca la voluntad explícita de consolidar la cooperación bilateral.",
+    "lote_02 (1).json",
+    "El envío de una embajadora titular tras el relevo gubernamental en Jerusalén refuerza la arquitectura de los Acuerdos de Abraham y consolida a Rabat como un interlocutor clave entre el mundo árabe e Israel.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

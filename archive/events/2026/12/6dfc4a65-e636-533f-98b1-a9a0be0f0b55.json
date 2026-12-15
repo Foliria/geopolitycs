@@ -3,9 +3,9 @@
   "slug": "2026-12-15-india-canada-relations-can-new-agreements-put-past-tensions-to-rest-the",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "India-Canada relations: Can new agreements put past tensions to rest? | The Hindu Editorial",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "India y Canadá sellan un acuerdo comercial integral para dejar atrás años de tensiones diplomáticas",
+  "event_summary": "Narendra Modi y Mark Carney cerraron un pacto comercial entre el 12 y el 15 de diciembre tras la visita del líder indio a Canadá, abriendo el debate sobre la reconciliación bilateral.",
+  "informative_summary": "Narendra Modi y Mark Carney cerraron un pacto comercial entre el 12 y el 15 de diciembre tras la visita del líder indio a Canadá, abriendo el debate sobre la reconciliación bilateral.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "India-Canada relations: Can new agreements put past tensions to rest? | The Hindu Editorial",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-12T02:13:21Z",
   "published_at": "2026-12-12T02:13:21Z",
-  "updated_at": "2026-12-12T02:13:21Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -234,13 +234,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_6dfc4a65-e63",
+      "event_id": "6dfc4a65-e636-533f-98b1-a9a0be0f0b55",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, Associated Press World, New York Times World, New York Times Americas, CBC World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "India y Canadá alcanzaron un amplio acuerdo comercial durante la visita oficial del primer ministro indio Narendra Modi para reunirse con su homólogo canadiense Mark Carney, un paso que analistas internacionales evalúan entre el 12 y el 15 de diciembre para determinar si basta para cerrar definitivamente años de tensiones diplomáticas bilaterales, según informan The New York Times, Associated Press World, CBC World, The Hindu International y AFP Internacional.",
+    "lote_02 (1).json",
+    "Las seis publicaciones —radicadas en Estados Unidos, Canadá, India y Francia sin vínculos editoriales comunes verificados— documentan tanto la firma del acuerdo económico como los interrogantes abiertos sobre su alcance. Mientras The New York Times y Associated Press destacan el cierre del tratado comercial y el mitin masivo de Modi en Toronto, CBC World advierte que aún quedan numerosos detalles sin aclarar y The Hindu analiza el contenido del pacto CEPA y los elogios expresados por Donald Trump.",
+    "lote_02 (1).json",
+    "La formalización del acuerdo comercial confirma que Ottawa y Nueva Delhi priorizan la integración económica y el pragmatismo estratégico por encima de las pasadas crisis diplomáticas en torno a la diáspora sij.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-15-la-onu-alerto-que-las-victimas-civiles-en-ucrania-alcanzaron-en-2026-su",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La ONU alerta que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la guerra",
+  "event_summary": "Naciones Unidas reportó entre el 14 y el 15 de diciembre un récord de bajas civiles desde 2022, con un aumento del 76 % en seis meses respecto a 2025.",
+  "informative_summary": "Naciones Unidas reportó entre el 14 y el 15 de diciembre un récord de bajas civiles desde 2022, con un aumento del 76 % en seis meses respecto a 2025.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T16:28:18Z",
   "published_at": "2026-12-14T16:28:18Z",
-  "updated_at": "2026-12-14T16:28:18Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -143,13 +143,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_f86a5158-6cd",
+      "event_id": "f86a5158-6cd9-5fb0-839a-93ca53b9da6c",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae América, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Naciones Unidas alertó entre el lunes 14 y el martes 15 de diciembre que el número de víctimas civiles en Ucrania alcanzó en 2026 su nivel más alto desde el inicio de la invasión rusa, registrando un incremento del 76 % en las muertes de civiles durante los últimos seis meses en comparación con el mismo periodo de 2025, según informan El Comercio Mundo e Infobae.",
+    "lote_02 (1).json",
+    "Las dos publicaciones, radicadas en Perú y Argentina —descontando el enlace duplicado entre secciones de Infobae— sin dependencia editorial compartida verificada, complementan la dimensión anual y semestral del deterioro humanitario. Mientras Infobae destaca el récord histórico acumulado a lo largo de 2026, El Comercio precisa la aceleración reciente del 76 % en la mortalidad civil.",
+    "lote_02 (1).json",
+    "El repunte severo de bajas no combatientes desmiente cualquier escenario de desescalada real sobre el terreno y refuerza los reclamos de Kiev y sus socios europeos para blindar la defensa antiaérea de las ciudades ucranianas.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

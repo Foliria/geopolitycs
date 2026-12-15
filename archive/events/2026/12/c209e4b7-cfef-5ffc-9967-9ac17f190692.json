@@ -3,9 +3,9 @@
   "slug": "2026-12-15-la-comunidad-ucraniana-en-miami-exhibe-20000-ositos-por-los-ninos-que-ki",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La comunidad ucraniana en Miami exhibe 20.000 ositos por los niños que Kiev dice que secuestró Rusia",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Comunidad ucraniana exhibe 20.000 ositos en Miami mientras Putin niega en el G20 que exista una invasión",
+  "event_summary": "Manifestantes recordaron en Florida entre el 14 y el 15 de diciembre a los menores trasladados a Rusia, en paralelo al choque de líderes europeos con Putin en la cumbre.",
+  "informative_summary": "Manifestantes recordaron en Florida entre el 14 y el 15 de diciembre a los menores trasladados a Rusia, en paralelo al choque de líderes europeos con Putin en la cumbre.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La comunidad ucraniana en Miami exhibe 20.000 ositos por los niños que Kiev dice que secuestró Rusia",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T12:02:06Z",
   "published_at": "2026-12-14T12:02:06Z",
-  "updated_at": "2026-12-14T12:02:06Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -148,13 +148,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_c209e4b7-cfe",
+      "event_id": "c209e4b7-cfef-5ffc-9967-9ac17f190692",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Español, El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La comunidad ucraniana en Miami exhibió 20.000 ositos de peluche en representación de los niños que Kiev denuncia fueron secuestrados y trasladados por Rusia, en una jornada marcada dentro de la cumbre del G20 por la afirmación de Vladímir Putin negando que Moscú lleve a cabo una \"invasión\" en Ucrania y la inmediata condena de los líderes europeos, según informan Euronews Español, El Comercio Mundo y RPP Perú Mundo entre el lunes 14 y el martes 15 de diciembre.",
+    "lote_02 (1).json",
+    "Los tres medios —publicados en Francia y Perú sin vínculos editoriales comunes verificados— muestran el contraste entre la movilización civil en las calles de Miami y el enfrentamiento diplomático dentro del foro. Euronews documenta la instalación simbólica dedicada a los menores deportados, mientras El Comercio y RPP recogen la intervención por videollamada del mandatario ruso y la reacción de rechazo en Europa.",
+    "lote_02 (1).json",
+    "La protesta de la diáspora ucraniana mantiene visible el expediente humanitario de los menores trasladados como uno de los principales obstáculos morales y jurídicos para cualquier acuerdo de paz con Moscú.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

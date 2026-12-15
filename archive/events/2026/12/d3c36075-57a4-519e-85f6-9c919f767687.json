@@ -3,9 +3,9 @@
   "slug": "2026-12-15-kuwait-intercepta-drones-de-posible-origen-irani-ante-la-sospecha-de-nue",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Kuwait intercepta drones de posible origen iraní ante la sospecha de nuevos ataques iraníes",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Kuwait intercepta drones de posible origen iraní tras un ataque contra una base de EE. UU. en su territorio",
+  "event_summary": "Las defensas antiaéreas kuwaitíes derribaron aeronaves no tripuladas el 14 de diciembre ante el temor de nuevos ataques iraníes, en medio de un cruce de golpes en el Golfo.",
+  "informative_summary": "Las defensas antiaéreas kuwaitíes derribaron aeronaves no tripuladas el 14 de diciembre ante el temor de nuevos ataques iraníes, en medio de un cruce de golpes en el Golfo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Kuwait intercepta drones de posible origen iraní ante la sospecha de nuevos ataques iraníes",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T10:04:34Z",
   "published_at": "2026-12-14T10:04:34Z",
-  "updated_at": "2026-12-14T10:04:34Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -115,13 +115,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_d3c36075-57a",
+      "event_id": "d3c36075-57a4-519e-85f6-9c919f767687",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Español, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las fuerzas de defensa de Kuwait interceptaron el lunes 14 de diciembre varios drones de posible origen iraní ante la sospecha de nuevos ataques procedentes de Teherán, en una jornada en la que Irán atacó una base militar estadounidense en territorio kuwaití, según informan El Mundo Internacional y Euronews Español.",
+    "lote_02 (1).json",
+    "Las dos cabeceras europeas, radicadas en España y Francia sin dependencia editorial compartida verificada, reconstruyen tanto el golpe inicial contra instalaciones estadounidenses como la respuesta defensiva posterior. El Mundo destaca la ofensiva directa contra la base de Estados Unidos y la presión que ejerce sobre la diplomacia del Golfo, mientras Euronews precisa la intercepción de nuevas oleadas de drones en el espacio aéreo kuwaití.",
+    "lote_02 (1).json",
+    "La extensión directa de los ataques contra bases estadounidenses en Kuwait confirma la regionalización del conflicto con Irán y coloca a las monarquías del Golfo en la primera línea de fuego.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

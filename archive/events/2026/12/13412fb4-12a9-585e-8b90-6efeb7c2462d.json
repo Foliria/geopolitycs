@@ -3,9 +3,9 @@
   "slug": "2026-12-15-la-russie-et-lukraine-entament-un-echange-de-centaines-de-prisonniers-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia y Ucrania inician el mayor intercambio de prisioneros de guerra desde el comienzo de la invasión en 2022",
+  "event_summary": "Moscú y Kiev comenzaron el 15 de diciembre la entrega de cientos de cautivos en la mayor operación de canje desde 2022, mientras Zelenski prepara un viaje a París.",
+  "informative_summary": "Moscú y Kiev comenzaron el 15 de diciembre la entrega de cientos de cautivos en la mayor operación de canje desde 2022, mientras Zelenski prepara un viaje a París.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T13:13:14Z",
   "published_at": "2026-12-15T13:13:14Z",
-  "updated_at": "2026-12-15T13:13:14Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_13412fb4-12a",
+      "event_id": "13412fb4-12a9-585e-8b90-6efeb7c2462d",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia y Ucrania iniciaron el martes 15 de diciembre el intercambio de cientos de prisioneros de guerra en lo que constituye la operación de canje más importante ejecutada entre ambos países desde el inicio de la invasión rusa en 2022, según informan Le Monde International y France 24 Français. En paralelo, el presidente ucraniano Volodímir Zelenski confirmó su viaje a París para participar el miércoles en una reunión sobre defensa antiaérea.",
+    "lote_02 (1).json",
+    "Los dos medios franceses publicaron sus despachos con menos de dos horas de diferencia, aunque al tratarse de cabeceras del mismo país la independencia entre sus fuentes primarias requiere revisión editorial. France 24 precisa el arranque efectivo de la entrega de cientos de detenidos, mientras Le Monde subraya la magnitud histórica del canje desde 2022 y enlaza la noticia con la agenda diplomática y militar de Zelenski en Francia.",
+    "lote_02 (1).json",
+    "La ejecución del mayor intercambio de prisioneros desde el estallido de la guerra demuestra que ambos bandos mantienen canales operativos activos en el plano humanitario pese a la intensificación de los combates.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-15-india-gases-y-derrumbes-dificultan-el-rescate-de-mas-de-50-mineros-atrap",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "India: gases y derrumbes dificultan el rescate de más de 50 mineros atrapados",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Gases tóxicos y derrumbes dificultan el rescate de más de 50 mineros atrapados tras una explosión en India",
+  "event_summary": "Una detonación en una mina de carbón india dejó atrapados a más de medio centenar de operarios el 15 de diciembre, complicando las tareas de salvamento por las condiciones subterráneas.",
+  "informative_summary": "Una detonación en una mina de carbón india dejó atrapados a más de medio centenar de operarios el 15 de diciembre, complicando las tareas de salvamento por las condiciones subterráneas.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "India: gases y derrumbes dificultan el rescate de más de 50 mineros atrapados",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T11:24:56Z",
   "published_at": "2026-12-15T11:24:56Z",
-  "updated_at": "2026-12-15T11:24:56Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_70c1671b-051",
+      "event_id": "70c1671b-0514-598d-840d-276381a14024",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La acumulación de gases y sucesivos derrumbes subterráneos dificultan el rescate de más de 50 mineros que quedaron atrapados el martes 15 de diciembre tras una explosión en una mina de carbón en India, según informan Infobae Mundo y France 24 Español. Los equipos de salvamento trabajan a contrarreloj en condiciones de alto riesgo para acceder a las galerías bloqueadas.",
+    "lote_02 (1).json",
+    "Las dos cabeceras, con sedes en Argentina y Francia sin dependencia editorial compartida verificada, coinciden en el número de trabajadores atrapados y en los obstáculos técnicos que frenan el rescate. Infobae precisa el origen del siniestro en una explosión dentro de un yacimiento carbonífero, mientras France 24 subraya la peligrosidad añadida por los gases y los colapsos estructurales.",
+    "lote_02 (1).json",
+    "El accidente vuelve a exponer las deficiencias de seguridad industrial en la minería del carbón en India, un sector estratégico para sostener el crecimiento energético del país.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

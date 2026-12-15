@@ -3,9 +3,9 @@
   "slug": "2026-12-15-muere-a-los-88-anos-paul-martin-ex-primer-ministro-de-canada",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Muere a los 88 años Paul Martin, ex primer ministro de Canadá",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Muere a los 88 años Paul Martin, ex primer ministro de Canadá e impulsor del G20",
+  "event_summary": "El exmandatario canadiense falleció a los 88 años según reportes divulgados el 14 de diciembre, dejando como legado su papel en la arquitectura financiera del G20.",
+  "informative_summary": "El exmandatario canadiense falleció a los 88 años según reportes divulgados el 14 de diciembre, dejando como legado su papel en la arquitectura financiera del G20.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Muere a los 88 años Paul Martin, ex primer ministro de Canadá",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T06:51:31Z",
   "published_at": "2026-12-14T06:51:31Z",
-  "updated_at": "2026-12-14T06:51:31Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -112,13 +112,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_436ab0c0-fad",
+      "event_id": "436ab0c0-fad2-5a74-8125-994f7436196f",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Paul Martin, ex primer ministro de Canadá y uno de los principales impulsores de la creación del G20 como foro de coordinación económica internacional, murió a los 88 años, según informan La Vanguardia Internacional y El Mundo Internacional el lunes 14 de diciembre. Su trayectoria marcó la modernización fiscal canadiense y la proyección multilateral de Ottawa a comienzos de siglo.",
+    "lote_02 (1).json",
+    "Las dos cabeceras españolas publicaron sus obituarios con apenas una hora de diferencia, aunque al tratarse de medios del mismo país la independencia entre sus fuentes primarias requiere revisión editorial. Mientras El Mundo recoge el fallecimiento del veterano dirigente liberal, La Vanguardia subraya su contribución decisiva a la institucionalización del G20.",
+    "lote_02 (1).json",
+    "La desaparición de Martin ocurre precisamente mientras los líderes mundiales celebran una nueva cumbre del G20 en Florida, recordando el tránsito de ese foro desde un espacio técnico de ministros de Finanzas hacia el principal tablero político de las grandes potencias.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

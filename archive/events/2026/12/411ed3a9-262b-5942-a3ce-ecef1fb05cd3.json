@@ -3,9 +3,9 @@
   "slug": "2026-12-15-las-perlitas-del-g20-en-miami-la-impaciencia-de-trump-el-outfit-de-lavro",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Las perlitas del G20 en Miami: la impaciencia de Trump, el outfit de Lavrov y el rescate de Sheinbaum a su camarógrafa",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Escenas de la cumbre del G20 en Miami: la impaciencia de Trump y la llegada de Sheinbaum sin cita bilateral",
+  "event_summary": "Crónicas desde Florida entre el 13 y el 14 de diciembre retratan los gestos informales de los líderes en el G20, donde la presidenta mexicana arribó sin reunión confirmada con Donald Trump.",
+  "informative_summary": "Crónicas desde Florida entre el 13 y el 14 de diciembre retratan los gestos informales de los líderes en el G20, donde la presidenta mexicana arribó sin reunión confirmada con Donald Trump.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Las perlitas del G20 en Miami: la impaciencia de Trump, el outfit de Lavrov y el rescate de Sheinbaum a su camarógrafa",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T20:36:26Z",
   "published_at": "2026-12-13T20:36:26Z",
-  "updated_at": "2026-12-13T20:36:26Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -114,13 +114,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_411ed3a9-262",
+      "event_id": "411ed3a9-262b-5942-a3ce-ecef1fb05cd3",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La cumbre del G20 en Miami dejó llamativas escenas protocolarias entre el domingo 13 y el lunes 14 de diciembre —desde la visible impaciencia de Donald Trump y la vestimenta informal de Serguéi Lavrov hasta el auxilio de Claudia Sheinbaum a una camarógrafa—, en un contexto en el que la mandataria mexicana llegó a Florida sin tener confirmada una reunión bilateral con el presidente estadounidense, según informan El Comercio Mundo y La Nación Mundo.",
+    "lote_02 (1).json",
+    "Ambos periódicos sudamericanos, radicados en Perú y Argentina sin vínculos editoriales comunes verificados, combinan la crónica de ambiente con el trasfondo diplomático del encuentro. El Comercio subraya la incertidumbre en torno a un eventual encuentro cara a cara entre Sheinbaum y Trump en el arranque de la cita, mientras La Nación recopila los gestos personales y momentos fuera de guion que marcaron la jornada.",
+    "lote_02 (1).json",
+    "Más allá de las anécdotas de protocolo, la ausencia de una cita bilateral cerrada entre México y Estados Unidos evidencia las dificultades para destrabar la agenda comercial y fronteriza en América del Norte.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

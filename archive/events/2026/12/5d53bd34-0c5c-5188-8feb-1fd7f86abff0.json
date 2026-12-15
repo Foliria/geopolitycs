@@ -3,9 +3,9 @@
   "slug": "2026-12-15-macron-calls-for-zelensky-invite-to-g20-summit-in-miami",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Macron calls for Zelensky invite to G20 summit in Miami",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Macron pide invitar a Zelenski al G20 en Miami mientras Kiev urge a no ignorar los ataques rusos",
+  "event_summary": "El presidente francés reclamó la presencia del mandatario ucraniano en Florida entre el 12 y el 13 de diciembre, al tiempo que Zelenski pedía a sus aliados no minimizar la ofensiva rusa.",
+  "informative_summary": "El presidente francés reclamó la presencia del mandatario ucraniano en Florida entre el 12 y el 13 de diciembre, al tiempo que Zelenski pedía a sus aliados no minimizar la ofensiva rusa.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Macron calls for Zelensky invite to G20 summit in Miami",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-12T11:01:38Z",
   "published_at": "2026-12-12T11:01:38Z",
-  "updated_at": "2026-12-12T11:01:38Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -112,13 +112,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_5d53bd34-0c5",
+      "event_id": "5d53bd34-0c5c-5188-8feb-1fd7f86abff0",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Moscow Times, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Francia, Emmanuel Macron, pidió que Volodímir Zelenski sea invitado a la cumbre del G20 en Miami, en momentos en que el mandatario ucraniano instó a sus aliados occidentales a no ignorar la intensificación de los ataques rusos contra su país, según informan The Kyiv Independent y The Moscow Times entre el sábado 12 y el domingo 13 de diciembre.",
+    "lote_02 (1).json",
+    "Las dos publicaciones, radicadas en Ucrania y Países Bajos sin dependencia editorial compartida verificada, reflejan el esfuerzo diplomático europeo por mantener la guerra en Ucrania en el centro de la agenda del G20. The Kyiv Independent recoge la gestión directa de París para abrir un asiento a Kiev en la cumbre organizada por Estados Unidos, mientras The Moscow Times subraya el llamamiento urgente de Zelenski ante el recrudecimiento de los bombardeos rusos.",
+    "lote_02 (1).json",
+    "La iniciativa francesa busca contrarrestar la exclusión de Ucrania de los debates presenciales en Florida y evitar que las grandes potencias negocien sobre la seguridad europea sin la presencia de Kiev.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

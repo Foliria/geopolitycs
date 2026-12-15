@@ -3,9 +3,9 @@
   "slug": "2026-12-15-israel-promet-dagir-contre-la-violence-des-colons-et-cherche-a-ameliorer",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israël promet d’agir contre la violence des colons et cherche à améliorer les relations avec l’UE",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Israel promete actuar contra la violencia de los colonos y busca relanzar sus relaciones con la Unión Europea",
+  "event_summary": "Durante la visita de Kaja Kallas a Israel el 15 de diciembre, el nuevo Gobierno israelí se comprometió a frenar los ataques de colonos para recomponer los lazos con Bruselas.",
+  "informative_summary": "Durante la visita de Kaja Kallas a Israel el 15 de diciembre, el nuevo Gobierno israelí se comprometió a frenar los ataques de colonos para recomponer los lazos con Bruselas.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Israël promet d’agir contre la violence des colons et cherche à améliorer les relations avec l’UE",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T09:15:38Z",
   "published_at": "2026-12-15T09:15:38Z",
-  "updated_at": "2026-12-15T09:15:38Z",
+  "updated_at": "2026-12-15T18:45:07Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,28 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 2_b5556b47-d0b",
+      "event_id": "b5556b47-d0bd-5d55-92f3-c9e3cf066701",
+      "date_utc": "2026-12-15T18:45:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El nuevo Gobierno de Israel prometió el martes 15 de diciembre actuar contra la violencia de los colonos en Cisjordania y expresó su voluntad de mejorar las relaciones con la Unión Europea, coincidiendo con la visita de la alta representante comunitaria Kaja Kallas para relanzar los vínculos bilaterales con el Ejecutivo posterior a Benjamín Netanyahu, según informan France 24 Français y RFI Français.",
+    "lote_02 (1).json",
+    "Las dos redacciones públicas francesas ofrecen ángulos complementarios del mismo encuentro diplomático en Jerusalén, aunque al tratarse de medios del mismo país su independencia de origen requiere verificación adicional. France 24 subraya la misión de Kallas para abrir una nueva etapa entre Bruselas y el gabinete de Gadi Eisenkot, mientras RFI destaca los compromisos concretos asumidos por Israel sobre el control de los colonos.",
+    "lote_02 (1).json",
+    "El acercamiento entre Jerusalén y Bruselas refleja el giro pragmático de la diplomacia israelí tras el relevo de Netanyahu para reducir su aislamiento internacional en Europa.",
+    "lote_02 (1).json"
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
