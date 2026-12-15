@@ -1,0 +1,153 @@
+{
+  "event_id": "4743b7e2-410f-5acb-a733-3156d8166e01",
+  "slug": "2026-12-15-ru-v-belarusi-15-16-dekabrya-proydet-krupnyy-obmen-plennymi-rf-i-ukrain",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "В Беларуси 15-16 декабря пройдет крупный обмен пленными РФ и Украины",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "В Беларуси 15-16 декабря пройдет крупный обмен пленными РФ и Украины",
+  "original_summary": "В Беларуси 15-16 декабря запланирован крупный обмен военнопленными между Россией и Украиной. По словам Дональда Трампа, стороны договорились об обмене по формуле \"1702 на 1702\". Минск обеспечит проведение мероприятия.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-15T08:25:00Z",
+  "published_at": "2026-12-15T08:25:00Z",
+  "updated_at": "2026-12-15T08:25:00Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_ae718b2a0122",
+      "url": "https://www.bbc.com/russian/articles/cmeq43jx39ewo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "В Беларуси начался крупнейший обмен военнопленными между Россией и Украиной",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T15:35:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b24156d8e2fb",
+      "url": "https://www.dw.com/ru/в-беларуси-15-16-декабря-пройдет-крупный-обмен-пленными-рф-и-украины/a-80226427?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "В Беларуси 15-16 декабря пройдет крупный обмен пленными РФ и Украины",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T08:25:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_ae718b2a0122",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b24156d8e2fb",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Russian",
+      "titular": "В Беларуси начался крупнейший обмен военнопленными между Россией и Украиной",
+      "url": "https://www.bbc.com/russian/articles/cmeq43jx39ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "В Беларуси 15-16 декабря пройдет крупный обмен пленными РФ и Украины",
+      "url": "https://www.dw.com/ru/в-беларуси-15-16-декабря-пройдет-крупный-обмен-пленными-рф-и-украины/a-80226427?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Russian",
+      "titular": "В Беларуси начался крупнейший обмен военнопленными между Россией и Украиной",
+      "url": "https://www.bbc.com/russian/articles/cmeq43jx39ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Russian",
+      "titular": "В Беларуси 15-16 декабря пройдет крупный обмен пленными РФ и Украины",
+      "url": "https://www.dw.com/ru/в-беларуси-15-16-декабря-пройдет-крупный-обмен-пленными-рф-и-украины/a-80226427?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

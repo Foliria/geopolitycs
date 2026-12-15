@@ -1,0 +1,1124 @@
+{
+  "lote": 3,
+  "total_lotes": 4,
+  "generado_utc": "2026-12-15T17:20:49Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "5eb20398-bd92-5787-994f-7025bb86a7ca",
+      "slug": "2026-12-15-g20-trump-alla-cena-dei-leader-alcuni-di-voi-mi-piacciono-altri-non-li-r",
+      "date": "2026-12-15",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "G20, Trump alla cena dei leader: “Alcuni di voi mi piacciono, altri non li rispetto affatto”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/15/trump-invita-a-cena-i-leader-del-g20-a-mar-a-lago-e-li-insulta-di-alcuni-non-ho-il-minimo-",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T15:29:06Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/15/news/g20_trump_cena_mar-a-lago_bocelli_meloni-425795956/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T09:37:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Trump invita a cena i leader del G20 a Mar-a-Lago e li insulta: \"Di alcuni non ho il minimo rispetto\"",
+          "url": "https://it.euronews.com/2026/12/15/trump-invita-a-cena-i-leader-del-g20-a-mar-a-lago-e-li-insulta-di-alcuni-non-ho-il-minimo-"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "G20, Trump alla cena dei leader: “Alcuni di voi mi piacciono, altri non li rispetto affatto”",
+          "url": "https://www.repubblica.it/esteri/2026/12/15/news/g20_trump_cena_mar-a-lago_bocelli_meloni-425795956/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "833f9ea2-e05f-5f31-ad46-01caa5d388a0",
+      "slug": "2026-12-15-g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinn",
+      "date": "2026-12-15",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "G20 summit day 1 highlights: Xi-Takachi handshake, Jensen Huang skips dinner, and more",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de SCMP Asia, The Japan Times, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T08:45:06Z"
+        },
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-trump-xi-g20/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T04:25:00Z"
+        },
+        {
+          "publisher_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
+          "country": "QA",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T13:57:49Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "SCMP Asia",
+          "titular": "G20 summit day 1 highlights: Xi-Takachi handshake, Jensen Huang skips dinner, and more",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more"
+        },
+        {
+          "medio": "The Japan Times",
+          "titular": "Despite no formal Trump talks, Takaichi secures Xi handshake at G20",
+          "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-trump-xi-g20/"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titular": "G20 summit live: Trump–Xi talks among Day 2 highlights",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "07f3c202-e51a-505b-96f6-ebaaaf13fdd2",
+      "slug": "2026-12-15-g20-en-direct-donald-trump-refuse-de-surreglementer-lintelligence-artifi",
+      "date": "2026-12-15",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "G20 en direct : Donald Trump refuse de surréglementer l’intelligence artificielle",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T08:51:09Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-suivez-la-seconde-journee-du-sommet-avec-une-prise-de-parole-de-donald-trump-et-des-discussions-sur-la-regulation-de-l-ia_6821562_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:49:12Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "G20 en direct : Donald Trump refuse de surréglementer l’intelligence artificielle",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "EN DIRECT, G20 de Miami : suivez la seconde journée du sommet, avec l’intervention de Donald Trump et des discussions sur la régulation de l’IA",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-suivez-la-seconde-journee-du-sommet-avec-une-prise-de-parole-de-donald-trump-et-des-discussions-sur-la-regulation-de-l-ia_6821562_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "a8344928-f4cb-5bca-adb8-338d6a141e1e",
+      "slug": "2026-12-15-g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucra",
+      "date": "2026-12-15",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/15/g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucraina",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T07:24:29Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/15/news/putin_guerra_ucraina_non_invasione_vignetta_ellekappa-425795695/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T23:01:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews Italiano",
+          "titular": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+          "url": "https://it.euronews.com/2026/12/15/g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucraina"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "La versione di Putin sulla guerra in Ucraina nella vignetta di Ellekappa",
+          "url": "https://www.repubblica.it/esteri/2026/12/15/news/putin_guerra_ucraina_non_invasione_vignetta_ellekappa-425795695/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "060e10d3-a217-57e2-ac39-f4a0ee3d3b5f",
+      "slug": "2026-12-15-g20-begins-with-notable-absences-and-teen-to-be-charged-as-adult-in-lian",
+      "date": "2026-12-15",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, NPR World, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDc4dmJHTmJrX2wzUWJyVzU2Q2Q4Q3NDOG9zSEpHZFg2TV9SUEQ4V0tkQVFmTi1jLURjMHJQNGJuVEJJZEtsTU81eWRFR0NxZFJNUzQySDZ3Ylg0b3JoN3RQZEk3amxoXzBqZHBhY1pobVhOemlnS0p3WEdWdkRLeEU3bEE1Z19YTUloR0JjWFA?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-11T12:28:00Z"
+        },
+        {
+          "publisher_name": "NPR World",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T12:31:01Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/14/african-union-chair-expresses-regret-at-south-africas-exclusion-from-g20/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T21:28:25Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "South Africa urges G20 nations to challenge its US summit exclusion - AP News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDc4dmJHTmJrX2wzUWJyVzU2Q2Q4Q3NDOG9zSEpHZFg2TV9SUEQ4V0tkQVFmTi1jLURjMHJQNGJuVEJJZEtsTU81eWRFR0NxZFJNUzQySDZ3Ylg0b3JoN3RQZEk3amxoXzBqZHBhY1pobVhOemlnS0p3WEdWdkRLeEU3bEE1Z19YTUloR0JjWFA?oc=5"
+        },
+        {
+          "medio": "NPR World",
+          "titular": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "African Union chair expresses 'regret' at South Africa's exclusion from G20",
+          "url": "http://www.africanews.com/2026/12/14/african-union-chair-expresses-regret-at-south-africas-exclusion-from-g20/"
+        }
+      ]
+    },
+    {
+      "event_id": "22153bf7-0d91-56f3-bc33-482be8c27b13",
+      "slug": "2026-12-15-explosion-en-fabrica-de-serbia-deja-11-muertos-y-mas-de-1700-heridos",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Explosión en fábrica de Serbia deja 11 muertos y más de 1.700 heridos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T16:34:32Z"
+        },
+        {
+          "publisher_name": "El Colombiano Internacional",
+          "url": "https://www.elcolombiano.com/internacional/explosion-fabrica-serbia-muertos-heridos-NC44755855",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-12T20:58:57Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html"
+        },
+        {
+          "medio": "El Colombiano Internacional",
+          "titular": "Explosión en fábrica de Serbia deja 11 muertos y más de 1.700 heridos",
+          "url": "https://www.elcolombiano.com/internacional/explosion-fabrica-serbia-muertos-heridos-NC44755855"
+        }
+      ]
+    },
+    {
+      "event_id": "56246d0c-2e29-53e1-b0b3-6dbd349115b6",
+      "slug": "2026-12-15-eu-parlament-stimmt-ab-mehr-zeit-fur-den-abschied-vom-verbrenner",
+      "date": "2026-12-15",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Politico Europe, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-parlament-stimmt-fuer-bedingte-lockerung-des-verbrenner-verbots/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "country": "BE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:04:37Z"
+        },
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:07:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Politico Europe",
+          "titular": "EU-Parlament stimmt für bedingte Lockerung des Verbrenner-Verbots",
+          "url": "https://www.politico.eu/article/eu-parlament-stimmt-fuer-bedingte-lockerung-des-verbrenner-verbots/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html"
+        }
+      ]
+    },
+    {
+      "event_id": "0f8b255b-6a5d-5aad-a504-4ca547266f1b",
+      "slug": "2026-12-15-espana-movilizacion-contra-la-propuesta-de-vox-de-suprimir-el-ministerio",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "España: movilización contra la propuesta de Vox de suprimir el Ministerio de Ciencia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/europa/20261215-espa%C3%B1a-movilizaci%C3%B3n-contra-la-propuesta-de-vox-de-suprimir-el-ministerio-de-ciencia",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T10:11:51Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/espana/alberto-nunez-feijoo-la-inmigracion-irregular-no-puede-producir-derechos-en-espana-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T16:21:17Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Español",
+          "titular": "España: movilización contra la propuesta de Vox de suprimir el Ministerio de Ciencia",
+          "url": "https://www.rfi.fr/es/europa/20261215-espa%C3%B1a-movilizaci%C3%B3n-contra-la-propuesta-de-vox-de-suprimir-el-ministerio-de-ciencia"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Núñez Feijóo: “La inmigración irregular “no puede producir derechos en España”",
+          "url": "https://elcomercio.pe/mundo/espana/alberto-nunez-feijoo-la-inmigracion-irregular-no-puede-producir-derechos-en-espana-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "b1707d2b-70de-5952-95ea-279ce6d05d23",
+      "slug": "2026-12-15-erdbeben-in-china-mehr-als-60-tote-im-nordwesten-des-landes",
+      "date": "2026-12-15",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T10:37:08Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T11:48:12Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+          "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Erdbeben der Stärke 5.8 – Mindestens 62 Tote bei Erdbeben in China – das ist bekannt",
+          "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt"
+        }
+      ]
+    },
+    {
+      "event_id": "f75c36f8-d772-5ea1-a1cd-467e3e101167",
+      "slug": "2026-12-15-entre-acuerdos-y-pellizcos-a-trump-la-guerra-comercial-gana-protagonismo",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Espectador Mundo, ABC Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/america/cumbre-del-g20-en-vivo-expectativa-por-la-reunion-de-xi-jinping-con-donald-trump/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T11:46:11Z"
+        },
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T20:36:26Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/estados-unidos/incertidumbre-sobre-el-futuro-comercial-en-america-del-norte-trump-enfria-las-expectativas-de-mexico-nid13122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T21:59:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "Cumbre del G20 en vivo: Brasil, Canadá y México anuncian alianza para contener a Trump",
+          "url": "https://www.elespectador.com/mundo/america/cumbre-del-g20-en-vivo-expectativa-por-la-reunion-de-xi-jinping-con-donald-trump/"
+        },
+        {
+          "medio": "ABC Internacional",
+          "titular": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+          "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Incertidumbre sobre el futuro comercial en América del Norte: Trump enfría las expectativas de México y Canadá",
+          "url": "https://www.lanacion.com.ar/estados-unidos/incertidumbre-sobre-el-futuro-comercial-en-america-del-norte-trump-enfria-las-expectativas-de-mexico-nid13122026/"
+        }
+      ]
+    },
+    {
+      "event_id": "646c5ad5-1a59-5abe-bfe2-858a25fda66c",
+      "slug": "2026-12-15-en-haiti-miles-de-personas-huyen-de-la-capital-ante-la-ofensiva-contra-l",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "En Haití, miles de personas huyen de la capital ante la ofensiva contra las bandas armadas",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 América Latina",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-en-hait%C3%AD-miles-de-personas-huyen-de-la-capital-ante-la-ofensiva-contra-las-bandas-armadas",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T01:55:07Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/centroamerica/haiti-casi-300-muertos-en-nueve-dias-en-operacion-de-autoridades-contra-las-pandillas-segun-la-onu-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:36:25Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 América Latina",
+          "titular": "En Haití, miles de personas huyen de la capital ante la ofensiva contra las bandas armadas",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-en-hait%C3%AD-miles-de-personas-huyen-de-la-capital-ante-la-ofensiva-contra-las-bandas-armadas"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Haití: casi 300 muertos en nueve días en operación de autoridades contra las pandillas, según la ONU",
+          "url": "https://elcomercio.pe/mundo/centroamerica/haiti-casi-300-muertos-en-nueve-dias-en-operacion-de-autoridades-contra-las-pandillas-segun-la-onu-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "0f0271a2-e9ad-55b3-ab5f-b29097498a43",
+      "slug": "2026-12-15-el-rey-de-belgica-acepta-la-segunda-dimision-de-de-wever-tras-fracasar-l",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "El Rey de Bélgica acepta la segunda dimisión de De Wever tras fracasar las negociaciones de los Presupuestos: \"He agotado todas mis opciones creativas\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CNN en Español, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CNN en Español",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnZTOTdUSFhtLUExaS1wMnNyN21rNFZzbUcyOTJReTFlQWVidl8tRDZFN0trbWl4eDFiajk1R3BTbFpyN2gyRF8yQzdpMDRqcFpFQnRzaDdINkJYM3JTV2lidTFIYUtIUkxEdGxSZGNEYk1QbWxWeTBieDlaZjZhTENGX29oNWZZQ2hyeGpNZUJtcXZWSEJaZTVUQ0Z0cnlnd1h3dUhB?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-12T23:05:00Z"
+        },
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d5d01fc6c83af728b45a4.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-12T15:28:49Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CNN en Español",
+          "titular": "Renuncia el primer ministro de Bélgica y cae el gobierno en medio de un bloqueo presupuestario - CNN en Español",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnZTOTdUSFhtLUExaS1wMnNyN21rNFZzbUcyOTJReTFlQWVidl8tRDZFN0trbWl4eDFiajk1R3BTbFpyN2gyRF8yQzdpMDRqcFpFQnRzaDdINkJYM3JTV2lidTFIYUtIUkxEdGxSZGNEYk1QbWxWeTBieDlaZjZhTENGX29oNWZZQ2hyeGpNZUJtcXZWSEJaZTVUQ0Z0cnlnd1h3dUhB?oc=5"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "El Rey de Bélgica acepta la segunda dimisión de De Wever tras fracasar las negociaciones de los Presupuestos: \"He agotado todas mis opciones creativas\"",
+          "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d5d01fc6c83af728b45a4.html"
+        }
+      ]
+    },
+    {
+      "event_id": "39387b60-0866-5093-b030-790d05b38c7f",
+      "slug": "2026-12-15-el-gobierno-frances-sobrevive-a-cuatro-mociones-de-censura-en-un-solo-di",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T15:35:27Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261214/11708403/gobierno-frances-resiste-cuatro-mociones-censura-apoyo-le-pen.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T17:45:43Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
+          "url": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "El Gobierno francés resiste a cuatro mociones de censura por el apoyo de Le Pen",
+          "url": "https://www.lavanguardia.com/internacional/20261214/11708403/gobierno-frances-resiste-cuatro-mociones-censura-apoyo-le-pen.html"
+        }
+      ]
+    },
+    {
+      "event_id": "ca639416-67e4-5e7d-9994-5422ac505fb0",
+      "slug": "2026-12-15-el-acuerdo-nuclear-entre-eeuu-y-arabia-saudi-en-el-aire-por-la-exigencia",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "El acuerdo nuclear entre EE.UU. y Arabia Saudí, en el aire por la exigencia de reconocer a Israel",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/14/el-acuerdo-nuclear-entre-eeuu-y-arabia-saudi-en-el-aire-por-la-exigencia-de-reconocer-a-is",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T20:12:40Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/14/trump-afirmo-que-confia-en-que-arabia-saudita-se-sume-a-los-acuerdos-de-abraham-y-normalice-sus-relaciones-diplomaticas-con-israel/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T04:18:42Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews Español",
+          "titular": "El acuerdo nuclear entre EE.UU. y Arabia Saudí, en el aire por la exigencia de reconocer a Israel",
+          "url": "https://es.euronews.com/2026/12/14/el-acuerdo-nuclear-entre-eeuu-y-arabia-saudi-en-el-aire-por-la-exigencia-de-reconocer-a-is"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Trump afirmó que confía en que Arabia Saudita se sume a los Acuerdos de Abraham y normalice sus relaciones diplomáticas con Israel",
+          "url": "https://www.infobae.com/america/mundo/2026/12/14/trump-afirmo-que-confia-en-que-arabia-saudita-se-sume-a-los-acuerdos-de-abraham-y-normalice-sus-relaciones-diplomaticas-con-israel/"
+        }
+      ]
+    },
+    {
+      "event_id": "554ad7fd-c747-5f28-ae0a-e9cf1c267247",
+      "slug": "2026-12-15-eisenkot-busca-recomponer-los-lazos-de-israel-con-sus-aliados-y-se-reuni",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Eisenkot busca recomponer los lazos de Israel con sus aliados y se reunirá con Trump en Florida",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La formación de gobierno en un actor de Oriente Medio puede reorientar sus prioridades de política exterior y seguridad regional. Las reseñas RSS no detallan compromisos concretos; ese posible efecto debe comprobarse en las decisiones posteriores. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261212/11706924/eisenkot-nombra-ron-prosor-nuevo-embajador-israel-estados-unidos.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-12T18:17:51Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/eisenkot-busca-recomponer-los-lazos-de-israel-con-sus-aliados-y-se-reunira-con-trump-en-florida-nid13122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T22:19:44Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Eisenkot nombra a Ron Prosor nuevo embajador de Israel en Estados Unidos",
+          "url": "https://www.lavanguardia.com/internacional/20261212/11706924/eisenkot-nombra-ron-prosor-nuevo-embajador-israel-estados-unidos.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Eisenkot busca recomponer los lazos de Israel con sus aliados y se reunirá con Trump en Florida",
+          "url": "https://www.lanacion.com.ar/el-mundo/eisenkot-busca-recomponer-los-lazos-de-israel-con-sus-aliados-y-se-reunira-con-trump-en-florida-nid13122026/"
+        }
+      ]
+    },
+    {
+      "event_id": "552da706-4470-5407-ac45-8d305ab497f1",
+      "slug": "2026-12-15-eeuu-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-ormuz-como",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707399/tres-petroleros-han-chocado-minas-navales-estrecho-ormuz-iran.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T14:09:57Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/13/el-regimen-de-iran-dijo-que-cinco-petroleros-se-incendiaron-tras-chocar-con-minas-navales-cerca-del-estrecho-de-ormuz/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T18:50:52Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-el-estrecho-de-ormuz-como-afirma-iran-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T22:02:40Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Cinco petroleros han chocado contra minas navales en el estrecho de Ormuz, según Irán",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707399/tres-petroleros-han-chocado-minas-navales-estrecho-ormuz-iran.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "El régimen de Irán dijo que cinco petroleros se incendiaron tras chocar con minas navales cerca del estrecho de Ormuz",
+          "url": "https://www.infobae.com/america/mundo/2026/12/13/el-regimen-de-iran-dijo-que-cinco-petroleros-se-incendiaron-tras-chocar-con-minas-navales-cerca-del-estrecho-de-ormuz/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-el-estrecho-de-ormuz-como-afirma-iran-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "1aff8216-2739-5b8b-9d2b-30a89ad544f6",
+      "slug": "2026-12-15-crimen-del-chef-chino-en-el-subte-de-nueva-york-los-nuevos-videos-del-at",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Crimen del chef chino en el subte de Nueva York: los nuevos videos del ataque y la decisión que complica al principal acusado",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS América, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "EL PAÍS América",
+          "url": "https://elpais.com/us/2026-12-15/la-fiscalia-de-brooklyn-difunde-nuevos-videos-de-la-agresion-mortal-al-chef-chino-en-el-metro-de-nueva-york.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:24:36Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/crimen-del-chef-chino-en-el-subte-de-nueva-york-los-nuevos-videos-del-ataque-y-la-decision-que-nid15122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T15:57:39Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "EL PAÍS América",
+          "titular": "La Fiscalía de Brooklyn difunde nuevos videos de la agresión mortal al chef chino en el metro de Nueva York",
+          "url": "https://elpais.com/us/2026-12-15/la-fiscalia-de-brooklyn-difunde-nuevos-videos-de-la-agresion-mortal-al-chef-chino-en-el-metro-de-nueva-york.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Crimen del chef chino en el subte de Nueva York: los nuevos videos del ataque y la decisión que complica al principal acusado",
+          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/crimen-del-chef-chino-en-el-subte-de-nueva-york-los-nuevos-videos-del-ataque-y-la-decision-que-nid15122026/"
+        }
+      ]
+    },
+    {
+      "event_id": "c9658c50-38b3-5747-90c7-6fca6717d0e6",
+      "slug": "2026-12-15-continua-la-indignacion-en-ee-uu-por-uso-de-gas-pimienta-y-taser-contra",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Continúa la indignación en EE. UU. por uso de gas pimienta y Taser contra mujer de 70 años: todo el departamento de Policía renunció",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Tiempo Mundo, El Colombiano Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/polemica-por-brutal-agresion-policial-a-mujer-de-70-anos-en-estados-unidos-fue-reprimida-con-gas-pimienta-y-taser-por-una-infraccion-de-transito-3609413",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T16:57:12Z"
+        },
+        {
+          "publisher_name": "El Colombiano Internacional",
+          "url": "https://www.elcolombiano.com/internacional/procedimiento-policial-mujer-70-anos-gas-pimienta-taser-ee-uu-ML44838343",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:00:03Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Tiempo Mundo",
+          "titular": "Polémica por brutal agresión policial a mujer de 70 años en Estados Unidos: fue reprimida con gas pimienta y taser por una infracción de tránsito",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/polemica-por-brutal-agresion-policial-a-mujer-de-70-anos-en-estados-unidos-fue-reprimida-con-gas-pimienta-y-taser-por-una-infraccion-de-transito-3609413"
+        },
+        {
+          "medio": "El Colombiano Internacional",
+          "titular": "Continúa la indignación en EE. UU. por uso de gas pimienta y Taser contra mujer de 70 años: todo el departamento de Policía renunció",
+          "url": "https://www.elcolombiano.com/internacional/procedimiento-policial-mujer-70-anos-gas-pimienta-taser-ee-uu-ML44838343"
+        }
+      ]
+    },
+    {
+      "event_id": "2bb163e4-9871-5cfc-ad0a-57681f9ca2f7",
+      "slug": "2026-12-15-capturan-vivo-al-tigre-que-se-escapo-de-un-zoo-en-la-india-tras-ocho-dia",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Capturan vivo al tigre que se escapó de un zoo en la India tras ocho días de búsqueda",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CNN en Español, La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CNN en Español",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVBMSm9aMjgza0FfcEVHcWdlSGFGbTNoNU53SF9vZGRWTEFLMmpSOXYwbE5nRU9XLWxjOW50OHZsZmtqOGJpblNxU1hha19wbXUzM200MzlIX0xJWl9jblIyMUVUTExwMFctMGczU0FUNlluYjFqX0pIb1pvRk1KcDU3Zy05NzAxYUpnYXg0UUY?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T23:23:37Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707356/capturan-vivo-tigre-escapo-zoo-india-ocho-dias-busqueda.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T11:32:07Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/14/escapo-de-un-zoologico-en-india-y-lo-buscaron-durante-nueve-dias-con-drones-y-elefantes-asi-lograron-capturar-al-tigre-bengala/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T16:47:39Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CNN en Español",
+          "titular": "Se necesitaron drones, perros y elefantes para localizar a este tigre en la India - CNN en Español",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVBMSm9aMjgza0FfcEVHcWdlSGFGbTNoNU53SF9vZGRWTEFLMmpSOXYwbE5nRU9XLWxjOW50OHZsZmtqOGJpblNxU1hha19wbXUzM200MzlIX0xJWl9jblIyMUVUTExwMFctMGczU0FUNlluYjFqX0pIb1pvRk1KcDU3Zy05NzAxYUpnYXg0UUY?oc=5"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Capturan vivo al tigre que se escapó de un zoo en la India tras ocho días de búsqueda",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707356/capturan-vivo-tigre-escapo-zoo-india-ocho-dias-busqueda.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Escapó de un zoológico en India y lo buscaron durante nueve días con drones y elefantes: así lograron capturar al tigre Bengala",
+          "url": "https://www.infobae.com/america/mundo/2026/12/14/escapo-de-un-zoologico-en-india-y-lo-buscaron-durante-nueve-dias-con-drones-y-elefantes-asi-lograron-capturar-al-tigre-bengala/"
+        }
+      ]
+    },
+    {
+      "event_id": "c672c226-2cab-54f7-a251-0d084a9ef85d",
+      "slug": "2026-12-15-australia-recuerda-a-las-16-victimas-del-ataque-antisemita-en-bondi-beac",
+      "date": "2026-12-15",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Australia recuerda a las 16 víctimas del ataque antisemita en Bondi Beach un año después",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20261214-australia-recuerda-a-las-16-v%C3%ADctimas-del-ataque-antisemita-en-bondi-beach-un-a%C3%B1o-despu%C3%A9s",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T23:10:14Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261214/11708081/australia-recuerda-victimas-ataque-antisemita-bondi-beach-ano.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T12:03:29Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Español",
+          "titular": "Australia recuerda a las 16 víctimas del ataque antisemita en Bondi Beach un año después",
+          "url": "https://www.france24.com/es/video/20261214-australia-recuerda-a-las-16-v%C3%ADctimas-del-ataque-antisemita-en-bondi-beach-un-a%C3%B1o-despu%C3%A9s"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Australia recuerda a las víctimas del ataque antisemita en Bondi Beach un año después",
+          "url": "https://www.lavanguardia.com/internacional/20261214/11708081/australia-recuerda-victimas-ataque-antisemita-bondi-beach-ano.html"
+        }
+      ]
+    }
+  ]
+}

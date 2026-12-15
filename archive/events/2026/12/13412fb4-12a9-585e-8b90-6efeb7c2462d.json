@@ -1,0 +1,152 @@
+{
+  "event_id": "13412fb4-12a9-585e-8b90-6efeb7c2462d",
+  "slug": "2026-12-15-la-russie-et-lukraine-entament-un-echange-de-centaines-de-prisonniers-de",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
+  "original_summary": "La Russie et l’Ukraine ont échangé, mardi,1 000 prisonniers de guerre, à raison de 500 de chaque côté, selon le ministère russe de la Défense. L'opération, confirmée quelques heures plus tard par Volodymyr Zelensky et facilitée par les États-Unis et les Émirats arabes unis, est censée se poursuivre mercredi.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-15T13:13:14Z",
+  "published_at": "2026-12-15T13:13:14Z",
+  "updated_at": "2026-12-15T13:13:14Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / Le Monde International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_bc4d66d94136",
+      "url": "https://www.france24.com/fr/europe/20261215-la-russie-et-l-ukraine-entament-un-%C3%A9change-de-centaines-de-prisonniers-de-guerre",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T14:52:28Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_5a9aeaa24a96",
+      "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html",
+      "publisher_id": "lemonde",
+      "publisher_name": "Le Monde International",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lemonde",
+      "original_title": "EN DIRECT, guerre en Ukraine : la Russie et l’Ukraine lancent l’opération la plus importante d’échange de prisonniers depuis le début de l’invasion russe en 2022",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T13:13:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_bc4d66d94136",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_5a9aeaa24a96",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
+      "url": "https://www.france24.com/fr/europe/20261215-la-russie-et-l-ukraine-entament-un-%C3%A9change-de-centaines-de-prisonniers-de-guerre"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "EN DIRECT, guerre en Ukraine : la Russie et l’Ukraine lancent l’opération la plus importante d’échange de prisonniers depuis le début de l’invasion russe en 2022",
+      "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
+      "url": "https://www.france24.com/fr/europe/20261215-la-russie-et-l-ukraine-entament-un-%C3%A9change-de-centaines-de-prisonniers-de-guerre"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Le Monde International",
+      "titular": "EN DIRECT, guerre en Ukraine : la Russie et l’Ukraine lancent l’opération la plus importante d’échange de prisonniers depuis le début de l’invasion russe en 2022",
+      "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

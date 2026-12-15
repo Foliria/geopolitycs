@@ -1,0 +1,152 @@
+{
+  "event_id": "b1707d2b-70de-5952-95ea-279ce6d05d23",
+  "slug": "2026-12-15-erdbeben-in-china-mehr-als-60-tote-im-nordwesten-des-landes",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+  "original_summary": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-14T10:37:08Z",
+  "published_at": "2026-12-14T10:37:08Z",
+  "updated_at": "2026-12-14T10:37:08Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Tagesschau Ausland / SRF International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_5f43382c26fa",
+      "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T10:37:08Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_14229136b89c",
+      "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt",
+      "publisher_id": "srf",
+      "publisher_name": "SRF International",
+      "author": null,
+      "source_country": "CH",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:srf",
+      "original_title": "Erdbeben der Stärke 5.8 – Mindestens 62 Tote bei Erdbeben in China – das ist bekannt",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T11:48:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_5f43382c26fa",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_14229136b89c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+      "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "Erdbeben der Stärke 5.8 – Mindestens 62 Tote bei Erdbeben in China – das ist bekannt",
+      "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Tagesschau Ausland",
+      "titular": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+      "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SRF International",
+      "titular": "Erdbeben der Stärke 5.8 – Mindestens 62 Tote bei Erdbeben in China – das ist bekannt",
+      "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

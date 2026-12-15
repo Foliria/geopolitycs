@@ -1,0 +1,118 @@
+{
+  "lote": 4,
+  "total_lotes": 4,
+  "generado_utc": "2026-12-15T17:20:49Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 2,
+  "articulos": [
+    {
+      "event_id": "c6cc1e3c-26e7-5ec9-abab-9b22600d1612",
+      "slug": "2026-12-15-au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus",
+      "date": "2026-12-15",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T02:05:07Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T16:15:06Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "373430f5-4cff-5f27-9ae4-2a182e3a994f",
+      "slug": "2026-12-15-ar-almghrb-tayyn-mlky-lsfyra-fy-israyyl-lawl-mra",
+      "date": "2026-12-15",
+      "original_language": "ar",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "المغرب: تعيين ملكي لسفيرة في إسرائيل لأول مرة؟",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/c9e85lvp45v3o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T06:49:58Z"
+        },
+        {
+          "publisher_name": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261215-%D8%AE%D8%B7%D9%88%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B9%D9%8A%D9%91%D9%86-%D8%A3%D9%88%D9%84-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D9%84%D9%87-%D9%84%D8%AF%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T06:05:32Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Arabic",
+          "titular": "المغرب يعيّن زينب بنتهيلة أول سفيرة له لدى إسرائيل",
+          "url": "https://www.bbc.com/arabic/articles/c9e85lvp45v3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "خطوة تاريخية في العلاقات الثنائية... المغرب يعيّن أول سفيرة له لدى إسرائيل",
+          "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261215-%D8%AE%D8%B7%D9%88%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B9%D9%8A%D9%91%D9%86-%D8%A3%D9%88%D9%84-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D9%84%D9%87-%D9%84%D8%AF%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "المغرب: تعيين ملكي لسفيرة في إسرائيل لأول مرة؟",
+          "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%88%D8%AC%D9%87%D8%A7-%D9%84%D9%88%D8%AC%D9%87/20261214-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%85%D9%84%D9%83%D9%8A-%D9%84%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9"
+        }
+      ]
+    }
+  ]
+}

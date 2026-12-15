@@ -1,0 +1,179 @@
+{
+  "event_id": "f86a5158-6cd9-5fb0-839a-93ca53b9da6c",
+  "slug": "2026-12-15-la-onu-alerto-que-las-victimas-civiles-en-ucrania-alcanzaron-en-2026-su",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
+  "original_summary": "Entre junio y noviembre de este año, al menos 2.087 civiles murieron y unos 12.400 resultaron heridos en territorio ucraniano, un aumento del 76% en comparación con el mismo período de 2025",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-14T16:28:18Z",
+  "published_at": "2026-12-14T16:28:18Z",
+  "updated_at": "2026-12-14T16:28:18Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Infobae América / Infobae Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_809294641b10",
+      "url": "https://www.infobae.com/america/mundo/2026/12/15/la-onu-alerto-que-las-victimas-civiles-en-ucrania-alcanzaron-en-2026-su-nivel-mas-alto-desde-el-inicio-de-la-invasion-rusa/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae América",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T05:56:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_809294641b10",
+      "url": "https://www.infobae.com/america/mundo/2026/12/15/la-onu-alerto-que-las-victimas-civiles-en-ucrania-alcanzaron-en-2026-su-nivel-mas-alto-desde-el-inicio-de-la-invasion-rusa/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T05:56:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7ecf134df57f",
+      "url": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-las-muertes-de-civiles-en-ucrania-aumentan-un-76-en-seis-meses-frente-a-2025-vladimir-putin-volodymyr-zelensky-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Las muertes de civiles en Ucrania aumentan un 76% en seis meses frente a 2025",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T16:28:18Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_809294641b10",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_809294641b10",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7ecf134df57f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "ONU",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Infobae América, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Infobae América",
+      "titular": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
+      "url": "https://www.infobae.com/america/mundo/2026/12/15/la-onu-alerto-que-las-victimas-civiles-en-ucrania-alcanzaron-en-2026-su-nivel-mas-alto-desde-el-inicio-de-la-invasion-rusa/"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "La ONU alertó que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde el inicio de la invasión rusa",
+      "url": "https://www.infobae.com/america/mundo/2026/12/15/la-onu-alerto-que-las-victimas-civiles-en-ucrania-alcanzaron-en-2026-su-nivel-mas-alto-desde-el-inicio-de-la-invasion-rusa/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Las muertes de civiles en Ucrania aumentan un 76% en seis meses frente a 2025",
+      "url": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-las-muertes-de-civiles-en-ucrania-aumentan-un-76-en-seis-meses-frente-a-2025-vladimir-putin-volodymyr-zelensky-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

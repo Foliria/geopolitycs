@@ -1,0 +1,180 @@
+{
+  "event_id": "552da706-4470-5407-ac45-8d305ab497f1",
+  "slug": "2026-12-15-eeuu-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-ormuz-como",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
+  "original_summary": "El Comando Central de Estados Unidos (Centcom) desmintió este domingo las afirmaciones de Irán sobre daños a cinco petroleros tras chocar contra minas navales en el estrecho de Ormuz, convertido en el foco de una guerra estancada sin visos de resolución inmediata.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-13T14:09:57Z",
+  "published_at": "2026-12-13T14:09:57Z",
+  "updated_at": "2026-12-13T14:09:57Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Rutas e infraestructura estratégica"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Rutas e infraestructura estratégica"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · La Vanguardia Internacional / Infobae Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_e5bd0b684439",
+      "url": "https://www.lavanguardia.com/internacional/20261213/11707399/tres-petroleros-han-chocado-minas-navales-estrecho-ormuz-iran.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "Cinco petroleros han chocado contra minas navales en el estrecho de Ormuz, según Irán",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-13T14:09:57Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_66d78597d67c",
+      "url": "https://www.infobae.com/america/mundo/2026/12/13/el-regimen-de-iran-dijo-que-cinco-petroleros-se-incendiaron-tras-chocar-con-minas-navales-cerca-del-estrecho-de-ormuz/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "El régimen de Irán dijo que cinco petroleros se incendiaron tras chocar con minas navales cerca del estrecho de Ormuz",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-13T18:50:52Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1f59e677cd87",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-el-estrecho-de-ormuz-como-afirma-iran-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-13T22:02:40Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e5bd0b684439",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_66d78597d67c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1f59e677cd87",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Irán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "Cinco petroleros han chocado contra minas navales en el estrecho de Ormuz, según Irán",
+      "url": "https://www.lavanguardia.com/internacional/20261213/11707399/tres-petroleros-han-chocado-minas-navales-estrecho-ormuz-iran.html"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "El régimen de Irán dijo que cinco petroleros se incendiaron tras chocar con minas navales cerca del estrecho de Ormuz",
+      "url": "https://www.infobae.com/america/mundo/2026/12/13/el-regimen-de-iran-dijo-que-cinco-petroleros-se-incendiaron-tras-chocar-con-minas-navales-cerca-del-estrecho-de-ormuz/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "EE.UU. niega que cinco petroleros hayan chocado contra minas en Ormuz como afirma Irán",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-el-estrecho-de-ormuz-como-afirma-iran-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

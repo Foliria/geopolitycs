@@ -1,0 +1,201 @@
+{
+  "event_id": "f75c36f8-d772-5ea1-a1cd-467e3e101167",
+  "slug": "2026-12-15-entre-acuerdos-y-pellizcos-a-trump-la-guerra-comercial-gana-protagonismo",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+  "original_summary": "Donald Trump se reservó dos fotos victoriosas para la primera jornada del G20 en su campo de golf de Miami: la firma de acuerdos comerciales con dos países muy exportadores, de esos a los que EE.UU. acusa de inundar a la primera potencia mundial de productos baratos y no importar los suyos. El presidente de EE.UU. cerró y celebró acuerdos con Vietnam e India, y mantuvo una reunión bilateral -que hasta el lunes no estaba en la agenda- con el presidente de este último país, Narendra Modi. Pero la jornada mostró que las turbulencias comerciales siguen muy vivas: muchos países condenaron de forma más o menos abierta sus aranceles, varias negociaciones clave siguen sin resolverse -Canadá y México, entre otras-... Ver Más",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-13T21:59:27Z",
+  "published_at": "2026-12-13T21:59:27Z",
+  "updated_at": "2026-12-13T21:59:27Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia",
+    "Economía política internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia",
+    "Economía política internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Espectador Mundo / ABC Internacional / La Nación Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_bf1c78dfe2ac",
+      "url": "https://www.elespectador.com/mundo/america/cumbre-del-g20-en-vivo-expectativa-por-la-reunion-de-xi-jinping-con-donald-trump/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "Cumbre del G20 en vivo: Brasil, Canadá y México anuncian alianza para contener a Trump",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T11:46:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4d076a8ce337",
+      "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html",
+      "publisher_id": "abc",
+      "publisher_name": "ABC Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:abc",
+      "original_title": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T20:36:26Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_06d8b727496b",
+      "url": "https://www.lanacion.com.ar/estados-unidos/incertidumbre-sobre-el-futuro-comercial-en-america-del-norte-trump-enfria-las-expectativas-de-mexico-nid13122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Incertidumbre sobre el futuro comercial en América del Norte: Trump enfría las expectativas de México y Canadá",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-13T21:59:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_bf1c78dfe2ac",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4d076a8ce337",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_06d8b727496b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Brasil",
+    "Canadá",
+    "Estados Unidos",
+    "India",
+    "México",
+    "Vietnam"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Espectador Mundo, ABC Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Espectador Mundo",
+      "titular": "Cumbre del G20 en vivo: Brasil, Canadá y México anuncian alianza para contener a Trump",
+      "url": "https://www.elespectador.com/mundo/america/cumbre-del-g20-en-vivo-expectativa-por-la-reunion-de-xi-jinping-con-donald-trump/"
+    },
+    {
+      "medio": "ABC Internacional",
+      "titular": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+      "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html"
+    },
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Incertidumbre sobre el futuro comercial en América del Norte: Trump enfría las expectativas de México y Canadá",
+      "url": "https://www.lanacion.com.ar/estados-unidos/incertidumbre-sobre-el-futuro-comercial-en-america-del-norte-trump-enfria-las-expectativas-de-mexico-nid13122026/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Espectador Mundo",
+      "titular": "Cumbre del G20 en vivo: Brasil, Canadá y México anuncian alianza para contener a Trump",
+      "url": "https://www.elespectador.com/mundo/america/cumbre-del-g20-en-vivo-expectativa-por-la-reunion-de-xi-jinping-con-donald-trump/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "ABC Internacional",
+      "titular": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+      "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, instituciones, normas o acuerdos, poder, alianzas o soberanía, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

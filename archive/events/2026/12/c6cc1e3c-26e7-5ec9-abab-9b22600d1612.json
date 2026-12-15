@@ -1,0 +1,152 @@
+{
+  "event_id": "c6cc1e3c-26e7-5ec9-abab-9b22600d1612",
+  "slug": "2026-12-15-au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+  "original_summary": "Depuis l’enlèvement de Nicolas Maduro, le 3 janvier, par les forces spéciales américaines, c’est la huitième fois que Caracas libère des prisonniers politiques. A leur sortie de prison, ils racontent les conditions extrêmement difficiles de leur détention.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-15T02:05:07Z",
+  "published_at": "2026-12-15T02:05:07Z",
+  "updated_at": "2026-12-15T02:05:07Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / Le Monde International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_402ae536e61b",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T02:05:07Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0d39164bdd55",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html",
+      "publisher_id": "lemonde",
+      "publisher_name": "Le Monde International",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lemonde",
+      "original_title": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T16:15:06Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_402ae536e61b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0d39164bdd55",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Venezuela"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Le Monde International",
+      "titular": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
