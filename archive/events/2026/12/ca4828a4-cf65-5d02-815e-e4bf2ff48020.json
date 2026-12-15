@@ -3,9 +3,9 @@
   "slug": "2026-12-12-us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-p",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "U.S. defence policy bill would block Trump's 'Department of War' rebranding, push for Iran war details",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La ley de defensa de EE. UU. bloquearía el cambio de nombre a \"Departamento de Guerra\" y exige datos sobre Irán",
+  "event_summary": "El proyecto legislativo de defensa estadounidense divulgado el 11 de diciembre frena la propuesta de renombrar el Pentágono y reclama informes detallados sobre el conflicto con Irán.",
+  "informative_summary": "El proyecto legislativo de defensa estadounidense divulgado el 11 de diciembre frena la propuesta de renombrar el Pentágono y reclama informes detallados sobre el conflicto con Irán.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "U.S. defence policy bill would block Trump's 'Department of War' rebranding, push for Iran war details",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T07:11:00Z",
   "published_at": "2026-12-11T07:11:00Z",
-  "updated_at": "2026-12-11T07:11:00Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_ca4828a4-cf6",
+      "event_id": "ca4828a4-cf65-5d02-815e-e4bf2ff48020",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El proyecto de ley de política de defensa de Estados Unidos contempla bloquear la iniciativa de Donald Trump para rebautizar el Departamento de Defensa como \"Departamento de Guerra\" y exige al Ejecutivo mayores detalles sobre las operaciones relacionadas con Irán, según informan Associated Press World y The Hindu International el viernes 11 de diciembre.",
+    "Las dos cabeceras, publicadas en Estados Unidos e India sin dependencia editorial compartida verificada, coinciden en señalar el doble freno legislativo incluido en el texto parlamentario. Más allá del rechazo simbólico al cambio de denominación institucional impulsado desde la Casa Blanca, el articulado introduce exigencias de rendición de cuentas sobre el alcance real de la implicación estadounidense frente a Teherán.",
+    "El pulso en el Capitolio marca límites institucionales a la discrecionalidad ejecutiva en política militar y anticipa un mayor escrutinio parlamentario sobre cualquier escalada de Estados Unidos en Oriente Medio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

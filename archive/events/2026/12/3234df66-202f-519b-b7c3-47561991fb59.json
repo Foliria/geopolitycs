@@ -3,9 +3,9 @@
   "slug": "2026-12-12-ar-623ef0fd32",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "في أول يوم له رئيسا لوزراء إسرائيل... آيزنكوت يتعهد بتطوير الجيش ويجتمع مع نتانياهو",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "En su primer día como primer ministro, Eisenkot promete reforzar el Ejército y se reúne con Netanyahu",
+  "event_summary": "Gadi Eisenkot asumió la jefatura del Gobierno israelí el 11 de diciembre con una reunión de traspaso junto a Netanyahu, mientras su canciller Yair Lapid dialogaba con Egipto sobre Gaza.",
+  "informative_summary": "Gadi Eisenkot asumió la jefatura del Gobierno israelí el 11 de diciembre con una reunión de traspaso junto a Netanyahu, mientras su canciller Yair Lapid dialogaba con Egipto sobre Gaza.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "في أول يوم له رئيسا لوزراء إسرائيل... آيزنكوت يتعهد بتطوير الجيش ويجتمع مع نتانياهو",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T17:29:58Z",
   "published_at": "2026-12-11T17:29:58Z",
-  "updated_at": "2026-12-11T17:29:58Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_3234df66-202",
+      "event_id": "3234df66-202f-519b-b7c3-47561991fb59",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Al Jazeera Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "En su primer día como primer ministro de Israel, Gadi Eisenkot se comprometió a impulsar el desarrollo del Ejército y sostuvo una reunión con su predecesor, Benjamín Netanyahu, mientras el nuevo ministro de Exteriores, Yair Lapid, mantenía su primera conversación telefónica con el canciller egipcio Badr Abdelatty sobre Gaza y el plan de Donald Trump, según informan France 24 Arabic y Al Jazeera Arabic entre el 11 y el 12 de diciembre.",
+    "Las dos cadenas en lengua árabe, radicadas en Francia y Catar sin dependencia editorial compartida verificada, retratan los frentes simultáneos que abre el cambio de mando en Jerusalén. France 24 Arabic subraya el gesto interno de continuidad institucional y prioridad militar de Eisenkot junto a Netanyahu, en tanto que Al Jazeera Arabic destaca la reactivación inmediata de los contactos diplomáticos con El Cairo en torno al futuro de Gaza.",
+    "El estreno del nuevo Ejecutivo israelí busca proyectar cohesión castrense hacia el interior y recomponer los canales diplomáticos con actores clave de Oriente Medio como Egipto y Estados Unidos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

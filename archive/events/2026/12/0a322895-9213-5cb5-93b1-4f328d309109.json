@@ -3,9 +3,9 @@
   "slug": "2026-12-12-liberian-delegation-visits-gaza-stabilisation-force-headquarters",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Liberian delegation visits Gaza stabilisation force headquarters",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Una delegación de Liberia visita el cuartel general de la fuerza de estabilización para Gaza",
+  "event_summary": "Representantes liberianos inspeccionaron el 12 de diciembre la sede de la fuerza de estabilización para Gaza, mientras en el plano político crecen las críticas internacionales tras la salida de Netanyahu.",
+  "informative_summary": "Representantes liberianos inspeccionaron el 12 de diciembre la sede de la fuerza de estabilización para Gaza, mientras en el plano político crecen las críticas internacionales tras la salida de Netanyahu.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Liberian delegation visits Gaza stabilisation force headquarters",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T21:11:36Z",
   "published_at": "2026-12-11T21:11:36Z",
-  "updated_at": "2026-12-11T21:11:36Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_0a322895-921",
+      "event_id": "0a322895-9213-5cb5-93b1-4f328d309109",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Al Jazeera, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Una delegación de Liberia visitó el sábado 12 de diciembre el cuartel general de la fuerza internacional de estabilización para Gaza, según reporta Middle East Eye. El despacho se agrupa junto a un video difundido el día anterior por Al Jazeera en el que el dirigente neoyorquino Zohran Mamdani celebra la salida del poder de Benjamín Netanyahu en Israel y reclama el fin de la ofensiva en el enclave palestino.",
+    "Las dos piezas procedentes de Reino Unido y Catar reflejan planos distintos de la transición política y de seguridad alrededor de Gaza. Por un lado, Middle East Eye documenta los movimientos operativos de países africanos que evalúan su participación en la estructura de estabilización; por otro, Al Jazeera recoge las reacciones políticas externas tras el relevo en la jefatura del Gobierno israelí.",
+    "La presencia de enviados liberianos en el cuartel de la misión apunta a los esfuerzos por dotar de respaldo multinacional el diseño de seguridad posbélica en Gaza en plena recomposición del liderazgo en Jerusalén."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

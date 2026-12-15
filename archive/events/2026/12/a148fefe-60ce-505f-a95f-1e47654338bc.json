@@ -3,9 +3,9 @@
   "slug": "2026-12-12-2",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump asegura que Putin aceptó dos treguas de fin de año y el Kremlin sostiene que fue propuesta rusa",
+  "event_summary": "Mientras Washington anunció el 11 de diciembre el acuerdo ruso para dos pausas festivas en Ucrania, Moscú reivindicó la autoría de la propuesta y Kiev expresó su respaldo.",
+  "informative_summary": "Mientras Washington anunció el 11 de diciembre el acuerdo ruso para dos pausas festivas en Ucrania, Moscú reivindicó la autoría de la propuesta y Kiev expresó su respaldo.",
   "original_language": "ko",
   "route_to_global": true,
   "original_headline": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T17:15:43Z",
   "published_at": "2026-12-11T17:15:43Z",
-  "updated_at": "2026-12-11T17:15:43Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_a148fefe-60c",
+      "event_id": "a148fefe-60ce-505f-a95f-1e47654338bc",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump afirmó que Vladímir Putin aceptó establecer dos treguas en la guerra de Ucrania entre finales de diciembre y principios de enero, al tiempo que el Kremlin aseguró que la iniciativa partió del propio mandatario ruso y Kiev expresó su apoyo al plan, según informan Yonhap World KO y BBC Korean entre el 11 y el 12 de diciembre.",
+    "Las dos redacciones en lengua coreana, con sede en Corea del Sur y Reino Unido sin vínculos editoriales comunes verificados, revelan el pulso comunicacional alrededor de la paternidad diplomática del anuncio. Yonhap subraya que la presidencia rusa presentó el alto el fuego festivo como una propuesta propia de Putin, mientras BBC Korean pone el acento en la adhesión tanto de Moscú como de Kiev al esquema planteado por Trump y en las dudas sobre su cumplimiento efectivo.",
+    "La disputa por atribuirse la iniciativa demuestra que tanto la Casa Blanca como el Kremlin buscan capitalizar políticamente cualquier gesto de distensión antes del cierre del año."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

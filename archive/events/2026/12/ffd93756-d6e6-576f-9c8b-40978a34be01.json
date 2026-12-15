@@ -3,9 +3,9 @@
   "slug": "2026-12-12-bae-systems-wins-39bn-deal-with-raf-weeks-after-revealing-job-cut-plans",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "BAE Systems obtiene un contrato de 3.900 millones de libras con la RAF tras anunciar recortes de empleo",
+  "event_summary": "La contratista británica de defensa aseguró un acuerdo multimillonario con la Real Fuerza Aérea el 11 de diciembre, en un flujo agrupado junto a un análisis sobre el pacto petrolero saudí-ruso.",
+  "informative_summary": "La contratista británica de defensa aseguró un acuerdo multimillonario con la Real Fuerza Aérea el 11 de diciembre, en un flujo agrupado junto a un análisis sobre el pacto petrolero saudí-ruso.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-08T07:24:33Z",
   "published_at": "2026-12-08T07:24:33Z",
-  "updated_at": "2026-12-08T07:24:33Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_ffd93756-d6e",
+      "event_id": "ffd93756-d6e6-576f-9c8b-40978a34be01",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Reuters World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La empresa británica de defensa BAE Systems ganó un contrato valorado en 3.900 millones de libras con la Real Fuerza Aérea semanas después de haber anunciado planes de recorte de empleos, según reporta The Guardian World el viernes 11 de diciembre. El despacho aparece agrupado en el mismo registro junto a un comentario publicado el día anterior por Reuters World que advierte que la guerra con Irán amenaza con fracturar el pacto petrolero entre Arabia Saudita y Rusia.",
+    "Los dos medios anglosajones, radicados en Reino Unido sin vínculos editoriales comunes verificados, abordan asuntos distintos dentro de la coyuntura de defensa y energía. Mientras The Guardian se centra en el respaldo presupuestario de Londres a su industria aeronáutica militar en plena fase de reestructuración laboral, Reuters examina las tensiones geopolíticas que el conflicto iraní introduce en la coordinación energética entre Riad y Moscú.",
+    "El contrato multimillonario con la RAF confirma el sostenimiento del gasto militar británico en medio de un entorno internacional marcado por la inestabilidad en Oriente Medio y los mercados energéticos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

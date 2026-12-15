@@ -3,9 +3,9 @@
   "slug": "2026-12-12-israel-im-umbruch-netanjahu-droht-machtverlust",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israel im Umbruch: Netanjahu droht Machtverlust",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cambio político en Israel: Gadi Eisenkot asume el poder y conforma un nuevo gabinete de minoría",
+  "event_summary": "El relevo de Benjamín Netanyahu por Gadi Eisenkot entre el 10 y el 11 de diciembre abre una nueva etapa política en Israel con la designación de los principales ministros del Ejecutivo.",
+  "informative_summary": "El relevo de Benjamín Netanyahu por Gadi Eisenkot entre el 10 y el 11 de diciembre abre una nueva etapa política en Israel con la designación de los principales ministros del Ejecutivo.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Israel im Umbruch: Netanjahu droht Machtverlust",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-09T04:02:54Z",
   "published_at": "2026-12-09T04:02:54Z",
-  "updated_at": "2026-12-09T04:02:54Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_bcf6c790-efe",
+      "event_id": "bcf6c790-efe3-5a3b-9771-9b0b45150cbd",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Israel atraviesa una profunda reconfiguración política tras la salida del poder de Benjamín Netanyahu y la llegada de Gadi Eisenkot a la jefatura de un nuevo Gobierno en minoría, cuyos principales ministros fueron presentados entre el jueves 10 y el viernes 11 de diciembre, según informan SRF International y Tagesschau Ausland.",
+    "Los dos medios públicos en lengua alemana, con redacciones en Suiza y Alemania sin dependencia editorial compartida verificada, acompañan el desenlace de la transición institucional en Jerusalén. SRF International recoge la antesala de la toma de posesión de Eisenkot ante la inminente pérdida de poder de Netanyahu, mientras Tagesschau detalla el reparto de las carteras clave dentro del nuevo gabinete minoritario.",
+    "La conformación de un Ejecutivo en minoría pone fin a la larga hegemonía de Netanyahu, pero deja al Gobierno de Eisenkot expuesto a una fragilidad parlamentaria constante frente a los desafíos de seguridad en Oriente Medio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

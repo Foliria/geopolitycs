@@ -84,8 +84,10 @@ def parse_markdown_batch(text: str) -> list[dict[str, Any]]:
             for chunk in chunks:
                 p = re.sub(r"^\s*\d+\.\s+", "", chunk.strip())
                 p = re.sub(r"\s+", " ", p).strip()
-                if p:
-                    paragraphs.append(p)
+                # Descarta chips de citación de adjuntos del UI de Gemini (p. ej. "lote_02.json")
+                if not p or re.match(r"^(?:lote_\d+|articles|events)[\w.-]*\.json$", p, re.IGNORECASE):
+                    continue
+                paragraphs.append(p)
 
         entries.append(
             {

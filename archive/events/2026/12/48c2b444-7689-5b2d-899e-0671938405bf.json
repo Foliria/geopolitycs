@@ -3,9 +3,9 @@
   "slug": "2026-12-12-fa-98e2636a2e",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "هک سامانه‌های مهاجرتی شش کشور و افشای اطلاعات گذرنامۀ هری، مگان مارکل و بیل گیتس",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un ciberataque a sistemas migratorios de seis países filtra datos de pasaportes de líderes y figuras públicas",
+  "event_summary": "Una intrusión informática en plataformas migratorias de seis Estados divulgada el 11 de diciembre expuso documentos personales y pasaportes de dirigentes mundiales y personalidades como Bill Gates.",
+  "informative_summary": "Una intrusión informática en plataformas migratorias de seis Estados divulgada el 11 de diciembre expuso documentos personales y pasaportes de dirigentes mundiales y personalidades como Bill Gates.",
   "original_language": "fa",
   "route_to_global": true,
   "original_headline": "هک سامانه‌های مهاجرتی شش کشور و افشای اطلاعات گذرنامۀ هری، مگان مارکل و بیل گیتس",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T12:14:36Z",
   "published_at": "2026-12-11T12:14:36Z",
-  "updated_at": "2026-12-11T12:14:36Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_48c2b444-768",
+      "event_id": "48c2b444-7689-5b2d-899e-0671938405bf",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un ataque informático contra los sistemas migratorios de seis países provocó la filtración de datos personales y registros de pasaportes pertenecientes a líderes mundiales y figuras públicas como el príncipe Enrique, Meghan Markle y Bill Gates, según informan BBC Persian y RFI Persian el viernes 11 de diciembre.",
+    "Los dos servicios en lengua persa, con sedes en Reino Unido y Francia sin vínculos editoriales comunes verificados, coinciden en el alcance multinacional de la brecha de seguridad y en la sensibilidad de los archivos comprometidos. Mientras BBC Persian pone el acento en la posible exposición de documentos personales de dirigentes internacionales, RFI Persian detalla la vulneración directa de los datos de pasaportes en las bases de control fronterizo de los seis Estados afectados.",
+    "La intrusión simultánea en plataformas migratorias estatales deja al descubierto vulnerabilidades críticas en la infraestructura digital de fronteras y eleva el riesgo de espionaje e suplantación sobre altos cargos internacionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

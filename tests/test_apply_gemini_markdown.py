@@ -22,8 +22,11 @@ HEADLINE_NUEVO: Nuevo titular limpio
 RESUMEN_NUEVO: Resumen claro y directo sobre un acuerdo bilateral.
 CUERPO_NUEVO: |
 Primer párrafo periodístico con atribución a dos medios europeos.
+lote_02.json
 Segundo párrafo sobre las implicaciones estratégicas y económicas.
+lote_02.json
 Tercer párrafo de cierre sobrio sobre las variables abiertas.
+lote_02.json
 
 - **ACCION:** `ARCHIVAR`
 - **EVENT_ID:** `22222222-2222-5222-8222-222222222222`
@@ -34,6 +37,7 @@ Tercer párrafo de cierre sobrio sobre las variables abiertas.
         self.assertEqual(len(entries), 2)
         self.assertEqual(entries[0]["accion"], "REESCRIBIR")
         self.assertEqual(len(entries[0]["cuerpo_nuevo"]), 3)
+        self.assertFalse(any("lote_02.json" in p for p in entries[0]["cuerpo_nuevo"]))
         self.assertEqual(entries[1]["accion"], "ARCHIVAR")
         self.assertIn("deportiva", entries[1]["motivo_archivado"])
 

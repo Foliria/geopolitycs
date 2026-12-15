@@ -3,9 +3,9 @@
   "slug": "2026-12-12-us-shipped-more-than-half-a-billion-in-cash-to-venezuela-after-maduro-se",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos envió más de 500 millones de dólares en efectivo a Venezuela tras la captura de Maduro",
+  "event_summary": "Washington transfirió más de medio millardo en efectivo a Venezuela, según reportes del 11 de diciembre que detallan el esquema mediante el cual EE. UU. administra actualmente el país.",
+  "informative_summary": "Washington transfirió más de medio millardo en efectivo a Venezuela, según reportes del 11 de diciembre que detallan el esquema mediante el cual EE. UU. administra actualmente el país.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T12:00:06Z",
   "published_at": "2026-12-11T12:00:06Z",
-  "updated_at": "2026-12-11T12:00:06Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_58b694d5-2d7",
+      "event_id": "58b694d5-2d7c-5601-af1b-c08ed5d3a239",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, New York Times Americas, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos envió más de 500 millones de dólares en efectivo a Venezuela tras la captura de Nicolás Maduro, en el marco del esquema de administración directa que Washington ejerce sobre el país sudamericano, según informan The Guardian World y The New York Times el viernes 11 de diciembre.",
+    "Las dos publicaciones anglosajonas, con redacciones en Reino Unido y Estados Unidos sin dependencia editorial compartida verificada, documentan tanto la inyección financiera como la arquitectura de gobierno desplegada por la Administración de Donald Trump. The Guardian precisa el volumen del envío en efectivo realizado tras la detención de Maduro, mientras The New York Times examina los mecanismos políticos y administrativos con los que Washington dirige actualmente las decisiones en Venezuela.",
+    "El traslado físico de liquidez bajo tutela estadounidense confirma el grado de intervención directa de Washington en la economía y la gobernabilidad venezolana tras el desplome del chavismo en el poder."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

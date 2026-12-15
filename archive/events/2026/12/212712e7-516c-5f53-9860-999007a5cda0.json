@@ -3,9 +3,9 @@
   "slug": "2026-12-12-fa-ba167930c4",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "روایت خبرنگار بی‌بی‌سی از حمله موشکی روسیه به کی‌یف: «هرگز این‌قدر نترسیده بودم»",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ataque ruso contra autobuses en Zaporiyia deja 25 muertos mientras un coche bomba mata a un general en Kiev",
+  "event_summary": "Bombardeos en Zaporiyia causaron 25 fallecidos y la explosión de un vehículo en Kiev mató a un general ucraniano el 11 de diciembre, en un atentado que Ucrania calificó de terrorista.",
+  "informative_summary": "Bombardeos en Zaporiyia causaron 25 fallecidos y la explosión de un vehículo en Kiev mató a un general ucraniano el 11 de diciembre, en un atentado que Ucrania calificó de terrorista.",
   "original_language": "fa",
   "route_to_global": true,
   "original_headline": "روایت خبرنگار بی‌بی‌سی از حمله موشکی روسیه به کی‌یف: «هرگز این‌قدر نترسیده بودم»",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-09T07:21:55Z",
   "published_at": "2026-12-09T07:21:55Z",
-  "updated_at": "2026-12-09T07:21:55Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_212712e7-516",
+      "event_id": "212712e7-516c-5f53-9860-999007a5cda0",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un ataque ruso contra autobuses en Zaporiyia dejó 25 personas muertas el viernes 11 de diciembre, el mismo día en que la explosión de un coche bomba en Kiev mató a un general ucraniano en una acción que las autoridades de Ucrania calificaron de ataque terrorista, según informan BBC Persian y RFI Persian.",
+    "Los dos servicios en lengua persa, radicados en Reino Unido y Francia sin vínculos editoriales comunes verificados, documentan dos episodios simultáneos de violencia bélica en territorio ucraniano. BBC Persian precisa el saldo de 25 víctimas mortales en el bombardeo contra el transporte en Zaporiyia junto a la detonación en la capital, mientras RFI Persian destaca la muerte del alto oficial en Kiev y la calificación oficial de terrorismo emitida por el Gobierno ucraniano.",
+    "La combinación de ataques masivos contra civiles en el frente sur y atentados selectivos contra mandos militares en Kiev evidencia una escalada de presión sobre Ucrania en plena discusión de posibles treguas festivas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

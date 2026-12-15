@@ -3,9 +3,9 @@
   "slug": "2026-12-12-numero-de-argentinos-morando-no-brasil-mais-que-dobra-no-governo-milei",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El número de argentinos residentes en Brasil se duplica con creces durante el Gobierno de Milei",
+  "event_summary": "La migración de ciudadanos argentinos hacia Brasil superó el doble de sus registros previos bajo la gestión de Javier Milei, según un reporte divulgado el 11 de diciembre.",
+  "informative_summary": "La migración de ciudadanos argentinos hacia Brasil superó el doble de sus registros previos bajo la gestión de Javier Milei, según un reporte divulgado el 11 de diciembre.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-10T16:03:04Z",
   "published_at": "2026-12-10T16:03:04Z",
-  "updated_at": "2026-12-10T16:03:04Z",
+  "updated_at": "2026-12-15T15:41:57Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -121,13 +121,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_03_f0ba800a-c20",
+      "event_id": "f0ba800a-c204-5426-a4c0-748694ae1d23",
+      "date_utc": "2026-12-15T15:41:57Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La cantidad de ciudadanos argentinos que residen en Brasil se ha multiplicado por más de dos desde el inicio del Gobierno de Javier Milei, según reporta BBC News Brasil el viernes 11 de diciembre. El despacho aparece agrupado en el flujo informativo junto a una verificación de G1 Mundo de la misma fecha que desmiente por haber sido creada con inteligencia artificial una fotografía viral en la que Milei supuestamente se reía de Luiz Inácio Lula da Silva durante una cumbre del Mercosur.",
+    "Las dos redacciones vinculadas a Brasil presentan contenidos claramente diferenciados dentro de la misma ventana de 48 horas. Por un lado, BBC News Brasil documenta el fenómeno demográfico y laboral del desplazamiento de argentinos hacia territorio brasileño; por otro, G1 Mundo expone la circulación de desinformación digital orientada a amplificar la tensión política entre los mandatarios de las dos principales economías sudamericanas.",
+    "El incremento sostenido de la migración argentina hacia Brasil refleja las asimetrías económicas internas del Cono Sur y consolida los flujos laborales transfronterizos pese a las divergencias ideológicas entre Buenos Aires y Brasilia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, economía y dependencias estratégicas, impacto humanitario transfronterizo. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

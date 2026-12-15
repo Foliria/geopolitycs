@@ -3,9 +3,9 @@
   "slug": "2026-12-12-israele-il-nuovo-premier-gadi-eisenkot-promette-una-nuova-era-politica-l",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El nuevo primer ministro israelí Eisenkot promete una nueva era y recibe invitación de Trump a EE. UU.",
+  "event_summary": "Gadi Eisenkot anunció una etapa de renovación política el 11 de diciembre tras recibir una invitación de Donald Trump a Washington, en medio de la dimisión del embajador israelí en EE. UU.",
+  "informative_summary": "Gadi Eisenkot anunció una etapa de renovación política el 11 de diciembre tras recibir una invitación de Donald Trump a Washington, en medio de la dimisión del embajador israelí en EE. UU.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Israele: il nuovo premier Gadi Eisenkot promette una nuova era politica, l'invito di Trump negli Usa",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-12",
   "captured_at": "2026-12-11T14:16:18Z",
   "published_at": "2026-12-11T14:16:18Z",
-  "updated_at": "2026-12-11T14:16:18Z",
+  "updated_at": "2026-12-15T15:41:56Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_lote_02_4f6b3740-fd4",
+      "event_id": "4f6b3740-fd45-5383-adaa-62ef350aee7f",
+      "date_utc": "2026-12-15T15:41:56Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (lote_02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El nuevo primer ministro de Israel, Gadi Eisenkot, prometió abrir una nueva era política y recibió una invitación oficial de Donald Trump para visitar Estados Unidos, en la misma jornada en que se conoció la dimisión del embajador israelí en Washington, según informan Euronews Italiano y ANSA Mondo el 11 de diciembre.",
+    "Los reportes difundidos desde Francia e Italia muestran el reacomodo inmediato de la relación bilateral entre Jerusalén y la Casa Blanca, aunque la independencia entre sus fuentes originarias sigue sin verificación formal. Euronews destaca el mensaje de apertura política de Eisenkot y el gesto de respaldo de Trump al convocarlo a Estados Unidos, mientras ANSA recoge la noticia de Axios sobre la renuncia del representante diplomático israelí en Washington como señal del relevo institucional en curso.",
+    "La rápida invitación de Trump y la salida del embajador saliente marcan el inicio de una recalibración diplomática directa entre el nuevo Gobierno israelí y la Administración estadounidense."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
