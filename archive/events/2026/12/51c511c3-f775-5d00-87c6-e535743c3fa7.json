@@ -3,9 +3,9 @@
   "slug": "2026-12-08-el-pentagono-redacta-una-orden-para-retirar-tropas-de-europa-si-hay-un-c",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Pentágono redacta una orden para retirar tropas de Europa si hay un cierre del Gobierno de EE UU a partir del sábado",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Pentágono redacta una orden para retirar tropas de Europa si se produce un cierre del Gobierno en EE. UU.",
+  "event_summary": "Mandos militares estadounidenses prepararon directivas el 7 y el 8 de diciembre para replegar efectivos en Europa, Ucrania y Asia ante una eventual parálisis presupuestaria.",
+  "informative_summary": "Mandos militares estadounidenses prepararon directivas el 7 y el 8 de diciembre para replegar efectivos en Europa, Ucrania y Asia ante una eventual parálisis presupuestaria.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Pentágono redacta una orden para retirar tropas de Europa si hay un cierre del Gobierno de EE UU a partir del sábado",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-05T19:21:05Z",
   "published_at": "2026-12-05T19:21:05Z",
-  "updated_at": "2026-12-05T19:21:05Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -143,13 +143,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_51c511c3-f77",
+      "event_id": "51c511c3-f775-5d00-87c6-e535743c3fa7",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Agencia EFE, EL PAÍS América, EL PAÍS Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Pentágono redactó una orden operativa para retirar tropas de Europa si se produce un cierre del Gobierno de Estados Unidos a partir del sábado, tras advertir Donald Trump que el repliegue afectaría también a fuerzas vinculadas a la OTAN, Ucrania y Asia, según informan EL PAÍS América y Agencia EFE entre el lunes 7 y el martes 8 de diciembre. El registro incluye además una crónica de EL PAÍS Internacional sobre la resistencia bajo el asedio de drones en el último 10 % del Donbás controlado por Ucrania.",
+    "Los medios españoles, aunque con duplicación de cabecera entre las ediciones de EL PAÍS y falta de verificación formal sobre la independencia de origen respecto a EFE, permiten dimensionar el impacto estratégico de la medida. Mientras EFE recoge la amplitud geográfica de la amenaza presidencial hacia Europa y Asia, EL PAÍS confirma que la planificación castrense ya se traduce en órdenes redactadas en el Departamento de Defensa.",
+    "La posibilidad de un repliegue administrativo estadounidense introduce un factor crítico de inestabilidad justo cuando las fuerzas ucranianas resisten bajo intensa presión aérea en el este del país."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

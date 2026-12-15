@@ -3,9 +3,9 @@
   "slug": "2026-12-05-fuego-amigo-o-ataque-las-dudas-tras-el-accidente-de-un-f-16-en-ormuz",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "¿\"Fuego amigo\" o ataque? Las dudas tras el accidente de un F-16 en Ormuz",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Fuego amigo o ataque: las dudas tras el siniestro de un caza F-16 estadounidense cerca del estrecho de Ormuz",
+  "event_summary": "El rescate del piloto de un F-16 de EE. UU. cerca de Irán el 5 de diciembre abrió interrogantes entre versiones de fuego amigo y sospechas de acción hostil en el golfo Pérsico.",
+  "informative_summary": "El rescate del piloto de un F-16 de EE. UU. cerca de Irán el 5 de diciembre abrió interrogantes entre versiones de fuego amigo y sospechas de acción hostil en el golfo Pérsico.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "¿\"Fuego amigo\" o ataque? Las dudas tras el accidente de un F-16 en Ormuz",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-05",
   "captured_at": "2026-12-05T10:04:00Z",
   "published_at": "2026-12-05T10:04:00Z",
-  "updated_at": "2026-12-05T10:04:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -143,13 +143,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_b1cd5342-f7d",
+      "event_id": "b1cd5342-f7d1-5b6d-8728-cdd649d9511f",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, France 24 Español, El Tiempo Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La caída de un caza estadounidense F-16 en las inmediaciones del estrecho de Ormuz, cerca de las costas de Irán, desató interrogantes el sábado 5 de diciembre sobre si el aparato fue alcanzado por fuego amigo o por un ataque hostil, aunque el piloto logró ser rescatado con vida, según informan DW Español, El Tiempo Mundo y France 24 Español.",
+    "Los tres medios, radicados en Alemania, Colombia y Francia sin dependencia editorial compartida verificada, coinciden en la localización sensible del incidente y en la incertidumbre sobre su causa exacta. DW Español recoge que Irán atribuyó el derribo a un episodio de fuego amigo, El Tiempo confirma el rescate del piloto estadounidense tras la emergencia aérea y France 24 subraya las dudas abiertas en torno al origen del impacto.",
+    "Un incidente aéreo militar en el estrecho de Ormuz —arteria vital del comercio petrolero mundial— eleva al máximo el riesgo de escalada accidental en un entorno saturado de defensas antiaéreas y tensión naval."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

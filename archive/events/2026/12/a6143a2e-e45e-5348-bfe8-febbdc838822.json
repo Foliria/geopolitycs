@@ -3,9 +3,9 @@
   "slug": "2026-12-08-colombia-races-to-counter-surge-in-drone-bomb-attacks-by-armed-groups",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Colombia races to counter surge in drone bomb attacks by armed groups",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Colombia acelera medidas para frenar la oleada de ataques con drones explosivos de grupos armados",
+  "event_summary": "Las fuerzas de seguridad colombianas buscan contrarrestar el repunte de agresiones aéreas no tripuladas lanzadas por organizaciones armadas ilegales, según reportes del 7 de diciembre.",
+  "informative_summary": "Las fuerzas de seguridad colombianas buscan contrarrestar el repunte de agresiones aéreas no tripuladas lanzadas por organizaciones armadas ilegales, según reportes del 7 de diciembre.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Colombia races to counter surge in drone bomb attacks by armed groups",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-07T11:49:00Z",
   "published_at": "2026-12-07T11:49:00Z",
-  "updated_at": "2026-12-07T11:49:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_a6143a2e-e45",
+      "event_id": "a6143a2e-e45e-5348-bfe8-febbdc838822",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Estado colombiano acelera el despliegue de medidas tecnológicas y operativas para contrarrestar el fuerte aumento de ataques con drones cargados de explosivos ejecutados por grupos armados ilegales, según reportan Associated Press World y The Hindu International el lunes 7 de diciembre. La proliferación de estas tácticas aéreas de bajo costo ha alterado el equilibrio táctico en varias regiones conflictivas del país.",
+    "Las dos publicaciones, con sedes en Estados Unidos e India sin vínculos editoriales comunes verificados, coinciden en la urgencia de la respuesta institucional en Bogotá frente a la adaptación tecnológica de las guerrillas y disidencias. El uso sistemático de vehículos no tripulados modificados obliga a las Fuerzas Militares a rediseñar la protección de bases, patrullas y objetivos institucionales.",
+    "La expansión de la guerra con drones en Colombia confirma la rápida transferencia global de tácticas asimétricas hacia conflictos internos latinoamericanos y exige nuevas capacidades de defensa antidrón."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

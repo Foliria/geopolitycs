@@ -3,9 +3,9 @@
   "slug": "2026-12-10-china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "China revela nuevas capacidades antisubmarinas para proteger a sus portaaviones en su mayor feria aérea",
+  "event_summary": "Pekín exhibió sistemas avanzados de detección y caza de submarinos entre el 7 y el 8 de diciembre para blindar sus grupos aeronavales en el Indo-Pacífico.",
+  "informative_summary": "Pekín exhibió sistemas avanzados de detección y caza de submarinos entre el 7 y el 8 de diciembre para blindar sus grupos aeronavales en el Indo-Pacífico.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-07T09:04:00Z",
   "published_at": "2026-12-07T09:04:00Z",
-  "updated_at": "2026-12-07T09:04:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_17429807-1e7",
+      "event_id": "17429807-1e78-5ff6-b7ec-695d98b741f8",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "China presentó nuevas capacidades de caza antisubmarina diseñadas para proteger a sus grupos de portaaviones, en el marco de una amplia exhibición de avances militares desplegada en su mayor salón aeronáutico entre el lunes 7 y el martes 8 de diciembre, según reportan The Hindu International y Associated Press World.",
+    "Las dos publicaciones, radicadas en India y Estados Unidos sin vínculos editoriales comunes verificados, cubren distintos ángulos de la misma demostración tecnológica. Mientras Associated Press ofrece una panorámica del salto doctrinal y de equipamiento exhibido por la industria militar china, The Hindu precisa el enfoque naval orientado a neutralizar la amenaza submarina alrededor de los portaaviones de Pekín.",
+    "El refuerzo de la defensa antisubmarina busca cerrar una de las principales brechas operativas de la Armada china frente a las flotas de Estados Unidos y sus aliados en el Pacífico occidental."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

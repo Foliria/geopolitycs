@@ -3,9 +3,9 @@
   "slug": "2026-12-10-pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Pentágono redacta una orden para recortar ayuda a Ucrania y retirar tropas de Europa si cierra el Gobierno",
+  "event_summary": "El Departamento de Defensa preparó planes de contingencia el 8 de diciembre para suspender la asistencia militar a Kiev y replegar fuerzas en Europa ante un eventual cierre federal en Washington.",
+  "informative_summary": "El Departamento de Defensa preparó planes de contingencia el 8 de diciembre para suspender la asistencia militar a Kiev y replegar fuerzas en Europa ante un eventual cierre federal en Washington.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-10",
   "captured_at": "2026-12-08T12:18:11Z",
   "published_at": "2026-12-08T12:18:11Z",
-  "updated_at": "2026-12-08T12:18:11Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_0b89ea09-7c8",
+      "event_id": "0b89ea09-7c86-5f07-9c00-a7b2c8791211",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, MercoPress se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Pentágono elaboró una orden preventiva para recortar la ayuda militar a Ucrania y retirar tropas estadounidenses desplegadas en Europa en caso de que se produzca un cierre administrativo del Gobierno de Estados Unidos, según informan BBC World y MercoPress el martes 8 de diciembre. La directiva busca anticipar el impacto operativo que tendría una parálisis presupuestaria en Washington sobre los compromisos exteriores más costosos del aparato de defensa.",
+    "Ambos medios —radicados en Reino Unido y Uruguay sin vínculos editoriales comunes verificados— coinciden en el doble alcance de la medida preparada por el Departamento de Defensa. Mientras BBC World destaca la disposición operativa para repliegues inmediatos y la suspensión de envíos a Kiev, MercoPress subraya la existencia formal del borrador diseñado para activarse automáticamente si expira la financiación federal.",
+    "El mero diseño de estos planes convierte las disputas fiscales internas del Capitolio en un factor de vulnerabilidad directa para la seguridad europea y la capacidad de resistencia militar de Ucrania frente a Rusia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

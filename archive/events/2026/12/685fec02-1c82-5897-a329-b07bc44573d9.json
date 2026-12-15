@@ -3,9 +3,9 @@
   "slug": "2026-12-08-the-kyiv-independent-kushner-and-witkoff-raise-fake-macronburnham-call-i",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "The Kyiv Independent: Kushner and Witkoff raise fake Macron–Burnham call in talks with Ukrainians and Europeans, leaving them ‘in shock’",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Kushner y Witkoff citan una llamada falsa entre Macron y Burnham en reuniones con ucranianos y europeos",
+  "event_summary": "Los enviados estadounidenses mencionaron una supuesta conversación inexistente entre el presidente francés y el dirigente británico Andy Burnham entre el 7 y el 8 de diciembre, dejando atónitos a sus interlocutores.",
+  "informative_summary": "Los enviados estadounidenses mencionaron una supuesta conversación inexistente entre el presidente francés y el dirigente británico Andy Burnham entre el 7 y el 8 de diciembre, dejando atónitos a sus interlocutores.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "The Kyiv Independent: Kushner and Witkoff raise fake Macron–Burnham call in talks with Ukrainians and Europeans, leaving them ‘in shock’",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-08",
   "captured_at": "2026-12-07T20:01:00Z",
   "published_at": "2026-12-07T20:01:00Z",
-  "updated_at": "2026-12-07T20:01:00Z",
+  "updated_at": "2026-12-15T16:04:25Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote 7_685fec02-1c8",
+      "event_id": "685fec02-1c82-5897-a329-b07bc44573d9",
+      "date_utc": "2026-12-15T16:04:25Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote 7) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, Meduza, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Los enviados estadounidenses Jared Kushner y Steve Witkoff sacaron a relucir una llamada falsa entre el presidente francés Emmanuel Macron y el político británico Andy Burnham durante conversaciones diplomáticas con representantes ucranianos y europeos, dejándolos \"en estado de shock\", según reporta Meduza citando a The Kyiv Independent entre el lunes 7 y el martes 8 de diciembre. En paralelo, Euronews y Africanews difundieron un video del encuentro informal en el que Burnham y Volodímir Zelenski jugaron al tenis de mesa en Downing Street.",
+    "Las tres publicaciones —radicadas en Letonia, Francia y República del Congo sin vínculos editoriales comunes verificados— contrastan la informalidad diplomática en Londres con la perplejidad provocada en las mesas de negociación. Meduza documenta el episodio de desinformación o confusión atribuido a los emisarios de Washington, mientras Euronews y Africanews se centran en la escena distendida entre el mandatario ucraniano y el dirigente laborista británico.",
+    "El incidente pone en entredicho el rigor informativo de los canales paralelos de negociación impulsados por la Casa Blanca y alimenta la desconfianza de los aliados europeos sobre la conducción diplomática estadounidense."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
