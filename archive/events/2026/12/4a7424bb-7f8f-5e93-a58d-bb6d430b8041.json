@@ -1,0 +1,196 @@
+{
+  "event_id": "4a7424bb-7f8f-5e93-a58d-bb6d430b8041",
+  "slug": "2026-12-16-los-mandatarios-del-g20-llegan-al-club-de-golf-de-trump-en-florida-para",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
+  "original_summary": "Donald Trump recibe a los líderes del G20 en Florida para abordar el crecimiento económico, la desregulación, la energía y los avances en inteligencia artificial.",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-14T15:36:05Z",
+  "published_at": "2026-12-14T15:36:05Z",
+  "updated_at": "2026-12-14T15:36:05Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional",
+    "Diplomacia y estrategia",
+    "Economía política internacional",
+    "Tecnología y soberanía"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional",
+    "Diplomacia y estrategia",
+    "Economía política internacional",
+    "Tecnología y soberanía"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / El Tiempo Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_af301545615f",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20?dp=1",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "🔴 Siga en vivo: el cierre de la cumbre del G20 que acogió Trump en Florida",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T21:55:18Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2371bc56c8df",
+      "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-deja-abierta-la-posibilidad-de-regular-la-inteligencia-artificial-al-cierre-de-la-cumbre-del-g20-pero-solo-si-china-lo-hace-3609628",
+      "publisher_id": "eltiempo",
+      "publisher_name": "El Tiempo Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:eltiempo",
+      "original_title": "Donald Trump deja abierta la posibilidad de regular la inteligencia artificial al cierre de la cumbre del G20, pero solo si China lo hace",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T23:16:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4b3b5ac9f7bb",
+      "url": "https://elcomercio.pe/mundo/eeuu/los-mandatarios-del-g20-llegan-al-club-de-golf-de-donald-trump-en-florida-para-comenzar-su-cumbre-anual-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T15:36:05Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_af301545615f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2371bc56c8df",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4b3b5ac9f7bb",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Español, El Tiempo Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "🔴 Siga en vivo: el cierre de la cumbre del G20 que acogió Trump en Florida",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20?dp=1"
+    },
+    {
+      "medio": "El Tiempo Mundo",
+      "titular": "Donald Trump deja abierta la posibilidad de regular la inteligencia artificial al cierre de la cumbre del G20, pero solo si China lo hace",
+      "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-deja-abierta-la-posibilidad-de-regular-la-inteligencia-artificial-al-cierre-de-la-cumbre-del-g20-pero-solo-si-china-lo-hace-3609628"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
+      "url": "https://elcomercio.pe/mundo/eeuu/los-mandatarios-del-g20-llegan-al-club-de-golf-de-donald-trump-en-florida-para-comenzar-su-cumbre-anual-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Español",
+      "titular": "🔴 Siga en vivo: el cierre de la cumbre del G20 que acogió Trump en Florida",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20?dp=1"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Tiempo Mundo",
+      "titular": "Donald Trump deja abierta la posibilidad de regular la inteligencia artificial al cierre de la cumbre del G20, pero solo si China lo hace",
+      "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-deja-abierta-la-posibilidad-de-regular-la-inteligencia-artificial-al-cierre-de-la-cumbre-del-g20-pero-solo-si-china-lo-hace-3609628"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

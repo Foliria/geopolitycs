@@ -1,0 +1,139 @@
+{
+  "event_id": "fbd47068-322e-5c28-a38c-d43c7c58caeb",
+  "slug": "2026-12-16-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
+  "original_summary": "El gobierno regional de Sajonia-Anhalt, el primero de extrema derecha en un estado alemán desde 1945, anunció el martes la creación de un servicio de \"remigración\" para supervisar la deportación masiva de inmigrantes indocumentados, un giro radical en la política migratoria.",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-15T12:41:28Z",
+  "published_at": "2026-12-15T12:41:28Z",
+  "updated_at": "2026-12-15T12:41:28Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · RFI Español / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f598def8c9f2",
+      "url": "https://www.rfi.fr/es/europa/20261215-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de-la-remigraci%C3%B3n",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T12:41:28Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f3481f045c2c",
+      "url": "https://elcomercio.pe/mundo/europa/la-extrema-derecha-alemana-lanza-su-ofensiva-a-favor-de-la-remigracion-en-sajonia-anhalt-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "La extrema derecha alemana lanza su ofensiva a favor de la “remigración” en Sajonia-Anhalt",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T15:21:56Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f598def8c9f2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f3481f045c2c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Alemania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de RFI Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "RFI Español",
+      "titular": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
+      "url": "https://www.rfi.fr/es/europa/20261215-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de-la-remigraci%C3%B3n"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "La extrema derecha alemana lanza su ofensiva a favor de la “remigración” en Sajonia-Anhalt",
+      "url": "https://elcomercio.pe/mundo/europa/la-extrema-derecha-alemana-lanza-su-ofensiva-a-favor-de-la-remigracion-en-sajonia-anhalt-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

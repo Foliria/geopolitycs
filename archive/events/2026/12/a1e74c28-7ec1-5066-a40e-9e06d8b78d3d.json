@@ -1,0 +1,153 @@
+{
+  "event_id": "a1e74c28-7ec1-5066-a40e-9e06d8b78d3d",
+  "slug": "2026-12-16-haiti-lonu-denonce-la-mort-de-pres-de-300-personnes-en-9-jours-dans-une",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+  "original_summary": "Près de 300 personnes ont été tuées et 150 blessées en Haïti entre le 2 et le 10 décembre dans une vaste offensive des autorités contre les gangs qui contrôlaient une commune près de Port-au-Prince, a rapporté l'ONU mardi 15 décembre, dans un communiqué du Haut-Commissariat des Nations unies aux droits de l'homme.",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-15T12:18:24Z",
+  "published_at": "2026-12-15T12:18:24Z",
+  "updated_at": "2026-12-15T12:18:24Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / RFI Français",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_f96edfef0747",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T03:07:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_55834e7043fc",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T12:18:24Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f96edfef0747",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_55834e7043fc",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Haití",
+    "ONU"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Français",
+      "titular": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

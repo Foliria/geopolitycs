@@ -1,0 +1,153 @@
+{
+  "event_id": "26d8d024-e3cd-5980-813a-586ffabbdfd1",
+  "slug": "2026-12-16-russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+  "original_summary": "The Russian army said it will also halt offensive operations during the New Year holiday and Orthodox Christmas, which takes place Jan. 6 to Jan. 8.",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-14T13:52:12Z",
+  "published_at": "2026-12-14T13:52:12Z",
+  "updated_at": "2026-12-14T13:52:12Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Moscow Times / Kyiv Independent",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_5026ee41e5d9",
+      "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T13:52:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_feb65cf5293f",
+      "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+      "publisher_id": "kyiv-independent",
+      "publisher_name": "Kyiv Independent",
+      "author": null,
+      "source_country": "UA",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:kyiv-independent",
+      "original_title": "Russia confirms ceasefire for Christmas, New Year holidays",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T13:54:55Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_5026ee41e5d9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_feb65cf5293f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de The Moscow Times, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Moscow Times",
+      "titular": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+      "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521"
+    },
+    {
+      "medio": "Kyiv Independent",
+      "titular": "Russia confirms ceasefire for Christmas, New Year holidays",
+      "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "The Moscow Times",
+      "titular": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+      "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Kyiv Independent",
+      "titular": "Russia confirms ceasefire for Christmas, New Year holidays",
+      "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,171 @@
+{
+  "event_id": "ab753d9f-9c99-5e63-901d-9451a9ffeac2",
+  "slug": "2026-12-16-gipfel-in-miami-ki-und-energie-dominieren-g20-abschluss",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+  "original_summary": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-14T15:22:07Z",
+  "published_at": "2026-12-14T15:22:07Z",
+  "updated_at": "2026-12-14T15:22:07Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Tagesschau Ausland / SRF International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f592af182093",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T21:41:20Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b77eab8c4765",
+      "url": "https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie",
+      "publisher_id": "srf",
+      "publisher_name": "SRF International",
+      "author": null,
+      "source_country": "CH",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:srf",
+      "original_title": "G20-Gipfel in Miami – Eine grosse Show, doch ohne Drehbuch und Regie",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T19:17:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f592af182093",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b77eab8c4765",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+      "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "G20-Gipfel in Miami – Eine grosse Show, doch ohne Drehbuch und Regie",
+      "url": "https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "Spitzentreffen in den USA – G20-Gipfel in Miami: Viel Prunk und ein breiter roter Teppich",
+      "url": "https://www.srf.ch/news/international/spitzentreffen-in-den-usa-g20-gipfel-in-miami-viel-prunk-und-ein-breiter-roter-teppich"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Tagesschau Ausland",
+      "titular": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SRF International",
+      "titular": "G20-Gipfel in Miami – Eine grosse Show, doch ohne Drehbuch und Regie",
+      "url": "https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
