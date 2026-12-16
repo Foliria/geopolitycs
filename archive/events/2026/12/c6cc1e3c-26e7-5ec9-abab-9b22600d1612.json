@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T02:05:07Z",
   "published_at": "2026-12-15T02:05:07Z",
-  "updated_at": "2026-12-15T18:53:15Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -120,16 +120,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 4) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_c6cc1e3c",
+      "event_id": "c6cc1e3c-26e7-5ec9-abab-9b22600d1612",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_04 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "La presidenta interina de Venezuela, Delcy Rodríguez, organizó el martes 15 de diciembre lo que calificó como \"el mayor indulto de la historia\" del país, una medida de gracia que alcanza a 1.200 personas entre las que se encuentran presos políticos, según informan France 24 Français y Le Monde International. La excarcelación masiva busca descomprimir el frente judicial interno en plena etapa de reordenamiento institucional en Caracas.",
-    "lote_04 (1).json",
     "Los dos medios franceses publicaron sus despachos a lo largo de la misma jornada, aunque al tratarse de cabeceras del mismo país la independencia entre sus fuentes primarias requiere revisión editorial. Mientras France 24 precisa la cifra concreta de 1.200 beneficiarios y la inclusión explícita de detenidos por motivos políticos, Le Monde subraya el alcance histórico que el propio Ejecutivo interino atribuye a la amnistía.",
-    "lote_04 (1).json",
-    "El indulto a gran escala responde a las exigencias de apertura política planteadas tanto por la oposición venezolana como por Washington, sentando una base verificable para avanzar hacia la normalización democrática.",
-    "lote_04 (1).json"
+    "El indulto a gran escala responde a las exigencias de apertura política planteadas tanto por la oposición venezolana como por Washington, sentando una base verificable para avanzar hacia la normalización democrática."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

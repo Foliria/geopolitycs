@@ -29,6 +29,8 @@ from eje_global.ai.validator_stage9 import (
     detect_attachment_chips,
     detect_internal_leaks,
     detect_llm_cliches,
+    detect_pipeline_jargon,
+    strip_gemini_artifacts,
 )
 from eje_global.archive.store import ArchiveStore
 from eje_global.archive.writer import rebuild_articles_projection
@@ -84,9 +86,15 @@ def parse_markdown_batch(text: str) -> list[dict[str, Any]]:
             else:
                 chunks = raw_body.splitlines()
             for chunk in chunks:
-                p = re.sub(r"^\s*\d+\.\s+", "", chunk.strip())
-                p = re.sub(r"\s+", " ", p).strip()
-                # Descarta chips de citación de adjuntos del UI de Gemini (p. ej. "lote_02.json")
+                clean_lines = [
+                    line
+                    for line in chunk.splitlines()
+                    if line.strip() and not ATTACHMENT_CHIP_LINE_RE.match(line.strip())
+                ]
+                if not clean_lines:
+                    continue
+                p = re.sub(r"^\s*\d+\.\s+", "", " ".join(clean_lines).strip())
+                p = strip_gemini_artifacts(re.sub(r"\s+", " ", p).strip())
                 if not p or ATTACHMENT_CHIP_LINE_RE.match(p):
                     continue
                 paragraphs.append(p)
@@ -98,8 +106,8 @@ def parse_markdown_batch(text: str) -> list[dict[str, Any]]:
                 "event_id": _clean_val(m_eid.group(1)) if m_eid else "",
                 "slug": _clean_val(m_slug.group(1)),
                 "region_sugerida": _clean_val(m_reg.group(1)).lower() if m_reg else "",
-                "headline_nuevo": _clean_val(m_hl.group(1)) if m_hl else "",
-                "resumen_nuevo": _clean_val(m_res.group(1)) if m_res else "",
+                "headline_nuevo": strip_gemini_artifacts(_clean_val(m_hl.group(1))) if m_hl else "",
+                "resumen_nuevo": strip_gemini_artifacts(_clean_val(m_res.group(1))) if m_res else "",
                 "cuerpo_nuevo": paragraphs,
                 "motivo_archivado": _clean_val(m_mot.group(1)) if m_mot else "",
             }
@@ -132,7 +140,7 @@ def validate_entry_prose(entry: dict[str, Any]) -> list[str]:
 
     all_fields = [headline, summary, *paragraphs]
     joined = "\n".join(x for x in all_fields if x)
-    leaks = detect_internal_leaks(joined)
+    leaks = detect_internal_leaks(joined) + detect_pipeline_jargon(joined)
     if leaks:
         issues.append(f"Fugas internas detectadas: {leaks}")
     cliches = detect_llm_cliches(joined)

@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T12:02:06Z",
   "published_at": "2026-12-14T12:02:06Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -160,16 +160,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_c209e4b7",
+      "event_id": "c209e4b7-cfef-5ffc-9967-9ac17f190692",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "La comunidad ucraniana en Miami exhibió 20.000 ositos de peluche en representación de los niños que Kiev denuncia fueron secuestrados y trasladados por Rusia, en una jornada marcada dentro de la cumbre del G20 por la afirmación de Vladímir Putin negando que Moscú lleve a cabo una \"invasión\" en Ucrania y la inmediata condena de los líderes europeos, según informan Euronews Español, El Comercio Mundo y RPP Perú Mundo entre el lunes 14 y el martes 15 de diciembre.",
-    "lote_02 (1).json",
     "Los tres medios —publicados en Francia y Perú sin vínculos editoriales comunes verificados— muestran el contraste entre la movilización civil en las calles de Miami y el enfrentamiento diplomático dentro del foro. Euronews documenta la instalación simbólica dedicada a los menores deportados, mientras El Comercio y RPP recogen la intervención por videollamada del mandatario ruso y la reacción de rechazo en Europa.",
-    "lote_02 (1).json",
-    "La protesta de la diáspora ucraniana mantiene visible el expediente humanitario de los menores trasladados como uno de los principales obstáculos morales y jurídicos para cualquier acuerdo de paz con Moscú.",
-    "lote_02 (1).json"
+    "La protesta de la diáspora ucraniana mantiene visible el expediente humanitario de los menores trasladados como uno de los principales obstáculos morales y jurídicos para cualquier acuerdo de paz con Moscú."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

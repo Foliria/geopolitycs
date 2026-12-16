@@ -41,19 +41,30 @@ INTERNAL_LEAK_PHRASES = (
     "el contenido automatizado parte de titulares y metadatos rss",
 )
 
+PIPELINE_JARGON_PHRASES = (
+    "flujo informativo",
+    "despacho agrupado",
+    "archivo json",
+    "ficha automatizada",
+    "metadatos rss",
+)
+
 ROBOTIC_EXCERPT_PHRASES = (
     "lectura editorial de los reportes enlazados; separa lo que publican las fuentes",
 )
 
 ATTACHMENT_CHIP_LINE_RE = re.compile(
-    r"^(?:\d{4}-\d{2}-\d{2}-)?(?:lote_\d+|articles|events)[\w.-]*\.json$",
+    r"^(?:\d{4}-\d{2}-\d{2}-)?(?:lote|batch|articles|events|borrador)[\w.\s()-]*\.(?:json|md)$"
+    r"|^[\w.-]+(?:\s*\(\d+\))?\.json$",
     re.IGNORECASE,
 )
 
 ATTACHMENT_CHIP_INLINE_RE = re.compile(
-    r"\b(?:\d{4}-\d{2}-\d{2}-)?lote_\d+[\w.-]*\.json\b",
+    r"(?<![\w/])(?:\d{4}-\d{2}-\d{2}-)?(?:lote|batch)_\d+[\w.-]*(?:\s*\(\d+\))?\.(?:json|md)\b",
     re.IGNORECASE,
 )
+
+CITE_MARKER_RE = re.compile(r"\[\s*cite\s*:[^\]]*\]", re.IGNORECASE)
 
 LLM_CLICHE_PHRASES = (
     "en el complejo tablero",
@@ -82,10 +93,26 @@ def _norm_basic(text: str) -> str:
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii").lower()
 
 
+def strip_gemini_artifacts(text: str) -> str:
+    """Elimina marcadores [cite: ...] y chips inline tipo lote_02 (1).json sin alterar la prosa."""
+    if not text:
+        return ""
+    cleaned = CITE_MARKER_RE.sub("", text)
+    cleaned = ATTACHMENT_CHIP_INLINE_RE.sub("", cleaned)
+    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned)
+    return cleaned.strip()
+
+
 def detect_internal_leaks(text: str) -> list[str]:
     """Detecta frases de control editorial interno o trazas de bot RSS que nunca deben publicarse."""
     norm = _norm_basic(text or "")
     return [phrase for phrase in INTERNAL_LEAK_PHRASES if phrase in norm]
+
+
+def detect_pipeline_jargon(text: str) -> list[str]:
+    """Detecta jerga interna de pipeline (flujo informativo, despacho agrupado, archivo json) en nuevos lotes."""
+    norm = _norm_basic(text or "")
+    return [phrase for phrase in PIPELINE_JARGON_PHRASES if phrase in norm]
 
 
 def detect_llm_cliches(text: str) -> list[str]:
@@ -95,7 +122,7 @@ def detect_llm_cliches(text: str) -> list[str]:
 
 
 def detect_attachment_chips(text: str) -> list[str]:
-    """Detecta fugas de chips de citación de adjuntos de Gemini (p. ej. lote_01.json)."""
+    """Detecta fugas de chips de citación de adjuntos (p. ej. lote_01 (1).json) y marcadores [cite: ...]."""
     if not text:
         return []
     found: list[str] = []
@@ -104,6 +131,9 @@ def detect_attachment_chips(text: str) -> list[str]:
         if ATTACHMENT_CHIP_LINE_RE.match(stripped) and stripped not in found:
             found.append(stripped)
     for match in ATTACHMENT_CHIP_INLINE_RE.findall(text):
+        if match not in found:
+            found.append(match)
+    for match in CITE_MARKER_RE.findall(text):
         if match not in found:
             found.append(match)
     return found

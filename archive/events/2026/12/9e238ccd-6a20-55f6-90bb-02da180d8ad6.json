@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T05:58:13Z",
   "published_at": "2026-12-13T05:58:13Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -133,16 +133,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_9e238ccd",
+      "event_id": "9e238ccd-6a20-55f6-90bb-02da180d8ad6",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Donald Trump y Xi Jinping se preparan para sostener un nuevo encuentro bilateral en medio de las persistentes tensiones comerciales y estratégicas entre Estados Unidos y China, una rivalidad que incluye la disputa global por el acceso a tierras raras con impacto directo en regiones mineras de Brasil como Goiás, según informan G1 Mundo y BBC News Brasil entre el domingo 13 y el lunes 14 de diciembre.",
-    "lote_01 (1).json",
     "Las dos redacciones vinculadas a Brasil, sin vínculos editoriales comunes verificados, abordan distintos niveles de la misma competencia hegemónica. G1 Mundo se enfoca en los preparativos diplomáticos de la cumbre presidencial entre Washington y Pekín, mientras BBC News Brasil ilustra el alcance territorial de esa pugna mostrando cómo una localidad del estado brasileño de Goiás se ha convertido en punto estratégico por sus reservas de minerales críticos.",
-    "lote_01 (1).json",
-    "La competencia por los minerales esenciales convierte a países productores de América Latina en piezas clave dentro del reordenamiento de las cadenas globales de suministro tecnológico y energético.",
-    "lote_01 (1).json"
+    "La competencia por los minerales esenciales convierte a países productores de América Latina en piezas clave dentro del reordenamiento de las cadenas globales de suministro tecnológico y energético."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

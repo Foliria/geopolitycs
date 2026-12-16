@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T18:10:00Z",
   "published_at": "2026-12-14T18:10:00Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -125,16 +125,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_72fe3146",
+      "event_id": "72fe3146-c27c-5781-9c09-976656c1ef44",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "La cumbre del G20 celebrada en Estados Unidos ofreció una plataforma diplomática para Vladímir Putin y un escenario de lucimiento político para Donald Trump —quien aseguró que Ucrania y Rusia desean alcanzar un acuerdo—, mientras el canciller alemán Friedrich Merz acusó al mandatario ruso de intentar ganar tiempo al cuestionar la legitimidad del Gobierno de Kiev, según informan BBC Ukrainian y DW Ukrainian el lunes 14 de diciembre.",
-    "lote_01 (1).json",
     "Los dos servicios públicos europeos, radicados en Reino Unido y Alemania sin vínculos editoriales comunes verificados, ofrecen una cobertura amplia y complementaria de las tensiones alrededor de Ucrania en el foro. BBC Ukrainian examina las implicaciones políticas de los cuestionamientos de Putin sobre la legitimidad de las autoridades ucranianas y sintetiza los ejes centrales del encuentro, en tanto que DW Ukrainian destaca tanto el optimismo negociador de Trump como la réplica escéptica de Berlín.",
-    "lote_01 (1).json",
-    "El contraste entre la disposición declarada por Washington para cerrar un trato y la advertencia alemana sobre las maniobras dilatorias del Kremlin expone las fisuras transatlánticas sobre cómo poner fin a la guerra en Ucrania.",
-    "lote_01 (1).json"
+    "El contraste entre la disposición declarada por Washington para cerrar un trato y la advertencia alemana sobre las maniobras dilatorias del Kremlin expone las fisuras transatlánticas sobre cómo poner fin a la guerra en Ucrania."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

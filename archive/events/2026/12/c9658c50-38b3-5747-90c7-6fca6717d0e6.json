@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T14:00:03Z",
   "published_at": "2026-12-15T14:00:03Z",
-  "updated_at": "2026-12-15T18:49:33Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -125,16 +125,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_c9658c50",
+      "event_id": "c9658c50-38b3-5747-90c7-6fca6717d0e6",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_03 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Todo un departamento de Policía local en Estados Unidos presentó su renuncia tras la ola de indignación provocada por la difusión de una intervención en la que agentes emplearon gas pimienta y una pistola eléctrica Taser contra una mujer de 70 años durante una infracción de tránsito, según informan El Colombiano Internacional y El Tiempo Mundo el martes 15 de diciembre.",
-    "lote_03 (1).json",
     "Los dos medios colombianos cubren el episodio policial estadounidense desde ángulos complementarios dentro de la misma jornada, aunque al tratarse de cabeceras del mismo país su independencia de origen requiere revisión editorial. El Tiempo detalla las circunstancias del abuso policial durante el control vehicular, mientras El Colombiano confirma la dimisión en bloque de la fuerza local ante la presión social.",
-    "lote_03 (1).json",
-    "Aunque el hecho carece de proyección geopolítica externa, ilustra las recurrentes crisis de legitimidad y rendición de cuentas que enfrentan los cuerpos policiales municipales en Estados Unidos.",
-    "lote_03 (1).json"
+    "Aunque el hecho carece de proyección geopolítica externa, ilustra las recurrentes crisis de legitimidad y rendición de cuentas que enfrentan los cuerpos policiales municipales en Estados Unidos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

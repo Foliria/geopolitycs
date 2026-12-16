@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T09:15:38Z",
   "published_at": "2026-12-15T09:15:38Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -120,16 +120,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_b5556b47",
+      "event_id": "b5556b47-d0bd-5d55-92f3-c9e3cf066701",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El nuevo Gobierno de Israel prometió el martes 15 de diciembre actuar contra la violencia de los colonos en Cisjordania y expresó su voluntad de mejorar las relaciones con la Unión Europea, coincidiendo con la visita de la alta representante comunitaria Kaja Kallas para relanzar los vínculos bilaterales con el Ejecutivo posterior a Benjamín Netanyahu, según informan France 24 Français y RFI Français.",
-    "lote_02 (1).json",
     "Las dos redacciones públicas francesas ofrecen ángulos complementarios del mismo encuentro diplomático en Jerusalén, aunque al tratarse de medios del mismo país su independencia de origen requiere verificación adicional. France 24 subraya la misión de Kallas para abrir una nueva etapa entre Bruselas y el gabinete de Gadi Eisenkot, mientras RFI destaca los compromisos concretos asumidos por Israel sobre el control de los colonos.",
-    "lote_02 (1).json",
-    "El acercamiento entre Jerusalén y Bruselas refleja el giro pragmático de la diplomacia israelí tras el relevo de Netanyahu para reducir su aislamiento internacional en Europa.",
-    "lote_02 (1).json"
+    "El acercamiento entre Jerusalén y Bruselas refleja el giro pragmático de la diplomacia israelí tras el relevo de Netanyahu para reducir su aislamiento internacional en Europa."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

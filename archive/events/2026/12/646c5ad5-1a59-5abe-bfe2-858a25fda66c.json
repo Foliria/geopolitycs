@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T01:55:07Z",
   "published_at": "2026-12-14T01:55:07Z",
-  "updated_at": "2026-12-15T18:49:33Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -125,16 +125,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_646c5ad5",
+      "event_id": "646c5ad5-1a59-5abe-bfe2-858a25fda66c",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_03 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Miles de personas huyeron de Puerto Príncipe ante la intensificación de la ofensiva de las fuerzas de seguridad contra las bandas armadas en Haití, una operación que dejó casi 300 muertos en apenas nueve días según datos de Naciones Unidas recogidos por France 24 América Latina y El Comercio Mundo entre el lunes 14 y el martes 15 de diciembre.",
-    "lote_03 (1).json",
     "Los dos medios, con sedes en Francia y Perú sin vínculos editoriales comunes verificados, complementan la dimensión humanitaria y el saldo letal de la escalada urbana. France 24 subraya el éxodo masivo de familias desplazadas por los combates en distintos barrios de la capital haitiana, mientras El Comercio precisa el balance de casi trescientas víctimas mortales documentado por la ONU en poco más de una semana.",
-    "lote_03 (1).json",
-    "El elevado costo humano y el desplazamiento forzado demuestran que la recuperación territorial frente a las pandillas en Haití atraviesa una fase de extrema violencia sin garantías de protección civil.",
-    "lote_03 (1).json"
+    "El elevado costo humano y el desplazamiento forzado demuestran que la recuperación territorial frente a las pandillas en Haití atraviesa una fase de extrema violencia sin garantías de protección civil."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

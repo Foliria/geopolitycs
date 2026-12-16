@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T18:56:46Z",
   "published_at": "2026-12-13T18:56:46Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -128,16 +128,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_caa21b27",
+      "event_id": "caa21b27-3d9c-596b-acd4-928c64c91019",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Activistas y organizaciones palestinas lanzaron el martes 15 de diciembre la iniciativa \"Semana de Lealtad a Gaza\" con el objetivo de presionar internacionalmente para que Israel levante las restricciones impuestas al ingreso de ayuda humanitaria en el enclave, según reporta Middle East Eye. En el mismo registro aparece agrupado un despacho previo de CNN World que adelanta que el nuevo primer ministro israelí, Gadi Eisenkot, prevé reunirse la próxima semana con Donald Trump en Mar-a-Lago.",
-    "lote_01 (1).json",
     "Las dos cabeceras, radicadas en Reino Unido y Estados Unidos sin dependencia editorial compartida verificada, cubren dos frentes paralelos de la coyuntura en Oriente Medio. Middle East Eye documenta la movilización civil y mediática palestina frente al bloqueo humanitario en Gaza, mientras CNN World subraya la rápida coordinación diplomática entre el nuevo jefe de Gobierno israelí y la Casa Blanca.",
-    "lote_01 (1).json",
-    "La simultaneidad de la presión humanitaria sobre Gaza y la cumbre prevista en Florida entre Trump y Eisenkot sitúa el acceso de asistencia al enclave como una de las primeras pruebas diplomáticas para el nuevo Ejecutivo israelí.",
-    "lote_01 (1).json"
+    "La simultaneidad de la presión humanitaria sobre Gaza y la cumbre prevista en Florida entre Trump y Eisenkot sitúa el acceso de asistencia al enclave como una de las primeras pruebas diplomáticas para el nuevo Ejecutivo israelí."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

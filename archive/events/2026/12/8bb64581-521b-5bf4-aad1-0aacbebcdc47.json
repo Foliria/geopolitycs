@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T11:51:19Z",
   "published_at": "2026-12-15T11:51:19Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -122,16 +122,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_8bb64581",
+      "event_id": "8bb64581-521b-5bf4-aad1-0aacbebcdc47",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Sometida a sanciones impuestas por Estados Unidos, la Corte Penal Internacional imploró el martes 15 de diciembre a la Unión Europea que adopte \"medidas tangibles\" de inmediato para proteger el funcionamiento del tribunal, advirtiendo que \"es hora de actuar ahora\", según informan Le Monde International y France 24 Français.",
-    "lote_02 (1).json",
     "Los dos medios franceses publicaron sus reportes con dos horas de diferencia, aunque al tratarse de cabeceras del mismo país la independencia entre sus fuentes primarias requiere revisión editorial. France 24 recoge el tono de urgencia existencial del llamamiento emitido desde La Haya, mientras Le Monde subraya la exigencia de mecanismos prácticos y vinculantes por parte de los Veintisiete para neutralizar el impacto financiero y operativo de las sanciones estadounidenses.",
-    "lote_02 (1).json",
-    "La petición coloca a la Unión Europea ante la prueba de defender en la práctica las instituciones de justicia penal internacional frente a la coerción extraterritorial de Washington.",
-    "lote_02 (1).json"
+    "La petición coloca a la Unión Europea ante la prueba de defender en la práctica las instituciones de justicia penal internacional frente a la coerción extraterritorial de Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

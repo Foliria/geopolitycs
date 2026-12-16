@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T15:38:02Z",
   "published_at": "2026-12-15T15:38:02Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -120,16 +120,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_d2d60368",
+      "event_id": "d2d60368-f976-5162-8704-1f33975e9697",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Más de 50 personas resultaron heridas el martes 15 de diciembre a causa de una explosión registrada durante un festival local y concierto en Colombia, según reportan Euronews y Al Jazeera. El estallido interrumpió una concentración multitudinaria y obligó a desplegar un amplio operativo de emergencia para atender a los afectados.",
-    "lote_02 (1).json",
     "Las dos cadenas internacionales, radicadas en Francia y Catar sin dependencia editorial compartida verificada, publicaron sus reportes con quince minutos de diferencia coincidiendo en el balance preliminar de más de medio centenar de heridos. Mientras Euronews sitúa la detonación en el marco de una festividad local, Al Jazeera precisa que el incidente ocurrió durante un concierto.",
-    "lote_02 (1).json",
-    "El ataque contra un evento público masivo vuelve a poner en evidencia la persistente vulnerabilidad de la seguridad ciudadana en Colombia frente a la violencia de los grupos armados ilegales.",
-    "lote_02 (1).json"
+    "El ataque contra un evento público masivo vuelve a poner en evidencia la persistente vulnerabilidad de la seguridad ciudadana en Colombia frente a la violencia de los grupos armados ilegales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

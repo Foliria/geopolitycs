@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T08:50:45Z",
   "published_at": "2026-12-15T08:50:45Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -121,16 +121,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_a4548d26",
+      "event_id": "a4548d26-ef4c-55a9-87fa-2ba2c128563e",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El fabricante estadounidense Nvidia suspendió el martes 15 de diciembre el suministro a clientes en China de varios modelos de chips de inteligencia artificial que hasta ahora cumplían con las normativas de control de exportaciones de Estados Unidos, según informan RFI Chinese y DW Chinese. La paralización afecta directamente a versiones adaptadas específicamente para sortear las restricciones previas de Washington.",
-    "lote_01 (1).json",
     "Las dos redacciones en lengua china, con sedes en Francia y Alemania sin vínculos editoriales comunes verificados, coinciden en el alcance inmediato del freno logístico impuesto sobre los semiconductores avanzados. El corte de entregas demuestra que el escrutinio regulatorio de la Casa Blanca alcanza ya incluso a los componentes diseñados bajo los umbrales técnicos autorizados anteriormente.",
-    "lote_01 (1).json",
-    "Bloquear también los chips adaptados estrecha aún más el acceso de las empresas chinas a capacidad de cómputo avanzado y acelera la fragmentación tecnológica entre Washington y Pekín.",
-    "lote_01 (1).json"
+    "Bloquear también los chips adaptados estrecha aún más el acceso de las empresas chinas a capacidad de cómputo avanzado y acelera la fragmentación tecnológica entre Washington y Pekín."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T13:16:07Z",
   "published_at": "2026-12-13T13:16:07Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -120,16 +120,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_30b4e27a",
+      "event_id": "30b4e27a-0019-50d8-9b7d-f9645a6a94ce",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Serbia incrementó las medidas de seguridad en todas sus instalaciones militares después de que las explosiones registradas en una fábrica de explosivos elevaran a 14 el número de muertos, un suceso que se produce tras una serie de incendios e incidentes en complejos de defensa europeos, según informan CBC World y Associated Press World el domingo 13 de diciembre.",
-    "lote_01 (1).json",
     "Los dos medios norteamericanos, radicados en Canadá y Estados Unidos sin vínculos editoriales comunes verificados, coinciden en la respuesta preventiva ordenada por la presidencia interina en Belgrado. CBC World precisa la actualización del balance mortal a catorce víctimas tras las detonaciones en la planta de explosivos, mientras Associated Press encuadra el siniestro dentro de una preocupante secuencia de incidentes en instalaciones industriales de defensa en Europa.",
-    "lote_01 (1).json",
-    "El refuerzo inmediato de la vigilancia militar en Serbia refleja la creciente inquietud en las capitales europeas ante posibles sabotajes o fallos críticos en la cadena de producción de municiones.",
-    "lote_01 (1).json"
+    "El refuerzo inmediato de la vigilancia militar en Serbia refleja la creciente inquietud en las capitales europeas ante posibles sabotajes o fallos críticos en la cadena de producción de municiones."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

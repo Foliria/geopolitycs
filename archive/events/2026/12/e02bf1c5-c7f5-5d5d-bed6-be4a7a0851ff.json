@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T23:38:13Z",
   "published_at": "2026-12-14T23:38:13Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -124,16 +124,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_e02bf1c5",
+      "event_id": "e02bf1c5-c7f5-5d5d-bed6-be4a7a0851ff",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El canciller alemán Friedrich Merz calificó de \"fracaso total\" la participación de Vladímir Putin en la cumbre del G20 y afirmó que el presidente ruso \"no escucha, solo habla\", tras desconectarse de la videoconferencia inmediatamente después de pronunciar su discurso, según informan Meduza y Politico Europe entre el lunes 14 y el martes 15 de diciembre.",
-    "lote_02 (1).json",
     "Los dos medios europeos, radicados en Letonia y Bélgica sin vínculos editoriales comunes verificados, coinciden en el tono contundente de las críticas formuladas desde Berlín contra la puesta en escena del Kremlin. Meduza recoge la descripción literal de Merz sobre el abandono inmediato de la sala virtual por parte de Putin, mientras Politico Europe subraya la valoración política alemana de que la intervención rusa resultó completamente infructuosa.",
-    "lote_02 (1).json",
-    "El episodio refleja la ausencia de un diálogo real entre Moscú y las principales potencias europeas, confirmando que el Kremlin utilizó su conexión en el G20 únicamente como tribuna unilateral.",
-    "lote_02 (1).json"
+    "El episodio refleja la ausencia de un diálogo real entre Moscú y las principales potencias europeas, confirmando que el Kremlin utilizó su conexión en el G20 únicamente como tribuna unilateral."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

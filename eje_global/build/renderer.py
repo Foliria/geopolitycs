@@ -392,7 +392,9 @@ class SiteRenderer:
             (re.compile(r'href="\.\./index\.html(?:\?v=[^"]*)?"'), f'href="../index.html?v={ver}"'),
             (re.compile(r'href="\.\./puntos-criticos\.html(?:\?v=[^"]*)?"'), f'href="../puntos-criticos.html?v={ver}"'),
             (re.compile(r'href="\.\./dossiers\.html(?:\?v=[^"]*)?"'), f'href="../dossiers.html?v={ver}"'),
+            (re.compile(r'href="\.\./guia-editorial\.html(?:\?v=[^"#]*)?(#[^"]*)?"'), rf'href="../guia-editorial.html?v={ver}\1"'),
             (re.compile(r'href="\.\./styles\.css(?:\?v=[^"]*)?"'), f'href="../styles.css?v={ver}"'),
+            (re.compile(r'href="\.\./favicon\.svg(?:\?v=[^"]*)?"'), f'href="../favicon.svg?v={ver}"'),
             (re.compile(r'src="\.\./app\.js(?:\?v=[^"]*)?"'), f'src="../app.js?v={ver}"'),
             (
                 re.compile(r'href="\.\./regiones/([a-z-]+)\.html(?:\?v=[^"]*)?"'),

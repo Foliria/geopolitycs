@@ -448,7 +448,12 @@ GOVERNMENT_FORMATION_KEYWORDS = [
 ]
 
 REGION_KEYWORDS = {
-    "norteamerica": ["estados unidos", "ee. uu.", "washington", "canadá", "canada", "ottawa", "norad", "pentágono", "casa blanca", "reserva federal"],
+    "norteamerica": [
+        "estados unidos", "ee. uu.", "washington", "nueva york", "new york",
+        "brooklyn", "manhattan", "chicago", "los angeles", "miami", "texas",
+        "california", "florida", "canadá", "canada", "ottawa", "toronto",
+        "norad", "pentágono", "casa blanca", "reserva federal",
+    ],
     "indo-pacifico": [
         "china", "republica popular china", "gobierno chino", "chino", "pekin", "beijing",
         "xi jinping", "taiwán", "taiwan", "taipei", "estrecho de taiwan",
@@ -777,7 +782,7 @@ _extend_geography_from_taxonomy()
 _ALNUM_TOKEN_RE = re.compile(r"[a-z0-9]+")
 _SINGLE_ALNUM_RE = re.compile(r"^[a-z0-9]+$")
 _YEAR_TOKEN_RE = re.compile(r"\b(?:19|20)\d{2}\b")
-_CUISINE_CHINA_RE = re.compile(r"\b(?:cocina|comida|gastronomia) china\b")
+_CUISINE_CHINA_RE = re.compile(r"\b(?:cocina|comida|gastronomia|restaurante|chef|cocinero) chin[oa]\b")
 
 
 def _keyword_pattern(keyword: str, exact: bool = False) -> str:
@@ -903,6 +908,16 @@ def _region_confidence(text: str) -> tuple[str | None, int, bool]:
     return ranked[0][0], ranked[0][1], clear
 
 
+_NON_GEOPOLITICAL_NOISE_RE = re.compile(
+    r"\b(?:"
+    r"gas pimienta|taser|departamento de policia|policia municipal|fiscalia de brooklyn|"
+    r"metro de nueva york|subte de nueva york|chef chin[oa]|"
+    r"tigre de bengala|zoologico|zoo|elefantes? salvajes?|pulpos? se refugian|"
+    r"mineros atrapados|derrumbe en (?:una )?mina|festival y concierto|village festival"
+    r")\b"
+)
+
+
 @lru_cache(maxsize=8192)
 def is_geopolitical(text: str) -> bool:
     normalized = _normalize_text(text)
@@ -911,6 +926,9 @@ def is_geopolitical(text: str) -> bool:
     )
     if has_international_signal:
         return True
+
+    if _NON_GEOPOLITICAL_NOISE_RE.search(normalized):
+        return False
 
     has_regional_actor = _has_any_regional_actor(normalized)
     if not has_regional_actor:

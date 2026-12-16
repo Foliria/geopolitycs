@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T12:03:29Z",
   "published_at": "2026-12-14T12:03:29Z",
-  "updated_at": "2026-12-15T18:49:33Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -120,16 +120,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_c672c226",
+      "event_id": "c672c226-2cab-54f7-a251-0d084a9ef85d",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_03 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Australia recordó el lunes 14 de diciembre a las 16 víctimas mortales del ataque antisemita perpetrado en Bondi Beach, Sídney, al cumplirse el primer aniversario de la tragedia, según informan La Vanguardia Internacional y France 24 Español. Los actos conmemorativos reunieron a familiares, líderes comunitarios y representantes institucionales para condenar el extremismo y el odio religioso.",
-    "lote_03 (1).json",
     "Las dos cabeceras europeas, radicadas en España y Francia sin dependencia editorial compartida verificada, coinciden en el balance de víctimas y en el tono solemne de la conmemoración oficial en Australia. El homenaje se enmarca en los esfuerzos de Canberra por reforzar la cohesión social y la protección de las minorías religiosas frente a amenazas extremistas.",
-    "lote_03 (1).json",
-    "A un año del atentado, la conmemoración en Bondi Beach reafirma la prioridad asignada por el Gobierno australiano a la lucha contra el antisemitismo y la prevención de la violencia ideológica interna.",
-    "lote_03 (1).json"
+    "A un año del atentado, la conmemoración en Bondi Beach reafirma la prioridad asignada por el Gobierno australiano a la lucha contra el antisemitismo y la prevención de la violencia ideológica interna."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

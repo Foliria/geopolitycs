@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T01:05:00Z",
   "published_at": "2026-12-13T01:05:00Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -155,16 +155,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_a74a5f28",
+      "event_id": "a74a5f28-9ee9-5e3b-9524-c48da47d7072",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Donald Trump recibió a los líderes de las principales potencias mundiales en una cena de gala con motivo de la cumbre del G20 en Florida, en el marco de una cita marcada por la participación virtual de Vladímir Putin sin la presencia de Volodímir Zelenski y por las declaraciones del vicepresidente JD Vance proclamando que la \"era del globalismo ha terminado\", según informan Infobae y CNN en Español entre el lunes 14 y el martes 15 de diciembre.",
-    "lote_01 (1).json",
     "Los dos medios, radicados en Argentina y Estados Unidos —descontando el enlace duplicado entre secciones de Infobae— sin dependencia editorial compartida verificada, permiten reconstruir tanto la escenografía protocolaria como el trasfondo doctrinal de la cumbre. Infobae se centra en la recepción nocturna ofrecida por Trump a los jefes de Estado, mientras CNN en Español recoge los ejes temáticos de la agenda, el rol diplomático de la primera dama Melania Trump y el discurso antiglobalista de Vance.",
-    "lote_01 (1).json",
-    "La cumbre en Florida consolida el giro soberanista y bilateral de la Administración Trump, redefiniendo el G20 más como un espacio de negociación transaccional entre potencias que como un foro de gobernanza multilateral.",
-    "lote_01 (1).json"
+    "La cumbre en Florida consolida el giro soberanista y bilateral de la Administración Trump, redefiniendo el G20 más como un espacio de negociación transaccional entre potencias que como un foro de gobernanza multilateral."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

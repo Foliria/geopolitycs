@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T13:45:35Z",
   "published_at": "2026-12-13T13:45:35Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -121,16 +121,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_516183f0",
+      "event_id": "516183f0-08ec-5f76-86da-9da6de118faf",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El primer ministro de Israel, Gadi Eisenkot, anunció el domingo 13 de diciembre su intención de abrir una investigación formal para esclarecer las responsabilidades políticas, militares y de inteligencia en torno a los ataques perpetrados por Hamás el 7 de octubre, según informan SRF International y DW Deutsch. La iniciativa cumple una de las principales demandas de la sociedad civil y los familiares de las víctimas tras el relevo de Benjamín Netanyahu.",
-    "lote_02 (1).json",
     "Los dos medios públicos en lengua alemana, con sedes en Suiza y Alemania sin dependencia editorial compartida verificada, coinciden en la trascendencia institucional de la medida. Mientras DW Deutsch subraya la voluntad directa de Eisenkot de impulsar la pesquisa, SRF International analiza el alcance político del proceso y las implicaciones que tendrá para la cúpula dirigente saliente.",
-    "lote_02 (1).json",
-    "La apertura de una comisión oficial sobre el 7 de octubre marca una ruptura institucional profunda con el Gobierno anterior y someterá a escrutinio público los fallos estratégicos que precedieron a la guerra en Gaza.",
-    "lote_02 (1).json"
+    "La apertura de una comisión oficial sobre el 7 de octubre marca una ruptura institucional profunda con el Gobierno anterior y someterá a escrutinio público los fallos estratégicos que precedieron a la guerra en Gaza."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

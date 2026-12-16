@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-12T11:01:38Z",
   "published_at": "2026-12-12T11:01:38Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -124,16 +124,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_5d53bd34",
+      "event_id": "5d53bd34-0c5c-5188-8feb-1fd7f86abff0",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El presidente de Francia, Emmanuel Macron, pidió que Volodímir Zelenski sea invitado a la cumbre del G20 en Miami, en momentos en que el mandatario ucraniano instó a sus aliados occidentales a no ignorar la intensificación de los ataques rusos contra su país, según informan The Kyiv Independent y The Moscow Times entre el sábado 12 y el domingo 13 de diciembre.",
-    "lote_02 (1).json",
     "Las dos publicaciones, radicadas en Ucrania y Países Bajos sin dependencia editorial compartida verificada, reflejan el esfuerzo diplomático europeo por mantener la guerra en Ucrania en el centro de la agenda del G20. The Kyiv Independent recoge la gestión directa de París para abrir un asiento a Kiev en la cumbre organizada por Estados Unidos, mientras The Moscow Times subraya el llamamiento urgente de Zelenski ante el recrudecimiento de los bombardeos rusos.",
-    "lote_02 (1).json",
-    "La iniciativa francesa busca contrarrestar la exclusión de Ucrania de los debates presenciales en Florida y evitar que las grandes potencias negocien sobre la seguridad europea sin la presencia de Kiev.",
-    "lote_02 (1).json"
+    "La iniciativa francesa busca contrarrestar la exclusión de Ucrania de los debates presenciales en Florida y evitar que las grandes potencias negocien sobre la seguridad europea sin la presencia de Kiev."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

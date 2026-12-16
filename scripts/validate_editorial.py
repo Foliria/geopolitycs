@@ -10,6 +10,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlparse, urlsplit, urlunsplit
@@ -212,37 +213,60 @@ def check_link(url: str, opener=None, attempts: int = 3) -> tuple[str, str]:
     return "unverified", last_error or "sin respuesta verificable"
 
 
-def inspect_links(articles: list[dict], opener=None) -> dict[str, list[dict]]:
+def inspect_links(
+    articles: list[dict],
+    opener=None,
+    max_workers: int = 12,
+) -> dict[str, list[dict]]:
     result = {"broken": [], "unverified": [], "checked": []}
-    seen = set()
+    seen: set[str] = set()
+    pending: list[tuple[str, str, str]] = []
     for article in articles:
+        slug = article.get("slug", "")
         for source in _source_records(article):
             url = str(source.get("url") or "").strip()
             if not url or url in seen:
                 continue
             seen.add(url)
+            medio = source.get("medio") or source.get("name") or "Medio no identificado"
             parsed = urlparse(url)
             if parsed.scheme not in {"http", "https"} or not parsed.netloc:
                 result["broken"].append({
                     "url": url,
-                    "medio": source.get("medio") or source.get("name") or "Medio no identificado",
-                    "article": article.get("slug", ""),
+                    "medio": medio,
+                    "article": slug,
                     "detail": "URL inválida",
                 })
                 continue
-            status, detail = check_link(url, opener=opener)
-            record = {
-                "url": url,
-                "medio": source.get("medio") or source.get("name") or "Medio no identificado",
-                "article": article.get("slug", ""),
-                "detail": detail,
-            }
-            if status == "broken":
-                result["broken"].append(record)
-            elif status == "unverified":
-                result["unverified"].append(record)
-            else:
-                result["checked"].append(record)
+            pending.append((url, medio, slug))
+
+    if not pending:
+        return result
+
+    def _run_check(item: tuple[str, str, str]) -> tuple[str, dict]:
+        url, medio, slug = item
+        status, detail = check_link(url, opener=opener)
+        return status, {
+            "url": url,
+            "medio": medio,
+            "article": slug,
+            "detail": detail,
+        }
+
+    worker_count = min(max(1, max_workers), len(pending))
+    if worker_count == 1:
+        checked_items = [_run_check(item) for item in pending]
+    else:
+        with ThreadPoolExecutor(max_workers=worker_count) as executor:
+            checked_items = list(executor.map(_run_check, pending))
+
+    for status, record in checked_items:
+        if status == "broken":
+            result["broken"].append(record)
+        elif status == "unverified":
+            result["unverified"].append(record)
+        else:
+            result["checked"].append(record)
     return result
 
 

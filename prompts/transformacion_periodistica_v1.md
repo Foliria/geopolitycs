@@ -8,6 +8,14 @@ Tu objetivo es transformar cada borrador robótico en **prosa periodística sobr
 
 ---
 
+## 0. REGLA CERO — HIGIENE EDITORIAL Y ENFOQUE DE RELACIONES INTERNACIONALES
+
+1. **Cero rastro técnico de pipeline en la prosa:** Queda prohibido mencionar en `HEADLINE_NUEVO`, `RESUMEN_NUEVO` o `CUERPO_NUEVO` referencias internas de procesamiento como `lote_XX.json`, `archivo JSON`, `flujo informativo`, `despacho agrupado`, `metadatos RSS`, `ficha automatizada` o `monitoreo diario automatizado`.
+2. **Cero marcadores internos de citación:** No incluyas corchetes técnicos tipo `[cite: ...]` ni nombres de archivos adjuntos al final de los párrafos. La atribución se integra de forma natural dentro de la prosa (*«según informan BBC Arabic y France 24»*).
+3. **Prioridad analítica en Relaciones Internacionales:** Incluso cuando un hecho ocurra dentro de las fronteras de un Estado, el párrafo 3 debe explicar su proyección internacional: efectos por **contiguidad geográfica** (fronteras, seguridad vecinal, flujos migratorios), **interdependencia económica o energética** (cadenas de suministro, rutas marítimas, sanciones), **equilibrio de poder y alianzas**, o **precedentes normativos** en el sistema internacional. Si el suceso carece por completo de dimensión transnacional (delito común aislado, abuso policial municipal, accidente local o captura de fauna sin impacto diplomático), márcalo obligatoriamente como `ACCION: ARCHIVAR` en lugar de forzar una lectura geopolítica.
+
+---
+
 ## 1. REGLAS EDITORIALES Y EPISTÉMICAS (OBLIGATORIAS)
 
 1. **Cero invención de hechos, cifras, fechas o URLs:** Usa exclusivamente la información presente en `headline`, `event_summary`, `body`, `sources`, `coverage_reports`, `corroboration_level` y `triangulation_level` del JSON de entrada. No inventes citas textuales, cifras ni enlaces nuevos.

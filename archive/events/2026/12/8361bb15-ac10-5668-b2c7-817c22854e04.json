@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T03:48:00Z",
   "published_at": "2026-12-15T03:48:00Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -149,16 +149,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_8361bb15",
+      "event_id": "8361bb15-ac10-5668-b2c7-817c22854e04",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El Gobierno venezolano encabezado por Delcy Rodríguez concedió el martes 15 de diciembre el indulto a más de 1.000 personas vinculadas al conflicto político del país, entre ellas numerosos presos políticos, según informan MercoPress y The New York Times. La medida constituye la excarcelación y amnistía individual más amplia ejecutada desde el inicio de la actual etapa institucional en Caracas.",
-    "lote_01 (1).json",
     "Las dos publicaciones, radicadas en Uruguay y Estados Unidos —descontando la duplicación entre ediciones del diario neoyorquino— sin dependencia editorial compartida verificada, coinciden en el alcance numérico del decreto y en su impacto sobre los detenidos por razones políticas. El gesto responde tanto a las exigencias internas de distensión como a las condiciones fijadas por Washington y los actores internacionales que supervisan la apertura política venezolana.",
-    "lote_01 (1).json",
-    "La liberación de más de un millar de personas reduce la presión judicial sobre la oposición y sienta una base tangible para avanzar hacia la normalización institucional y electoral en Venezuela.",
-    "lote_01 (1).json"
+    "La liberación de más de un millar de personas reduce la presión judicial sobre la oposición y sienta una base tangible para avanzar hacia la normalización institucional y electoral en Venezuela."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
