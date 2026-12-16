@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T20:36:26Z",
   "published_at": "2026-12-13T20:36:26Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -126,16 +126,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_411ed3a9",
+      "event_id": "411ed3a9-262b-5942-a3ce-ecef1fb05cd3",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "La cumbre del G20 en Miami dejó llamativas escenas protocolarias entre el domingo 13 y el lunes 14 de diciembre —desde la visible impaciencia de Donald Trump y la vestimenta informal de Serguéi Lavrov hasta el auxilio de Claudia Sheinbaum a una camarógrafa—, en un contexto en el que la mandataria mexicana llegó a Florida sin tener confirmada una reunión bilateral con el presidente estadounidense, según informan El Comercio Mundo y La Nación Mundo.",
-    "lote_02 (1).json",
     "Ambos periódicos sudamericanos, radicados en Perú y Argentina sin vínculos editoriales comunes verificados, combinan la crónica de ambiente con el trasfondo diplomático del encuentro. El Comercio subraya la incertidumbre en torno a un eventual encuentro cara a cara entre Sheinbaum y Trump en el arranque de la cita, mientras La Nación recopila los gestos personales y momentos fuera de guion que marcaron la jornada.",
-    "lote_02 (1).json",
-    "Más allá de las anécdotas de protocolo, la ausencia de una cita bilateral cerrada entre México y Estados Unidos evidencia las dificultades para destrabar la agenda comercial y fronteriza en América del Norte.",
-    "lote_02 (1).json"
+    "Más allá de las anécdotas de protocolo, la ausencia de una cita bilateral cerrada entre México y Estados Unidos evidencia las dificultades para destrabar la agenda comercial y fronteriza en América del Norte."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T14:43:33Z",
   "published_at": "2026-12-14T14:43:33Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -219,16 +219,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_bd9385e1",
+      "event_id": "bd9385e1-055c-5c35-a1c7-2707663cfebf",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El Gobierno del Reino Unido acusó formalmente a Rusia de haber perpetrado un ciberataque contra su sector energético y advirtió que responderá de forma \"contundente\", lanzando al mismo tiempo una inquietante alerta sobre la vulnerabilidad de las infraestructuras críticas en toda Europa, según informan La Nación Mundo, Infobae Mundo, France 24 Español y La Vanguardia Internacional entre el lunes 14 y el martes 15 de diciembre. El registro agrupa además una crónica de Clarín Mundo sobre la cumbre del G20 en Miami, donde Vladímir Putin negó haber invadido Ucrania frente a los reclamos de los líderes europeos.",
-    "lote_01 (1).json",
     "Las cinco publicaciones —radicadas en Argentina, Francia y España sin vínculos editoriales comunes verificados— coinciden en la gravedad de la atribución cibernética formulada desde Londres. Mientras La Nación e Infobae subrayan la advertencia británica de represalias y el riesgo extendido para las redes energéticas continentales, France 24 y La Vanguardia encuadran la ofensiva digital dentro de la proyección híbrida de Moscú sobre Europa.",
-    "lote_01 (1).json",
-    "La denuncia británica confirma que las infraestructuras energéticas europeas constituyen un objetivo prioritario de la guerra híbrida rusa, elevando el riesgo de represalias cibernéticas directas entre Londres y Moscú.",
-    "lote_01 (1).json"
+    "La denuncia británica confirma que las infraestructuras energéticas europeas constituyen un objetivo prioritario de la guerra híbrida rusa, elevando el riesgo de represalias cibernéticas directas entre Londres y Moscú."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

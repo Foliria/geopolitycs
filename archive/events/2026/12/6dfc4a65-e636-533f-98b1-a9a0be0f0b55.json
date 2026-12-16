@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-12T02:13:21Z",
   "published_at": "2026-12-12T02:13:21Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -246,16 +246,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_6dfc4a65",
+      "event_id": "6dfc4a65-e636-533f-98b1-a9a0be0f0b55",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "India y Canadá alcanzaron un amplio acuerdo comercial durante la visita oficial del primer ministro indio Narendra Modi para reunirse con su homólogo canadiense Mark Carney, un paso que analistas internacionales evalúan entre el 12 y el 15 de diciembre para determinar si basta para cerrar definitivamente años de tensiones diplomáticas bilaterales, según informan The New York Times, Associated Press World, CBC World, The Hindu International y AFP Internacional.",
-    "lote_02 (1).json",
     "Las seis publicaciones —radicadas en Estados Unidos, Canadá, India y Francia sin vínculos editoriales comunes verificados— documentan tanto la firma del acuerdo económico como los interrogantes abiertos sobre su alcance. Mientras The New York Times y Associated Press destacan el cierre del tratado comercial y el mitin masivo de Modi en Toronto, CBC World advierte que aún quedan numerosos detalles sin aclarar y The Hindu analiza el contenido del pacto CEPA y los elogios expresados por Donald Trump.",
-    "lote_02 (1).json",
-    "La formalización del acuerdo comercial confirma que Ottawa y Nueva Delhi priorizan la integración económica y el pragmatismo estratégico por encima de las pasadas crisis diplomáticas en torno a la diáspora sij.",
-    "lote_02 (1).json"
+    "La formalización del acuerdo comercial confirma que Ottawa y Nueva Delhi priorizan la integración económica y el pragmatismo estratégico por encima de las pasadas crisis diplomáticas en torno a la diáspora sij."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

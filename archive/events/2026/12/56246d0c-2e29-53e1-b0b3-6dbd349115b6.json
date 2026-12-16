@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T02:42:52Z",
   "published_at": "2026-12-15T02:42:52Z",
-  "updated_at": "2026-12-15T18:49:33Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -118,16 +118,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_56246d0c",
+      "event_id": "56246d0c-2e29-53e1-b0b3-6dbd349115b6",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_03 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El Parlamento Europeo votó el martes 15 de diciembre a favor de una flexibilización condicionada de la prohibición prevista para los motores de combustión interna, otorgando más tiempo y margen de ajuste a la industria automotriz europea, según informan Politico Europe y Tagesschau Ausland. La decisión revisa uno de los pilares más controvertidos de la agenda climática y regulatoria de la Unión Europea.",
-    "lote_03 (1).json",
     "Los dos medios, con sedes en Bélgica y Alemania sin vínculos editoriales comunes verificados, coinciden en el giro parlamentario alcanzado en Estrasburgo. Politico Europe subraya el carácter condicionado del alivio aprobado por los eurodiputados sobre el veto al motor de combustión, mientras Tagesschau destaca la voluntad política de suavizar los plazos de transición frente a las presiones del sector industrial.",
-    "lote_03 (1).json",
-    "El ajuste regulatorio refleja el peso creciente de la competitividad industrial y la defensa del empleo automotriz europeo frente a la competencia de los fabricantes extranjeros de vehículos eléctricos.",
-    "lote_03 (1).json"
+    "El ajuste regulatorio refleja el peso creciente de la competitividad industrial y la defensa del empleo automotriz europeo frente a la competencia de los fabricantes extranjeros de vehículos eléctricos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

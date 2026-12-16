@@ -1164,6 +1164,30 @@ class NewsAggregationTests(unittest.TestCase):
         self.assertTrue(zh_digit_slug.startswith("2026-12-12-zh-"))
         self.assertNotEqual(zh_digit_slug, "2026-12-12-2022")
 
+    def test_rejects_local_police_wildlife_mine_noise_and_classifies_us_cities_to_norteamerica(self):
+        local_noise_cases = [
+            "La Fiscalía de Brooklyn difunde nuevos videos del asesinato de un chef chino en el metro de Nueva York",
+            "Renuncia todo un departamento de Policía en EE. UU. tras agresión con gas pimienta y Taser a una mujer de 70 años",
+            "Capturan vivo en India a un tigre de Bengala tras ocho días de búsqueda en un zoológico",
+            "Gases tóxicos y derrumbes dificultan el rescate de más de 50 mineros atrapados tras una explosión en India",
+        ]
+        for text in local_noise_cases:
+            with self.subTest(text=text):
+                self.assertFalse(update_news.is_geopolitical(text))
+
+        # Coherencia geográfica: Brooklyn / Nueva York con "chef chino" debe mapear a Norteamérica, nunca Indo-Pacífico
+        region, _ = update_news.classify_region(
+            "La Fiscalía de Brooklyn difunde nuevos videos del asesinato de un chef chino en el metro de Nueva York"
+        )
+        self.assertEqual(region, "norteamerica")
+
+        # Noticias geopolíticas genuinas siguen pasando
+        self.assertTrue(
+            update_news.is_geopolitical(
+                "La ONU alerta que las víctimas civiles en Ucrania alcanzaron en 2026 su nivel más alto desde la invasión"
+            )
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

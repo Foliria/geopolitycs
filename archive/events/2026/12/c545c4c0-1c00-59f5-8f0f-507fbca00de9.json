@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T06:08:54Z",
   "published_at": "2026-12-13T06:08:54Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -130,16 +130,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_c545c4c0",
+      "event_id": "c545c4c0-1c00-59f5-8f0f-507fbca00de9",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El ministro de Exteriores ruso, Serguéi Lavrov, quedó fuera de la fotografía oficial de los líderes en la cumbre del G20 en Miami el lunes 14 de diciembre, en una cita en la que el presidente Vladímir Putin participó por videoconferencia dejando su sombra sobre el resto de las sesiones, según reportan Infobae Mundo y Clarín Mundo. Previamente, Donald Trump había anunciado la conexión remota del mandatario ruso al tiempo que instaba a Volodímir Zelenski a cerrar un pacto de paz.",
-    "lote_02 (1).json",
     "Los dos diarios argentinos cubren la secuencia diplomática de Moscú en Florida dentro de una ventana de 48 horas, aunque al tratarse de cabeceras del mismo país su independencia de origen requiere revisión editorial. Infobae precisa el gesto protocolario de marginar a Lavrov del retrato de familia pese a encabezar la delegación presencial, mientras Clarín destaca el impacto político de la intervención telemática de Putin en el desarrollo de la cumbre.",
-    "lote_02 (1).json",
-    "La exclusión de Lavrov de la foto oficial refleja los límites protocolarios que aún enfrenta Moscú en los foros occidentales, incluso cuando Washington facilita la participación virtual del Kremlin.",
-    "lote_02 (1).json"
+    "La exclusión de Lavrov de la foto oficial refleja los límites protocolarios que aún enfrenta Moscú en los foros occidentales, incluso cuando Washington facilita la participación virtual del Kremlin."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T04:00:22Z",
   "published_at": "2026-12-14T04:00:22Z",
-  "updated_at": "2026-12-15T18:45:07Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -126,16 +126,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 2) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_a707af79",
+      "event_id": "a707af79-ae9b-5d8b-8df6-84c5964a0094",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_02 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El Gobierno de Irán afirmó el lunes 14 de diciembre haber destruido un centro de mando de Estados Unidos durante un ataque lanzado contra Kuwait, mientras las autoridades kuwaitíes aseguraron haber interceptado la ofensiva iraní con drones y misiles dirigida contra una base militar estadounidense en su territorio, según informan RPP Perú Mundo e Infobae Mundo.",
-    "lote_02 (1).json",
     "Los dos medios sudamericanos, radicados en Perú y Argentina sin vínculos editoriales comunes verificados, reflejan las versiones enfrentadas sobre el impacto real del bombardeo. Infobae recoge el parte defensivo de Kuwait sobre la neutralización de los proyectiles y aeronaves no tripuladas, en tanto que RPP difunde la reivindicación oficial iraní sobre la destrucción de infraestructura de mando estadounidense.",
-    "lote_02 (1).json",
-    "La divergencia entre el parte de intercepción kuwaití y la propaganda de victoria de Teherán ilustra la batalla informativa que acompaña cada intercambio militar en el golfo Pérsico.",
-    "lote_02 (1).json"
+    "La divergencia entre el parte de intercepción kuwaití y la propaganda de victoria de Teherán ilustra la batalla informativa que acompaña cada intercambio militar en el golfo Pérsico."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

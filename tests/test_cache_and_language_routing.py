@@ -351,6 +351,10 @@ class CacheBustingAndLanguageRoutingTests(unittest.TestCase):
             self.assertIn('data-lang-code="ar"', global_html)
             self.assertIn(">AR<", global_html)
 
+            css_text = (Path(__file__).resolve().parent.parent / "styles.css").read_text(encoding="utf-8")
+            self.assertIn("[hidden]", css_text)
+            self.assertIn("display: none !important", css_text)
+
 
 if __name__ == "__main__":
     unittest.main()

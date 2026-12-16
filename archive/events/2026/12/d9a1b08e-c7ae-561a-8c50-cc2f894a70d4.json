@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-15T08:12:20Z",
   "published_at": "2026-12-15T08:12:20Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -122,16 +122,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_d9a1b08e",
+      "event_id": "d9a1b08e-c7ae-561a-8c50-cc2f894a70d4",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El presidente de Estados Unidos, Donald Trump, recibió el martes 15 de diciembre a los mandatarios y jefes de delegación del G20 en un banquete oficial celebrado en Palm Beach, Florida, según informan Euronews y Africanews. La recepción forma parte del programa diplomático paralelo organizado por la Casa Blanca alrededor de la cumbre multilateral.",
-    "lote_01 (1).json",
     "Los dos medios internacionales, radicados en Francia y República del Congo sin vínculos editoriales comunes verificados, difundieron simultáneamente las imágenes del encuentro protocolario en Florida. La coincidencia exacta en el horario y el enfoque visual sugiere el uso de una misma cobertura audiovisual de agencia sobre la cena de gala.",
-    "lote_01 (1).json",
-    "El formato de hospitalidad privada en Palm Beach refleja el estilo personalista con el que Trump conduce las relaciones bilaterales al margen de las sesiones formales del G20.",
-    "lote_01 (1).json"
+    "El formato de hospitalidad privada en Palm Beach refleja el estilo personalista con el que Trump conduce las relaciones bilaterales al margen de las sesiones formales del G20."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -219,6 +219,44 @@ class EditorialValidationTests(unittest.TestCase):
         self.assertIn("chips de adjunto", issues_blob)
         self.assertIn("truncado con elipsis", issues_blob)
 
+    def test_inspect_links_runs_concurrently_deduplicates_and_preserves_order(self):
+        articles = [
+            {
+                "slug": "art-1",
+                "sources": [
+                    {"medio": "Medio A", "url": "https://ok1.example/a"},
+                    {"medio": "Medio B", "url": "https://missing.example/404"},
+                ],
+            },
+            {
+                "slug": "art-2",
+                "sources": [
+                    {"medio": "Medio A dup", "url": "https://ok1.example/a"},
+                    {"medio": "Medio C", "url": "https://ok2.example/b"},
+                ],
+            },
+        ]
+
+        class _FakeResp:
+            def __init__(self, status):
+                self.status = status
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+
+        calls = []
+        def fake_opener(request, timeout):
+            calls.append(request.full_url)
+            if "404" in request.full_url:
+                raise HTTPError(request.full_url, 404, "Not Found", {}, None)
+            return _FakeResp(200)
+
+        res = validate_editorial.inspect_links(articles, opener=fake_opener, max_workers=4)
+        self.assertEqual(len(calls), 3)  # URL duplicada se consulta una sola vez
+        self.assertEqual([r["url"] for r in res["checked"]], ["https://ok1.example/a", "https://ok2.example/b"])
+        self.assertEqual([r["url"] for r in res["broken"]], ["https://missing.example/404"])
+
 
 if __name__ == "__main__":
     unittest.main()

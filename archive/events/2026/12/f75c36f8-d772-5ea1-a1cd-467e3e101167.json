@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-13T21:59:27Z",
   "published_at": "2026-12-13T21:59:27Z",
-  "updated_at": "2026-12-15T18:49:33Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -164,16 +164,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 3) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_f75c36f8",
+      "event_id": "f75c36f8-d772-5ea1-a1cd-467e3e101167",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_03 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "Brasil, Canadá y México anunciaron una alianza en el marco de la cumbre del G20 en Miami para contener la ofensiva arancelaria de Donald Trump, convirtiendo la guerra comercial en uno de los temas centrales del foro en Florida, según informan El Espectador Mundo, ABC Internacional y La Nación Mundo entre el domingo 13 y el martes 15 de diciembre. El frente común surge después de que el mandatario estadounidense enfriara las expectativas comerciales de sus socios norteamericanos.",
-    "lote_03 (1).json",
     "Las tres cabeceras —radicadas en Colombia, España y Argentina sin dependencia editorial compartida verificada— permiten seguir la evolución de la respuesta hemisférica ante el proteccionismo de Washington. La Nación documenta la incertidumbre inicial provocada por la rigidez de Trump frente a México y Canadá, ABC subraya cómo las disputas tarifarias dominaron las sesiones en Miami y El Espectador confirma la articulación de Brasilia, Ottawa y Ciudad de México.",
-    "lote_03 (1).json",
-    "La coordinación entre las principales economías americanas fuera de Estados Unidos marca un movimiento inédito de contrapeso comercial para negociar en bloque frente a la Casa Blanca.",
-    "lote_03 (1).json"
+    "La coordinación entre las principales economías americanas fuera de Estados Unidos marca un movimiento inédito de contrapeso comercial para negociar en bloque frente a la Casa Blanca."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

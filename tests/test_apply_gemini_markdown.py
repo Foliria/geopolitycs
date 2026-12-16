@@ -134,6 +134,68 @@ La medida garantiza el funcionamiento de las agencias federales durante el cierr
             self.assertNotIn("el contenido automatizado parte de titulares y metadatos RSS", html_page)
             self.assertNotIn("Dos lentes de análisis", html_page)
             self.assertNotIn("Razón de selección", html_page)
+            self.assertIn("article-methodology-note", html_page)
+            self.assertIn("Nota metodológica:", html_page)
+
+    def test_strips_parenthesized_chips_and_cite_markers_and_repo_archive_has_zero_chips(self):
+        from eje_global import ARCHIVE_DIR
+        from eje_global.ai.validator_stage9 import (
+            detect_attachment_chips,
+            detect_internal_leaks,
+            detect_pipeline_jargon,
+        )
+
+        md = """
+ACCION: REESCRIBIR
+EVENT_ID: 44444444-4444-5444-8444-444444444444
+SLUG: 2026-12-16-test-chips
+HEADLINE_NUEVO: La UE debate un nuevo lote de ayuda diplomática [cite: 1]
+RESUMEN_NUEVO: Bruselas revisa el archivo histórico de acuerdos y el registro judicial internacional.
+CUERPO_NUEVO: |
+La Unión Europea evalúa un lote de asistencia financiera para Ucrania [cite: 2], según reporta Reuters.
+
+lote_03 (1).json
+
+El Consejo analiza archivos desclasificados y registros oficiales sin mención a metadatos internos.
+batch_02 (2).json
+
+La decisión incide en el equilibrio regional y las alianzas de seguridad europeas.
+
+lote_03 (1).json
+"""
+        entries = parse_markdown_batch(md)
+        self.assertEqual(len(entries), 1)
+        entry = entries[0]
+        self.assertEqual(len(entry["cuerpo_nuevo"]), 3)
+        self.assertNotIn("[cite:", entry["headline_nuevo"])
+        self.assertEqual(validate_entry_prose(entry), [])
+
+        # Confirmar detección directa de chips con paréntesis y [cite:], sin falsos positivos en palabras comunes
+        self.assertTrue(detect_attachment_chips("lote_03 (1).json"))
+        self.assertTrue(detect_attachment_chips("Texto con batch_02 (2).json al final"))
+        self.assertTrue(detect_attachment_chips("Cita residual [cite: 4]"))
+        self.assertEqual(
+            detect_internal_leaks(
+                "El gobierno entregó un lote de ayuda y revisó archivos desclasificados y registros judiciales."
+            )
+            + detect_pipeline_jargon(
+                "El gobierno entregó un lote de ayuda y revisó archivos desclasificados y registros judiciales."
+            ),
+            [],
+        )
+        self.assertTrue(
+            detect_pipeline_jargon("Este despacho agrupado proviene del flujo informativo y archivo JSON.")
+        )
+
+        # Invariante permanente: ningún artículo publicado en archive/events/ debe contener chips de adjunto
+        store = ArchiveStore(ARCHIVE_DIR)
+        for ev in store.load_public_events():
+            blob = "\n".join([ev.headline, ev.event_summary, *(ev.body or [])])
+            self.assertEqual(
+                detect_attachment_chips(blob),
+                [],
+                f"Chip residual detectado en evento publicado: {ev.slug}",
+            )
 
 
 if __name__ == "__main__":

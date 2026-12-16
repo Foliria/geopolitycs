@@ -13,7 +13,7 @@
   "event_date": "2026-12-15",
   "captured_at": "2026-12-14T15:44:19Z",
   "published_at": "2026-12-14T15:44:19Z",
-  "updated_at": "2026-12-15T18:27:03Z",
+  "updated_at": "2026-12-16T16:15:00Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -128,16 +128,25 @@
       "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
       "issue_url": null,
       "author": "@editorial-gemini"
+    },
+    {
+      "correction_id": "corr_20261216_strip_chips_12cb3459",
+      "event_id": "12cb3459-57cb-54eb-9f6a-c7ae511c8360",
+      "date_utc": "2026-12-16T16:15:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Contenía 3 línea(s) residuales de chip de adjunto (['lote_01 (1).json'])",
+      "after_summary": "Cuerpo limpio con 3 párrafos periodísticos sin chips de adjunto",
+      "reason": "Saneamiento determinista de chips de adjunto de Gemini (p. ej. lote_XX (1).json).",
+      "issue_url": null,
+      "author": "@editorial-hygiene"
     }
   ],
   "is_dossier": false,
   "body": [
     "El anuncio de Rusia sobre la activación operativa del misil nuclear intercontinental Sarmat ha intensificado los temores sobre un eventual ataque contra un país miembro de la OTAN, llevando al Reino Unido a diseñar planes de preparación bélica inspirados en protocolos de la Guerra Fría, según informan La Nación Mundo y 20minutos Internacional entre el lunes 14 y el martes 15 de diciembre.",
-    "lote_01 (1).json",
     "Las dos cabeceras, radicadas en Argentina y España sin vínculos editoriales comunes verificados, cubren ambos extremos de la escalada de disuasión en Europa. La Nación Mundo vincula directamente la puesta en servicio del vector nuclear ruso con el aumento de la alarma estratégica en la Alianza Atlántica, mientras 20minutos Internacional detalla la actualización de los planes de defensa civil y militar en Londres ante el escenario de conflicto directo con Moscú.",
-    "lote_01 (1).json",
-    "La reactivación de protocolos propios de la Guerra Fría en potencias europeas confirma que la amenaza nuclear rusa ha dejado de percibirse como mera retórica para traducirse en planificación operativa de emergencia.",
-    "lote_01 (1).json"
+    "La reactivación de protocolos propios de la Guerra Fría en potencias europeas confirma que la amenaza nuclear rusa ha dejado de percibirse como mera retórica para traducirse en planificación operativa de emergencia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
