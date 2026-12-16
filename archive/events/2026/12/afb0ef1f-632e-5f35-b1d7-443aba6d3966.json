@@ -1,0 +1,192 @@
+{
+  "event_id": "afb0ef1f-632e-5f35-b1d7-443aba6d3966",
+  "slug": "2026-12-16-ru-v-kieve-posle-udara-vs-rossii-pogibli-sem-chelovek-raneny-12",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "В Киеве после удара ВС России погибли семь человек, ранены 12",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "В Киеве после удара ВС России погибли семь человек, ранены 12",
+  "original_summary": "ВС РФ атаковали ракетами Киев, Днепр и Павлоград. В больницы попали трое детей, сообщил киевский мэр Виталий Кличко. По словам Владимира Зеленского, войну можно остановить \"только более активной поддержкой Украины\".",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-15T14:42:21Z",
+  "published_at": "2026-12-15T14:42:21Z",
+  "updated_at": "2026-12-15T14:42:21Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / BBC Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_5b857c219ec8",
+      "url": "https://meduza.io/news/2026/12/15/v-ukraine-ob-yavili-obyazatelnuyu-evakuatsiyu-iz-kamyshevahi-poselka-v-zaporozhskoy-oblasti-gde-iz-za-udara-rossii-pogibli-bolee-70-chelovek",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "В Украине объявили обязательную эвакуацию из Камышевахи — поселка в Запорожской области, где из-за удара России погибли более 70 человек",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T14:42:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_be2c959f2678",
+      "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Война в Украине: в Киеве семь человек погибли и 20 пострадали после обстрела баллистическими ракетами",
+      "original_rss_excerpt": "",
+      "published_at": null,
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1f7cb9318593",
+      "url": "https://www.dw.com/ru/в-киеве-после-удара-вс-россии-погибли-семь-человек-ранены-12/a-80234822?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "В Киеве после удара ВС России погибли семь человек, ранены 12",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T23:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_5b857c219ec8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_be2c959f2678",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1f7cb9318593",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "В Украине объявили обязательную эвакуацию из Камышевахи — поселка в Запорожской области, где из-за удара России погибли более 70 человек",
+      "url": "https://meduza.io/news/2026/12/15/v-ukraine-ob-yavili-obyazatelnuyu-evakuatsiyu-iz-kamyshevahi-poselka-v-zaporozhskoy-oblasti-gde-iz-za-udara-rossii-pogibli-bolee-70-chelovek"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "Война в Украине: в Киеве семь человек погибли и 20 пострадали после обстрела баллистическими ракетами",
+      "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "Война в Украине: в Киеве семь человек погибли и 20 пострадали после обстрела баллистическими ракетами",
+      "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "В Киеве после удара ВС России погибли семь человек, ранены 12",
+      "url": "https://www.dw.com/ru/в-киеве-после-удара-вс-россии-погибли-семь-человек-ранены-12/a-80234822?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Meduza Russian",
+      "titular": "В Украине объявили обязательную эвакуацию из Камышевахи — поселка в Запорожской области, где из-за удара России погибли более 70 человек",
+      "url": "https://meduza.io/news/2026/12/15/v-ukraine-ob-yavili-obyazatelnuyu-evakuatsiyu-iz-kamyshevahi-poselka-v-zaporozhskoy-oblasti-gde-iz-za-udara-rossii-pogibli-bolee-70-chelovek"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC Russian",
+      "titular": "Война в Украине: в Киеве семь человек погибли и 20 пострадали после обстрела баллистическими ракетами",
+      "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

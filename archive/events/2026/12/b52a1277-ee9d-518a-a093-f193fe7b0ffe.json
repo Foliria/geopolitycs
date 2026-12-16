@@ -1,0 +1,156 @@
+{
+  "event_id": "b52a1277-ee9d-518a-a093-f193fe7b0ffe",
+  "slug": "2026-12-16-g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucra",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+  "original_summary": "Buongiorno. Leo Cendrowicz e Angela Skujins firmano insieme la newsletter del martedì. Oggi: i leader europei difendono l'Ucraina al G20, svelate banconote in euro ispirate agli uccelli e l'UE fa i conti con le sue ambizioni militari.",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-14T23:01:00Z",
+  "published_at": "2026-12-14T23:01:00Z",
+  "updated_at": "2026-12-14T23:01:00Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews Italiano / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_2a6782ab9b12",
+      "url": "https://it.euronews.com/2026/12/15/g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucraina",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T07:24:29Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1f37432ba507",
+      "url": "https://www.repubblica.it/esteri/2026/12/15/news/putin_guerra_ucraina_non_invasione_vignetta_ellekappa-425795695/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "La versione di Putin sulla guerra in Ucraina nella vignetta di Ellekappa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T23:01:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_2a6782ab9b12",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1f37432ba507",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews Italiano",
+      "titular": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+      "url": "https://it.euronews.com/2026/12/15/g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucraina"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "La versione di Putin sulla guerra in Ucraina nella vignetta di Ellekappa",
+      "url": "https://www.repubblica.it/esteri/2026/12/15/news/putin_guerra_ucraina_non_invasione_vignetta_ellekappa-425795695/?rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Euronews Italiano",
+      "titular": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+      "url": "https://it.euronews.com/2026/12/15/g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucraina"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Repubblica Esteri",
+      "titular": "La versione di Putin sulla guerra in Ucraina nella vignetta di Ellekappa",
+      "url": "https://www.repubblica.it/esteri/2026/12/15/news/putin_guerra_ucraina_non_invasione_vignetta_ellekappa-425795695/?rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

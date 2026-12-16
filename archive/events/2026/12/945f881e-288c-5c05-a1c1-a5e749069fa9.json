@@ -1,0 +1,156 @@
+{
+  "event_id": "945f881e-288c-5c05-a1c1-a5e749069fa9",
+  "slug": "2026-12-16-japans-takaichi-secures-35-minutes-with-trump-at-g20-ahead-of-his-dinner",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+  "original_summary": "Japanese Prime Minister Sanae Takaichi met US President Donald Trump in Miami on Tuesday afternoon, securing the face-to-face meeting she had sought since arriving in Florida for the G20 summit. The meeting lasted 35 minutes, according to Japanese government officials cited by Japanese media. It came just hours before Trump was due to host Chinese President Xi Jinping for dinner – the fourth encounter between the American and Chinese leaders this year. Takaichi had pressed for talks with Trump...",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-15T21:23:08Z",
+  "published_at": "2026-12-15T21:23:08Z",
+  "updated_at": "2026-12-15T21:23:08Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Foreign Policy / SCMP Asia",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_b353507348a1",
+      "url": "https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/",
+      "publisher_id": "foreign-policy",
+      "publisher_name": "Foreign Policy",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:foreign-policy",
+      "original_title": "Xi Brings His Game Face to G-20 Summit",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T21:23:08Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e84cfab85c47",
+      "url": "https://www.scmp.com/news/asia/article/3378258/japans-takaichi-secures-35-minutes-trump-g20-ahead-his-dinner-xi",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T04:30:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_b353507348a1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e84cfab85c47",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Foreign Policy, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Foreign Policy",
+      "titular": "Xi Brings His Game Face to G-20 Summit",
+      "url": "https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/"
+    },
+    {
+      "medio": "SCMP Asia",
+      "titular": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+      "url": "https://www.scmp.com/news/asia/article/3378258/japans-takaichi-secures-35-minutes-trump-g20-ahead-his-dinner-xi"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Foreign Policy",
+      "titular": "Xi Brings His Game Face to G-20 Summit",
+      "url": "https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SCMP Asia",
+      "titular": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+      "url": "https://www.scmp.com/news/asia/article/3378258/japans-takaichi-secures-35-minutes-trump-g20-ahead-his-dinner-xi"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

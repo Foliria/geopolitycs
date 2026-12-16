@@ -1,0 +1,156 @@
+{
+  "event_id": "4dfbf953-603d-5dc3-967d-9ae0f7a46a28",
+  "slug": "2026-12-16-colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espr",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
+  "original_summary": "L'annuncio arriva dopo che a settembre la Colombia ha interrotto le relazioni diplomatiche con l'Iran, diventando l'ultimo alleato di Washington in America Latina a rompere i legami con il principale nemico degli Stati Uniti.",
+  "event_date": "2026-12-16",
+  "captured_at": "2026-12-15T11:09:20Z",
+  "published_at": "2026-12-15T11:09:20Z",
+  "updated_at": "2026-12-15T11:09:20Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / Euronews Italiano",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_e5d10a42ff06",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/cuba-respinge-la-decisione-della-colombia-di-interrompere-relazioni-diplomatiche_4d75e940-692c-49fe-bee4-937adf9da710.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Cuba respinge la decisione della Colombia di interrompere relazioni diplomatiche",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T17:42:48Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_605a0026fbc2",
+      "url": "https://it.euronews.com/2026/12/15/colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espriella-annuncia",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T11:09:20Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e5d10a42ff06",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_605a0026fbc2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Colombia",
+    "Cuba",
+    "Estados Unidos",
+    "Irán",
+    "Nicaragua"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Cuba respinge la decisione della Colombia di interrompere relazioni diplomatiche",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/cuba-respinge-la-decisione-della-colombia-di-interrompere-relazioni-diplomatiche_4d75e940-692c-49fe-bee4-937adf9da710.html"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
+      "url": "https://it.euronews.com/2026/12/15/colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espriella-annuncia"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Cuba respinge la decisione della Colombia di interrompere relazioni diplomatiche",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/cuba-respinge-la-decisione-della-colombia-di-interrompere-relazioni-diplomatiche_4d75e940-692c-49fe-bee4-937adf9da710.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Italiano",
+      "titular": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
+      "url": "https://it.euronews.com/2026/12/15/colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espriella-annuncia"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
