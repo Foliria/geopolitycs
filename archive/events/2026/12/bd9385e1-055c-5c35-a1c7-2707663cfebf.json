@@ -1,0 +1,281 @@
+{
+  "event_id": "bd9385e1-055c-5c35-a1c7-2707663cfebf",
+  "slug": "2026-12-15-reino-unido-acusa-a-rusia-de-ciberataque-contra-su-sector-energetico",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Reino Unido acusa a Rusia de un ciberataque contra su sector energético y advierte de una respuesta contundente",
+  "event_summary": "Londres señaló a Moscú entre el 14 y el 15 de diciembre por una intrusión informática contra su red energética y lanzó una alerta a toda Europa en plena cumbre del G20.",
+  "informative_summary": "Londres señaló a Moscú entre el 14 y el 15 de diciembre por una intrusión informática contra su red energética y lanzó una alerta a toda Europa en plena cumbre del G20.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Reino Unido acusa a Rusia de ciberataque contra su sector energético",
+  "original_summary": "Reino Unido acusa a los servicios de inteligencia rusos de estar detrás de un ciberataque contra su sector energético y anuncia sanciones contra una unidad de seguridad rusa. Aunque Londres asegura que el impacto fue limitado, advierte sobre el aumento de las amenazas híbridas. Moscú rechaza las acusaciones y cuestiona la falta de pruebas.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-14T14:43:33Z",
+  "published_at": "2026-12-14T14:43:33Z",
+  "updated_at": "2026-12-15T18:27:03Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia",
+    "Economía política internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia",
+    "Economía política internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / La Vanguardia Internacional / Clarín Mundo / La Nación Mundo / Infobae Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_c3f69ad2ce50",
+      "url": "https://www.france24.com/es/video/20261215-reino-unido-acusa-a-rusia-de-ciberataque-contra-su-sector-energ%C3%A9tico",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Reino Unido acusa a Rusia de ciberataque contra su sector energético",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T02:53:52Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_27f800f8c9c8",
+      "url": "https://www.lavanguardia.com/internacional/20261215/11708490/larga-mano-vladimir-putin.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "La larga mano de Vladímir Putin",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T05:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_93de04c01e9b",
+      "url": "https://www.clarin.com/mundo/cumbre-g20-miami-vladimir-putin-nego-invadido-ucrania-lideres-europeos-exigieron-frenar-guerra_0_TRUy9Gafxc.html",
+      "publisher_id": "clarin",
+      "publisher_name": "Clarín Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:clarin",
+      "original_title": "Cumbre del G20 en Miami: Vladimir Putin negó haber invadido Ucrania y los líderes europeos le exigieron frenar la guerra",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T23:05:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_30b9f5b23427",
+      "url": "https://www.lanacion.com.ar/el-mundo/gran-bretana-denuncia-un-ciberataque-de-rusia-a-su-sector-energetico-y-lanza-una-inquietante-nid14122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Gran Bretaña denuncia un ciberataque de Rusia a su sector energético y lanza una inquietante advertencia a toda Europa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T14:43:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b92e426e9f41",
+      "url": "https://www.infobae.com/america/mundo/2026/12/14/el-reino-unido-dijo-que-respondera-de-forma-contundente-al-ciberataque-contra-su-sector-energetico-y-senala-a-rusia/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "El Reino Unido dijo que responderá de forma “contundente” al ciberataque contra su sector energético y señala a Rusia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T15:15:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_c3f69ad2ce50",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_27f800f8c9c8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_93de04c01e9b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_30b9f5b23427",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b92e426e9f41",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Reino Unido",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_bd9385e1-055",
+      "event_id": "bd9385e1-055c-5c35-a1c7-2707663cfebf",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El Gobierno del Reino Unido acusó formalmente a Rusia de haber perpetrado un ciberataque contra su sector energético y advirtió que responderá de forma \"contundente\", lanzando al mismo tiempo una inquietante alerta sobre la vulnerabilidad de las infraestructuras críticas en toda Europa, según informan La Nación Mundo, Infobae Mundo, France 24 Español y La Vanguardia Internacional entre el lunes 14 y el martes 15 de diciembre. El registro agrupa además una crónica de Clarín Mundo sobre la cumbre del G20 en Miami, donde Vladímir Putin negó haber invadido Ucrania frente a los reclamos de los líderes europeos.",
+    "lote_01 (1).json",
+    "Las cinco publicaciones —radicadas en Argentina, Francia y España sin vínculos editoriales comunes verificados— coinciden en la gravedad de la atribución cibernética formulada desde Londres. Mientras La Nación e Infobae subrayan la advertencia británica de represalias y el riesgo extendido para las redes energéticas continentales, France 24 y La Vanguardia encuadran la ofensiva digital dentro de la proyección híbrida de Moscú sobre Europa.",
+    "lote_01 (1).json",
+    "La denuncia británica confirma que las infraestructuras energéticas europeas constituyen un objetivo prioritario de la guerra híbrida rusa, elevando el riesgo de represalias cibernéticas directas entre Londres y Moscú.",
+    "lote_01 (1).json"
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "Reino Unido acusa a Rusia de ciberataque contra su sector energético",
+      "url": "https://www.france24.com/es/video/20261215-reino-unido-acusa-a-rusia-de-ciberataque-contra-su-sector-energ%C3%A9tico"
+    },
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "La larga mano de Vladímir Putin",
+      "url": "https://www.lavanguardia.com/internacional/20261215/11708490/larga-mano-vladimir-putin.html"
+    },
+    {
+      "medio": "Clarín Mundo",
+      "titular": "Cumbre del G20 en Miami: Vladimir Putin negó haber invadido Ucrania y los líderes europeos le exigieron frenar la guerra",
+      "url": "https://www.clarin.com/mundo/cumbre-g20-miami-vladimir-putin-nego-invadido-ucrania-lideres-europeos-exigieron-frenar-guerra_0_TRUy9Gafxc.html"
+    },
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Gran Bretaña denuncia un ciberataque de Rusia a su sector energético y lanza una inquietante advertencia a toda Europa",
+      "url": "https://www.lanacion.com.ar/el-mundo/gran-bretana-denuncia-un-ciberataque-de-rusia-a-su-sector-energetico-y-lanza-una-inquietante-nid14122026/"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "El Reino Unido dijo que responderá de forma “contundente” al ciberataque contra su sector energético y señala a Rusia",
+      "url": "https://www.infobae.com/america/mundo/2026/12/14/el-reino-unido-dijo-que-respondera-de-forma-contundente-al-ciberataque-contra-su-sector-energetico-y-senala-a-rusia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Español",
+      "titular": "Reino Unido acusa a Rusia de ciberataque contra su sector energético",
+      "url": "https://www.france24.com/es/video/20261215-reino-unido-acusa-a-rusia-de-ciberataque-contra-su-sector-energ%C3%A9tico"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Vanguardia Internacional",
+      "titular": "La larga mano de Vladímir Putin",
+      "url": "https://www.lavanguardia.com/internacional/20261215/11708490/larga-mano-vladimir-putin.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, recursos o dependencias estratégicas, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

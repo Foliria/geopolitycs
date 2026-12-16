@@ -1,0 +1,173 @@
+{
+  "event_id": "b818f04e-19b4-58cf-89b6-e23d3aff63b0",
+  "slug": "2026-12-15-nvidia-halts-shipments-of-4-ai-chip-models-to-china-amid-us-export-scrut",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Nvidia frena el envío de cuatro modelos de chips de IA a China mientras Super Micro intensifica su cabildeo",
+  "event_summary": "La firma tecnológica detuvo los despachos el 15 de diciembre ante el escrutinio exportador de Washington, en la misma jornada en que su socia Super Micro reforzó su lobby por investigaciones de contrabando.",
+  "informative_summary": "La firma tecnológica detuvo los despachos el 15 de diciembre ante el escrutinio exportador de Washington, en la misma jornada en que su socia Super Micro reforzó su lobby por investigaciones de contrabando.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+  "original_summary": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company’s export control compliance. The suspension covered the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D processors, the sources said. It is unclear how long the halt might last or whether all buyers in China are affected. Nvidia did not immediately...",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-15T11:00:09Z",
+  "published_at": "2026-12-15T11:00:09Z",
+  "updated_at": "2026-12-15T18:27:03Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Tecnología y soberanía"
+  ],
+  "event_type": "",
+  "tags": [
+    "Tecnología y soberanía"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · NPR World / SCMP Asia",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_45df3661d0cd",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "publisher_id": "npr",
+      "publisher_name": "NPR World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:npr",
+      "original_title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T11:11:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e9658abd1b71",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T11:00:09Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_45df3661d0cd",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e9658abd1b71",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Estados Unidos",
+    "Nvidia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_b818f04e-19b",
+      "event_id": "b818f04e-19b4-58cf-89b6-e23d3aff63b0",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Nvidia detuvo los envíos a China de cuatro modelos de chips de inteligencia artificial ante el creciente escrutinio de Estados Unidos sobre el cumplimiento de sus controles de exportación, en la misma jornada en que su empresa socia Super Micro intensificó sus actividades de cabildeo en Washington en medio de investigaciones por contrabando de semiconductores, según informan SCMP Asia y NPR World el martes 15 de diciembre.",
+    "lote_01 (1).json",
+    "Los dos medios, con redacciones en Hong Kong y Estados Unidos sin vínculos editoriales comunes verificados, complementan la dimensión comercial y regulatoria del endurecimiento tecnológico estadounidense. Mientras el South China Morning Post precisa que la suspensión afecta a cuatro referencias concretas de procesadores destinados al mercado chino, NPR World revela la ofensiva de relaciones públicas y lobby desplegada por proveedores clave del ecosistema de servidores de inteligencia artificial.",
+    "lote_01 (1).json",
+    "La paralización de cuatro líneas de producto y la presión sobre los ensambladores confirman que Washington está cerrando los resquicios corporativos y logísticos por donde seguía fluyendo capacidad de cómputo avanzada hacia China.",
+    "lote_01 (1).json"
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "NPR World",
+      "titular": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+    },
+    {
+      "medio": "SCMP Asia",
+      "titular": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "NPR World",
+      "titular": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SCMP Asia",
+      "titular": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

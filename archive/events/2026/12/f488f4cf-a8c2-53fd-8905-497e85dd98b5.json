@@ -1,0 +1,168 @@
+{
+  "event_id": "f488f4cf-a8c2-53fd-8905-497e85dd98b5",
+  "slug": "2026-12-15-three-russian-workers-at-nuclear-plant-die-in-bangladesh-police",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Mueren tres trabajadores rusos en una planta nuclear en Bangladés y la cifra de fallecidos supera los 50 desde 2018",
+  "event_summary": "La policía de Bangladés confirmó el 15 de diciembre el fallecimiento de tres operarios rusos en el proyecto atómico, elevando a más de medio centenar las muertes acumuladas desde el inicio de las obras.",
+  "informative_summary": "La policía de Bangladés confirmó el 15 de diciembre el fallecimiento de tres operarios rusos en el proyecto atómico, elevando a más de medio centenar las muertes acumuladas desde el inicio de las obras.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Three Russian workers at nuclear plant die in Bangladesh: police",
+  "original_summary": "Mohammad Asadur Rahman, officer-in-charge of the local Ishwardi police station, said the three deaths were reported over the last 10 days from Rooppur village",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-15T08:10:34Z",
+  "published_at": "2026-12-15T08:10:34Z",
+  "updated_at": "2026-12-15T18:27:03Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Moscow Times / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_511bed7c3694",
+      "url": "https://www.themoscowtimes.com/2026/12/15/bangladesh-probes-russian-nuclear-workers-deaths-as-toll-tops-50-since-2018-a812532",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Bangladesh Probes Russian Nuclear Workers’ Deaths as Toll Tops 50 Since 2018",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T16:10:17Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4403e1aeaae2",
+      "url": "https://www.thehindu.com/news/international/russian-workers-at-nuclear-plant-die-in-bangladesh-says-police/article71817101.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Three Russian workers at nuclear plant die in Bangladesh: police",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T08:10:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_511bed7c3694",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4403e1aeaae2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Bangladés",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_f488f4cf-a8c",
+      "event_id": "f488f4cf-a8c2-53fd-8905-497e85dd98b5",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Tres trabajadores rusos fallecieron en una planta nuclear en construcción en Bangladés, lo que llevó a las autoridades locales a abrir una investigación al superarse las 50 muertes de operarios rusos en el proyecto desde 2018, según informaron la policía bangladesí y recogen The Hindu International y The Moscow Times el martes 15 de diciembre.",
+    "lote_01 (1).json",
+    "Las dos publicaciones, radicadas en India y Países Bajos/Rusia sin dependencia editorial compartida verificada, complementan el reporte policial inmediato con el contexto histórico de siniestralidad laboral. The Hindu confirma el fallecimiento de los tres técnicos rusos reportado por las fuerzas de seguridad locales, mientras The Moscow Times subraya la apertura de pesquisas oficiales ante el acumulado de más de medio centenar de decesos en ocho años.",
+    "lote_01 (1).json",
+    "La reiteración de accidentes mortales en la central nuclear construida con tecnología rusa plantea interrogantes sobre los estándares de seguridad laboral y supervisión técnica en los proyectos energéticos exteriores de Moscú.",
+    "lote_01 (1).json"
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Moscow Times",
+      "titular": "Bangladesh Probes Russian Nuclear Workers’ Deaths as Toll Tops 50 Since 2018",
+      "url": "https://www.themoscowtimes.com/2026/12/15/bangladesh-probes-russian-nuclear-workers-deaths-as-toll-tops-50-since-2018-a812532"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Three Russian workers at nuclear plant die in Bangladesh: police",
+      "url": "https://www.thehindu.com/news/international/russian-workers-at-nuclear-plant-die-in-bangladesh-says-police/article71817101.ece"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "The Moscow Times",
+      "titular": "Bangladesh Probes Russian Nuclear Workers’ Deaths as Toll Tops 50 Since 2018",
+      "url": "https://www.themoscowtimes.com/2026/12/15/bangladesh-probes-russian-nuclear-workers-deaths-as-toll-tops-50-since-2018-a812532"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Hindu International",
+      "titular": "Three Russian workers at nuclear plant die in Bangladesh: police",
+      "url": "https://www.thehindu.com/news/international/russian-workers-at-nuclear-plant-die-in-bangladesh-says-police/article71817101.ece"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,155 @@
+{
+  "event_id": "bcae62c5-0b71-586c-83d4-3cbf8c224388",
+  "slug": "2026-12-15-nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-moni",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Nigeria fue el segundo país con más muertes por conflictos en 2026, solo por detrás de Ucrania",
+  "event_summary": "Un informe internacional de monitoreo divulgado el 14 de diciembre sitúa a Nigeria en el segundo lugar mundial de letalidad bélica durante el año, reflejando múltiples focos de violencia armada.",
+  "informative_summary": "Un informe internacional de monitoreo divulgado el 14 de diciembre sitúa a Nigeria en el segundo lugar mundial de letalidad bélica durante el año, reflejando múltiples focos de violencia armada.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+  "original_summary": "Africa's most populous country recorded 7,637 violent incidents between December 2025 and November this year, a 10.6% jump from the previous 12-month period.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-14T10:27:39Z",
+  "published_at": "2026-12-14T10:27:39Z",
+  "updated_at": "2026-12-15T18:27:03Z",
+  "read_time": "3 min",
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_d3faeec1e1af",
+      "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T10:27:39Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d68bb78ec230",
+      "url": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T15:32:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_d3faeec1e1af",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d68bb78ec230",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Nigeria",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_bcae62c5-0b7",
+      "event_id": "bcae62c5-0b71-586c-83d4-3cbf8c224388",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Nigeria se ubicó en 2026 como el segundo país más golpeado por muertes derivadas de conflictos armados en el mundo, superado únicamente por Ucrania, según un informe de monitoreo internacional citado el lunes 14 de diciembre por Euronews y Africanews. El balance refleja la persistencia simultánea de insurgencias yihadistas, bandolerismo armado y enfrentamientos intercomunitarios en el país más poblado de África.",
+    "lote_01 (1).json",
+    "Los dos medios, con sedes en Francia y República del Congo sin vínculos editoriales comunes verificados, coinciden en el posicionamiento estadístico del estudio y en la gravedad de la crisis de seguridad nigeriana. Pese a no tratarse de una guerra interestatal convencional como la de Europa del Este, la acumulación de focos de violencia interna mantiene a Nigeria entre los escenarios más letales del planeta.",
+    "lote_01 (1).json",
+    "El elevado saldo mortal evidencia las dificultades del Estado nigeriano para recuperar el control territorial en sus regiones norte y central, con implicaciones directas para la estabilidad de África occidental y el Sahel.",
+    "lote_01 (1).json"
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews",
+      "titular": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+      "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
+      "url": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

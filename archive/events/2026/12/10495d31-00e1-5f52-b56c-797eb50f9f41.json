@@ -1,0 +1,156 @@
+{
+  "event_id": "10495d31-00e1-5f52-b56c-797eb50f9f41",
+  "slug": "2026-12-15-us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Activistas de Oxfam satirizan a los líderes mundiales en vísperas de la cumbre del G20 en Miami",
+  "event_summary": "La organización internacional realizó una protesta visual el 14 de diciembre en Florida para cuestionar la inacción de las principales potencias frente a la desigualdad global.",
+  "informative_summary": "La organización internacional realizó una protesta visual el 14 de diciembre en Florida para cuestionar la inacción de las principales potencias frente a la desigualdad global.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+  "original_summary": "Giant caricatures of Donald Trump and other world leaders appeared on a Miami beach as Oxfam staged a satirical protest highlighting rising inequality and the global cost-of-living crisis ahead of the G20 summit.",
+  "event_date": "2026-12-15",
+  "captured_at": "2026-12-14T09:21:24Z",
+  "published_at": "2026-12-14T09:21:24Z",
+  "updated_at": "2026-12-15T18:27:03Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_2cf4d937249c",
+      "url": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T09:21:24Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_8489d558ccc9",
+      "url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T09:21:30Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_2cf4d937249c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_8489d558ccc9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-15 Lote 1_10495d31-00e",
+      "event_id": "10495d31-00e1-5f52-b56c-797eb50f9f41",
+      "date_utc": "2026-12-15T18:27:03Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (6 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-15 Lote 1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Activistas de la organización internacional Oxfam protagonizaron el lunes 14 de diciembre una acción callejera en Estados Unidos para satirizar a los líderes mundiales en la víspera de la cumbre del G20 en Miami, según reportan Euronews y Africanews. La protesta buscó llamar la atención mediática sobre el aumento de la desigualdad económica y la falta de compromisos fiscales globales.",
+    "lote_01 (1).json",
+    "Las dos cadenas, con sedes en Francia y República del Congo sin dependencia editorial compartida verificada, publicaron de forma simultánea el video de la movilización previa al foro en Florida. Al igual que en otras coberturas paralelas de ambas plataformas, la identidad del titular y la marca temporal apuntan a un despacho compartido de agencia audiovisual.",
+    "lote_01 (1).json",
+    "La protesta ilustra la brecha creciente entre las prioridades diplomáticas y comerciales de las grandes potencias reunidas en Miami y las demandas sociales de las organizaciones civiles internacionales.",
+    "lote_01 (1).json"
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews",
+      "titular": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+      "url": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+      "url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
