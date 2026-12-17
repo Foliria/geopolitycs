@@ -1,0 +1,196 @@
+{
+  "event_id": "1be8e332-09a8-51ef-8d5e-4460977f662b",
+  "slug": "2026-12-17-etats-unis-le-congres-sapprete-a-riposter-apres-le-veto-de-donald-trump",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Medios franceses siguen el pulso entre Trump y el Congreso de EE. UU. tras el veto a la ley sobre los archivos Epstein",
+  "event_summary": "Donald Trump prometió vetar «una y otra vez» la divulgación de documentos Epstein mientras el Congreso preparaba su réplica legislativa, según France 24, RFI y Le Monde.",
+  "informative_summary": "Donald Trump prometió vetar «una y otra vez» la divulgación de documentos Epstein mientras el Congreso preparaba su réplica legislativa, según France 24, RFI y Le Monde.",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "États-Unis: le Congrès s'apprête à riposter après le veto de Donald Trump à une loi sur les dossiers Epstein",
+  "original_summary": "Le président américain a attendu les dernières minutes pour bloquer un texte qui aurait exigé la transparence du ministère de la Justice dans l'affaire Jeffrey Epstein. Adoptée à une écrasante majorité par les deux chambres du Congrès, la loi provoque une confrontation politique entre Donald Trump et des parlementaires des deux camps, tandis que des victimes dénoncent les tentatives de dissimulation de documents. Alors que les députés ont largement voté pour contourner ce veto jeudi 17 décembre, le Sénat pourrait faire de même peu après et infliger une nouvelle défaite cuisante à Donald Trump.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-17T15:00:49Z",
+  "published_at": "2026-12-17T15:00:49Z",
+  "updated_at": "2026-12-17T21:13:12Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / RFI Français / Le Monde International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_e02bcdf86829",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-affaire-epstein-donald-trump-bloque-une-loi-exigeant-la-publication-de-nouveaux-documents",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Affaire Epstein : Donald Trump bloque une loi exigeant la publication de nouveaux documents",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T15:00:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1ca2a9f505ca",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-le-congr%C3%A8s-s-appr%C3%AAte-%C3%A0-riposter-apr%C3%A8s-le-veto-de-donald-trump-%C3%A0-une-loi-sur-les-dossiers-epstein",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "États-Unis: le Congrès s'apprête à riposter après le veto de Donald Trump à une loi sur les dossiers Epstein",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T16:45:16Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_9459b75d340e",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-affirme-qu-il-opposera-son-veto-encore-et-encore-a-une-loi-visant-a-plus-de-transparence_6822250_3211.html",
+      "publisher_id": "lemonde",
+      "publisher_name": "Le Monde International",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lemonde",
+      "original_title": "Affaire Epstein : Donald Trump affirme qu’il opposera son veto « encore et encore » à une loi visant à plus de transparence",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T15:46:55Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e02bcdf86829",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1ca2a9f505ca",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_9459b75d340e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_1be8e332-09a",
+      "event_id": "1be8e332-09a8-51ef-8d5e-4460977f662b",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El bloqueo impuesto por Donald Trump a una ley que exige publicar nuevos documentos sobre el caso Epstein desató una respuesta inmediata en el Congreso estadounidense, según informan France 24 Français, RFI Français y Le Monde International. El diario francés recoge además la advertencia del presidente de que opondrá su veto «una y otra vez» a iniciativas orientadas a ampliar la transparencia sobre esos expedientes.",
+    "Las tres cabeceras radicadas en Francia describen fases sucesivas de la confrontación en Washington: France 24 Français da cuenta del bloqueo presidencial, RFI Français subraya la preparación de la réplica parlamentaria y Le Monde International destaca el tono desafiante de la Casa Blanca. Al tratarse de tres medios del mismo país, su enfoque refleja la lectura europea del choque institucional estadounidense, complementada por la votación posterior de la Cámara Baja.",
+    "La confrontación abierta entre el Ejecutivo y las cámaras legislativas en Estados Unidos cobra relevancia internacional porque pone a prueba la gobernabilidad interna de la principal potencia occidental y el respaldo bipartidista en el Capitolio. El grado de erosión política derivado de este pulso puede condicionar el margen de maniobra de la Casa Blanca en negociaciones comerciales, presupuestarias y de seguridad exterior."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "Affaire Epstein : Donald Trump bloque une loi exigeant la publication de nouveaux documents",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-affaire-epstein-donald-trump-bloque-une-loi-exigeant-la-publication-de-nouveaux-documents"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "États-Unis: le Congrès s'apprête à riposter après le veto de Donald Trump à une loi sur les dossiers Epstein",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-le-congr%C3%A8s-s-appr%C3%AAte-%C3%A0-riposter-apr%C3%A8s-le-veto-de-donald-trump-%C3%A0-une-loi-sur-les-dossiers-epstein"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "Affaire Epstein : Donald Trump affirme qu’il opposera son veto « encore et encore » à une loi visant à plus de transparence",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-affirme-qu-il-opposera-son-veto-encore-et-encore-a-une-loi-visant-a-plus-de-transparence_6822250_3211.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "Affaire Epstein : Donald Trump bloque une loi exigeant la publication de nouveaux documents",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-affaire-epstein-donald-trump-bloque-une-loi-exigeant-la-publication-de-nouveaux-documents"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Français",
+      "titular": "États-Unis: le Congrès s'apprête à riposter après le veto de Donald Trump à une loi sur les dossiers Epstein",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-le-congr%C3%A8s-s-appr%C3%AAte-%C3%A0-riposter-apr%C3%A8s-le-veto-de-donald-trump-%C3%A0-une-loi-sur-les-dossiers-epstein"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

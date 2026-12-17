@@ -1,0 +1,171 @@
+{
+  "event_id": "3d804fc5-85f3-5107-94ff-fa6cb46ef5e4",
+  "slug": "2026-12-17-por-que-lula-esta-de-oculos-escuros-no-g20",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "Por que Lula está de óculos escuros no G20?",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "pt",
+  "route_to_global": true,
+  "original_headline": "Por que Lula está de óculos escuros no G20?",
+  "original_summary": "Lula acompanha discursos do G20. MANDEL NGAN / AFP Desde esta segunda-feira (14), quando começou a cúpula do G20, que reúne as principais economias do mundo, o presidente Luiz Inácio Lula da Silva tem participado dos compromissos do encontro usando óculos escuros. No último sábado (5), o petista passou por um procedimento cirúrgico para retirar excesso de pele nas pálpebras, chamado de blefaroplastia, no hospital Sírio-Libanês, em São Paulo. ACOMPANHE o 2º dia da cúpula do G20 Lula critica tarifaço e defende que países reduzam dependência de parceiros comerciais: 'Não estamos apenas chorando' Segundo nota do hospital, \"todos os procedimentos ocorreram sem intercorrências\". Lula foi liberado para voltar às atividades na segunda-feira (7). Em 2023, ele fez o mesmo procedimento para correção das pálpebras. Logo após a cirurgia é normal ocorrer inchaço e vermelhidão, que deve persistir por cerca de 10 dias. Ele já havia discursado no TSE usando óculos na quinta (10). Nesta terça-feira (15), Lula voltou a aparecer com o acessório durante uma reunião trilateral com a presidente do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, à margem da cúpula do G20. Lula em reunião trilateral no G20. Ricardo Stuckert VEJA TAMBÉM Lula ignora chegada de Trump no G20 e não levanta para cumprimentá-lo",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-15T17:37:14Z",
+  "published_at": "2026-12-15T17:37:14Z",
+  "updated_at": "2026-12-17T21:12:13Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Brasil / G1 Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_95d9c49931e6",
+      "url": "https://www.dw.com/pt-br/brasil-méxico-e-canadá-anunciam-parceria-estratégica-no-g20/a-80234115?maca=bra-rss-br-all-1030-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Brasil",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Brasil, México e Canadá anunciam parceria estratégica no G20",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T19:13:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3fa67d83be75",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/por-que-lula-esta-de-oculos-escuros-no-g20.ghtml",
+      "publisher_id": "g1",
+      "publisher_name": "G1 Mundo",
+      "author": null,
+      "source_country": "BR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "AFP",
+      "origin_key": "agency:afp",
+      "original_title": "Por que Lula está de óculos escuros no G20?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-15T17:37:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_95d9c49931e6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3fa67d83be75",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Brasil",
+    "Canadá",
+    "México"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_3d804fc5-85f",
+      "event_id": "3d804fc5-85f3-5107-94ff-fa6cb46ef5e4",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Nota anecdótica sobre el uso de gafas oscuras por el presidente de Brasil en el G20, agrupada de forma inconexa con una noticia distinta sobre la alianza Brasil-México-Canadá ya cubierta en el archivo (Regla Cero).",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Brasil",
+      "titular": "Brasil, México e Canadá anunciam parceria estratégica no G20",
+      "url": "https://www.dw.com/pt-br/brasil-méxico-e-canadá-anunciam-parceria-estratégica-no-g20/a-80234115?maca=bra-rss-br-all-1030-xml-mrss"
+    },
+    {
+      "medio": "G1 Mundo",
+      "titular": "Por que Lula está de óculos escuros no G20?",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/por-que-lula-esta-de-oculos-escuros-no-g20.ghtml"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Brasil",
+      "titular": "Brasil, México e Canadá anunciam parceria estratégica no G20",
+      "url": "https://www.dw.com/pt-br/brasil-méxico-e-canadá-anunciam-parceria-estratégica-no-g20/a-80234115?maca=bra-rss-br-all-1030-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "G1 Mundo",
+      "titular": "Por que Lula está de óculos escuros no G20?",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/por-que-lula-esta-de-oculos-escuros-no-g20.ghtml"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre comercio o interdependencia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a comercio o interdependencia. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

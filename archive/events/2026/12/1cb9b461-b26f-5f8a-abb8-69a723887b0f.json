@@ -1,0 +1,237 @@
+{
+  "event_id": "1cb9b461-b26f-5f8a-abb8-69a723887b0f",
+  "slug": "2026-12-17-la-camara-de-representantes-anula-el-veto-de-trump-y-deja-en-manos-del-s",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La Cámara de Representantes anula el veto de Trump a la ley sobre los archivos Epstein y traslada la decisión al Senado",
+  "event_summary": "Tras el veto presidencial dictado minutos antes del plazo límite, la Cámara Baja anuló el bloqueo de Trump y remitió la votación definitiva al Senado, según France 24, RFI, El Espectador y Europa Press.",
+  "informative_summary": "Tras el veto presidencial dictado minutos antes del plazo límite, la Cámara Baja anuló el bloqueo de Trump y remitió la votación definitiva al Senado, según France 24, RFI, El Espectador y Europa Press.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "La Cámara de Representantes anula el veto de Trump y deja en manos del Senado la nueva desclasificación sobre Epstein",
+  "original_summary": "La Cámara de Representantes de Estados Unidos ha votado por abrumadora mayoría a favor de anular el veto del presidente de Estados Unidos, Donald Trump, a un proyecto legislativo que facilitaría la desclasificación de nuevos documentos del fallecido delincuente sexual Jeffrey Epstein y solo hace falta que dos tercios del Senado también voten por rescindir el bloqueo del mandatario para que se convierta definitivamente en ley.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-17T07:28:20Z",
+  "published_at": "2026-12-17T07:28:20Z",
+  "updated_at": "2026-12-17T21:12:13Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / El Espectador Mundo / RFI Español / Europa Press Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_e6b841ccd93c",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Proyecto de ley sobre el caso Epstein: la Cámara de Representantes logra anular el veto de Trump",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T16:34:54Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_99bb15170d2c",
+      "url": "https://www.elespectador.com/mundo/america/trump-veta-ley-para-la-publicacion-de-mas-archivos-epstein-poco-antes-de-entrar-en-vigor/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "Trump veta ley para la publicación de más archivos Epstein poco antes de entrar en vigor",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T11:47:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3200c73631f8",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261217-trump-veta-el-proyecto-de-ley-sobre-los-archivos-de-epstein-minutos-antes-de-que-venciera-el-plazo",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Trump veta el proyecto de ley sobre los archivos de Epstein minutos antes de que venciera el plazo",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T09:24:26Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e93726b3af49",
+      "url": "https://www.europapress.es/internacional/noticia-camara-representantes-anula-veto-trump-deja-manos-senado-nueva-desclasificacion-epstein-20261217170953.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:europapress",
+      "original_title": "La Cámara de Representantes anula el veto de Trump y deja en manos del Senado la nueva desclasificación sobre Epstein",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T16:09:53Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e6b841ccd93c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_99bb15170d2c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3200c73631f8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e93726b3af49",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_1cb9b461-b26",
+      "event_id": "1cb9b461-b26f-5f8a-abb8-69a723887b0f",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "La Cámara de Representantes de Estados Unidos anuló el veto que el presidente Donald Trump había impuesto minutos antes de vencer el plazo legal contra el proyecto de ley para desclasificar nuevos archivos del caso Epstein, dejando la decisión final en manos del Senado, según informan France 24 Español y Europa Press Internacional. Horas antes, RFI Español y El Espectador Mundo habían reportado el veto presidencial justo antes de que la norma entrara en vigor.",
+    "Los cuatro medios, radicados en Francia, España y Colombia, reconstruyen la secuencia completa de la pugna entre el Ejecutivo y el Legislativo en Washington: RFI Español y El Espectador Mundo cubren el bloqueo de última hora de la Casa Blanca, mientras France 24 Español y Europa Press Internacional recogen la rápida respuesta de la Cámara Baja anulando el veto. La aprobación definitiva sigue supeditada a la mayoría calificada en el Senado estadounidense.",
+    "La capacidad del Congreso estadounidense para revertir un veto presidencial en una cuestión de alta exposición política ofrece a los socios y rivales internacionales una señal relevante sobre los contrapesos internos en Washington. Este equilibrio de poder interno puede repercutir en la capacidad de la Casa Blanca para sostener unilateralmente decisiones sensibles en política exterior, sanciones y comercio."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "Proyecto de ley sobre el caso Epstein: la Cámara de Representantes logra anular el veto de Trump",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump"
+    },
+    {
+      "medio": "France 24 Español",
+      "titular": "Trump veta el proyecto de ley sobre los archivos de Epstein minutos antes de que venciera el plazo",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-trump-veta-el-proyecto-de-ley-sobre-los-archivos-de-epstein-minutos-antes-de-que-venciera-el-plazo"
+    },
+    {
+      "medio": "El Espectador Mundo",
+      "titular": "Trump veta ley para la publicación de más archivos Epstein poco antes de entrar en vigor",
+      "url": "https://www.elespectador.com/mundo/america/trump-veta-ley-para-la-publicacion-de-mas-archivos-epstein-poco-antes-de-entrar-en-vigor/"
+    },
+    {
+      "medio": "RFI Español",
+      "titular": "Trump veta el proyecto de ley sobre los archivos de Epstein minutos antes de que venciera el plazo",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261217-trump-veta-el-proyecto-de-ley-sobre-los-archivos-de-epstein-minutos-antes-de-que-venciera-el-plazo"
+    },
+    {
+      "medio": "Europa Press Internacional",
+      "titular": "La Cámara de Representantes anula el veto de Trump y deja en manos del Senado la nueva desclasificación sobre Epstein",
+      "url": "https://www.europapress.es/internacional/noticia-camara-representantes-anula-veto-trump-deja-manos-senado-nueva-desclasificacion-epstein-20261217170953.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Español",
+      "titular": "Proyecto de ley sobre el caso Epstein: la Cámara de Representantes logra anular el veto de Trump",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Espectador Mundo",
+      "titular": "Trump veta ley para la publicación de más archivos Epstein poco antes de entrar en vigor",
+      "url": "https://www.elespectador.com/mundo/america/trump-veta-ley-para-la-publicacion-de-mas-archivos-epstein-poco-antes-de-entrar-en-vigor/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

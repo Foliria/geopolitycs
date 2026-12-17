@@ -1,0 +1,168 @@
+{
+  "event_id": "139bef90-16fc-56e8-8e7b-985e98d15b85",
+  "slug": "2026-12-17-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El crimen transnacional y las rentas ilícitas impulsan dinámicas de guerra híbrida en América Latina, según análisis en prensa francesa",
+  "event_summary": "Reportajes de RFI Español y France 24 Español examinan cómo las redes criminales y sus rentas operan como herramienta de guerra híbrida en la región latinoamericana.",
+  "informative_summary": "Reportajes de RFI Español y France 24 Español examinan cómo las redes criminales y sus rentas operan como herramienta de guerra híbrida en la región latinoamericana.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
+  "original_summary": "No tiene que dispararse una sola bala. O tal vez sí, como las que acabaron con las vidas de Miguel Uribe Turbay en Colombia y Fernando Villavicencio en Ecuador. El concepto de hostilidad ha evolucionado en los últimos años en América Latina, donde el último conflicto armado externo y convencional (el que libraron Ecuador y Perú en 1995) duró 32 días. La guerra híbrida en la región se manifiesta en formas particularmente variadas y profusas y sus capacidades son todavía incalculables.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-16T14:43:25Z",
+  "published_at": "2026-12-16T14:43:25Z",
+  "updated_at": "2026-12-17T21:13:12Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / RFI Español",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_d5915ef45320",
+      "url": "https://www.france24.com/es/video/20261217-la-guerra-h%C3%ADbrida-afecta-tambi%C3%A9n-a-am%C3%A9rica-latina",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "¿La guerra híbrida afecta también a América Latina?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T01:12:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a0a7500a140a",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T14:43:25Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_d5915ef45320",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a0a7500a140a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Colombia",
+    "Ecuador",
+    "Francia",
+    "México",
+    "ONU",
+    "Perú",
+    "Uruguay"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_139bef90-16f",
+      "event_id": "139bef90-16fc-56e8-8e7b-985e98d15b85",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Las redes de crimen transnacional y las rentas criminales operan como un vector central de guerra híbrida en América Latina, según análisis difundidos por RFI Español y France 24 Español. Ambos espacios periodísticos abordan cómo las estructuras ilícitas desbordan la seguridad pública convencional y erosionan capacidades estatales en la región.",
+    "Los reportes provienen de dos medios públicos franceses en español —RFI Español y France 24 Español—, que abordan el mismo fenómeno desde formatos de artículo, programa radiofónico y vídeo analítico. Al pertenecer al mismo grupo mediático público francés, la coincidencia refleja una agenda temática compartida que conviene complementar con informes de organismos regionales de seguridad y centros de investigación latinoamericanos.",
+    "La convergencia entre economías ilegales, control territorial no estatal e injerencias externas convierte al crimen organizado transnacional en un asunto de seguridad internacional que afecta fronteras, rutas comerciales y estabilidad institucional en varios países latinoamericanos. El grado de cooperación judicial, financiera y fronteriza entre Estados determinará la eficacia de las respuestas regionales."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "¿La guerra híbrida afecta también a América Latina?",
+      "url": "https://www.france24.com/es/video/20261217-la-guerra-h%C3%ADbrida-afecta-tambi%C3%A9n-a-am%C3%A9rica-latina"
+    },
+    {
+      "medio": "RFI Español",
+      "titular": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina"
+    },
+    {
+      "medio": "RFI Español",
+      "titular": "Rentas criminales, principal estrategia de guerra híbrida en América Latina",
+      "url": "https://www.rfi.fr/es/programas/enfoque-internacional/20261216-rentas-criminales-principal-estrategia-de-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, poder, alianzas o soberanía, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

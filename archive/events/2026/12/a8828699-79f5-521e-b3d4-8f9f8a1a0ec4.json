@@ -1,0 +1,164 @@
+{
+  "event_id": "a8828699-79f5-521e-b3d4-8f9f8a1a0ec4",
+  "slug": "2026-12-17-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El ejército de Uganda anuncia la detención del exjefe militar y líder opositor Muntu bajo cargos de subversión",
+  "event_summary": "Fuerzas armadas ugandesas arrestaron al excomandante y dirigente opositor Muntu, sumando otro detenido contrario al presidente según France 24 English y Africanews.",
+  "informative_summary": "Fuerzas armadas ugandesas arrestaron al excomandante y dirigente opositor Muntu, sumando otro detenido contrario al presidente según France 24 English y Africanews.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+  "original_summary": "A former Ugandan army commander was arrested on Tuesday on charges of subversion and other crimes against the state, the military said, in the latest crackdown on opposition figures. Prominent opposition leader Gregory Mugisha Muntu challenged long-serving President Yoweri Museveni in the 2021 and 2026 elections. He served as army commander from 1989 to 1998.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-17T06:44:41Z",
+  "published_at": "2026-12-17T06:44:41Z",
+  "updated_at": "2026-12-17T21:11:13Z",
+  "read_time": "3 min",
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 English / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_af7dc66e557f",
+      "url": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 English",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T15:53:31Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7dd6120cde6f",
+      "url": "http://www.africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "Uganda arrests another opponent of the president on subversion charges",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T06:44:41Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_af7dc66e557f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7dd6120cde6f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Uganda"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_a8828699-79f",
+      "event_id": "a8828699-79f5-521e-b3d4-8f9f8a1a0ec4",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El ejército de Uganda confirmó el arresto del exjefe de las fuerzas armadas y líder opositor Mugisha Muntu, según informó France 24 English. Por su parte, Africanews reportó la detención de otro dirigente contrario al presidente ugandés bajo acusaciones de subversión.",
+    "La cobertura enlaza dos cabeceras con redacciones en Francia y la República del Congo que complementan la lectura del episodio: France 24 English identifica al detenido por su doble perfil militar y opositor citando al propio ejército, mientras Africanews sitúa el arresto dentro de una serie de procesos por subversión contra adversarios del jefe de Estado. El acceso a cargos formales y a defensores legales será determinante para verificar el alcance judicial del caso.",
+    "La detención de un antiguo comandante militar convertido en referente opositor eleva la tensión institucional en un Estado clave para la seguridad de África Oriental y la región de los Grandes Lagos, donde Kampala aporta tropas a operaciones regionales y acoge a grandes poblaciones refugiadas. Las reacciones de donantes occidentales, la Unión Africana y gobiernos vecinos marcarán el costo diplomático de la ofensiva contra la oposición."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 English",
+      "titular": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+      "url": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "Uganda arrests another opponent of the president on subversion charges",
+      "url": "http://www.africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 English",
+      "titular": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+      "url": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Africanews",
+      "titular": "Uganda arrests another opponent of the president on subversion charges",
+      "url": "http://www.africanews.com/2026/12/17/uganda-arrests-another-opponent-of-the-president-on-subversion-charges/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

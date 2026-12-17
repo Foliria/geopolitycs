@@ -1,0 +1,166 @@
+{
+  "event_id": "0ff1eda7-6e26-574d-92d1-1e9727b6c669",
+  "slug": "2026-12-17-uk-navishcho-poslantsi-trampa-litali-v-bilorus-i-shcho-tse-yiy-dast",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Enviados de Trump viajan a Bielorrusia en torno al canje entre Rusia y Ucrania y reavivan el debate sobre el papel de Minsk",
+  "event_summary": "BBC Ukrainian sitúa a Witkoff y Kushner en Gómel durante el intercambio de prisioneros, mientras DW Ukrainian analiza qué busca y qué gana Bielorrusia con esos contactos.",
+  "informative_summary": "BBC Ukrainian sitúa a Witkoff y Kushner en Gómel durante el intercambio de prisioneros, mientras DW Ukrainian analiza qué busca y qué gana Bielorrusia con esos contactos.",
+  "original_language": "uk",
+  "route_to_global": true,
+  "original_headline": "Навіщо посланці Трампа літали в Білорусь і що це їй дасть",
+  "original_summary": "У масштабному обміні військовополоненими між Росією та Україною взяли участь Стів Віткофф та Джаред Кушнер. До цього представники США на таких обмінах не були присутні.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-16T00:00:00Z",
+  "published_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-17T21:11:13Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Ukrainian / DW Ukrainian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_6bfc62dd8eb7",
+      "url": "https://www.youtube.com/watch?v=coC6PtEhWLE&at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Ukrainian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Навіщо Віткофф і Кушнер приїхали в Гомель на обмін між Росією та Україною",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T00:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_6812e984f4c7",
+      "url": "https://www.dw.com/uk/навіщо-посланці-трампа-літали-в-білорусь-і-що-це-їй-дасть/a-80248769?maca=ukr-rss-ukr-all-1496-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Ukrainian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Навіщо посланці Трампа літали в Білорусь і що це їй дасть",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T11:20:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_6bfc62dd8eb7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_6812e984f4c7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_0ff1eda7-6e2",
+      "event_id": "0ff1eda7-6e26-574d-92d1-1e9727b6c669",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Enviados vinculados a Donald Trump viajaron a Bielorrusia, un desplazamiento analizado por BBC Ukrainian y DW Ukrainian en el marco de los contactos relacionados con la guerra entre Rusia y Ucrania. Según BBC Ukrainian, Steve Witkoff y Jared Kushner acudieron a la ciudad bielorrusa de Gómel con motivo del intercambio de prisioneros entre Moscú y Kiev.",
+    "Las dos redacciones en lengua ucraniana, radicadas en Reino Unido y Alemania, abordan el episodio con focos complementarios: BBC Ukrainian identifica a los emisarios y el escenario concreto en Gómel vinculado al canje, mientras DW Ukrainian examina las motivaciones de Washington y los posibles réditos políticos o diplomáticos para Minsk. La ausencia de comunicados detallados obliga a observar qué compromisos concretos se trataron a puerta cerrada.",
+    "La utilización de territorio bielorruso como punto de contacto de emisarios estadounidenses abre interrogantes sobre una eventual reincorporación de Minsk a la diplomacia regional pese a su estrecha alineación con el Kremlin y las sanciones occidentales. El desenlace dependerá de si los contactos se limitan a gestiones humanitarias o derivan en gestos sobre sanciones y canales de negociación paralelos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Навіщо Віткофф і Кушнер приїхали в Гомель на обмін між Росією та Україною",
+      "url": "https://www.youtube.com/watch?v=coC6PtEhWLE&at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Ukrainian",
+      "titular": "Навіщо посланці Трампа літали в Білорусь і що це їй дасть",
+      "url": "https://www.dw.com/uk/навіщо-посланці-трампа-літали-в-білорусь-і-що-це-їй-дасть/a-80248769?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Ukrainian",
+      "titular": "Навіщо Віткофф і Кушнер приїхали в Гомель на обмін між Росією та Україною",
+      "url": "https://www.youtube.com/watch?v=coC6PtEhWLE&at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Ukrainian",
+      "titular": "Навіщо посланці Трампа літали в Білорусь і що це їй дасть",
+      "url": "https://www.dw.com/uk/навіщо-посланці-трампа-літали-в-білорусь-і-що-це-їй-дасть/a-80248769?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

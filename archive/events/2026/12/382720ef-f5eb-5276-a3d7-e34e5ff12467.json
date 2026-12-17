@@ -1,0 +1,164 @@
+{
+  "event_id": "382720ef-f5eb-5276-a3d7-e34e5ff12467",
+  "slug": "2026-12-17-recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Recuperan en California un cargamento robado de chips de Nvidia valorado en unos 200 millones de dólares",
+  "event_summary": "Autoridades localizaron un camión sustraído hace un mes con semiconductores de Nvidia estimados en cientos de millones de dólares, según DW Español y 20minutos.",
+  "informative_summary": "Autoridades localizaron un camión sustraído hace un mes con semiconductores de Nvidia estimados en cientos de millones de dólares, según DW Español y 20minutos.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Recuperan chips de Nvidia robados con valor de cientos de millones",
+  "original_summary": "El cargamento fue recuperado cerca de Los Ángeles a principios de diciembre. No es la primera vez que un envío de chips de Nvidia es robado en California.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-16T21:16:22Z",
+  "published_at": "2026-12-16T21:16:22Z",
+  "updated_at": "2026-12-17T21:12:13Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Español / 20minutos Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_504708c440ec",
+      "url": "https://www.dw.com/es/recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones/a-80252712?maca=spa-rss-sp-all-1122-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Español",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Recuperan chips de Nvidia robados con valor de cientos de millones",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T13:05:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_50c9caab3fdd",
+      "url": "https://www.20minutos.es/internacional/hallan-california-un-camion-robado-hace-un-mes-con-chips-nvidia-valorados-200-millones-dolares_7074538_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "Hallan en California un camión robado hace un mes con chips de Nvidia valorados en 200 millones de dólares",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T21:16:22Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_504708c440ec",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_50c9caab3fdd",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Nvidia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_382720ef-f5e",
+      "event_id": "382720ef-f5eb-5276-a3d7-e34e5ff12467",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Autoridades localizaron en California un camión robado un mes atrás que transportaba chips de Nvidia valorados en unos 200 millones de dólares, según reporta 20minutos Internacional, mientras DW Español cifra el cargamento recuperado en cientos de millones. Ambos medios destacan el elevado valor del lote de semiconductores avanzados hallado tras la investigación.",
+    "Las dos cabeceras, radicadas en Alemania y España, coinciden en el hallazgo del material sustraído pero muestran pequeñas diferencias de precisión: 20minutos Internacional sitúa la operación en California y concreta la cifra en 200 millones de dólares, en tanto DW Español presenta una estimación general sin detallar la jurisdicción. Los informes policiales y aduaneros estadounidenses serán clave para determinar si existió una red transnacional detrás del robo.",
+    "La recuperación de un volumen tan alto de procesadores de inteligencia artificial pone de relieve la vulnerabilidad física de las cadenas logísticas de semiconductores críticos, convertidos en activos estratégicos bajo estrictos controles de exportación estadounidenses. El caso refuerza el escrutinio sobre el desvío ilícito y el contrabando de hardware de cómputo avanzado hacia mercados sometidos a restricciones tecnológicas."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Español",
+      "titular": "Recuperan chips de Nvidia robados con valor de cientos de millones",
+      "url": "https://www.dw.com/es/recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones/a-80252712?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "20minutos Internacional",
+      "titular": "Hallan en California un camión robado hace un mes con chips de Nvidia valorados en 200 millones de dólares",
+      "url": "https://www.20minutos.es/internacional/hallan-california-un-camion-robado-hace-un-mes-con-chips-nvidia-valorados-200-millones-dolares_7074538_0.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Español",
+      "titular": "Recuperan chips de Nvidia robados con valor de cientos de millones",
+      "url": "https://www.dw.com/es/recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones/a-80252712?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "20minutos Internacional",
+      "titular": "Hallan en California un camión robado hace un mes con chips de Nvidia valorados en 200 millones de dólares",
+      "url": "https://www.20minutos.es/internacional/hallan-california-un-camion-robado-hace-un-mes-con-chips-nvidia-valorados-200-millones-dolares_7074538_0.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
