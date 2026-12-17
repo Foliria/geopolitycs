@@ -3,9 +3,9 @@
   "slug": "2026-12-16-icc-urges-eu-to-act-now-and-protect-it-from-looming-us-sanctions",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "ICC urges EU to act 'now' and protect it from looming US sanctions",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Corte Penal Internacional urge a la Unión Europea a protegerla frente a inminentes sanciones de Estados Unidos",
+  "event_summary": "El tribunal internacional pidió a Bruselas actuar «ahora» para resguardar su funcionamiento ante posibles sanciones estadounidenses, según France 24 y Euronews.",
+  "informative_summary": "El tribunal internacional pidió a Bruselas actuar «ahora» para resguardar su funcionamiento ante posibles sanciones estadounidenses, según France 24 y Euronews.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "ICC urges EU to act 'now' and protect it from looming US sanctions",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T12:49:28Z",
   "published_at": "2026-12-15T12:49:28Z",
-  "updated_at": "2026-12-15T12:49:28Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
-  "primary_region": "norteamerica",
-  "region_label": "Norteamérica",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "norteamerica"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_649feb03-1b2",
+      "event_id": "649feb03-1b21-5f3b-acb0-60e21e75ce4d",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 English, Euronews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Corte Penal Internacional (CPI) instó a la Unión Europea a actuar «ahora» para proteger a la institución frente a la amenaza inminente de sanciones por parte de Estados Unidos, según informan France 24 English y Euronews. Ambas redacciones destacan la urgencia expresada por el tribunal ante las medidas punitivas que se perfilan desde Washington.",
+    "Tanto France 24 English como Euronews, dos medios internacionales con sede en Francia, reproducen prácticamente la misma advertencia central de la CPI dirigida a las capitales europeas. Al compartir país de publicación y un encuadre muy próximo, la verificación de las herramientas jurídicas concretas reclamadas a Bruselas exige acudir a las declaraciones oficiales del tribunal y de la Comisión Europea.",
+    "El llamado coloca a la Unión Europea ante un dilema normativo y estratégico entre la defensa del sistema multilateral de justicia penal internacional y la gestión de su relación bilateral con Washington. La activación o no de mecanismos europeos de bloqueo frente a sanciones extraterritoriales sentará un precedente relevante sobre la autonomía jurídica de la UE y la capacidad operativa de los tribunales internacionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

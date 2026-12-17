@@ -3,9 +3,9 @@
   "slug": "2026-12-16-delcy-rodriguez-amenaza-a-feijoo-por-sus-palabras-sobre-venezuela-no-pon",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Delcy Rodríguez amenaza a Feijóo por sus palabras sobre Venezuela: \"No ponga en riesgo inversiones españolas\"",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Delcy Rodríguez advierte a Feijóo que insistir en las sanciones europeas pone en riesgo inversiones españolas en Venezuela",
+  "event_summary": "La dirigenta venezolana respondió al líder del PP por su postura sobre las sanciones de la UE en plena liberación de presos políticos, según 20minutos y Europa Press.",
+  "informative_summary": "La dirigenta venezolana respondió al líder del PP por su postura sobre las sanciones de la UE en plena liberación de presos políticos, según 20minutos y Europa Press.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Delcy Rodríguez amenaza a Feijóo por sus palabras sobre Venezuela: \"No ponga en riesgo inversiones españolas\"",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T02:36:56Z",
   "published_at": "2026-12-15T02:36:56Z",
-  "updated_at": "2026-12-15T02:36:56Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-2_5416df92-f3b",
+      "event_id": "5416df92-f3b6-5b6f-9b19-1e6e806e08f5",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de 20minutos Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Delcy Rodríguez advirtió a Alberto Núñez Feijóo que no ponga en riesgo las inversiones españolas en Venezuela tras la insistencia del dirigente español en mantener las sanciones, según informan 20minutos Internacional y Europa Press Internacional. De manera paralela, 20minutos reportó el inicio de la liberación de más de mil presos políticos en Venezuela después de que la Unión Europea frenara el levantamiento de sanciones contra Rodríguez.",
+    "Los dos medios españoles coinciden en el núcleo de la advertencia dirigida por Caracas hacia Madrid, aunque 20minutos Internacional enmarca la respuesta dentro del pulso por los indultos y la postura de la Unión Europea, mientras Europa Press Internacional se enfoca en el aviso económico vinculado a las sanciones. Al tratarse de dos redacciones del mismo país, la verificación de eventuales réplicas oficiales del Gobierno español y del servicio exterior europeo complementará el alcance del episodio.",
+    "Vincular el régimen sancionatorio europeo con la seguridad jurídica de inversiones extranjeras expone la interdependencia económica y diplomática entre España, la Unión Europea y Venezuela. Las decisiones que adopten Madrid y Bruselas sobre la continuidad de las sanciones y los pasos efectivos de liberación de detenidos condicionarán el margen de normalización bilateral."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

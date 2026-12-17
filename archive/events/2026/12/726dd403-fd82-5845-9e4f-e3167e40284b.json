@@ -3,9 +3,9 @@
   "slug": "2026-12-16-ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Regresan 500 prisioneros de guerra ucranianos en la primera fase del mayor canje con Rusia",
+  "event_summary": "Medio millar de militares ucranianos volvieron del cautiverio ruso al iniciarse un intercambio por etapas, según reportan Kyiv Independent, Euronews y Africanews.",
+  "informative_summary": "Medio millar de militares ucranianos volvieron del cautiverio ruso al iniciarse un intercambio por etapas, según reportan Kyiv Independent, Euronews y Africanews.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T15:01:44Z",
   "published_at": "2026-12-15T15:01:44Z",
-  "updated_at": "2026-12-15T15:01:44Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_726dd403-fd8",
+      "event_id": "726dd403-fd82-5845-9e4f-e3167e40284b",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, Kyiv Independent, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Quinientos prisioneros de guerra ucranianos regresaron a su país desde cautiverio ruso en el primer día de lo que Kyiv Independent describe como el mayor intercambio de detenidos de toda la guerra, estructurado en varias etapas. Euronews y Africanews difundieron igualmente el retorno de los 500 militares y las escenas de reencuentro tras su liberación.",
+    "La cobertura muestra un contraste claro entre el enfoque operativo de Kyiv Independent, centrado en el carácter escalonado y la magnitud del canje con Rusia, y el encuadre audiovisual compartido por Euronews y Africanews en torno a la llegada de los soldados. Aunque participan redacciones ubicadas en Ucrania, Francia y la República del Congo, la coincidencia literal entre los titulares de Euronews y Africanews indica un material compartido que aconseja contrastar detalles operativos con partes oficiales de ambas partes.",
+    "Más allá del alivio humanitario, la apertura de un canje de múltiples fases confirma que Kiev y Moscú mantienen mecanismos técnicos de interlocución incluso con los frentes activos. Queda por verificar si las etapas sucesivas se cumplen en los plazos previstos y si este canal logra abrir espacio para acuerdos adicionales sobre prisioneros y civiles retenidos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

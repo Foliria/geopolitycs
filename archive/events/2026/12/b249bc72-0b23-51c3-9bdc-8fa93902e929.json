@@ -3,9 +3,9 @@
   "slug": "2026-12-16-carney-joins-brazil-and-mexico-to-take-on-trumps-trade-aggression",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Canadá, Brasil y México buscan profundizar lazos comerciales tras el G20 frente a la presión arancelaria de Trump",
+  "event_summary": "El primer ministro Mark Carney impulsó una aproximación comercial con Brasil y México después de las conversaciones del G20, según CBC World y The Japan Times.",
+  "informative_summary": "El primer ministro Mark Carney impulsó una aproximación comercial con Brasil y México después de las conversaciones del G20, según CBC World y The Japan Times.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T19:35:49Z",
   "published_at": "2026-12-15T19:35:49Z",
-  "updated_at": "2026-12-15T19:35:49Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-2_b249bc72-0b2",
+      "event_id": "b249bc72-0b23-51c3-9bdc-8fa93902e929",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CBC World, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro de Canadá, Mark Carney, acordó junto con Brasil y México profundizar los vínculos comerciales tras las conversaciones mantenidas en el marco del G20, según informan The Japan Times y CBC World. El acercamiento trilateral se presenta como una respuesta coordinada ante lo que la cadena pública canadiense describe como la presión comercial impulsada por Donald Trump.",
+    "El contraste entre ambos medios, editados en Canadá y Japón, muestra diferencias de matiz: CBC World enmarca la iniciativa de Carney como un frente directo frente a la agresividad arancelaria estadounidense, mientras The Japan Times adopta una formulación más diplomática centrada en el fortalecimiento de las relaciones comerciales posteriores al G20. Al provenir de dos países de regiones distintas, ambos reportes confirman el movimiento político, a la espera de conocer acuerdos concretos o calendarios de negociación.",
+    "La convergencia de tres de las mayores economías del continente americano —dos de ellas socias de Estados Unidos en el acuerdo norteamericano y la mayor economía sudamericana— apunta a una búsqueda de diversificación comercial para reducir vulnerabilidades frente a aranceles unilaterales de Washington. El alcance estratégico dependerá de si los acercamientos derivan en rebajas arancelarias, coordinación de cadenas de suministro o posturas conjuntas en foros multilaterales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

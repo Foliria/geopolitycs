@@ -3,9 +3,9 @@
   "slug": "2026-12-16-hi-us-india-trade-deal-live-piema-ne-vi-drima-vi-dilivara-ka-nara-pura",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "US-India Trade Deal LIVE: पीएम ने वी ड्रीम वी डिलीवर का नारा पूरा कर दिखाया... भारत-US ट्रेड डील पर पीयूष गोयल",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos e India firman un acuerdo comercial interino entre anuncios sobre carbón, aranceles e interrogantes sectoriales",
+  "event_summary": "Trump y Modi sellaron un pacto comercial interino valorado en 500.000 millones de dólares en torno al G20, con dudas sobre agricultura y fármacos según BBC Hindi y NDTV.",
+  "informative_summary": "Trump y Modi sellaron un pacto comercial interino valorado en 500.000 millones de dólares en torno al G20, con dudas sobre agricultura y fármacos según BBC Hindi y NDTV.",
   "original_language": "hi",
   "route_to_global": true,
   "original_headline": "US-India Trade Deal LIVE: पीएम ने वी ड्रीम वी डिलीवर का नारा पूरा कर दिखाया... भारत-US ट्रेड डील पर पीयूष गोयल",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-13T15:17:29Z",
   "published_at": "2026-12-13T15:17:29Z",
-  "updated_at": "2026-12-13T15:17:29Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -115,13 +115,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_5abadf74-2ef",
+      "event_id": "5abadf74-2efb-5256-ae0f-fe2893069d9f",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Hindi, NDTV Hindi World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "India y Estados Unidos firmaron un acuerdo comercial interino en el marco de los encuentros bilaterales de Narendra Modi y Donald Trump en Miami, según informan BBC Hindi y NDTV Hindi World. Ambos medios recogen la afirmación de Trump de que India adquirirá de Estados Unidos la mayor parte de su carbón y reducirá aranceles dentro de un marco cifrado en 500.000 millones de dólares, mientras el ministro indio Piyush Goyal y el propio Modi defendieron el pacto como una ventaja competitiva frente a China y Vietnam.",
+    "El contraste entre las dos cabeceras, radicadas en Reino Unido e India, es marcado: NDTV Hindi World sigue el pacto desde el énfasis oficial indio en las oportunidades comerciales y enlaza además la salida inmediata de Modi hacia Bruselas para firmar un tratado de libre comercio con la Unión Europea, mientras BBC Hindi se detiene en las zonas grises del entendimiento y en sus posibles efectos sobre la agricultura y el sector farmacéutico indios.",
+    "La secuencia de acuerdos comerciales simultáneos de Nueva Delhi con Washington y con la Unión Europea refleja una estrategia de diversificación orientada a posicionar a India como polo manufacturero alternativo en las cadenas globales de suministro. Queda por verificar el texto definitivo de las concesiones arancelarias, la implementación efectiva de las compras energéticas anunciadas y las posibles fricciones con sectores agrícolas y farmacéuticos internos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

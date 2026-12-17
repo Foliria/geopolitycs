@@ -3,9 +3,9 @@
   "slug": "2026-12-16-lula-critica-el-uso-de-los-aranceles-como-arma-en-la-cumbre-del-g20",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Lula critica el uso de los aranceles \"como arma\" en la cumbre del G20",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Lula critica en el G20 el uso de aranceles «como arma» y la omisión del cambio climático",
+  "event_summary": "El presidente de Brasil cuestionó las medidas arancelarias coercitivas y la falta de foco climático en la cumbre del G20, según RPP Perú Mundo y El Comercio Mundo.",
+  "informative_summary": "El presidente de Brasil cuestionó las medidas arancelarias coercitivas y la falta de foco climático en la cumbre del G20, según RPP Perú Mundo y El Comercio Mundo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Lula critica el uso de los aranceles \"como arma\" en la cumbre del G20",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T13:19:55Z",
   "published_at": "2026-12-14T13:19:55Z",
-  "updated_at": "2026-12-14T13:19:55Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -119,13 +119,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_1b647717-040",
+      "event_id": "1b647717-0407-51ba-a85c-3387ed8dca89",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Brasil, Luiz Inácio Lula da Silva, criticó durante la cumbre del G20 el uso de los aranceles «como arma», de acuerdo con RPP Perú Mundo, y reprochó que la reunión de mandatarios ignore el cambio climático, según reporta El Comercio Mundo. Sus intervenciones marcaron una línea de contraste directo frente a las prioridades impulsadas en el encuentro celebrado en Estados Unidos.",
+    "Los dos medios peruanos ponen el foco en aristas distintas de la postura brasileña en la cumbre: RPP Perú Mundo destaca la objeción comercial contra el proteccionismo punitivo y El Comercio Mundo subraya el reclamo ambiental. Al tratarse de dos cabeceras del mismo país, la independencia de los despachos respecto a agencias internacionales requiere verificación editorial al contrastarlos con el discurso íntegro del mandatario.",
+    "Las críticas de Brasilia reflejan la fricción entre grandes economías emergentes y el giro comercial y energético de Washington en los foros multilaterales. La posición de Lula anticipa posibles alianzas comerciales y climáticas de Brasil con socios latinoamericanos y europeos para amortiguar impactos arancelarios y sostener la agenda ambiental en futuras negociaciones."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

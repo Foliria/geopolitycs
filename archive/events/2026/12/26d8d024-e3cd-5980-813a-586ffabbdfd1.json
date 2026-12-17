@@ -3,9 +3,9 @@
   "slug": "2026-12-16-russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia amplía su anuncio de alto el fuego festivo en Ucrania para incluir la Navidad del 25 de diciembre",
+  "event_summary": "Moscú confirmó una tregua para las fiestas de Navidad y Año Nuevo y extendió su alcance al 25 de diciembre, según The Moscow Times y Kyiv Independent.",
+  "informative_summary": "Moscú confirmó una tregua para las fiestas de Navidad y Año Nuevo y extendió su alcance al 25 de diciembre, según The Moscow Times y Kyiv Independent.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T13:52:12Z",
   "published_at": "2026-12-14T13:52:12Z",
-  "updated_at": "2026-12-14T13:52:12Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_26d8d024-e3c",
+      "event_id": "26d8d024-e3cd-5980-813a-586ffabbdfd1",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Moscow Times, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia confirmó un alto el fuego para las festividades de Navidad y Año Nuevo en Ucrania y amplió su anuncio para cubrir también el 25 de diciembre, de acuerdo con reportes de The Moscow Times y Kyiv Independent. La medida incorpora así la fecha navideña adoptada oficialmente por Ucrania junto con el periodo de fin de año.",
+    "Los dos medios, con redacciones basadas en Países Bajos y Ucrania, coinciden en el anuncio ruso pero difieren en el matiz del titular: The Moscow Times subraya la ampliación hacia la Navidad del 25 de diciembre, mientras Kyiv Independent destaca la confirmación de Moscú respecto al periodo festivo de Navidad y Año Nuevo. Aunque representan dos entornos editoriales distintos, la verificación independiente sobre el terreno de cualquier pausa real en las hostilidades queda sujeta a evolución operativa.",
+    "Las treguas festivas anunciadas unilateralmente en conflictos prolongados suelen combinar cálculos diplomáticos hacia audiencias externas con pausas tácticas de cumplimiento incierto. El indicador determinante será si los combates y los ataques aéreos disminuyen efectivamente durante las fechas señaladas y si Ucrania adopta una postura recíproca o denuncia violaciones."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

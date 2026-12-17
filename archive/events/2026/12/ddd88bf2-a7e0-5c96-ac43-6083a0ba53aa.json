@@ -3,9 +3,9 @@
   "slug": "2026-12-16-trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-qu",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump anuncia la salida de los misiles rusos en Turquía y autoriza a Ankara a comprar cazas F-35",
+  "event_summary": "Donald Trump afirmó que Turquía acordó desprenderse del armamento antiaéreo ruso y levantó el veto de siete años a los cazas F-35, según EL PAÍS y 20minutos.",
+  "informative_summary": "Donald Trump afirmó que Turquía acordó desprenderse del armamento antiaéreo ruso y levantó el veto de siete años a los cazas F-35, según EL PAÍS y 20minutos.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T13:02:00Z",
   "published_at": "2026-12-15T13:02:00Z",
-  "updated_at": "2026-12-15T13:02:00Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_ddd88bf2-a7e",
+      "event_id": "ddd88bf2-a7e0-5c96-ac43-6083a0ba53aa",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS Internacional, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Estados Unidos, Donald Trump, anunció que Turquía ha aceptado deshacerse de los misiles rusos adquiridos hace una década, según informa EL PAÍS Internacional. De manera complementaria, 20minutos Internacional reporta que el mandatario estadounidense autorizó a Ankara a comprar cazas F-35, poniendo fin a siete años de veto sobre el programa aeronáutico.",
+    "Los dos medios españoles abordan caras distintas de un mismo giro en la cooperación militar bilateral entre Washington y Ankara: EL PAÍS Internacional destaca el compromiso turco sobre el sistema de origen ruso que originó la disputa, mientras 20minutos Internacional subraya el levantamiento de la restricción estadounidense para la adquisición de los F-35. Al tratarse de dos cabeceras del mismo país, la verificación independiente de los términos técnicos y de las confirmaciones oficiales de Ankara y del Congreso estadounidense sigue pendiente.",
+    "De materializarse en acuerdos formales y verificables, la retirada de los sistemas rusos y el retorno de Turquía al ecosistema del F-35 reconfigurarían la interoperabilidad en el flanco sudeste de la OTAN y las relaciones entre Ankara, Washington y Moscú. Quedan abiertos los plazos de transferencia, las condiciones políticas impuestas en Estados Unidos y la reacción diplomática rusa ante el cambio de postura turco."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

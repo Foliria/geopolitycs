@@ -3,9 +3,9 @@
   "slug": "2026-12-16-gipfel-in-miami-ki-und-energie-dominieren-g20-abschluss",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Inteligencia artificial y energía dominan el cierre del G20 en Miami entre críticas europeas a la falta de guion",
+  "event_summary": "La jornada final del G20 priorizó energía, comercio e innovación tecnológica, con elogios de Trump a Merz y dudas sobre resultados según Tagesschau y SRF.",
+  "informative_summary": "La jornada final del G20 priorizó energía, comercio e innovación tecnológica, con elogios de Trump a Merz y dudas sobre resultados según Tagesschau y SRF.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T15:22:07Z",
   "published_at": "2026-12-14T15:22:07Z",
-  "updated_at": "2026-12-14T15:22:07Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
-  "primary_region": "europa-eurasia",
-  "region_label": "Europa y Eurasia",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "europa-eurasia"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-2_ab753d9f-9c9",
+      "event_id": "ab753d9f-9c99-5e63-901d-9451a9ffeac2",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La cumbre del G20 en Miami concluyó con la inteligencia artificial, la energía y la innovación comercial como ejes dominantes de la jornada final, según reporta Tagesschau Ausland. La cadena pública alemana también destacó la participación del canciller Friedrich Merz en los debates sobre tecnología y Ucrania, donde recibió un elogio público de Donald Trump.",
+    "El tono de las dos cadenas públicas de habla alemana ofrece un contraste nítido: mientras Tagesschau Ausland, desde Alemania, sigue la agenda temática del cierre y el papel diplomático de Berlín, la emisora suiza SRF International retrata la reunión en Florida como una puesta en escena vistosa con amplia alfombra roja, pero carente de guion y dirección coordinada. Ambas redacciones pertenecen a países distintos y permiten comparar la lectura política alemana con una mirada más escéptica desde Suiza.",
+    "La priorización de energía e inteligencia artificial por encima de consensos de seguridad colectiva refleja una reorientación de la agenda del G20 bajo la presidencia estadounidense. Queda por observar si los compromisos sectoriales impulsados en Miami derivan en acuerdos técnicos medibles o profundizan la fragmentación regulatoria entre Estados Unidos, Europa y las economías emergentes."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
