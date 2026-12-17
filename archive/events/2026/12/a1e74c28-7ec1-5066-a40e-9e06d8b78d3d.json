@@ -3,9 +3,9 @@
   "slug": "2026-12-16-haiti-lonu-denonce-la-mort-de-pres-de-300-personnes-en-9-jours-dans-une",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La ONU denuncia cerca de 300 muertos en nueve días en Haití mientras mueren tres soldados salvadoreños ante pandillas",
+  "event_summary": "Operaciones contra bandas armadas en Haití dejaron casi 300 fallecidos según la ONU citada por RFI, y tres militares de El Salvador murieron en combates según France 24.",
+  "informative_summary": "Operaciones contra bandas armadas en Haití dejaron casi 300 fallecidos según la ONU citada por RFI, y tres militares de El Salvador murieron en combates según France 24.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T12:18:24Z",
   "published_at": "2026-12-15T12:18:24Z",
-  "updated_at": "2026-12-15T12:18:24Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_a1e74c28-7ec",
+      "event_id": "a1e74c28-7ec1-5066-a40e-9e06d8b78d3d",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Organización de las Naciones Unidas denunció la muerte de cerca de 300 personas en un lapso de nueve días durante una operación de las autoridades haitianas contra las pandillas, informó RFI Français. En paralelo, France 24 Français reportó que tres soldados salvadoreños fallecieron en Haití en un enfrentamiento con bandas armadas.",
+    "Las dos redacciones francófonas de medios públicos franceses aportan piezas distintas sobre el agravamiento de la violencia en el país caribeño: RFI Français recoge la alerta de derechos humanos de Naciones Unidas por el elevado saldo letal de las operaciones recientes, mientras France 24 Français da cuenta del costo humano directo para el contingente internacional procedente de El Salvador. Al proceder ambos despachos de medios franceses, las circunstancias exactas de ambos episodios requieren confirmación con informes oficiales de la ONU y de las autoridades salvadoreñas y haitianas.",
+    "La muerte de efectivos extranjeros junto con el alto número de víctimas denunciado por Naciones Unidas subraya las limitaciones operativas y el riesgo sostenido de la misión de seguridad desplegada en Haití. El deterioro de la situación mantiene abierta la presión sobre la estabilidad del Caribe, los flujos migratorios hacia países vecinos y la voluntad política de los Estados contribuyentes para sostener sus contingentes."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

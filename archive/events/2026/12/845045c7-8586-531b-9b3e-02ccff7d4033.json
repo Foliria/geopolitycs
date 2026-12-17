@@ -3,9 +3,9 @@
   "slug": "2026-12-16-el-parlamento-europeo-entrega-el-premio-sajarov-a-la-libertad-de-concien",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Parlamento Europeo entrega el Premio Sájarov a la libertad de conciencia al Tribunal Penal Internacional",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Parlamento Europeo entrega el Premio Sájarov al Tribunal Penal Internacional ante presiones externas",
+  "event_summary": "La Eurocámara distinguió al TPI por la libertad de conciencia entre denuncias de intentos de silenciar al tribunal, según EL PAÍS y ABC Internacional.",
+  "informative_summary": "La Eurocámara distinguió al TPI por la libertad de conciencia entre denuncias de intentos de silenciar al tribunal, según EL PAÍS y ABC Internacional.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Parlamento Europeo entrega el Premio Sájarov a la libertad de conciencia al Tribunal Penal Internacional",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T14:14:38Z",
   "published_at": "2026-12-15T14:14:38Z",
-  "updated_at": "2026-12-15T14:14:38Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -144,13 +144,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-2_845045c7-858",
+      "event_id": "845045c7-8586-531b-9b3e-02ccff7d4033",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS América, EL PAÍS Internacional, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Parlamento Europeo entregó el Premio Sájarov a la libertad de conciencia al Tribunal Penal Internacional (TPI), de acuerdo con reportes de ABC Internacional y EL PAÍS. Durante la ceremonia recogida por EL PAÍS, se denunció que existen esfuerzos dirigidos a «silenciar al tribunal» en medio de la presión política internacional sobre su labor.",
+    "Las coberturas enlazadas corresponden a dos cabeceras españolas —ABC Internacional y las ediciones América e Internacional de EL PAÍS—, con coincidencia plena sobre el galardón y un mayor énfasis de EL PAÍS en la denuncia pública formulada en el acto. Al tratarse de medios del mismo país, la amplitud de las reacciones institucionales en otros Estados miembros de la UE requiere contraste adicional.",
+    "La concesión del principal premio de derechos humanos de la Eurocámara al TPI funciona como una señal política de respaldo europeo al orden jurídico internacional frente a las amenazas de sanciones estadounidenses contra sus magistrados. Queda abierto si este gesto simbólico se traducirá en medidas concretas de protección financiera y legal por parte de los gobiernos de la Unión Europea."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-16-los-mandatarios-del-g20-llegan-al-club-de-golf-de-trump-en-florida-para",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La cumbre del G20 en Florida cierra con la inteligencia artificial y el comercio en el centro del debate",
+  "event_summary": "Los líderes del G20 se reunieron en el club de golf de Trump en Florida, donde el presidente condicionó regular la IA a que China haga lo mismo, según France 24, El Tiempo y El Comercio.",
+  "informative_summary": "Los líderes del G20 se reunieron en el club de golf de Trump en Florida, donde el presidente condicionó regular la IA a que China haga lo mismo, según France 24, El Tiempo y El Comercio.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T15:36:05Z",
   "published_at": "2026-12-14T15:36:05Z",
-  "updated_at": "2026-12-14T15:36:05Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
-  "primary_region": "indo-pacifico",
-  "region_label": "Indo-Pacífico",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
   "regions": [
-    "indo-pacifico"
+    "norteamerica"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -147,13 +147,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_4a7424bb-7f8",
+      "event_id": "4a7424bb-7f8f-5e93-a58d-bb6d430b8041",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, El Tiempo Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Los mandatarios del G20 se reunieron en el club de golf de Donald Trump en Florida para celebrar su cumbre anual, según El Comercio Mundo, en una edición cuya jornada final estuvo dominada por la inteligencia artificial y el comercio, de acuerdo con France 24 Español. Al cierre del encuentro, Trump dejó abierta la posibilidad de regular la inteligencia artificial, pero solo si China adopta medidas equivalentes, informó El Tiempo Mundo.",
+    "La cobertura reúne tres redacciones de Francia, Colombia y Perú que trazan la secuencia completa de la cita: El Comercio Mundo documentó la llegada de las delegaciones a Florida, France 24 Español siguió el cierre centrado en tecnología y comercio, y El Tiempo Mundo destacó la condición planteada por la Casa Blanca respecto a Pekín. Aunque pertenecen a tres países distintos, el contraste con comunicados oficiales permitirá confirmar el alcance exacto de los compromisos sobre gobernanza tecnológica.",
+    "Supeditar cualquier regulación estadounidense de la inteligencia artificial a una acción recíproca de China vincula directamente las normas tecnológicas globales a la competencia estratégica entre ambas potencias. Este enfoque reduce el margen para estándares multilaterales vinculantes a corto plazo y presiona a la Unión Europea y otras economías a definir cómo compatibilizar sus marcos regulatorios con los de Washington y Pekín."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

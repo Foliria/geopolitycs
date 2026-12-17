@@ -3,9 +3,9 @@
   "slug": "2026-12-16-ru-putin-vydvinul-novoe-uslovie-dlya-zaklyucheniya-mira-vosstanovlenie",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Путин выдвинул новое условие для заключения мира — «восстановление полномочий» Конституционного суда Украины. А как этот суд связан с мирным договором? И при чем тут довоенный конфликт Зеленского с олигархами?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Putin plantea una condición institucional sobre el Tribunal Constitucional ucraniano mientras Merz pide negociar en EAU o Suiza",
+  "event_summary": "El presidente ruso exige restablecer facultades del Tribunal Constitucional de Ucrania para un acuerdo de paz según Meduza, y Alemania insta a dialogar según DW Russian.",
+  "informative_summary": "El presidente ruso exige restablecer facultades del Tribunal Constitucional de Ucrania para un acuerdo de paz según Meduza, y Alemania insta a dialogar según DW Russian.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Путин выдвинул новое условие для заключения мира — «восстановление полномочий» Конституционного суда Украины. А как этот суд связан с мирным договором? И при чем тут довоенный конфликт Зеленского с олигархами?",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T16:22:46Z",
   "published_at": "2026-12-15T16:22:46Z",
-  "updated_at": "2026-12-15T16:22:46Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
   "regions": [
-    "global"
+    "europa-eurasia"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_c980913c-b6b",
+      "event_id": "c980913c-b6b6-5ded-9130-facae2fb7b5f",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente ruso, Vladímir Putin, planteó una nueva condición para firmar un acuerdo de paz con Ucrania: el «restablecimiento de facultades» del Tribunal Constitucional ucraniano, de acuerdo con Meduza Russian. El mismo medio cita además un reporte de Bloomberg según el cual el líder del Kremlin confía en conquistar el Donbás hacia junio de 2027 antes de disponerse a negociar la paz.",
+    "Frente a esas exigencias reportadas desde Letonia por Meduza Russian, DW Russian informa desde Alemania que el canciller Friedrich Merz instó a Rusia a entablar negociaciones con Ucrania en sedes neutrales como Emiratos Árabes Unidos o Suiza. Ambas cabeceras exponen así la distancia entre los términos políticos y temporales atribuidos a Moscú y los intentos europeos por definir un formato de diálogo diplomático.",
+    "La inclusión de demandas sobre el diseño institucional interno de Ucrania apunta a una estrategia negociadora que va más allá de las líneas del frente y busca incidir en la arquitectura jurídica y política de Kiev. Queda abierto si las propuestas de mediación en países terceros logran tracción frente a unos objetivos militares que, de confirmarse el horizonte citado por Bloomberg, prolongarían el conflicto durante más de un año."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

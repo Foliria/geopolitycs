@@ -3,9 +3,9 @@
   "slug": "2026-12-16-trump-tariffs-merely-rerouted-us-dependence-on-china",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump tariffs merely rerouted US dependence on China",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Los aranceles de Trump solo redirigieron la dependencia comercial de EE. UU. respecto a China, según análisis en Asia",
+  "event_summary": "SCMP Asia señala que las tarifas estadounidenses no eliminaron los vínculos con China, mientras Xi Jinping advierte a la UE contra excluir a Pekín de su diversificación, según The Hindu.",
+  "informative_summary": "SCMP Asia señala que las tarifas estadounidenses no eliminaron los vínculos con China, mientras Xi Jinping advierte a la UE contra excluir a Pekín de su diversificación, según The Hindu.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Trump tariffs merely rerouted US dependence on China",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T16:07:58Z",
   "published_at": "2026-12-14T16:07:58Z",
-  "updated_at": "2026-12-14T16:07:58Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_5a451e11-86b",
+      "event_id": "5a451e11-86b4-5fcf-a5ed-79156126944b",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un análisis publicado por SCMP Asia sostiene que la política arancelaria impulsada por Donald Trump no redujo de raíz la dependencia estadounidense frente a China, sino que la redirigió hacia nuevas rutas de suministro. En paralelo, The Hindu International informó que el presidente chino, Xi Jinping, afirmó que los esfuerzos de diversificación comercial de la Unión Europea no deben equivaler a excluir a China.",
+    "Las dos publicaciones asiáticas, radicadas en Hong Kong e India, abordan vertientes distintas pero convergentes de la reconfiguración del comercio global con Pekín. Mientras SCMP Asia evalúa el efecto estructural de los aranceles estadounidenses sobre las cadenas productivas, The Hindu International recoge el mensaje diplomático chino dirigido a las capitales europeas frente a las estrategias de reducción de riesgos.",
+    "El cruce entre las barreras arancelarias de Washington y la diplomacia comercial de Pekín hacia Europa refleja la dificultad de desacoplar cadenas industriales altamente integradas sin trasladar dependencias a terceros países. La evolución de las reglas de origen, las medidas europeas de diversificación y las posibles respuestas arancelarias marcarán el margen de maniobra de exportadores y socios asiáticos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

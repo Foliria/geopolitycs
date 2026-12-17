@@ -3,9 +3,9 @@
   "slug": "2026-12-16-ru-voyna-v-ukraine-na-sammite-g20-zayavleniya-i-otsenki",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Война в Украине на саммите G20: заявления и оценки",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Merz y Meloni critican a Putin en el G20 tras su intervención por videollamada sobre la guerra en Ucrania",
+  "event_summary": "El canciller alemán y la primera ministra italiana respondieron a Putin después de que negara haber invadido Ucrania en el G20, según Meduza, BBC Russian y DW Russian.",
+  "informative_summary": "El canciller alemán y la primera ministra italiana respondieron a Putin después de que negara haber invadido Ucrania en el G20, según Meduza, BBC Russian y DW Russian.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Война в Украине на саммите G20: заявления и оценки",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T00:00:00Z",
   "published_at": "2026-12-15T00:00:00Z",
-  "updated_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -142,13 +142,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_80cf4ce0-41b",
+      "event_id": "80cf4ce0-41b8-501a-bb02-699a3ada3976",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El canciller alemán Friedrich Merz y la primera ministra italiana Giorgia Meloni criticaron con dureza a Vladímir Putin durante la cumbre del G20 después de que el mandatario ruso interviniera por videollamada y afirmara ante los líderes mundiales que no había invadido Ucrania, según reporta Meduza Russian. El mismo medio señala que Putin se desconectó inmediatamente tras su discurso, aunque el Kremlin aseguró que continuó escuchando la sesión.",
+    "La cobertura en lengua rusa reúne tres medios radicados en Letonia, Reino Unido y Alemania con enfoques complementarios: Meduza Russian detalla el choque entre los líderes europeos y el mandatario ruso junto con la versión del Kremlin, BBC Russian analiza el alcance y las reacciones al discurso de Putin, y DW Russian compila las declaraciones y valoraciones sobre la guerra en Ucrania surgidas en la cumbre. La convergencia de cabeceras de distintos países refuerza la relevancia del episodio, pendiente de contrastar con las actas oficiales de la reunión.",
+    "La intervención remota de Putin en un foro presidido por Estados Unidos y la réplica directa de Alemania e Italia evidencian la fractura abierta entre los aliados europeos y el enfoque del Kremlin sobre la responsabilidad del conflicto. Queda por observar cómo incide este pulso diplomático en la cohesión europea y en las iniciativas de negociación impulsadas desde Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
