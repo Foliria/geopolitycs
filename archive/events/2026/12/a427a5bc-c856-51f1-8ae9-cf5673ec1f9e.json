@@ -3,9 +3,9 @@
   "slug": "2026-12-17-eu-formalises-22nd-sanctions-package-against-russia-as-zelenskyy-visits",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Unión Europea formaliza su 22.º paquete de sanciones contra Rusia durante la visita de Zelenski a Bruselas",
+  "event_summary": "El bloque comunitario aprobó una vigésima segunda ronda de medidas punitivas contra Moscú coincidiendo con la presencia del presidente ucraniano, según The Guardian y The Moscow Times.",
+  "informative_summary": "El bloque comunitario aprobó una vigésima segunda ronda de medidas punitivas contra Moscú coincidiendo con la presencia del presidente ucraniano, según The Guardian y The Moscow Times.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T12:09:21Z",
   "published_at": "2026-12-17T12:09:21Z",
-  "updated_at": "2026-12-17T12:09:21Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_a427a5bc-c85",
+      "event_id": "a427a5bc-c856-51f1-8ae9-cf5673ec1f9e",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Guardian World, The Moscow Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Unión Europea formalizó la adopción de su 22.º paquete de sanciones contra Rusia coincidiendo con la visita del presidente ucraniano Volodímir Zelenski a Bruselas, según reportan The Guardian World y The Moscow Times. La medida consolida una nueva ronda de presión económica y política del bloque comunitario sobre Moscú.",
+    "Los dos medios, editados desde Reino Unido y Países Bajos, convergen en la adopción formal del paquete: The Guardian World enmarca el anuncio en la cobertura en directo de la jornada diplomática de Zelenski en Bruselas, mientras The Moscow Times destaca directamente la aprobación del vigésimo segundo bloque sancionatorio contra Rusia. El alcance sectorial específico se confirmará en la publicación del Diario Oficial de la Unión Europea.",
+    "La aprobación de una nueva ronda sancionatoria en presencia de Zelenski envía una señal de continuidad en la estrategia europea de desgaste económico contra el esfuerzo bélico ruso, incluso en medio de desacuerdos transatlánticos sobre la negociación con el Kremlin. La eficacia real del paquete dependerá del grado de cumplimiento y del control sobre la triangulación comercial a través de terceros países."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

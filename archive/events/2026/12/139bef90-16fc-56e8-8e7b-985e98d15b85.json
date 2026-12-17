@@ -3,9 +3,9 @@
   "slug": "2026-12-17-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El crimen transnacional y las rentas ilícitas impulsan dinámicas de guerra híbrida en América Latina, según análisis en prensa francesa",
+  "event_summary": "Reportajes de RFI Español y France 24 Español examinan cómo las redes criminales y sus rentas operan como herramienta de guerra híbrida en la región latinoamericana.",
+  "informative_summary": "Reportajes de RFI Español y France 24 Español examinan cómo las redes criminales y sus rentas operan como herramienta de guerra híbrida en la región latinoamericana.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T14:43:25Z",
   "published_at": "2026-12-16T14:43:25Z",
-  "updated_at": "2026-12-16T14:43:25Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -120,13 +120,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_139bef90-16f",
+      "event_id": "139bef90-16fc-56e8-8e7b-985e98d15b85",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, RFI Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las redes de crimen transnacional y las rentas criminales operan como un vector central de guerra híbrida en América Latina, según análisis difundidos por RFI Español y France 24 Español. Ambos espacios periodísticos abordan cómo las estructuras ilícitas desbordan la seguridad pública convencional y erosionan capacidades estatales en la región.",
+    "Los reportes provienen de dos medios públicos franceses en español —RFI Español y France 24 Español—, que abordan el mismo fenómeno desde formatos de artículo, programa radiofónico y vídeo analítico. Al pertenecer al mismo grupo mediático público francés, la coincidencia refleja una agenda temática compartida que conviene complementar con informes de organismos regionales de seguridad y centros de investigación latinoamericanos.",
+    "La convergencia entre economías ilegales, control territorial no estatal e injerencias externas convierte al crimen organizado transnacional en un asunto de seguridad internacional que afecta fronteras, rutas comerciales y estabilidad institucional en varios países latinoamericanos. El grado de cooperación judicial, financiera y fronteriza entre Estados determinará la eficacia de las respuestas regionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

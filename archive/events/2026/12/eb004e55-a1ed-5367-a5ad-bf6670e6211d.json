@@ -3,9 +3,9 @@
   "slug": "2026-12-17-conclusiones-del-g20-la-ansiedad-por-la-ia-el-regreso-virtual-de-putin-y",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Conclusiones del G20: la ansiedad por la IA, el regreso virtual de Putin y la diplomacia de Trump con Xi Jinping",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Balance del G20: rechazo a una regulación global de la IA, pulso comercial con Trump y diplomacia con Xi Jinping",
+  "event_summary": "La Vanguardia e Infobae sintetizan el cierre del G20 en torno al freno a normas globales de IA, el bloque crítico hacia Trump, el retorno virtual de Putin y el acercamiento a Xi.",
+  "informative_summary": "La Vanguardia e Infobae sintetizan el cierre del G20 en torno al freno a normas globales de IA, el bloque crítico hacia Trump, el retorno virtual de Putin y el acercamiento a Xi.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Conclusiones del G20: la ansiedad por la IA, el regreso virtual de Putin y la diplomacia de Trump con Xi Jinping",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T05:45:05Z",
   "published_at": "2026-12-16T05:45:05Z",
-  "updated_at": "2026-12-16T05:45:05Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
-  "primary_region": "indo-pacifico",
-  "region_label": "Indo-Pacífico",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "indo-pacifico"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_eb004e55-a1e",
+      "event_id": "eb004e55-a1ed-5367-a5ad-bf6670e6211d",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El cierre de la cumbre del G20 dejó como ejes principales la resistencia a establecer una regulación global de la inteligencia artificial, la articulación de un bloque crítico hacia las medidas de Donald Trump, el regreso por videollamada de Vladímir Putin y la diplomacia bilateral de Trump con Xi Jinping, según resumen La Vanguardia Internacional e Infobae Mundo.",
+    "Los dos diarios en español, publicados en España y Argentina, ofrecen lecturas convergentes pero con acentos propios: La Vanguardia Internacional subraya el rechazo a normas globales de IA y la formación de un bloque contrario a la agenda comercial de Trump en su club de golf, mientras Infobae Mundo destaca la inquietud por la inteligencia artificial y el peso de los contactos entre Washington y Pekín.",
+    "Las conclusiones de la cita confirman la transición del G20 desde un foro de coordinación normativa hacia un escenario de negociación bilateral y equilibrios fluidos entre bloques. Queda abierto si las economías intermedias que expresaron reservas frente a Washington logran sostener una coordinación comercial y tecnológica estable tras la cumbre."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

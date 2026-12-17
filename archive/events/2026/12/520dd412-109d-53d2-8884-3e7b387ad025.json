@@ -2,7 +2,7 @@
   "event_id": "520dd412-109d-53d2-8884-3e7b387ad025",
   "slug": "2026-12-17-ivan-utenkov-a-pro-war-blogger-who-runs-a-moscow-flower-shop-chain-and-a",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Ivan Utenkov, a pro-war blogger who runs a Moscow flower-shop chain and a charity for Russian troops, is detained on suspicion of large-scale fraud",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T19:12:26Z",
   "published_at": "2026-12-16T19:12:26Z",
-  "updated_at": "2026-12-16T19:12:26Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -115,7 +115,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_520dd412-109",
+      "event_id": "520dd412-109d-53d2-8884-3e7b387ad025",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Proceso penal interno en Moscú por presunto fraude contra un bloguero propietario de una cadena de floristerías puesto bajo arresto domiciliario, sin proyección diplomática ni estratégica internacional (Regla Cero).",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de The Moscow Times, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

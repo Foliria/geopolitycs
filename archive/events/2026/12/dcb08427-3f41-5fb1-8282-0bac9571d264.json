@@ -3,9 +3,9 @@
   "slug": "2026-12-17-g20-summit-ends-with-leaders-divided-on-climate-trade-and-ai-regulation",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "G20 summit ends with leaders divided on climate, trade, and AI regulation",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La cumbre del G20 cierra con los líderes divididos en clima, comercio y regulación de la inteligencia artificial",
+  "event_summary": "El encuentro concluyó sin consensos de fondo sobre cambio climático, reglas comerciales y gobernanza de la IA, tras abrir marcado también por Ucrania, según AP y Africanews.",
+  "informative_summary": "El encuentro concluyó sin consensos de fondo sobre cambio climático, reglas comerciales y gobernanza de la IA, tras abrir marcado también por Ucrania, según AP y Africanews.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "G20 summit ends with leaders divided on climate, trade, and AI regulation",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-15T07:59:00Z",
   "published_at": "2026-12-15T07:59:00Z",
-  "updated_at": "2026-12-15T07:59:00Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
-  "primary_region": "europa-eurasia",
-  "region_label": "Europa y Eurasia",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "europa-eurasia"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_dcb08427-3f4",
+      "event_id": "dcb08427-3f41-5fb1-8282-0bac9571d264",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La cumbre del G20 finalizó con divisiones abiertas entre los jefes de Estado y de Gobierno en torno al cambio climático, el comercio internacional y la regulación de la inteligencia artificial, según informa Africanews. Ya desde la jornada de apertura, Associated Press World había señalado las fracturas entre los mandatarios respecto a gobernanza de la IA, comercio y la guerra en Ucrania.",
+    "La cobertura enlaza una agencia estadounidense y un medio paneuropeo-africano radicado en la República del Congo que trazan el arco completo de la cita: Associated Press World documentó las discrepancias iniciales al arrancar las sesiones, mientras Africanews sintetizó el cierre sin convergencia en los principales expedientes económicos y tecnológicos. El contraste con los documentos finales permite medir el alcance limitado de los acuerdos multilaterales logrados.",
+    "La persistencia de desacuerdos estructurales en clima, comercio e inteligencia artificial muestra los límites actuales del G20 para fijar normas comunes ante la competencia entre grandes potencias y las prioridades divergentes del Sur Global. Este estancamiento favorece la fragmentación en acuerdos bilaterales y regionales que redefinen estándares comerciales y tecnológicos fuera del consenso multilateral."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

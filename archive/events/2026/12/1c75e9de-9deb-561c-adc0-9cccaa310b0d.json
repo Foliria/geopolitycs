@@ -3,9 +3,9 @@
   "slug": "2026-12-17-consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dop",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Consiglio di sicurezza ONU: nessun accordo sul successore di Guterres dopo 11 votazioni",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Consejo de Seguridad de la ONU sigue sin acuerdo tras 11 votaciones y se perfila un secretario general interino",
+  "event_summary": "El bloqueo por vetos en el Consejo de Seguridad impide elegir al sucesor de António Guterres y apunta a un interinato inédito en 65 años, según Euronews Italiano y La Repubblica.",
+  "informative_summary": "El bloqueo por vetos en el Consejo de Seguridad impide elegir al sucesor de António Guterres y apunta a un interinato inédito en 65 años, según Euronews Italiano y La Repubblica.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Consiglio di sicurezza ONU: nessun accordo sul successore di Guterres dopo 11 votazioni",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T20:50:56Z",
   "published_at": "2026-12-16T20:50:56Z",
-  "updated_at": "2026-12-16T20:50:56Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_1c75e9de-9de",
+      "event_id": "1c75e9de-9deb-561c-adc0-9cccaa310b0d",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Consejo de Seguridad de las Naciones Unidas no logró consensuar al sucesor del secretario general António Guterres tras once rondas de votación, según informa Euronews Italiano. De acuerdo con La Repubblica Esteri, los vetos cruzados empujan a la organización hacia el nombramiento de un secretario general interino, una situación que no se registraba desde hace 65 años.",
+    "Las dos cabeceras en lengua italiana, radicadas en Francia e Italia, se complementan con precisión: Euronews Italiano aporta el dato concreto de las once votaciones fallidas en el Consejo de Seguridad, mientras La Repubblica Esteri destaca el alcance institucional del bloqueo y la perspectiva del interinato. La confirmación oficial del procedimiento y de posibles candidatos de compromiso dependerá de las próximas sesiones en Nueva York.",
+    "La incapacidad de los miembros permanentes del Consejo de Seguridad para acordar la jefatura de la ONU evidencia la parálisis del multilateralismo en un periodo de guerras abiertas y rivalidad entre grandes potencias. Un mandato interino limitaría el margen político de la Secretaría General para mediar en crisis activas y gestionar reformas presupuestarias y operativas de la organización."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

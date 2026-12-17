@@ -3,9 +3,9 @@
   "slug": "2026-12-17-russia-ucraina-primo-maxi-scambio-di-prigionieri-liberati-500-per-parte",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Russia-Ucraina, primo maxi scambio di prigionieri: liberati 500 per parte, accordo per 3.404",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia y Ucrania completan la primera fase de un canje de 3.404 prisioneros mientras Zelenski acusa a Trump de alinearse con Moscú",
+  "event_summary": "Quinientos prisioneros por bando fueron liberados según Euronews Italiano, mientras ANSA recoge el elogio de Trump y la denuncia de Zelenski con respaldo europeo.",
+  "informative_summary": "Quinientos prisioneros por bando fueron liberados según Euronews Italiano, mientras ANSA recoge el elogio de Trump y la denuncia de Zelenski con respaldo europeo.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Russia-Ucraina, primo maxi scambio di prigionieri: liberati 500 per parte, accordo per 3.404",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T11:20:02Z",
   "published_at": "2026-12-16T11:20:02Z",
-  "updated_at": "2026-12-16T11:20:02Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_65ddadd3-01d",
+      "event_id": "65ddadd3-01dd-5a4f-9bf2-fa9500c366a0",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia y Ucrania ejecutaron la primera etapa de un gran intercambio de prisioneros con la liberación de 500 personas por cada parte dentro de un acuerdo total que contempla a 3.404 detenidos, informó Euronews Italiano. Según ANSA Mondo, Donald Trump calificó el canje como «un día bellísimo» para ambos países, mientras Volodímir Zelenski denunció que el presidente estadounidense «ya está con Moscú» y que su actuación «no es una mediación», al tiempo que la Unión Europea cerró filas en torno a Kiev.",
+    "Las dos redacciones en italiano, con base en Francia e Italia, ensamblan el plano humanitario y el choque político: Euronews Italiano aporta las cifras de la primera entrega y del pacto global de prisioneros, mientras ANSA Mondo documenta el enfrentamiento retórico entre Kiev y la Casa Blanca y el respaldo de Bruselas. La verificación de las fases restantes del intercambio seguirá dependiendo de los partes oficiales de ambas partes.",
+    "La contradicción entre un canje masivo celebrado por Washington y la desconfianza abierta de Zelenski hacia el papel mediador estadounidense revela el deterioro de la relación bilateral Kiev–Washington. En ese escenario, el respaldo político y financiero de la Unión Europea se vuelve un contrapeso decisivo para la capacidad negociadora ucraniana."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

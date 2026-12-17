@@ -2,7 +2,7 @@
   "event_id": "cadb2fe9-16d1-596e-b171-6001fa53ff41",
   "slug": "2026-12-17-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T05:38:47Z",
   "published_at": "2026-12-17T05:38:47Z",
-  "updated_at": "2026-12-17T05:38:47Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -135,7 +135,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_cadb2fe9-16d",
+      "event_id": "cadb2fe9-16d1-596e-b171-6001fa53ff41",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado editorial en alemán del mismo día y con las mismas fuentes públicas (Tagesschau y SRF) respecto a 2026-12-17-us-reprasentantenhaus-uberstimmt-trumps-veto-bei-epstein-gesetz, que recoge ya el desenlace posterior de la votación.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

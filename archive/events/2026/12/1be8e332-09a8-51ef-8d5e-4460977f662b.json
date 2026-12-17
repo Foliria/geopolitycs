@@ -3,9 +3,9 @@
   "slug": "2026-12-17-etats-unis-le-congres-sapprete-a-riposter-apres-le-veto-de-donald-trump",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "États-Unis: le Congrès s'apprête à riposter après le veto de Donald Trump à une loi sur les dossiers Epstein",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Medios franceses siguen el pulso entre Trump y el Congreso de EE. UU. tras el veto a la ley sobre los archivos Epstein",
+  "event_summary": "Donald Trump prometió vetar «una y otra vez» la divulgación de documentos Epstein mientras el Congreso preparaba su réplica legislativa, según France 24, RFI y Le Monde.",
+  "informative_summary": "Donald Trump prometió vetar «una y otra vez» la divulgación de documentos Epstein mientras el Congreso preparaba su réplica legislativa, según France 24, RFI y Le Monde.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "États-Unis: le Congrès s'apprête à riposter après le veto de Donald Trump à une loi sur les dossiers Epstein",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T15:00:49Z",
   "published_at": "2026-12-17T15:00:49Z",
-  "updated_at": "2026-12-17T15:00:49Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
   "regions": [
-    "global"
+    "norteamerica"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -135,13 +135,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_1be8e332-09a",
+      "event_id": "1be8e332-09a8-51ef-8d5e-4460977f662b",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El bloqueo impuesto por Donald Trump a una ley que exige publicar nuevos documentos sobre el caso Epstein desató una respuesta inmediata en el Congreso estadounidense, según informan France 24 Français, RFI Français y Le Monde International. El diario francés recoge además la advertencia del presidente de que opondrá su veto «una y otra vez» a iniciativas orientadas a ampliar la transparencia sobre esos expedientes.",
+    "Las tres cabeceras radicadas en Francia describen fases sucesivas de la confrontación en Washington: France 24 Français da cuenta del bloqueo presidencial, RFI Français subraya la preparación de la réplica parlamentaria y Le Monde International destaca el tono desafiante de la Casa Blanca. Al tratarse de tres medios del mismo país, su enfoque refleja la lectura europea del choque institucional estadounidense, complementada por la votación posterior de la Cámara Baja.",
+    "La confrontación abierta entre el Ejecutivo y las cámaras legislativas en Estados Unidos cobra relevancia internacional porque pone a prueba la gobernabilidad interna de la principal potencia occidental y el respaldo bipartidista en el Capitolio. El grado de erosión política derivado de este pulso puede condicionar el margen de maniobra de la Casa Blanca en negociaciones comerciales, presupuestarias y de seguridad exterior."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

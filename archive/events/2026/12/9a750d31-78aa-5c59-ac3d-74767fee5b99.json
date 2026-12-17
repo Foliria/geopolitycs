@@ -3,9 +3,9 @@
   "slug": "2026-12-17-ex-us-marine-duggan-extradited-from-australia-to-face-chinese-training-c",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Ex-US Marine Duggan extradited from Australia to face Chinese training charges",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Australia extradita a Estados Unidos al exmarine Daniel Duggan por presunta instrucción a pilotos militares chinos",
+  "event_summary": "El exinfante de marina estadounidense fue entregado por Canberra a Washington para afrontar cargos vinculados al entrenamiento de aviadores en China, según CNN y SCMP Asia.",
+  "informative_summary": "El exinfante de marina estadounidense fue entregado por Canberra a Washington para afrontar cargos vinculados al entrenamiento de aviadores en China, según CNN y SCMP Asia.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Ex-US Marine Duggan extradited from Australia to face Chinese training charges",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T05:26:18Z",
   "published_at": "2026-12-17T05:26:18Z",
-  "updated_at": "2026-12-17T05:26:18Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_9a750d31-78a",
+      "event_id": "9a750d31-78aa-5c59-ac3d-74767fee5b99",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CNN World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El exinfante de marina estadounidense Daniel Duggan fue extraditado desde Australia hacia Estados Unidos para responder ante la justicia por acusaciones de haber entrenado a pilotos militares chinos, según informan CNN World y SCMP Asia. Ambos medios confirman el traslado del exmilitar desde territorio australiano bajo requerimiento de las autoridades estadounidenses.",
+    "Las dos redacciones, con base en Estados Unidos y Hong Kong, coinciden en el núcleo del procedimiento judicial y bilateral: CNN World identifica a Duggan y precisa la acusación por adiestramiento a pilotos militares chinos, mientras SCMP Asia destaca la ejecución de la extradición desde Australia hacia Estados Unidos. La evolución de los cargos formales y los argumentos de la defensa se conocerán en la fase judicial en territorio estadounidense.",
+    "La extradición reafirma la estrecha cooperación judicial y de seguridad entre Australia y Estados Unidos —socios en AUKUS y en la red de inteligencia Cinco Ojos— para frenar la transferencia de doctrina militar occidental hacia China. El caso sienta además un precedente disuasorio para antiguos militares occidentales contratados por terceros países en ámbitos sensibles de defensa aérea."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

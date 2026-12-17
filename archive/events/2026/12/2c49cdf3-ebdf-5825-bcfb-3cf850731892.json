@@ -3,9 +3,9 @@
   "slug": "2026-12-17-la-retirada-del-veto-de-hungria-despeja-el-camino-de-ucrania-para-ingres",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La retirada del veto de Hungría despeja el camino de Ucrania para ingresar en la UE",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La retirada del veto de Hungría despeja la ruta de adhesión de Ucrania a la UE durante la visita de Zelenski a Bruselas",
+  "event_summary": "Budapest levantó su bloqueo al ingreso comunitario de Kiev, mientras Zelenski recibió nuevos fondos en la UE y Rutte celebró las treguas navideñas en la OTAN, según prensa española.",
+  "informative_summary": "Budapest levantó su bloqueo al ingreso comunitario de Kiev, mientras Zelenski recibió nuevos fondos en la UE y Rutte celebró las treguas navideñas en la OTAN, según prensa española.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La retirada del veto de Hungría despeja el camino de Ucrania para ingresar en la UE",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T12:05:30Z",
   "published_at": "2026-12-17T12:05:30Z",
-  "updated_at": "2026-12-17T12:05:30Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -146,13 +146,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_2c49cdf3-ebd",
+      "event_id": "2c49cdf3-ebdf-5825-bcfb-3cf850731892",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ABC Internacional, 20minutos Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La retirada del veto de Hungría despejó el camino para el proceso de ingreso de Ucrania en la Unión Europea, informó ABC Internacional, en una jornada en Bruselas en la que Volodímir Zelenski obtuvo respaldo político, más recursos financieros y avances hacia la adhesión, según 20minutos Internacional. En el mismo desplazamiento, el secretario general de la OTAN, Mark Rutte, celebró los altos el fuego navideños previstos en Ucrania tras reunirse con el mandatario ucraniano, reportó Europa Press Internacional.",
+    "Las tres cabeceras españolas ofrecen una panorámica complementaria de la visita de Zelenski a las instituciones europeas y atlánticas: ABC Internacional destaca el levantamiento del obstáculo húngaro, 20minutos Internacional encuadra el respaldo comunitario como respuesta tras la intervención de Putin en el G20, y Europa Press Internacional recoge la reunión en la sede de la OTAN. Al compartir España como país de publicación, los detalles jurídicos del desbloqueo húngaro deberán confirmarse en las conclusiones del Consejo Europeo.",
+    "El giro de Budapest elimina uno de los principales frenos políticos dentro de la Unión Europea para abrir y consolidar capítulos de adhesión con Ucrania, reforzando la cohesión comunitaria frente a Moscú. Quedan abiertas las condiciones pactadas con Hungría para levantar el veto y el calendario efectivo de reformas que deberá completar Kiev en medio del conflicto."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

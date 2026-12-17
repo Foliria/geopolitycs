@@ -3,9 +3,9 @@
   "slug": "2026-12-17-ko-teureompeu-epseutin-pail-chugagonggae-beopane-geobugwon-haengsa",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "트럼프, '엡스틴 파일' 추가공개 법안에 거부권 행사",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Prensa coreana destaca el veto de última hora de Trump a la ley de divulgación de archivos Epstein",
+  "event_summary": "BBC Korean y la agencia surcoreana Yonhap reportaron que Donald Trump ejerció su veto minutos antes del plazo límite contra la norma aprobada por el Congreso.",
+  "informative_summary": "BBC Korean y la agencia surcoreana Yonhap reportaron que Donald Trump ejerció su veto minutos antes del plazo límite contra la norma aprobada por el Congreso.",
   "original_language": "ko",
   "route_to_global": true,
   "original_headline": "트럼프, '엡스틴 파일' 추가공개 법안에 거부권 행사",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T06:40:29Z",
   "published_at": "2026-12-17T06:40:29Z",
-  "updated_at": "2026-12-17T06:40:29Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_85e1d4d7-604",
+      "event_id": "85e1d4d7-604e-5a6a-88b9-460ba3c6cf1c",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Estados Unidos, Donald Trump, ejerció su poder de veto contra el proyecto de ley que ordenaba divulgar archivos adicionales del caso Epstein pocos minutos antes de que expirara el plazo legal, según informan BBC Korean y Yonhap World KO. Ambos medios destacaron el episodio en su cobertura internacional sobre la política de Washington.",
+    "Las dos redacciones en lengua coreana, con sede en Reino Unido y Corea del Sur, coinciden en el hecho central, añadiendo BBC Korean el detalle temporal de que la decisión se produjo minutos antes del cierre del plazo. Al reflejar el momento previo a la réplica de la Cámara de Representantes, su lectura se complementa con los despachos posteriores sobre la anulación parlamentaria del veto.",
+    "El seguimiento inmediato desde Seúl y el servicio coreano de la BBC responde a la atención constante de los aliados asiáticos ante cualquier crisis institucional en Washington que pueda absorber capital político de la Casa Blanca. El desenlace legislativo en el Senado determinará el alcance del desgaste interno del Ejecutivo estadounidense mientras gestiona compromisos de seguridad y comercio en el Indo-Pacífico."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

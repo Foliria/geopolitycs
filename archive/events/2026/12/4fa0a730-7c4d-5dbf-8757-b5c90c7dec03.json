@@ -3,9 +3,9 @@
   "slug": "2026-12-17-can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El plan de Burnham en Reino Unido combina la abolición de la Cámara de los Lores con una estrategia de diez años apoyada en IA",
+  "event_summary": "CBC World y Al Jazeera destacan la propuesta de sustituir la Cámara de los Lores por un Senado electo, mientras SCMP Asia evalúa el plan británico a diez años basado en inteligencia artificial.",
+  "informative_summary": "CBC World y Al Jazeera destacan la propuesta de sustituir la Cámara de los Lores por un Senado electo, mientras SCMP Asia evalúa el plan británico a diez años basado en inteligencia artificial.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T12:08:20Z",
   "published_at": "2026-12-17T12:08:20Z",
-  "updated_at": "2026-12-17T12:08:20Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -143,13 +143,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_4fa0a730-7c4",
+      "event_id": "4fa0a730-7c4d-5dbf-8757-b5c90c7dec03",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CBC World, SCMP Asia, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro británico, Andy Burnham, anunció un plan para abolir la Cámara de los Lores —institución no electa con 700 años de historia— y sustituirla por un Senado elegido por votación, según informan CBC World y Al Jazeera. En paralelo, SCMP Asia examina si el plan decenal impulsado por Burnham con fuerte apoyo en inteligencia artificial logrará realmente reencauzar la economía y el Estado británico.",
+    "La cobertura reúne tres medios de regiones distintas —Canadá, Hong Kong y Catar— con ángulos complementarios: CBC World y Al Jazeera se concentran en la reforma constitucional del Parlamento en Westminster, mientras SCMP Asia analiza el pilar tecnológico y de productividad a diez años. La viabilidad de ambos ejes quedará sujeta a las mayorías parlamentarias y a la ejecución presupuestaria en Londres.",
+    "La apuesta británica por modernizar sus instituciones y reposicionar su competitividad mediante inteligencia artificial incide en el atractivo de Reino Unido frente a la Unión Europea, Estados Unidos y los centros tecnológicos de Asia. El éxito o estancamiento de esta agenda condicionará el peso económico y diplomático británico durante la próxima década."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

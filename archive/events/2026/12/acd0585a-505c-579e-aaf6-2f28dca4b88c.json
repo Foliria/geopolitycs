@@ -3,9 +3,9 @@
   "slug": "2026-12-17-el-senado-filipino-destituye-a-sara-duterte-como-vicepresidenta-y-la-inh",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Senado filipino destituye a Sara Duterte como vicepresidenta y la inhabilita para cargos públicos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Senado de Filipinas destituye a Sara Duterte y la inhabilita para las elecciones presidenciales de 2028",
+  "event_summary": "La Cámara Alta filipina apartó a la vicepresidenta Sara Duterte y le impidió ejercer cargos públicos o competir en 2028, según CNN en Español, EL PAÍS y Europa Press.",
+  "informative_summary": "La Cámara Alta filipina apartó a la vicepresidenta Sara Duterte y le impidió ejercer cargos públicos o competir en 2028, según CNN en Español, EL PAÍS y Europa Press.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Senado filipino destituye a Sara Duterte como vicepresidenta y la inhabilita para cargos públicos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T10:49:44Z",
   "published_at": "2026-12-17T10:49:44Z",
-  "updated_at": "2026-12-17T10:49:44Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -167,13 +167,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_acd0585a-505",
+      "event_id": "acd0585a-505c-579e-aaf6-2f28dca4b88c",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CNN en Español, EL PAÍS América, EL PAÍS Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Senado de Filipinas destituyó a Sara Duterte como vicepresidenta del país y la inhabilitó para ejercer cargos públicos, cerrándole la posibilidad de postularse a la presidencia en las elecciones de 2028, según informan EL PAÍS, Europa Press Internacional y CNN en Español. La decisión parlamentaria culmina una intensa crisis política en la cúspide del Ejecutivo filipino.",
+    "La coincidencia entre redacciones de Estados Unidos y España refuerza los dos efectos centrales de la resolución: la remoción inmediata de la vicepresidencia y la inhabilitación política con miras a 2028, precisada por EL PAÍS y CNN en Español. La revisión del fallo del Senado y de eventuales recursos judiciales ante el Tribunal Supremo filipino permitirá verificar si la sanción queda en firme.",
+    "La destitución e inhabilitación de Sara Duterte altera el equilibrio político interno de Filipinas, un país clave para la seguridad marítima en el mar de China Meridional y las alianzas de defensa de Estados Unidos en el Sudeste Asiático. El reacomodo de las dinastías políticas en Manila repercutirá en la orientación diplomática filipina entre Washington y Pekín de cara al ciclo electoral de 2028."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-17-la-camara-de-representantes-anula-el-veto-de-trump-y-deja-en-manos-del-s",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La Cámara de Representantes anula el veto de Trump y deja en manos del Senado la nueva desclasificación sobre Epstein",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Cámara de Representantes anula el veto de Trump a la ley sobre los archivos Epstein y traslada la decisión al Senado",
+  "event_summary": "Tras el veto presidencial dictado minutos antes del plazo límite, la Cámara Baja anuló el bloqueo de Trump y remitió la votación definitiva al Senado, según France 24, RFI, El Espectador y Europa Press.",
+  "informative_summary": "Tras el veto presidencial dictado minutos antes del plazo límite, la Cámara Baja anuló el bloqueo de Trump y remitió la votación definitiva al Senado, según France 24, RFI, El Espectador y Europa Press.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La Cámara de Representantes anula el veto de Trump y deja en manos del Senado la nueva desclasificación sobre Epstein",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T07:28:20Z",
   "published_at": "2026-12-17T07:28:20Z",
-  "updated_at": "2026-12-17T07:28:20Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -166,13 +166,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_1cb9b461-b26",
+      "event_id": "1cb9b461-b26f-5f8a-abb8-69a723887b0f",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, El Espectador Mundo, RFI Español, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Cámara de Representantes de Estados Unidos anuló el veto que el presidente Donald Trump había impuesto minutos antes de vencer el plazo legal contra el proyecto de ley para desclasificar nuevos archivos del caso Epstein, dejando la decisión final en manos del Senado, según informan France 24 Español y Europa Press Internacional. Horas antes, RFI Español y El Espectador Mundo habían reportado el veto presidencial justo antes de que la norma entrara en vigor.",
+    "Los cuatro medios, radicados en Francia, España y Colombia, reconstruyen la secuencia completa de la pugna entre el Ejecutivo y el Legislativo en Washington: RFI Español y El Espectador Mundo cubren el bloqueo de última hora de la Casa Blanca, mientras France 24 Español y Europa Press Internacional recogen la rápida respuesta de la Cámara Baja anulando el veto. La aprobación definitiva sigue supeditada a la mayoría calificada en el Senado estadounidense.",
+    "La capacidad del Congreso estadounidense para revertir un veto presidencial en una cuestión de alta exposición política ofrece a los socios y rivales internacionales una señal relevante sobre los contrapesos internos en Washington. Este equilibrio de poder interno puede repercutir en la capacidad de la Casa Blanca para sostener unilateralmente decisiones sensibles en política exterior, sanciones y comercio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

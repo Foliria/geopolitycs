@@ -3,9 +3,9 @@
   "slug": "2026-12-17-il-cardinale-pizzaballa-e-entrato-a-gaza-domenica-celebrera-la-messa-di",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Il cardinale Pizzaballa è entrato a Gaza. Domenica celebrerà la messa di Natale nella Striscia",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El cardenal Pizzaballa entra en la Franja de Gaza para celebrar la misa de Navidad",
+  "event_summary": "El patriarca latino de Jerusalén accedió a Gaza antes de las celebraciones navideñas de este domingo, según informan ANSA Mondo y La Repubblica Esteri.",
+  "informative_summary": "El patriarca latino de Jerusalén accedió a Gaza antes de las celebraciones navideñas de este domingo, según informan ANSA Mondo y La Repubblica Esteri.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Il cardinale Pizzaballa è entrato a Gaza. Domenica celebrerà la messa di Natale nella Striscia",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T14:48:47Z",
   "published_at": "2026-12-17T14:48:47Z",
-  "updated_at": "2026-12-17T14:48:47Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_1ce9d3ff-557",
+      "event_id": "1ce9d3ff-5572-5315-acad-bc6bf58eb0b3",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El cardenal Pierbattista Pizzaballa ingresó en la Franja de Gaza, donde tiene previsto celebrar la misa de Navidad este domingo, según informan la agencia italiana ANSA Mondo y el diario La Repubblica Esteri. Ambos medios confirman la presencia del representante católico en el enclave palestino en vísperas de las festividades navideñas.",
+    "Las dos cabeceras italianas coinciden en la entrada del cardenal en Gaza, con un despacho breve de confirmación por parte de ANSA Mondo y el detalle de la celebración litúrgica del domingo en La Repubblica Esteri. Al tratarse de dos medios del mismo país, la información sobre las autorizaciones de paso y la situación de la comunidad local requiere seguimiento en comunicados del Patriarcado Latino y organismos humanitarios.",
+    "El ingreso de una alta autoridad eclesiástica vinculada a la Santa Sede en un territorio sometido a severas restricciones de acceso adquiere valor simbólico y diplomático en la crisis humanitaria de Gaza. La visita refuerza la visibilidad internacional sobre las condiciones de la población civil y los canales de mediación humanitaria en Oriente Medio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

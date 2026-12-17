@@ -3,9 +3,9 @@
   "slug": "2026-12-17-francia-insta-a-todos-aquellos-que-puedan-a-suministrar-misiles-intercep",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Francia insta a \"todos aquellos que puedan\" a suministrar misiles interceptores balísticos a Ucrania",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Francia insta a suministrar interceptores balísticos a Ucrania mientras Macron y Zelenski impulsan un escudo antimisiles europeo",
+  "event_summary": "París pidió acelerar el envío de defensas aéreas a Kiev y promover un escudo antimisiles europeo frente a la campaña invernal rusa, según RFI, El Mundo, Infobae y El Comercio.",
+  "informative_summary": "París pidió acelerar el envío de defensas aéreas a Kiev y promover un escudo antimisiles europeo frente a la campaña invernal rusa, según RFI, El Mundo, Infobae y El Comercio.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Francia insta a \"todos aquellos que puedan\" a suministrar misiles interceptores balísticos a Ucrania",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T13:04:20Z",
   "published_at": "2026-12-16T13:04:20Z",
-  "updated_at": "2026-12-16T13:04:20Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -172,13 +172,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_869d64de-6fd",
+      "event_id": "869d64de-6fd7-5789-aada-a6e2a5c526e3",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Español, El Mundo Internacional, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Francia instó a «todos aquellos que puedan» a suministrar misiles interceptores balísticos a Ucrania, informó RFI Español, mientras el presidente Emmanuel Macron prometió «acelerar el apoyo a Ucrania» para que Kiev negocie la paz en mejores condiciones, según El Mundo Internacional. De forma complementaria, El Comercio Mundo reportó que Macron y Volodímir Zelenski impulsan un escudo antimisiles europeo para frenar los ataques rusos, al tiempo que el mandatario ucraniano pidió más armas defensivas advirtiendo que Moscú intentará quebrar la resistencia durante el invierno, de acuerdo con Infobae Mundo.",
+    "Las cuatro cabeceras en español, editadas en Francia, España, Argentina y Perú, articulan un panorama coherente sobre la urgencia de la defensa aérea ucraniana: RFI Español y El Mundo ponen el foco en el liderazgo diplomático y militar de París, Infobae Mundo recoge la advertencia de Zelenski sobre la campaña invernal y El Comercio Mundo destaca la iniciativa de un escudo antimisiles de alcance europeo. Queda por verificar qué Estados comprometen inventarios concretos de interceptores.",
+    "La presión por ampliar las reservas de misiles interceptores y levantar una arquitectura antimisiles compartida refleja el esfuerzo europeo por blindar la infraestructura crítica ucraniana y reforzar su propia base industrial de defensa. La disponibilidad real de arsenales y la velocidad de producción marcarán el equilibrio operativo en el espacio aéreo ucraniano durante el invierno."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

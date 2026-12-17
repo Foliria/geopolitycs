@@ -3,9 +3,9 @@
   "slug": "2026-12-17-macron-lamento-que-el-g20-no-mencionara-la-invasion-rusa-de-ucrania-y-pi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Macron lamentó que el G20 no mencionara la invasión rusa de Ucrania y pidió convertir la tregua navideña en un armisticio",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Macron pide convertir la tregua navideña en un armisticio mientras Europa y Ucrania aceleran su defensa antimisiles",
+  "event_summary": "El presidente francés lamentó que el G20 omitiera la invasión rusa según Infobae, al tiempo que Europa y Kiev impulsan sistemas contra misiles y drones según La Vanguardia.",
+  "informative_summary": "El presidente francés lamentó que el G20 omitiera la invasión rusa según Infobae, al tiempo que Europa y Kiev impulsan sistemas contra misiles y drones según La Vanguardia.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Macron lamentó que el G20 no mencionara la invasión rusa de Ucrania y pidió convertir la tregua navideña en un armisticio",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T00:36:59Z",
   "published_at": "2026-12-16T00:36:59Z",
-  "updated_at": "2026-12-16T00:36:59Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_53126799-09b",
+      "event_id": "53126799-09bf-5c4b-a537-24ea44edd20e",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Francia, Emmanuel Macron, lamentó que la declaración del G20 no mencionara la invasión rusa de Ucrania y pidió aprovechar la tregua navideña para avanzar hacia un armisticio, informó Infobae Mundo. De forma paralela, La Vanguardia Internacional reportó que Europa y Ucrania aceleran su proyecto conjunto de defensa contra misiles y drones.",
+    "Los dos medios, editados en España y Argentina, abordan las dos vías simultáneas de la estrategia europea frente a Rusia: Infobae Mundo se centra en la iniciativa diplomática de París para escalar una pausa festiva hacia un cese más estable, mientras La Vanguardia Internacional destaca el esfuerzo industrial y militar para reforzar la protección antiaérea ucraniana. Ambas líneas reflejan un seguimiento complementario pendiente de contrastar con compromisos presupuestarios concretos.",
+    "Combinar el respaldo a un eventual armisticio con la aceleración de defensas antimisiles refleja el cálculo europeo de que ninguna negociación con Moscú resultará sostenible sin capacidad disuasoria en el terreno. El nivel de financiación y la rapidez en la entrega de sistemas defensivos pondrán a prueba la autonomía europea en seguridad ante la volatilidad diplomática de Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

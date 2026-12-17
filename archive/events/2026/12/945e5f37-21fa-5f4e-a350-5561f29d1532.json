@@ -2,7 +2,7 @@
   "event_id": "945e5f37-21fa-5f4e-a350-5561f29d1532",
   "slug": "2026-12-17-trump-veta-la-ley-que-obligaba-a-revelar-mas-archivos-sobre-epstein",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Trump veta la ley que obligaba a revelar más archivos sobre Epstein",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T08:37:14Z",
   "published_at": "2026-12-17T08:37:14Z",
-  "updated_at": "2026-12-17T08:37:14Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -108,7 +108,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_945e5f37-21f",
+      "event_id": "945e5f37-21fa-5f4e-a350-5561f29d1532",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado editorial en español del mismo día ya superado por la evolución recogida en 2026-12-17-la-camara-de-representantes-anula-el-veto-de-trump-y-deja-en-manos-del-s, que cubre tanto el veto presidencial como su anulación posterior en la Cámara de Representantes.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de El Tiempo Mundo, Euronews Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

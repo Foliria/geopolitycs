@@ -3,9 +3,9 @@
   "slug": "2026-12-17-usa-camera-annulla-veto-di-trump-sulla-pubblicazione-di-nuovi-dossier-su",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "USA, Camera annulla veto di Trump sulla pubblicazione di nuovi dossier su Epstein: si attende voto in Senato",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Cámara de Representantes de EE. UU. anula el veto de Trump sobre los archivos Epstein y deja el desenlace al Senado",
+  "event_summary": "La Cámara Baja estadounidense rechazó el veto presidencial con solo cinco votos en contra y remitió la votación final al Senado, según Euronews Italiano y La Repubblica.",
+  "informative_summary": "La Cámara Baja estadounidense rechazó el veto presidencial con solo cinco votos en contra y remitió la votación final al Senado, según Euronews Italiano y La Repubblica.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "USA, Camera annulla veto di Trump sulla pubblicazione di nuovi dossier su Epstein: si attende voto in Senato",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T08:03:07Z",
   "published_at": "2026-12-17T08:03:07Z",
-  "updated_at": "2026-12-17T08:03:07Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
   "regions": [
-    "global"
+    "norteamerica"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -106,13 +106,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_e444b1dd-747",
+      "event_id": "e444b1dd-7470-5123-b7d7-72b4cb4fdb5f",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Cámara de Representantes de Estados Unidos anuló el veto impuesto por el presidente Donald Trump a la ley que exige publicar nuevos archivos sobre el caso Epstein, dejando la decisión definitiva en manos del Senado, según informan Euronews Italiano y La Repubblica Esteri. El diario italiano precisa que únicamente cinco legisladores votaron en contra de revertir el veto presidencial.",
+    "Las dos cabeceras en lengua italiana, editadas desde Francia e Italia, coinciden plenamente en el alcance institucional de la votación en Washington: Euronews Italiano destaca la secuencia desde el bloqueo presidencial hasta su anulación parlamentaria, mientras La Repubblica Esteri resalta la contundencia numérica del voto en la Cámara Baja. La confirmación de mayorías en la Cámara Alta queda pendiente de la sesión del Senado.",
+    "Aunque responde a una disputa interna de transparencia en Estados Unidos, una anulación casi unánime de un veto presidencial evidencia límites concretos al control del Ejecutivo sobre el Congreso en plena agenda exterior y comercial de Washington. Para aliados y contrapartes internacionales, el episodio sirve como termómetro de la disciplina legislativa estadounidense ante futuras votaciones sobre sanciones, defensa y acuerdos comerciales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

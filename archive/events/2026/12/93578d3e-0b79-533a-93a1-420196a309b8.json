@@ -3,9 +3,9 @@
   "slug": "2026-12-17-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-un",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La defensa de Nicolás Maduro y Cilia Flores intenta frenar y desestimar el juicio en Estados Unidos",
+  "event_summary": "Los abogados de Maduro y Cilia Flores solicitaron detener el proceso judicial abierto en su contra en tribunales estadounidenses, según France 24 Español y El Comercio Mundo.",
+  "informative_summary": "Los abogados de Maduro y Cilia Flores solicitaron detener el proceso judicial abierto en su contra en tribunales estadounidenses, según France 24 Español y El Comercio Mundo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T03:14:17Z",
   "published_at": "2026-12-17T03:14:17Z",
-  "updated_at": "2026-12-17T03:14:17Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_93578d3e-0b7",
+      "event_id": "93578d3e-0b79-533a-93a1-420196a309b8",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La defensa de Nicolás Maduro y Cilia Flores emprendió acciones legales para intentar frenar el juicio en su contra en Estados Unidos y lograr la desestimación del caso, según informan France 24 Español y El Comercio Mundo. Ambos medios reportan la estrategia judicial desplegada por los abogados defensores ante la justicia estadounidense.",
+    "Las dos redacciones, basadas en Francia y Perú, coinciden en el objetivo procesal inmediato de la defensa: France 24 Español subraya la gestión conjunta a favor de Maduro y Cilia Flores para detener el juicio, mientras El Comercio Mundo precisa el intento de desestimación del expediente en los tribunales estadounidenses. La evolución efectiva de la causa dependerá de los autos y resoluciones del tribunal a cargo del proceso.",
+    "Más allá de su curso procesal en Estados Unidos, la causa contra Maduro y Cilia Flores mantiene una proyección política directa sobre la transición institucional en Venezuela, las negociaciones en torno a sanciones internacionales y los alineamientos diplomáticos en América Latina. Las decisiones judiciales que adopte la corte estadounidense incidirán en la relación entre Washington, Caracas y los actores regionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

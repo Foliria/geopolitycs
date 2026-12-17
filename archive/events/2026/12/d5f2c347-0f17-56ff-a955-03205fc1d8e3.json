@@ -3,9 +3,9 @@
   "slug": "2026-12-17-lucraina-sempre-piu-vicina-allue-von-der-leyen-per-kiev-altri-3-miliardi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "L’Ucraina sempre più vicina all’Ue, von der Leyen: “Per Kiev altri 3 miliardi”",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Von der Leyen anuncia otros 3.000 millones de euros para Ucrania y un pacto de industria de defensa",
+  "event_summary": "La presidenta de la Comisión Europea comprometió nuevos fondos y cooperación militar industrial con Kiev y pidió que la tregua navideña abra una paz duradera, según ANSA y La Repubblica.",
+  "informative_summary": "La presidenta de la Comisión Europea comprometió nuevos fondos y cooperación militar industrial con Kiev y pidió que la tregua navideña abra una paz duradera, según ANSA y La Repubblica.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "L’Ucraina sempre più vicina all’Ue, von der Leyen: “Per Kiev altri 3 miliardi”",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T23:04:50Z",
   "published_at": "2026-12-16T23:04:50Z",
-  "updated_at": "2026-12-16T23:04:50Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_d5f2c347-0f1",
+      "event_id": "d5f2c347-0f17-56ff-a955-03205fc1d8e3",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La presidenta de la Comisión Europea, Ursula von der Leyen, anunció otros 3.000 millones de euros en apoyo financiero para Ucrania junto con un acuerdo sobre industria de la defensa, según informan ANSA Mondo y La Repubblica Esteri. De acuerdo con la agencia italiana ANSA, Von der Leyen expresó además su deseo de que la tregua navideña en Ucrania marque el inicio de una paz duradera.",
+    "Las dos cabeceras italianas coinciden en el monto anunciado y en el acercamiento institucional de Kiev a la Unión Europea: La Repubblica Esteri vincula los 3.000 millones directamente con el proceso de adhesión ucraniana, mientras ANSA Mondo destaca tanto el convenio industrial de defensa como el mensaje político sobre la tregua. Al tratarse de dos medios del mismo país, la verificación de las condiciones de desembolso remite a los comunicados de la Comisión Europea.",
+    "El doble anuncio —financiación inmediata e integración en la base industrial de defensa— busca anclar a Ucrania en la arquitectura económica y de seguridad europea a largo plazo. Queda por observar cómo se articula este respaldo financiero con las metas de producción militar comunitaria y las negociaciones formales de adhesión."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

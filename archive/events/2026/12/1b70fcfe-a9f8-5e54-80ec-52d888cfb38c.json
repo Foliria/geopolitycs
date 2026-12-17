@@ -3,9 +3,9 @@
   "slug": "2026-12-17-el-papa-leon-xiv-acepta-invitacion-a-mexico-aunque-aun-sin-fecha-afirma",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El papa León XIV acepta invitación a México, aunque aún sin fecha, afirma el Gobierno",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Gobierno de México afirma que el papa León XIV aceptó la invitación para visitar el país, aún sin fecha",
+  "event_summary": "Autoridades mexicanas anunciaron que el pontífice aceptó viajar a México sin calendario confirmado todavía, según reportan Agencia EFE y RPP Perú Mundo.",
+  "informative_summary": "Autoridades mexicanas anunciaron que el pontífice aceptó viajar a México sin calendario confirmado todavía, según reportan Agencia EFE y RPP Perú Mundo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El papa León XIV acepta invitación a México, aunque aún sin fecha, afirma el Gobierno",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-14T18:01:13Z",
   "published_at": "2026-12-14T18:01:13Z",
-  "updated_at": "2026-12-14T18:01:13Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_1b70fcfe-a9f",
+      "event_id": "1b70fcfe-a9f8-5e54-80ec-52d888cfb38c",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Agencia EFE, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El papa León XIV aceptó una invitación oficial para visitar México, aunque la gira todavía no cuenta con una fecha definida, según afirmó el Gobierno mexicano de acuerdo con reportes de Agencia EFE y RPP Perú Mundo. El anuncio se limita por ahora a la confirmación de la disposición papal trasladada por las autoridades mexicanas.",
+    "Aunque figuran medios de España y Perú, la formulación prácticamente idéntica de ambos titulares sugiere una fuente común de agencia en el despacho de EFE, a la espera de una confirmación oficial de la Santa Sede sobre el calendario y el programa de la visita.",
+    "Un eventual viaje del papa León XIV a México tendría proyección diplomática y simbólica en América Latina, al situar a la diplomacia vaticana ante expedientes transnacionales como la movilidad migratoria en Norteamérica, la seguridad regional y la interlocución multilateral con el segundo país más poblado de la región. La confirmación formal del Vaticano y la agenda bilateral definirán su alcance político."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-17-us-reprasentantenhaus-uberstimmt-trumps-veto-bei-epstein-gesetz",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Cámara Baja estadounidense supera el veto de Trump a la ley de archivos Epstein, destacan medios en alemán",
+  "event_summary": "Las cadenas públicas Tagesschau y SRF subrayan el revés parlamentario sufrido por Donald Trump en la Cámara de Representantes sobre la ley de desclasificación.",
+  "informative_summary": "Las cadenas públicas Tagesschau y SRF subrayan el revés parlamentario sufrido por Donald Trump en la Cámara de Representantes sobre la ley de desclasificación.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T16:30:55Z",
   "published_at": "2026-12-17T16:30:55Z",
-  "updated_at": "2026-12-17T16:30:55Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
   "regions": [
-    "global"
+    "norteamerica"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -106,13 +106,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_77e95f85-68e",
+      "event_id": "77e95f85-68e7-53e2-9c4d-977f76444962",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Cámara de Representantes de Estados Unidos superó el veto que el presidente Donald Trump había impuesto a la ley destinada a divulgar más documentos del caso Epstein, según reportan en paralelo Tagesschau Ausland y SRF International. Ambas cadenas públicas destacan la relevancia del revés parlamentario para la Casa Blanca en Washington.",
+    "Las dos emisoras de servicio público germanohablantes, con sede en Alemania y Suiza, coinciden de manera casi literal en la formulación del hecho, reflejando el interés europeo en la pugna institucional entre el Ejecutivo estadounidense y el Capitolio. El paso definitivo de la norma sigue dependiendo de que el Senado alcance también la mayoría calificada necesaria para dejar sin efecto el veto.",
+    "Desde la perspectiva de la política internacional, los choques directos entre el presidente de Estados Unidos y una mayoría amplia del Congreso inciden en la previsibilidad institucional de la principal potencia occidental. Los gobiernos europeos siguen con atención el desgaste político interno de la Casa Blanca y su posible efecto sobre la agenda legislativa exterior y de seguridad."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

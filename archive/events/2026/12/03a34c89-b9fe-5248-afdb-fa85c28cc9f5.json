@@ -3,9 +3,9 @@
   "slug": "2026-12-17-reforma-historica-burnham-propone-abolir-la-camara-de-los-lores-y-crear",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Reforma histórica: Burnham propone abolir la Cámara de los Lores y crear un Senado electo",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El primer ministro británico Andy Burnham propone abolir la Cámara de los Lores y sustituirla por un Senado electo",
+  "event_summary": "Burnham planteó reemplazar la Cámara Alta no electa de Reino Unido por un Senado votado por la ciudadanía, según France 24, EL PAÍS, Europa Press, Clarín y La Nación.",
+  "informative_summary": "Burnham planteó reemplazar la Cámara Alta no electa de Reino Unido por un Senado votado por la ciudadanía, según France 24, EL PAÍS, Europa Press, Clarín y La Nación.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Reforma histórica: Burnham propone abolir la Cámara de los Lores y crear un Senado electo",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T13:09:08Z",
   "published_at": "2026-12-16T13:09:08Z",
-  "updated_at": "2026-12-16T13:09:08Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -311,13 +311,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_03a34c89-b9f",
+      "event_id": "03a34c89-b9fe-5248-afdb-fa85c28cc9f5",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, EL PAÍS América, EL PAÍS Internacional, 20minutos Internacional, Europa Press Internacional, Clarín Mundo, La Nación Mundo, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro británico, Andy Burnham, propuso abolir la Cámara de los Lores y reemplazarla por un Senado elegido por sufragio ciudadano, según informan France 24 Español, EL PAÍS, Europa Press Internacional, Clarín Mundo, La Nación Mundo e Infobae Mundo. De acuerdo con 20minutos Internacional, la iniciativa concibe la nueva cámara como un Senado regional dentro de un plan más amplio de transformación institucional del Reino Unido.",
+    "La amplia convergencia de medios en Francia, España, Argentina y Perú refleja la repercusión internacional del anuncio, aunque el matiz varía entre quienes presentan la propuesta como un proyecto en debate parlamentario —como EL PAÍS, Europa Press y Clarín— y quienes la destacan como una decisión ya anunciada por el Ejecutivo, como La Nación Mundo. El texto legislativo formal determinará los plazos y el calendario real de tramitación en Westminster.",
+    "Una reforma constitucional de esta escala en un miembro permanente del Consejo de Seguridad de la ONU y aliado clave de Europa y Estados Unidos incide directamente en la cohesión territorial británica —incluyendo Escocia, Gales e Irlanda del Norte— y en la estabilidad institucional de Londres frente a sus socios europeos. El respaldo interno dentro del Parlamento y las resistencias constitucionales definirán si el proyecto avanza más allá de su presentación política."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

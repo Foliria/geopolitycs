@@ -3,9 +3,9 @@
   "slug": "2026-12-17-attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un ataque israelí contra una posición de la ONU en Siria mata a cuatro cascos azules y lleva a frenar el fuego de mortero",
+  "event_summary": "Cuatro soldados de paz murieron en un impacto israelí sobre una base de Naciones Unidas en Siria, tras lo cual Israel suspendió artillería y morteros en Siria y Líbano, según ANSA, Euronews y La Repubblica.",
+  "informative_summary": "Cuatro soldados de paz murieron en un impacto israelí sobre una base de Naciones Unidas en Siria, tras lo cual Israel suspendió artillería y morteros en Siria y Líbano, según ANSA, Euronews y La Repubblica.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T19:13:07Z",
   "published_at": "2026-12-16T19:13:07Z",
-  "updated_at": "2026-12-16T19:13:07Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -144,13 +144,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_d86d5015-4c8",
+      "event_id": "d86d5015-4c82-5064-8f28-b9739f7f152f",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un ataque de las Fuerzas de Defensa de Israel contra una posición de las Naciones Unidas en Siria causó la muerte de cuatro cascos azules, según coinciden ANSA Mondo, Euronews Italiano y La Repubblica Esteri. Tras el episodio —que ANSA atribuye a un disparo por error según la versión militar israelí—, el ejército de Israel suspendió los lanzamientos de mortero y el fuego de artillería en Siria y Líbano, de acuerdo con ANSA y La Repubblica.",
+    "Las tres cabeceras en lengua italiana, editadas en Italia y Francia, permiten seguir tanto el saldo letal como la medida operativa posterior: Euronews Italiano registra el ataque y las cuatro bajas entre los cascos azules, mientras ANSA Mondo y La Repubblica Esteri incorporan la suspensión del fuego de mortero y artillería en ambos frentes. Una investigación independiente de Naciones Unidas será clave para esclarecer las responsabilidades y las reglas de enfrentamiento aplicadas.",
+    "La muerte de cuatro efectivos de paz de la ONU eleva de forma inmediata la presión diplomática sobre Israel en el Consejo de Seguridad y entre los países contribuyentes de tropas en Oriente Medio. El alcance de la suspensión de artillería en Siria y Líbano y las garantías de seguridad para misiones internacionales marcarán la evolución de la frontera norte israelí."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

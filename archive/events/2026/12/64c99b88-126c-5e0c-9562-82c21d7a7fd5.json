@@ -2,7 +2,7 @@
   "event_id": "64c99b88-126c-5e0c-9562-82c21d7a7fd5",
   "slug": "2026-12-17-meloni-le-entrega-al-presidente-de-corea-del-sur-una-carta-de-su-hija-fa",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Meloni le entrega al presidente de Corea del Sur una carta de su hija fanática del K-pop - CNN en Español",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T01:19:05Z",
   "published_at": "2026-12-17T01:19:05Z",
-  "updated_at": "2026-12-17T01:19:05Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -114,7 +114,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_64c99b88-126",
+      "event_id": "64c99b88-126c-5e0c-9562-82c21d7a7fd5",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Anécdota familiar y cultural sobre una carta de la hija de Giorgia Meloni aficionada al K-pop dirigida al presidente surcoreano, sin impacto diplomático ni estratégico (Regla Cero).",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de CNN en Español, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

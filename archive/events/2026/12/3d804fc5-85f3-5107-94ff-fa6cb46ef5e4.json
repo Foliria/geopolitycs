@@ -2,7 +2,7 @@
   "event_id": "3d804fc5-85f3-5107-94ff-fa6cb46ef5e4",
   "slug": "2026-12-17-por-que-lula-esta-de-oculos-escuros-no-g20",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Por que Lula está de óculos escuros no G20?",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-15T17:37:14Z",
   "published_at": "2026-12-15T17:37:14Z",
-  "updated_at": "2026-12-15T17:37:14Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -114,7 +114,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_3d804fc5-85f",
+      "event_id": "3d804fc5-85f3-5107-94ff-fa6cb46ef5e4",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Nota anecdótica sobre el uso de gafas oscuras por el presidente de Brasil en el G20, agrupada de forma inconexa con una noticia distinta sobre la alianza Brasil-México-Canadá ya cubierta en el archivo (Regla Cero).",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

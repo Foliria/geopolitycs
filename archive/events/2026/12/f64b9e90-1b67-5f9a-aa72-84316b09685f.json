@@ -3,9 +3,9 @@
   "slug": "2026-12-17-russias-state-pollster-vtsiom-has-started-asking-russians-how-they-feel",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Russia’s state pollster VTsIOM has started asking Russians how they feel about a possible nuclear strike on Ukraine, The Moscow Times reports",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La encuestadora estatal rusa VTsIOM consulta a la población sobre un posible ataque nuclear contra Ucrania",
+  "event_summary": "El centro demoscópico oficial ruso empezó a sondear la opinión pública respecto al uso de armas nucleares en Ucrania, según una exclusiva de The Moscow Times citada por Meduza.",
+  "informative_summary": "El centro demoscópico oficial ruso empezó a sondear la opinión pública respecto al uso de armas nucleares en Ucrania, según una exclusiva de The Moscow Times citada por Meduza.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Russia’s state pollster VTsIOM has started asking Russians how they feel about a possible nuclear strike on Ukraine, The Moscow Times reports",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T10:59:03Z",
   "published_at": "2026-12-16T10:59:03Z",
-  "updated_at": "2026-12-16T10:59:03Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_f64b9e90-1b6",
+      "event_id": "f64b9e90-1b67-5f9a-aa72-84316b09685f",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Moscow Times, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La encuestadora estatal rusa VTsIOM comenzó a preguntar a ciudadanos rusos qué opinan sobre un eventual ataque nuclear contra Ucrania, según una exclusiva publicada por The Moscow Times y reproducida con atribución por Meduza. La inclusión de ese escenario en sondeos oficiales llamó la atención de medios independientes que siguen la política interna del Kremlin.",
+    "Aunque intervienen dos medios radicados en Países Bajos y Letonia, Meduza cita explícitamente a The Moscow Times como origen de la revelación, por lo que ambos reportes remiten a una misma fuente periodística inicial. La verificación de cuestionarios completos y del alcance metodológico de la encuesta resulta necesaria para determinar si se trata de un sondeo exploratorio puntual o de una línea sostenida.",
+    "Que un organismo demoscópico vinculado al Estado mida la receptividad social hacia el empleo de armamento nuclear se inscribe en la dinámica de señalización estratégica y disuasión psicológica de Moscú frente a Kiev y la OTAN. El seguimiento editorial deberá distinguir entre herramientas de presión comunicacional interna y cambios verificables en la postura operativa nuclear rusa."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-17-senado-das-filipinas-aprova-impeachment-da-vice-presidente-sara-duterte",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Senado de Filipinas aprueba el juicio político y destitución de la vicepresidenta Sara Duterte",
+  "event_summary": "La Cámara Alta filipina aprobó el impeachment de Sara Duterte, profundizando la fractura política en Manila, según reportan DW Brasil y G1 Mundo.",
+  "informative_summary": "La Cámara Alta filipina aprobó el impeachment de Sara Duterte, profundizando la fractura política en Manila, según reportan DW Brasil y G1 Mundo.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-17T09:32:55Z",
   "published_at": "2026-12-17T09:32:55Z",
-  "updated_at": "2026-12-17T09:32:55Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_b4a54be2-9ab",
+      "event_id": "b4a54be2-9abd-5f26-a3ca-48afee1e104e",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Senado de Filipinas aprobó el proceso de destitución (*impeachment*) contra la vicepresidenta Sara Duterte, según informan DW Brasil y el portal brasileño G1 Mundo. La votación aparta del cargo a la hija del expresidente Rodrigo Duterte tras meses de confrontación política en la cúpula del poder filipino.",
+    "Las dos coberturas en portugués, editadas desde Alemania y Brasil —con respaldo de agencia Reuters en el caso de G1 Mundo—, coinciden en el desenlace parlamentario en Manila y subrayan el peso dinástico de la figura destituida. Al basarse parcialmente en cables internacionales, la revisión de la votación nominal y de los recursos jurídicos de la defensa permitirá afinar las consecuencias legales.",
+    "La salida forzada de Sara Duterte reordena el equilibrio interno de Filipinas, actor central en el mar de China Meridional y aliado estratégico de Estados Unidos frente a la proyección marítima de Pekín. La consolidación o debilitamiento del bloque gobernante en Manila incidirá en la continuidad de la política exterior filipina y en la disputa por la sucesión presidencial de 2028."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

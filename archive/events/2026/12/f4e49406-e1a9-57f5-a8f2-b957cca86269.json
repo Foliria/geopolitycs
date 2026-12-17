@@ -3,9 +3,9 @@
   "slug": "2026-12-17-cuba-pardons-709-prisoners-for-christmas-amid-us-pressure",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cuba pardons 709 prisoners for Christmas amid US pressure",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cuba acuerda liberar a más de 700 presos por Navidad en medio de la presión de Estados Unidos",
+  "event_summary": "La prensa anglófona sitúa el indulto navideño de 709 reclusos en Cuba bajo el contexto de presiones ejercidas por Washington, según MercoPress y NPR World.",
+  "informative_summary": "La prensa anglófona sitúa el indulto navideño de 709 reclusos en Cuba bajo el contexto de presiones ejercidas por Washington, según MercoPress y NPR World.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Cuba pardons 709 prisoners for Christmas amid US pressure",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T04:27:00Z",
   "published_at": "2026-12-16T04:27:00Z",
-  "updated_at": "2026-12-16T04:27:00Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-3_f4e49406-e1a",
+      "event_id": "f4e49406-e1a9-57f5-a8f2-b957cca86269",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-3) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de MercoPress, NPR World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Cuba acordó la liberación navideña de más de 700 reclusos —709 presos en total— en medio de una fuerte presión ejercida por Estados Unidos, según informan MercoPress y NPR World. Ambos medios en lengua inglesa destacan la coincidencia temporal entre el gesto de excarcelación de La Habana y la coyuntura bilateral con Washington.",
+    "Las dos redacciones, editadas desde Uruguay y Estados Unidos, presentan el mismo núcleo informativo con matices propios: MercoPress precisa la cifra de 709 indultados por Navidad, mientras NPR World subraya el acuerdo de liberar a más de 700 personas bajo presión estadounidense. La confirmación de los nombres y perfiles de los beneficiarios sigue pendiente de listados oficiales y organizaciones independientes.",
+    "La lectura en medios anglófonos vincula directamente las excarcelaciones cubanas con la relación asimétrica entre La Habana y Washington, en un momento de reacomodo diplomático en el Caribe tras medidas recientes en Venezuela y rupturas bilaterales en la región. Queda por observar si el gesto abre canales de negociación consular o económica o si persisten las sanciones estadounidenses."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-17-uk-navishcho-poslantsi-trampa-litali-v-bilorus-i-shcho-tse-yiy-dast",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Навіщо посланці Трампа літали в Білорусь і що це їй дасть",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Enviados de Trump viajan a Bielorrusia en torno al canje entre Rusia y Ucrania y reavivan el debate sobre el papel de Minsk",
+  "event_summary": "BBC Ukrainian sitúa a Witkoff y Kushner en Gómel durante el intercambio de prisioneros, mientras DW Ukrainian analiza qué busca y qué gana Bielorrusia con esos contactos.",
+  "informative_summary": "BBC Ukrainian sitúa a Witkoff y Kushner en Gómel durante el intercambio de prisioneros, mientras DW Ukrainian analiza qué busca y qué gana Bielorrusia con esos contactos.",
   "original_language": "uk",
   "route_to_global": true,
   "original_headline": "Навіщо посланці Трампа літали в Білорусь і що це їй дасть",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T00:00:00Z",
   "published_at": "2026-12-16T00:00:00Z",
-  "updated_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_0ff1eda7-6e2",
+      "event_id": "0ff1eda7-6e26-574d-92d1-1e9727b6c669",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Enviados vinculados a Donald Trump viajaron a Bielorrusia, un desplazamiento analizado por BBC Ukrainian y DW Ukrainian en el marco de los contactos relacionados con la guerra entre Rusia y Ucrania. Según BBC Ukrainian, Steve Witkoff y Jared Kushner acudieron a la ciudad bielorrusa de Gómel con motivo del intercambio de prisioneros entre Moscú y Kiev.",
+    "Las dos redacciones en lengua ucraniana, radicadas en Reino Unido y Alemania, abordan el episodio con focos complementarios: BBC Ukrainian identifica a los emisarios y el escenario concreto en Gómel vinculado al canje, mientras DW Ukrainian examina las motivaciones de Washington y los posibles réditos políticos o diplomáticos para Minsk. La ausencia de comunicados detallados obliga a observar qué compromisos concretos se trataron a puerta cerrada.",
+    "La utilización de territorio bielorruso como punto de contacto de emisarios estadounidenses abre interrogantes sobre una eventual reincorporación de Minsk a la diplomacia regional pese a su estrecha alineación con el Kremlin y las sanciones occidentales. El desenlace dependerá de si los contactos se limitan a gestiones humanitarias o derivan en gestos sobre sanciones y canales de negociación paralelos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

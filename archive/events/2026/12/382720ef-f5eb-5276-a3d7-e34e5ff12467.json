@@ -3,9 +3,9 @@
   "slug": "2026-12-17-recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Recuperan chips de Nvidia robados con valor de cientos de millones",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Recuperan en California un cargamento robado de chips de Nvidia valorado en unos 200 millones de dólares",
+  "event_summary": "Autoridades localizaron un camión sustraído hace un mes con semiconductores de Nvidia estimados en cientos de millones de dólares, según DW Español y 20minutos.",
+  "informative_summary": "Autoridades localizaron un camión sustraído hace un mes con semiconductores de Nvidia estimados en cientos de millones de dólares, según DW Español y 20minutos.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Recuperan chips de Nvidia robados con valor de cientos de millones",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T21:16:22Z",
   "published_at": "2026-12-16T21:16:22Z",
-  "updated_at": "2026-12-16T21:16:22Z",
+  "updated_at": "2026-12-17T21:12:13Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-2_382720ef-f5e",
+      "event_id": "382720ef-f5eb-5276-a3d7-e34e5ff12467",
+      "date_utc": "2026-12-17T21:12:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Autoridades localizaron en California un camión robado un mes atrás que transportaba chips de Nvidia valorados en unos 200 millones de dólares, según reporta 20minutos Internacional, mientras DW Español cifra el cargamento recuperado en cientos de millones. Ambos medios destacan el elevado valor del lote de semiconductores avanzados hallado tras la investigación.",
+    "Las dos cabeceras, radicadas en Alemania y España, coinciden en el hallazgo del material sustraído pero muestran pequeñas diferencias de precisión: 20minutos Internacional sitúa la operación en California y concreta la cifra en 200 millones de dólares, en tanto DW Español presenta una estimación general sin detallar la jurisdicción. Los informes policiales y aduaneros estadounidenses serán clave para determinar si existió una red transnacional detrás del robo.",
+    "La recuperación de un volumen tan alto de procesadores de inteligencia artificial pone de relieve la vulnerabilidad física de las cadenas logísticas de semiconductores críticos, convertidos en activos estratégicos bajo estrictos controles de exportación estadounidenses. El caso refuerza el escrutinio sobre el desvío ilícito y el contrabando de hardware de cómputo avanzado hacia mercados sometidos a restricciones tecnológicas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

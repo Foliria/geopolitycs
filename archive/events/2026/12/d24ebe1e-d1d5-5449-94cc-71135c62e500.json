@@ -2,7 +2,7 @@
   "event_id": "d24ebe1e-d1d5-5449-94cc-71135c62e500",
   "slug": "2026-12-17-el-presidente-de-portugal-coge-un-tren-sin-avisar-para-comprobar-las-que",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "El presidente de Portugal coge un tren sin avisar para comprobar las quejas de los usuarios... y llega una hora tarde",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-16T18:03:19Z",
   "published_at": "2026-12-16T18:03:19Z",
-  "updated_at": "2026-12-16T18:03:19Z",
+  "updated_at": "2026-12-17T21:13:12Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,7 +108,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_d24ebe1e-d1d",
+      "event_id": "d24ebe1e-d1d5-5449-94cc-71135c62e500",
+      "date_utc": "2026-12-17T21:13:12Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Episodio anecdótico de gestión ferroviaria interna en Portugal sobre un viaje en tren con retraso del presidente, sin proyección geopolítica ni internacional (Regla Cero).",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de La Vanguardia Internacional, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

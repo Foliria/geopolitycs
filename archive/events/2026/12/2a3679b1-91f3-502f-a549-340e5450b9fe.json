@@ -3,9 +3,9 @@
   "slug": "2026-12-17-sacerdote-en-el-exilio-pide-a-colombia-pausar-el-litigio-maritimo-hasta",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Sacerdote en el exilio pide a Colombia pausar el litigio marítimo hasta que Nicaragua tenga representación legítima",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Nicaragua responde a la ruptura diplomática con Colombia mientras voces en el exilio piden pausar el litigio marítimo",
+  "event_summary": "Managua invocó el derecho internacional tras el quiebre diplomático con Bogotá según Semana, y un sacerdote exiliado pidió congelar la disputa marítima según Infobae.",
+  "informative_summary": "Managua invocó el derecho internacional tras el quiebre diplomático con Bogotá según Semana, y un sacerdote exiliado pidió congelar la disputa marítima según Infobae.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Sacerdote en el exilio pide a Colombia pausar el litigio marítimo hasta que Nicaragua tenga representación legítima",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-17",
   "captured_at": "2026-12-15T22:36:38Z",
   "published_at": "2026-12-15T22:36:38Z",
-  "updated_at": "2026-12-15T22:36:38Z",
+  "updated_at": "2026-12-17T21:11:13Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR41-Lote-1_2a3679b1-91f",
+      "event_id": "2a3679b1-91f3-502f-a549-340e5450b9fe",
+      "date_utc": "2026-12-17T21:11:13Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR41-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae América, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Nicaragua respondió a la ruptura diplomática anunciada por Colombia señalando que «el Derecho Internacional es claro», según informa Semana Mundo. En paralelo, Infobae América reportó que un sacerdote nicaragüense en el exilio pidió a Bogotá pausar el litigio marítimo bilateral hasta que Nicaragua cuente con una representación que considere legítima.",
+    "Los dos medios latinoamericanos, con sede en Colombia y Argentina, reflejan dos planos distintos de la crisis bilateral: Semana Mundo recoge la postura oficial de Managua ante el corte de relaciones diplomáticas, mientras Infobae América da voz a un actor opositor en el exilio que vincula la legitimidad política nicaragüense con la disputa marítima en el Caribe.",
+    "La superposición entre la ruptura diplomática y el histórico diferendo marítimo entre Colombia y Nicaragua eleva la sensibilidad jurídica y estratégica en torno al archipiélago de San Andrés y las rutas del Caribe occidental. Queda por verificar si la interrupción de canales diplomáticos altera la coordinación en patrullaje, pesca y procedimientos ante instancias internacionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
