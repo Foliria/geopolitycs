@@ -1,0 +1,1221 @@
+{
+  "lote": 3,
+  "total_lotes": 4,
+  "generado_utc": "2026-12-17T17:12:27Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "1c75e9de-9deb-561c-adc0-9cccaa310b0d",
+      "slug": "2026-12-17-consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dop",
+      "date": "2026-12-17",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Consiglio di sicurezza ONU: nessun accordo sul successore di Guterres dopo 11 votazioni",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/17/consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dopo-11-votazioni",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T05:53:31Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/16/news/onu_segretario_elezione_veti_interim-425800823/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T20:50:56Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Consiglio di sicurezza ONU: nessun accordo sul successore di Guterres dopo 11 votazioni",
+          "url": "https://it.euronews.com/2026/12/17/consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dopo-11-votazioni"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "Onu senza accordo, tra veti e imbarazzi avrà un segretario ad interim: non succedeva da 65 anni",
+          "url": "https://www.repubblica.it/esteri/2026/12/16/news/onu_segretario_elezione_veti_interim-425800823/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "eb004e55-a1ed-5367-a5ad-bf6670e6211d",
+      "slug": "2026-12-17-conclusiones-del-g20-la-ansiedad-por-la-ia-el-regreso-virtual-de-putin-y",
+      "date": "2026-12-17",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Conclusiones del G20: la ansiedad por la IA, el regreso virtual de Putin y la diplomacia de Trump con Xi Jinping",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261216/11709700/claves-g-20-rechazo-regulacion-global-ia-bloque-anti-trump-club-golf-regreso-putin.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T06:54:30Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/16/conclusiones-del-g20-la-ansiedad-por-la-ia-el-regreso-virtual-de-putin-y-la-diplomacia-de-trump-con-xi-jinping/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T05:45:05Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Las claves del G-20: rechazo a una regulación global de la IA, el bloque anti Trump en su club de golf y el regreso virtual de Putin",
+          "url": "https://www.lavanguardia.com/internacional/20261216/11709700/claves-g-20-rechazo-regulacion-global-ia-bloque-anti-trump-club-golf-regreso-putin.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Conclusiones del G20: la ansiedad por la IA, el regreso virtual de Putin y la diplomacia de Trump con Xi Jinping",
+          "url": "https://www.infobae.com/america/mundo/2026/12/16/conclusiones-del-g20-la-ansiedad-por-la-ia-el-regreso-virtual-de-putin-y-la-diplomacia-de-trump-con-xi-jinping/"
+        }
+      ]
+    },
+    {
+      "event_id": "4fa0a730-7c4d-5dbf-8757-b5c90c7dec03",
+      "slug": "2026-12-17-can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
+      "date": "2026-12-17",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CBC World, SCMP Asia, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CBC World",
+          "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237?cmp=rss",
+          "country": "CA",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T14:17:15Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/europe/article/3378513/can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T12:08:20Z"
+        },
+        {
+          "publisher_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+          "country": "QA",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T14:26:48Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CBC World",
+          "titular": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
+          "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237?cmp=rss"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
+          "url": "https://www.scmp.com/news/world/europe/article/3378513/can-burnhams-ai-powered-10-year-plan-truly-reset-britain"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titular": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "d86d5015-4c82-5064-8f28-b9739f7f152f",
+      "slug": "2026-12-17-attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu",
+      "date": "2026-12-17",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T08:45:44Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/16/attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T19:13:07Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T09:31:21Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
+          "url": "https://it.euronews.com/2026/12/16/attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "Israele spara su missione Onu: morti 4 caschi blu. L’Idf ferma l’artiglieria in Siria e Libano",
+          "url": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "60cd9cea-d090-5f10-bc9a-76414bc6db09",
+      "slug": "2026-12-17-abdnin-dogu-akdeniz-tasarisinda-turkiye-lubnan-libya-ve-suriyeye-yer-ver",
+      "date": "2026-12-17",
+      "original_language": "tr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "ABD'nin Doğu Akdeniz tasarısında Türkiye, Lübnan, Libya ve Suriye'ye yer verilmedi",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Türkçe",
+          "url": "https://www.dw.com/tr/abd-den-doğu-akdeniz-hamlesi-türkiye-kapsam-dışı/a-80251960?maca=tur-rss-tur-all-1495-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T11:58:00Z"
+        },
+        {
+          "publisher_name": "Euronews Türkçe",
+          "url": "https://tr.euronews.com/2026/12/17/abdnin-dogu-akdeniz-tasarisinda-turkiye-lubnan-libya-ve-suriyeye-yer-verilmedi",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T16:31:15Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Türkçe",
+          "titular": "ABD'den Doğu Akdeniz hamlesi: Türkiye kapsam dışı",
+          "url": "https://www.dw.com/tr/abd-den-doğu-akdeniz-hamlesi-türkiye-kapsam-dışı/a-80251960?maca=tur-rss-tur-all-1495-xml-mrss"
+        },
+        {
+          "medio": "Euronews Türkçe",
+          "titular": "ABD'nin Doğu Akdeniz tasarısında Türkiye, Lübnan, Libya ve Suriye'ye yer verilmedi",
+          "url": "https://tr.euronews.com/2026/12/17/abdnin-dogu-akdeniz-tasarisinda-turkiye-lubnan-libya-ve-suriyeye-yer-verilmedi"
+        }
+      ]
+    },
+    {
+      "event_id": "181bb176-0e06-5771-a4e3-429addd21d89",
+      "slug": "2026-12-16-ukraine-en-direct-sept-morts-dans-une-attaque-de-missiles-balistiques-su",
+      "date": "2026-12-16",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Ukraine en direct : sept morts dans une attaque de missiles balistiques sur Kiev",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T00:17:31Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T20:30:03Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Le G20 s’achève sans mention de l’Ukraine, Macron exprime ses regrets",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-le-g20-s-ach%C3%A8ve-sans-mention-de-l-ukraine-macron-exprime-ses-regrets"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Ukraine en direct : sept morts dans une attaque de missiles balistiques sur Kiev",
+          "url": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Ukraine-Russie : 3 404 militaires libérés dans le plus grand échange de prisonniers",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-ukraine-russie-3-404-militaires-lib%C3%A9r%C3%A9s-dans-le-plus-grand-%C3%A9change-de-prisonniers"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "En Ukraine, après quatre ans sans nouvelles, des femmes retrouvent leurs maris lors du plus large échange de prisonniers depuis le début de la guerre : « Tout tremble autour de moi, j’ai même oublié mon prénom »",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "726dd403-fd82-5845-9e4f-e3167e40284b",
+      "slug": "2026-12-16-ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+      "date": "2026-12-16",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews, Kyiv Independent, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T21:05:06Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T15:01:44Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T21:05:13Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews",
+          "titular": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
+          "url": "https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "'Largest exchange of this war': 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts",
+          "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
+          "url": "http://www.africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity/"
+        }
+      ]
+    },
+    {
+      "event_id": "5a451e11-86b4-5fcf-a5ed-79156126944b",
+      "slug": "2026-12-16-trump-tariffs-merely-rerouted-us-dependence-on-china",
+      "date": "2026-12-16",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Trump tariffs merely rerouted US dependence on China",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T01:30:07Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china/article71815132.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T16:07:58Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "SCMP Asia",
+          "titular": "Trump tariffs merely rerouted US dependence on China",
+          "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "China's Xi says EU's trade diversification push should not mean excluding China",
+          "url": "https://www.thehindu.com/news/international/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china/article71815132.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "ddd88bf2-a7e0-5c96-ac43-6083a0ba53aa",
+      "slug": "2026-12-16-trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-qu",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS Internacional, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-15/trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-que-adquirio-hace-una-decada.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T13:02:00Z"
+        },
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/donald-trump-autoriza-turquia-comprar-cazas-f-35-despues-siete-anos-veto_7073886_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T16:57:07Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "EL PAÍS Internacional",
+          "titular": "Trump anuncia que Turquía ha aceptado deshacerse de los misiles rusos que adquirió hace una década",
+          "url": "https://elpais.com/internacional/2026-12-15/trump-anuncia-que-turquia-ha-aceptado-deshacerse-de-los-misiles-rusos-que-adquirio-hace-una-decada.html"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Donald Trump autoriza a Turquía a comprar cazas F-35 después de siete años de veto",
+          "url": "https://www.20minutos.es/internacional/donald-trump-autoriza-turquia-comprar-cazas-f-35-despues-siete-anos-veto_7073886_0.html"
+        }
+      ]
+    },
+    {
+      "event_id": "594e5876-48c7-53d5-bafa-affbd2917ff3",
+      "slug": "2026-12-16-takeaways-from-the-trump-hosted-g20-summit",
+      "date": "2026-12-16",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Takeaways from the Trump-hosted G20 summit",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, Associated Press World, NPR World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNjdnNm9mU09ZYUVnR18zM1FGX3lCTlJkY1Z3SlhLS3VDOEtlUlI0QmQtLVRKM3BLVzY5aC1KLXNWNzNKMGtaOFFiY21Gb05fSGxFZGEwX0xjdDd5eDdzUlNtZk5OX3JnbndFM29TNkZCQS1OZGxFUVBMQ1NRU2FZMTlNUlR3QWhUeHpibmxuVWZKZDRoYnVKa0s3Y2VKcE5HWmxucGRXanFFV1FCLUxRb2N6MWRXSERRVHRnczRZMHh4MlJYaDFrY1J0NDNHZDgwTVVkQXFFSmloblpfVUUyNDNOa1RFOC04eGNlRnhieF95TGRWYjBLTTNBMTJfR29rWExzZmJFaWJEVUstdGtxOXRxbS1QRUhlZzhlNG81amRTdw?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-16T00:22:35Z"
+        },
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-16T00:22:00Z"
+        },
+        {
+          "publisher_name": "NPR World",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T17:01:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance - Kokomo Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNjdnNm9mU09ZYUVnR18zM1FGX3lCTlJkY1Z3SlhLS3VDOEtlUlI0QmQtLVRKM3BLVzY5aC1KLXNWNzNKMGtaOFFiY21Gb05fSGxFZGEwX0xjdDd5eDdzUlNtZk5OX3JnbndFM29TNkZCQS1OZGxFUVBMQ1NRU2FZMTlNUlR3QWhUeHpibmxuVWZKZDRoYnVKa0s3Y2VKcE5HWmxucGRXanFFV1FCLUxRb2N6MWRXSERRVHRnczRZMHh4MlJYaDFrY1J0NDNHZDgwTVVkQXFFSmloblpfVUUyNDNOa1RFOC04eGNlRnhieF95TGRWYjBLTTNBMTJfR29rWExzZmJFaWJEVUstdGtxOXRxbS1QRUhlZzhlNG81amRTdw?oc=5"
+        },
+        {
+          "medio": "AFP Internacional",
+          "titular": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance - Henry Herald",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWXVscGdxZ0FyXzRuWkhYREJHaGlHUVZZSlBIdEwyMURURWVRZjR3NkJMUkczcDViSnNHMkl5VldlYnVpLVFxN1ZQVmFvc0x2LTI0VEtWQ21LeF90SzR1LWhBZ1dZQjhncHlLb1RidGpYM24zOU1qNGt3SXpmRzJ2Q1FDWlJ6NEpGS3cwUGlxUU82SVB4TmNIdEg0ckFXMk9wRmVRTUJOR0ktVTZpYjBnTXRWa19XY09uZ3c4RzFhQjl2MEpON3Y2dHJCNkJzbHBzY3pjNWduMV84ekd5RDdEa0tmRTlxcGJUQWJiV3U1ZUxWMTF5emg1ZlFOaUI0a29xMWZaa25nZVNxTzJjUWVINWhZcmpDV1hp?oc=5"
+        },
+        {
+          "medio": "AFP Internacional",
+          "titular": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance - WDBO",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTNDNHpqV2xHckhHRURnZjRuMTVzNnRvTUJsT1Rjci15cnpJZ1FFRnVZRl9TQklHUm53U1NPeFNUSkNOdlZJUFBzOXNVMUZ5VGJSSmNLby02dkU1X1VKZzNYclQtMDNPZjl4NXROamdVcGZ1Y3d3YV9aMEdJYkQycUxn0gGWAUFVX3lxTE1Kb21UWmNJNk5rNG1SNHJKZ0VtVndsNVZWUzROdlV3MGp1WE1DdFpzNlJhZTZBWndrcndhUGlhZEJMbzVZeHA5WDhZWGFRQlk5WnNUQVZRWXFOUXQyQXFhVjdrZk9BTDZuU2ptdUtSQ3VEdXo2X0tZVGtGaHcxTjdfYTFVanQ0bjBUamNxaHA0cEhKaUZfdw?oc=5"
+        },
+        {
+          "medio": "Associated Press World",
+          "titular": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance - AP News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo?oc=5"
+        },
+        {
+          "medio": "NPR World",
+          "titular": "Takeaways from the Trump-hosted G20 summit",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        }
+      ]
+    },
+    {
+      "event_id": "8bc818b6-7872-5ce6-8c7e-b8405a52d19e",
+      "slug": "2026-12-16-sommet-du-g20-trump-estime-que-poutine-veut-un-accord-pour-mettre-fin-a",
+      "date": "2026-12-16",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Sommet du G20: Trump estime que Poutine «veut un accord» pour mettre fin à la guerre en Ukraine, contrairement à Zelensky",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T23:29:15Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T15:00:38Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T23:29:28Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Sommet du G20: Trump estime que Poutine «veut un accord» pour mettre fin à la guerre en Ukraine, contrairement à Zelensky",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
+          "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "fbd47068-322e-5c28-a38c-d43c7c58caeb",
+      "slug": "2026-12-16-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/europa/20261215-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de-la-remigraci%C3%B3n",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T12:41:28Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/la-extrema-derecha-alemana-lanza-su-ofensiva-a-favor-de-la-remigracion-en-sajonia-anhalt-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T15:21:56Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Español",
+          "titular": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
+          "url": "https://www.rfi.fr/es/europa/20261215-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de-la-remigraci%C3%B3n"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "La extrema derecha alemana lanza su ofensiva a favor de la “remigración” en Sajonia-Anhalt",
+          "url": "https://elcomercio.pe/mundo/europa/la-extrema-derecha-alemana-lanza-su-ofensiva-a-favor-de-la-remigracion-en-sajonia-anhalt-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "26d8d024-e3cd-5980-813a-586ffabbdfd1",
+      "slug": "2026-12-16-russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas",
+      "date": "2026-12-16",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Moscow Times, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
+          "country": "NL",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T13:52:12Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T13:54:55Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Moscow Times",
+          "titular": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+          "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Russia confirms ceasefire for Christmas, New Year holidays",
+          "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+        }
+      ]
+    },
+    {
+      "event_id": "80cf4ce0-41b8-501a-bb02-699a3ada3976",
+      "slug": "2026-12-16-ru-voyna-v-ukraine-na-sammite-g20-zayavleniya-i-otsenki",
+      "date": "2026-12-16",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Война в Украине на саммите G20: заявления и оценки",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/feature/2026/12/15/merts-i-meloni-raskritikovali-putina-na-sammite-g20-on-vystupal-po-videosvyazi-i-otklyuchilsya-srazu-posle-svoey-rechi-no-kak-zayavili-v-kremle-prodolzhil-slushat",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T10:44:18Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/podcasts/p076qqzl/p0ptcnwv?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T00:00:00Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/война-в-украине-на-саммите-g20-заявления-и-оценки/a-80232359?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T19:10:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Мерц и Мелони обрушились на Путина с критикой на саммите G20. Перед этим он выступил по видеосвязи, заявив мировым лидерам, что не нападал на Украину, — а потом отключился. Но, как утверждает Кремль, продолжил слушать",
+          "url": "https://meduza.io/feature/2026/12/15/merts-i-meloni-raskritikovali-putina-na-sammite-g20-on-vystupal-po-videosvyazi-i-otklyuchilsya-srazu-posle-svoey-rechi-no-kak-zayavili-v-kremle-prodolzhil-slushat"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Реакция на обращение Путина. Что он имел в виду?",
+          "url": "https://www.bbc.com/russian/podcasts/p076qqzl/p0ptcnwv?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Война в Украине на саммите G20: заявления и оценки",
+          "url": "https://www.dw.com/ru/война-в-украине-на-саммите-g20-заявления-и-оценки/a-80232359?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "afb0ef1f-632e-5f35-b1d7-443aba6d3966",
+      "slug": "2026-12-16-ru-v-kieve-posle-udara-vs-rossii-pogibli-sem-chelovek-raneny-12",
+      "date": "2026-12-16",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "В Киеве после удара ВС России погибли семь человек, ранены 12",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/15/v-ukraine-ob-yavili-obyazatelnuyu-evakuatsiyu-iz-kamyshevahi-poselka-v-zaporozhskoy-oblasti-gde-iz-za-udara-rossii-pogibli-bolee-70-chelovek",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:42:21Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": null
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/в-киеве-после-удара-вс-россии-погибли-семь-человек-ранены-12/a-80234822?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T23:00:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "В Украине объявили обязательную эвакуацию из Камышевахи — поселка в Запорожской области, где из-за удара России погибли более 70 человек",
+          "url": "https://meduza.io/news/2026/12/15/v-ukraine-ob-yavili-obyazatelnuyu-evakuatsiyu-iz-kamyshevahi-poselka-v-zaporozhskoy-oblasti-gde-iz-za-udara-rossii-pogibli-bolee-70-chelovek"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Война в Украине: в Киеве семь человек погибли и 20 пострадали после обстрела баллистическими ракетами",
+          "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Война в Украине: в Киеве семь человек погибли и 20 пострадали после обстрела баллистическими ракетами",
+          "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "В Киеве после удара ВС России погибли семь человек, ранены 12",
+          "url": "https://www.dw.com/ru/в-киеве-после-удара-вс-россии-погибли-семь-человек-ранены-12/a-80234822?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "c980913c-b6b6-5ded-9130-facae2fb7b5f",
+      "slug": "2026-12-16-ru-putin-vydvinul-novoe-uslovie-dlya-zaklyucheniya-mira-vosstanovlenie",
+      "date": "2026-12-16",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Путин выдвинул новое условие для заключения мира — «восстановление полномочий» Конституционного суда Украины. А как этот суд связан с мирным договором? И при чем тут довоенный конфликт Зеленского с олигархами?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/15/bloomberg-putin-uveren-chto-zahvatit-donbass-k-iyunyu-2027-goda-posle-etogo-on-budet-gotov-k-mirnym-peregovoram",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T20:32:31Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/мерц-призвал-россию-к-переговорам-с-украиной-в-оаэ-или-швейцарии/a-80234612?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T20:45:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Bloomberg: Путин уверен, что захватит Донбасс к июню 2027 года. После этого он будет готов к мирным переговорам",
+          "url": "https://meduza.io/news/2026/12/15/bloomberg-putin-uveren-chto-zahvatit-donbass-k-iyunyu-2027-goda-posle-etogo-on-budet-gotov-k-mirnym-peregovoram"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Так кто написал текст гимна России? Оказывается, Путин не первый оспаривает авторство Сергея Михалкова…",
+          "url": "https://meduza.io/feature/2026/12/15/tak-kto-napisal-tekst-gimna-rossii-okazyvaetsya-putin-ne-pervyy-osparivaet-avtorstvo-sergeya-mihalkova"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Путин заявил, что лично вписал в текст гимна России строчку «Так было, так есть и так будет всегда»… Недавно он долго и мучительно вспоминал другую строчку из той же строфы — и все равно ошибся",
+          "url": "https://meduza.io/feature/2026/12/15/putin-zayavil-chto-lichno-vpisal-v-tekst-gimna-rossii-strochku-tak-bylo-tak-est-i-tak-budet-vsegda-nedavno-on-dolgo-vspominal-druguyu-strochku-iz-toy-zhe-strofy-i-vse-ravno-oshibsya"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Путин выдвинул новое условие для заключения мира — «восстановление полномочий» Конституционного суда Украины. А как этот суд связан с мирным договором? И при чем тут довоенный конфликт Зеленского с олигархами?",
+          "url": "https://meduza.io/feature/2026/12/15/putin-vydvinul-novoe-uslovie-dlya-zaklyucheniya-mira-vosstanovlenie-polnomochiy-konstitutsionnogo-suda-ukrainy-a-kak-etot-sud-svyazan-s-mirnym-dogovorom"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Мерц призвал Россию к переговорам с Украиной в ОАЭ или Швейцарии",
+          "url": "https://www.dw.com/ru/мерц-призвал-россию-к-переговорам-с-украиной-в-оаэ-или-швейцарии/a-80234612?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "1e9bfe1e-8c35-5425-98b1-0c837c799055",
+      "slug": "2026-12-16-ru-dvukh-amerikantsev-za-dva-dnya-osudili-v-rf-za-kontrabandu-narkotiko",
+      "date": "2026-12-16",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Двух американцев за два дня осудили в РФ за контрабанду наркотиков",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/15/v-moskve-za-dva-dnya-osudili-dvuh-grazhdan-ssha-po-obvineniyu-v-kontrabande-narkotikov",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T11:58:11Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/двух-американцев-за-два-дня-осудили-в-рф-за-контрабанду-наркотиков/a-80232299?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T17:46:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "В Москве за два дня осудили двух граждан США по обвинению в контрабанде наркотиков",
+          "url": "https://meduza.io/news/2026/12/15/v-moskve-za-dva-dnya-osudili-dvuh-grazhdan-ssha-po-obvineniyu-v-kontrabande-narkotikov"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Двух американцев за два дня осудили в РФ за контрабанду наркотиков",
+          "url": "https://www.dw.com/ru/двух-американцев-за-два-дня-осудили-в-рф-за-контрабанду-наркотиков/a-80232299?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "d5fc589c-e4ec-53e1-b8b7-f943e6362586",
+      "slug": "2026-12-16-raoni-ancestralizou-e-caminhara-na-memoria-liderancas-politicas-e-impren",
+      "date": "2026-12-16",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Raoni 'ancestralizou' e caminhará na 'memória': lideranças políticas e imprensa internacional repercutem morte de líder indígena",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-três-dias/a-80224855?maca=bra-rss-br-all-1030-xml-mrss",
+          "country": "DE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T21:25:00Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/raoni-ancestralizou-e-caminhara-na-memoria-liderancas-politicas-e-imprensa-internacional-repercutem-morte-de-lider-indigena.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-14T19:43:49Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Brasil",
+          "titular": "Macron lamenta morte do cacique Raoni; Lula decreta luto de três dias",
+          "url": "https://www.dw.com/pt-br/macron-lamenta-morte-do-cacique-raoni-lula-decreta-luto-de-três-dias/a-80224855?maca=bra-rss-br-all-1030-xml-mrss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Raoni 'ancestralizou' e caminhará na 'memória': lideranças políticas e imprensa internacional repercutem morte de líder indígena",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/raoni-ancestralizou-e-caminhara-na-memoria-liderancas-politicas-e-imprensa-internacional-repercutem-morte-de-lider-indigena.ghtml"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Macron lamenta morte de Raoni: 'O mundo perde um grande defensor da Amazônia'",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/14/macron-lamenta-morte-de-cacique-raoni.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "1b647717-0407-51ba-a85c-3387ed8dca89",
+      "slug": "2026-12-16-lula-critica-el-uso-de-los-aranceles-como-arma-en-la-cumbre-del-g20",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Lula critica el uso de los aranceles \"como arma\" en la cumbre del G20",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Comercio Mundo, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/cumbre-del-g20-luiz-inacio-lula-da-silva-critica-que-la-reunion-entre-mandatarios-ignore-el-cambio-climatico-brasil-estados-unidos-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T21:47:18Z"
+        },
+        {
+          "publisher_name": "RPP Perú Mundo",
+          "url": "https://rpp.pe/mundo/actualidad/lula-critica-el-uso-de-los-aranceles-como-arma-en-la-cumbre-del-g20-noticia-1722747",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T18:56:50Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Lula critica que la cumbre del G20 “ignore” el cambio climático",
+          "url": "https://elcomercio.pe/mundo/eeuu/cumbre-del-g20-luiz-inacio-lula-da-silva-critica-que-la-reunion-entre-mandatarios-ignore-el-cambio-climatico-brasil-estados-unidos-ultimas-noticia/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Brasil tendrá un impuesto para los servicios digitales: en qué países se inspiró y cómo funciona el tributo en estos casos",
+          "url": "https://elcomercio.pe/mundo/actualidad/brasil-tendra-un-impuesto-para-los-servicios-digitales-en-que-paises-se-inspiro-y-como-funciona-el-tributo-en-esos-casos-noticia/"
+        },
+        {
+          "medio": "RPP Perú Mundo",
+          "titular": "Lula critica el uso de los aranceles \"como arma\" en la cumbre del G20",
+          "url": "https://rpp.pe/mundo/actualidad/lula-critica-el-uso-de-los-aranceles-como-arma-en-la-cumbre-del-g20-noticia-1722747"
+        }
+      ]
+    },
+    {
+      "event_id": "4a7424bb-7f8f-5e93-a58d-bb6d430b8041",
+      "slug": "2026-12-16-los-mandatarios-del-g20-llegan-al-club-de-golf-de-trump-en-florida-para",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, El Tiempo Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Español",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20?dp=1",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T21:55:18Z"
+        },
+        {
+          "publisher_name": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-deja-abierta-la-posibilidad-de-regular-la-inteligencia-artificial-al-cierre-de-la-cumbre-del-g20-pero-solo-si-china-lo-hace-3609628",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T23:16:11Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/los-mandatarios-del-g20-llegan-al-club-de-golf-de-donald-trump-en-florida-para-comenzar-su-cumbre-anual-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T15:36:05Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Español",
+          "titular": "🔴 Siga en vivo: el cierre de la cumbre del G20 que acogió Trump en Florida",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20?dp=1"
+        },
+        {
+          "medio": "El Tiempo Mundo",
+          "titular": "Donald Trump deja abierta la posibilidad de regular la inteligencia artificial al cierre de la cumbre del G20, pero solo si China lo hace",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-deja-abierta-la-posibilidad-de-regular-la-inteligencia-artificial-al-cierre-de-la-cumbre-del-g20-pero-solo-si-china-lo-hace-3609628"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Los mandatarios del G20 llegan al club de golf de Trump en Florida para comenzar su cumbre anual",
+          "url": "https://elcomercio.pe/mundo/eeuu/los-mandatarios-del-g20-llegan-al-club-de-golf-de-donald-trump-en-florida-para-comenzar-su-cumbre-anual-ultimas-noticia/"
+        }
+      ]
+    }
+  ]
+}

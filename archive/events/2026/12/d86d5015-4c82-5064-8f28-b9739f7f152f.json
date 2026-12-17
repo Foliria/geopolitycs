@@ -1,0 +1,198 @@
+{
+  "event_id": "d86d5015-4c82-5064-8f28-b9739f7f152f",
+  "slug": "2026-12-17-attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
+  "original_summary": "L'attacco avviene nel contesto di una più ampia disputa sulla presenza militare israeliana in una zona cuscinetto controllata dall'ONU, istituita in base a un accordo con la Siria dopo la guerra del '73",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-16T19:13:07Z",
+  "published_at": "2026-12-16T19:13:07Z",
+  "updated_at": "2026-12-16T19:13:07Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / Euronews Italiano / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_0f9b5a1e4e06",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T08:45:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_08ee43526327",
+      "url": "https://it.euronews.com/2026/12/16/attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T19:13:07Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_20864ad88f68",
+      "url": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Israele spara su missione Onu: morti 4 caschi blu. L’Idf ferma l’artiglieria in Siria e Libano",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T09:31:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_0f9b5a1e4e06",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_08ee43526327",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_20864ad88f68",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel",
+    "Líbano",
+    "ONU",
+    "Siria"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
+      "url": "https://it.euronews.com/2026/12/16/attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Israele spara su missione Onu: morti 4 caschi blu. L’Idf ferma l’artiglieria in Siria e Libano",
+      "url": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Italiano",
+      "titular": "Attacco israeliano contro postazione ONU in Siria: morti 4 Caschi blu",
+      "url": "https://it.euronews.com/2026/12/16/attacco-israeliano-contro-postazione-onu-in-siria-morti-4-caschi-blu"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,139 @@
+{
+  "event_id": "1b70fcfe-a9f8-5e54-80ec-52d888cfb38c",
+  "slug": "2026-12-17-el-papa-leon-xiv-acepta-invitacion-a-mexico-aunque-aun-sin-fecha-afirma",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El papa León XIV acepta invitación a México, aunque aún sin fecha, afirma el Gobierno",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "El papa León XIV acepta invitación a México, aunque aún sin fecha, afirma el Gobierno",
+  "original_summary": "Desde el gobierno mexicano dieron detalles sobre la conversación telefónica entre el sumo pontífice y la presidenta Claudia Sheinbaum .",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-14T18:01:13Z",
+  "published_at": "2026-12-14T18:01:13Z",
+  "updated_at": "2026-12-14T18:01:13Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Agencia EFE / RPP Perú Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_eaac7990742b",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96bXhLcTQxVUtaR05BczRTbGhYWlhjT2JQR3VBVzRZQ1ZacHpWZDdONWdwMl9OcGt4a2hQWGd5MmVhdkl5MmdOclFGb25CR1JyVEktZEttZWxxTDN0bmdQYW42cW5JM1JlYTNrZ09acHdfUDB4YmIw?oc=5",
+      "publisher_id": "efe",
+      "publisher_name": "Agencia EFE",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "EFE",
+      "origin_key": "agency:efe",
+      "original_title": "El papa León XIV acepta la invitación a México, aunque aún sin fecha, afirma el Gobierno - EFE - Agencia de noticias",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T18:01:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_934607ae66ef",
+      "url": "https://rpp.pe/mundo/mexico/el-papa-leon-xiv-acepta-invitacion-a-mexico-aunque-aun-sin-fecha-afirma-el-gobierno-noticia-1722745",
+      "publisher_id": "rpp",
+      "publisher_name": "RPP Perú Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rpp",
+      "original_title": "El papa León XIV acepta invitación a México, aunque aún sin fecha, afirma el Gobierno",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-14T18:44:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_eaac7990742b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_934607ae66ef",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "México"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Agencia EFE, RPP Perú Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Agencia EFE",
+      "titular": "El papa León XIV acepta la invitación a México, aunque aún sin fecha, afirma el Gobierno - EFE - Agencia de noticias",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96bXhLcTQxVUtaR05BczRTbGhYWlhjT2JQR3VBVzRZQ1ZacHpWZDdONWdwMl9OcGt4a2hQWGd5MmVhdkl5MmdOclFGb25CR1JyVEktZEttZWxxTDN0bmdQYW42cW5JM1JlYTNrZ09acHdfUDB4YmIw?oc=5"
+    },
+    {
+      "medio": "RPP Perú Mundo",
+      "titular": "El papa León XIV acepta invitación a México, aunque aún sin fecha, afirma el Gobierno",
+      "url": "https://rpp.pe/mundo/mexico/el-papa-leon-xiv-acepta-invitacion-a-mexico-aunque-aun-sin-fecha-afirma-el-gobierno-noticia-1722745"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,153 @@
+{
+  "event_id": "f64b9e90-1b67-5f9a-aa72-84316b09685f",
+  "slug": "2026-12-17-russias-state-pollster-vtsiom-has-started-asking-russians-how-they-feel",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Russia’s state pollster VTsIOM has started asking Russians how they feel about a possible nuclear strike on Ukraine, The Moscow Times reports",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Russia’s state pollster VTsIOM has started asking Russians how they feel about a possible nuclear strike on Ukraine, The Moscow Times reports",
+  "original_summary": "The Russian Public Opinion Research Center (VTsIOM) has begun using its surveys that are closed to the public to ask Russians how they feel about the possibility of Russia using nuclear weapons against Ukraine, The Moscow Times reported.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-16T10:59:03Z",
+  "published_at": "2026-12-16T10:59:03Z",
+  "updated_at": "2026-12-16T10:59:03Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Moscow Times / Meduza",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f3c076b8aaf2",
+      "url": "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Exclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T10:59:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_24938299c09f",
+      "url": "https://meduza.io/en/news/2026/12/16/russia-s-state-pollster-vtsiom-has-started-asking-russians-how-they-feel-about-a-possible-nuclear-strike-on-ukraine-the-moscow-times-reports",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Russia’s state pollster VTsIOM has started asking Russians how they feel about a possible nuclear strike on Ukraine, The Moscow Times reports",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T17:25:20Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f3c076b8aaf2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_24938299c09f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de The Moscow Times, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Moscow Times",
+      "titular": "Exclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine",
+      "url": "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539"
+    },
+    {
+      "medio": "Meduza",
+      "titular": "Russia’s state pollster VTsIOM has started asking Russians how they feel about a possible nuclear strike on Ukraine, The Moscow Times reports",
+      "url": "https://meduza.io/en/news/2026/12/16/russia-s-state-pollster-vtsiom-has-started-asking-russians-how-they-feel-about-a-possible-nuclear-strike-on-ukraine-the-moscow-times-reports"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "The Moscow Times",
+      "titular": "Exclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine",
+      "url": "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Meduza",
+      "titular": "Russia’s state pollster VTsIOM has started asking Russians how they feel about a possible nuclear strike on Ukraine, The Moscow Times reports",
+      "url": "https://meduza.io/en/news/2026/12/16/russia-s-state-pollster-vtsiom-has-started-asking-russians-how-they-feel-about-a-possible-nuclear-strike-on-ukraine-the-moscow-times-reports"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

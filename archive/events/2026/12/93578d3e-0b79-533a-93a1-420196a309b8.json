@@ -1,0 +1,153 @@
+{
+  "event_id": "93578d3e-0b79-533a-93a1-420196a309b8",
+  "slug": "2026-12-17-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-un",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
+  "original_summary": "Los abogados de Nicolás Maduro y Cilia Flores buscarán frenar el proceso judicial contra ambos en Estados Unidos, donde serán juzgados en junio tras su captura en enero durante una operación militar estadounidense en Caracas. La defensa de Maduro sostiene que goza de inmunidad como jefe de Estado, un argumento que la fiscalía rechaza. Ambos niegan los cargos en su contra.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-17T03:14:17Z",
+  "published_at": "2026-12-17T03:14:17Z",
+  "updated_at": "2026-12-17T03:14:17Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Español / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_aafae62fcef5",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T08:21:42Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e13e02874b67",
+      "url": "https://elcomercio.pe/mundo/eeuu/nicolas-maduro-buscara-que-se-desestime-el-caso-en-su-contra-en-estados-unidos-cilia-flores-analisa-torres-barry-pollack-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Maduro buscará que se desestime el caso en su contra en Estados Unidos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T03:14:17Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_aafae62fcef5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e13e02874b67",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Venezuela"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Español",
+      "titular": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Maduro buscará que se desestime el caso en su contra en Estados Unidos",
+      "url": "https://elcomercio.pe/mundo/eeuu/nicolas-maduro-buscara-que-se-desestime-el-caso-en-su-contra-en-estados-unidos-cilia-flores-analisa-torres-barry-pollack-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Español",
+      "titular": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Maduro buscará que se desestime el caso en su contra en Estados Unidos",
+      "url": "https://elcomercio.pe/mundo/eeuu/nicolas-maduro-buscara-que-se-desestime-el-caso-en-su-contra-en-estados-unidos-cilia-flores-analisa-torres-barry-pollack-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

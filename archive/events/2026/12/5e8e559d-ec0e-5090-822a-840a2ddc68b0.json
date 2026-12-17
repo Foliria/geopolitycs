@@ -1,0 +1,191 @@
+{
+  "event_id": "5e8e559d-ec0e-5090-822a-840a2ddc68b0",
+  "slug": "2026-12-17-ru-u-spetssluzhb-neskolkikh-stran-es-est-sekretnaya-set-legolend-ona-pr",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "У спецслужб нескольких стран ЕС есть секретная сеть «Леголенд». Она проводит хакерские атаки на российскую военную инфраструктуру",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "У спецслужб нескольких стран ЕС есть секретная сеть «Леголенд». Она проводит хакерские атаки на российскую военную инфраструктуру",
+  "original_summary": "Спецслужбы нескольких стран Северной и Западной Европы объединились в неформальную сеть для ослабления российского военного потенциала. Она передает разведданные Украине и проводит кибердиверсии против России. Первым об этом 15 декабря сообщило нидерландское издание De Volkskrant. На следующий день о существовании сети рассказали и источники британской газеты The Telegraph.",
+  "event_date": "2026-12-17",
+  "captured_at": "2026-12-17T10:54:00Z",
+  "published_at": "2026-12-17T10:54:00Z",
+  "updated_at": "2026-12-17T10:54:00Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / BBC Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_30252d89215b",
+      "url": "https://meduza.io/news/2026/12/17/evrosoyuz-prinyal-22-y-paket-sanktsiy-protiv-rossii",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Евросоюз принял 22-й пакет санкций против России",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T14:20:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_be2c959f2678",
+      "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Война в Украине: ЕС принял 22-й пакет санкций против России и договорился с Украиной об оборонном сотрудничестве",
+      "original_rss_excerpt": "",
+      "published_at": null,
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ca4a1944c28f",
+      "url": "https://www.dw.com/ru/ес-принял-22-й-пакет-санкций-против-россии/a-80241652?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "ЕС принял 22-й пакет санкций против России",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T10:54:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_30252d89215b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_be2c959f2678",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ca4a1944c28f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Reino Unido",
+    "Rusia",
+    "Ucrania",
+    "Unión Europea"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "Евросоюз принял 22-й пакет санкций против России",
+      "url": "https://meduza.io/news/2026/12/17/evrosoyuz-prinyal-22-y-paket-sanktsiy-protiv-rossii"
+    },
+    {
+      "medio": "Meduza Russian",
+      "titular": "У спецслужб нескольких стран ЕС есть секретная сеть «Леголенд». Она проводит хакерские атаки на российскую военную инфраструктуру",
+      "url": "https://meduza.io/feature/2026/12/17/u-spetssluzhb-neskolkih-stran-es-est-sekretnaya-set-legolend-ona-provodit-hakerskie-ataki-na-rossiyskuyu-voennuyu-infrastrukturu"
+    },
+    {
+      "medio": "Meduza Russian",
+      "titular": "Евросоюз позволил россиянам, легально живущим в ЕС, открывать счета в банках (даже если у них нет вида на жительство)",
+      "url": "https://meduza.io/news/2026/12/17/evrosoyuz-pozvolil-rossiyanam-legalno-zhivuschim-v-es-otkryvat-scheta-v-bankah-dazhe-esli-u-nih-net-vida-na-zhitelstvo"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "Война в Украине: ЕС принял 22-й пакет санкций против России и договорился с Украиной об оборонном сотрудничестве",
+      "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "Война в Украине: ЕС принял 22-й пакет санкций против России и договорился с Украиной об оборонном сотрудничестве",
+      "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "ЕС принял 22-й пакет санкций против России",
+      "url": "https://www.dw.com/ru/ес-принял-22-й-пакет-санкций-против-россии/a-80241652?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

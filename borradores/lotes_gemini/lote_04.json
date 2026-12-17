@@ -1,0 +1,1147 @@
+{
+  "lote": 4,
+  "total_lotes": 4,
+  "generado_utc": "2026-12-17T17:12:27Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 17,
+  "articulos": [
+    {
+      "event_id": "945f881e-288c-5c05-a1c1-a5e749069fa9",
+      "slug": "2026-12-16-japans-takaichi-secures-35-minutes-with-trump-at-g20-ahead-of-his-dinner",
+      "date": "2026-12-16",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Foreign Policy, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T21:23:08Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/asia/article/3378258/japans-takaichi-secures-35-minutes-trump-g20-ahead-his-dinner-xi",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T04:30:32Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Foreign Policy",
+          "titular": "Xi Brings His Game Face to G-20 Summit",
+          "url": "https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+          "url": "https://www.scmp.com/news/asia/article/3378258/japans-takaichi-secures-35-minutes-trump-g20-ahead-his-dinner-xi"
+        }
+      ]
+    },
+    {
+      "event_id": "808913d2-e365-5927-882d-041e01655367",
+      "slug": "2026-12-16-israels-regierung-setzt-untersuchungskommission-zu-hamas-uberfall-ein",
+      "date": "2026-12-16",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T17:24:56Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/nahost/hamas-massaker-israel-will-verantwortung-fuer-7-oktober-klaeren-darum-geht-es",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-13T13:45:35Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+          "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Hamas-Massaker – Israel will Verantwortung für 7. Oktober klären – darum geht es",
+          "url": "https://www.srf.ch/news/international/nahost/hamas-massaker-israel-will-verantwortung-fuer-7-oktober-klaeren-darum-geht-es"
+        }
+      ]
+    },
+    {
+      "event_id": "649feb03-1b21-5f3b-acb0-60e21e75ce4d",
+      "slug": "2026-12-16-icc-urges-eu-to-act-now-and-protect-it-from-looming-us-sanctions",
+      "date": "2026-12-16",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 English, Euronews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T12:49:28Z"
+        },
+        {
+          "publisher_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T15:00:23Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 English",
+          "titular": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+          "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions"
+        },
+        {
+          "medio": "Euronews",
+          "titular": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
+          "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions"
+        }
+      ]
+    },
+    {
+      "event_id": "5abadf74-2efb-5256-ae0f-fe2893069d9f",
+      "slug": "2026-12-16-hi-us-india-trade-deal-live-piema-ne-vi-drima-vi-dilivara-ka-nara-pura",
+      "date": "2026-12-16",
+      "original_language": "hi",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "US-India Trade Deal LIVE: पीएम ने वी ड्रीम वी डिलीवर का नारा पूरा कर दिखाया... भारत-US ट्रेड डील पर पीयूष गोयल",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Hindi, NDTV Hindi World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Hindi",
+          "url": "https://www.bbc.com/hindi/articles/cmx2r3xekyllo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T03:15:31Z"
+        },
+        {
+          "publisher_name": "NDTV Hindi World",
+          "url": "https://ndtv.in/world-news/us-india-trade-deal-donald-trump-says-india-to-buy-most-of-its-coal-from-america-12470323#publisher=newsstand",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T02:43:41Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Hindi",
+          "titular": "ट्रंप का दावा- भारत अमेरिका से ख़रीदेगा अपनी ज़रूरत का ज़्यादातर कोयला, टैरिफ़ भी करेगा कम",
+          "url": "https://www.bbc.com/hindi/articles/cmx2r3xekyllo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Hindi",
+          "titular": "अमेरिका और भारत की ट्रेड डील में बातें साफ़ क्यों नहीं हैं?",
+          "url": "https://www.bbc.com/hindi/articles/c8vg2xd0q4kro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Hindi",
+          "titular": "भारत-अमेरिका अंतरिम व्यापार समझौता: 500 अरब डॉलर के व्यापार और टैरिफ़ को लेकर क्या सवाल उठे",
+          "url": "https://www.bbc.com/hindi/articles/crz6q5jnjenno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Hindi",
+          "titular": "भारत-अमेरिका अंतरिम व्यापार समझौता: खेती से लेकर फ़ार्मा सेक्टर तक क्या होगा असर? जानिए सात बड़ी बातें",
+          "url": "https://www.bbc.com/hindi/articles/ckn90w91vyd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Hindi",
+          "titular": "भारत समेत ये देश अमेरिकी हथियार कंपनियों के लिए कैसे बन रहे चुनौती",
+          "url": "https://www.bbc.com/hindi/articles/c84gnwqlw7kpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "'भारत अपना ज्यादातर कोयला अमेरिका से खरीदेगा': ट्रंप का 500 अरब डॉलर के व्यापार समझौते पर बड़ा दावा",
+          "url": "https://ndtv.in/world-news/us-india-trade-deal-donald-trump-says-india-to-buy-most-of-its-coal-from-america-12470323#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "PM मोदी बेल्जियम रवाना, अमेरिका के बाद अब ब्रसेल्स में भारत-EU के बीच ऐतिहासिक डील, FTA पर होंगे हस्ताक्षर",
+          "url": "https://ndtv.in/world-news/pm-modi-belgium-visit-india-eu-free-trade-agreement-signing-brussels-fta-2026-historic-european-union-trade-deal-12470102#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "US-India Trade Deal LIVE: पीएम ने वी ड्रीम वी डिलीवर का नारा पूरा कर दिखाया... भारत-US ट्रेड डील पर पीयूष गोयल",
+          "url": "https://ndtv.in/world-news/g20-summit-in-miami-pm-modi-trump-bilateral-india-usa-trade-talks-live-updates-12463829#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "भारत-अमेरिका ट्रेड डील पर PM मोदी और राष्ट्रपति ट्रंप के सामने हुए हस्ताक्षर; समझौते की पूरी डिटेल जानिए",
+          "url": "https://ndtv.in/world-news/india-us-trade-agreement-signed-today-in-donald-trump-pm-modi-bilateral-talks-here-full-details-12464531#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "भारत के सम्मान में मियामी में ओवल ऑफिस जैसा खास कमरा तैयार; PM मोदी-ट्रंप के बीच कारपेट पर हुई मजेदार चर्चा",
+          "url": "https://ndtv.in/world-news/pm-modi-donald-trump-funny-conversation-on-carpet-oval-office-style-special-ballroom-g20-miami-honour-india-us-trade-deal-12465178#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "'हमने इतिहास रच दिया... भारतीय किसानों और कामगारों को मिलेगा फायदा', भारत-US ट्रेड डील के बाद बोले PM मोदी",
+          "url": "https://ndtv.in/world-news/india-us-trade-deal-trump-narendra-modi-miami-g20-summit-interim-bilateral-trade-agreement-12464858#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "ट्रंप ने टेक दिग्गजों को G20 डिनर पर बुलाया; मस्क से लेकर कुक तक होंगे शामिल, क्यों नहीं पहुंचेंगे जेनसन हुआंग",
+          "url": "https://ndtv.in/world-news/donald-trump-g20-dinner-tech-giants-elon-musk-tim-cook-sam-altman-attend-nvidia-ceo-jensen-huang-skip-florida-12464808#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "India-US Trade Deal: भारत पर चीन-वियतनाम से कम टैरिफ, अमेरिकी बाजार में भारतीय कंपनियों को कैसे मिलेगी बढ़त?",
+          "url": "https://ndtv.in/business-news/india-us-trade-deal-17-percent-tariff-1850-product-categories-exemption-india-have-more-benefits-than-china-vietnam-12464758#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "सोच रहा मोदी के खिलाफ चुनाव लड़ूं... ट्रंप का मजाकिया अंदाज, फिर 2029 के चुनाव के लिए PM मोदी को दे दिया समर्थन",
+          "url": "https://ndtv.in/world-news/donald-trump-backs-4th-term-for-pm-modi-says-if-he-runs-again-in-indian-election-i-endorse-him-us-india-trade-deal-12464658#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "भारत-अमेरिका के बीच अंतरिम व्यापार समझौता पर मुहर, अब आगे क्या होगा? दोनों देशों के संयुक्त बयान में छिपा इसका जवाब",
+          "url": "https://ndtv.in/world-news/india-us-bilateral-interim-trade-deal-what-happens-next-explained-in-join-statement-pm-modi-donald-trump-12464620#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "भारत-अमेरिका की ट्रेड डील पर मोदी-ट्रंप की मुलाकात से क्या-क्या उम्मीद कर सकते हैं?",
+          "url": "https://ndtv.in/world-news/india-us-trade-deal-close-modi-trump-meeting-miami-g20-framework-12464099#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "अमेरिका पहुंचे PM मोदी की बैठकों का सिलसिला शुरू, ट्रंप ने कहा- भारत के साथ व्यापार समझौता बेहद करीब",
+          "url": "https://ndtv.in/world-news/pm-modi-us-visit-g20-summit-donald-trump-says-india-us-bilateral-trade-deal-negotiations-very-close-12459729#publisher=newsstand"
+        }
+      ]
+    },
+    {
+      "event_id": "a1e74c28-7ec1-5066-a40e-9e06d8b78d3d",
+      "slug": "2026-12-16-haiti-lonu-denonce-la-mort-de-pres-de-300-personnes-en-9-jours-dans-une",
+      "date": "2026-12-16",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T03:07:12Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T12:18:24Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs"
+        }
+      ]
+    },
+    {
+      "event_id": "ab753d9f-9c99-5e63-901d-9451a9ffeac2",
+      "slug": "2026-12-16-gipfel-in-miami-ki-und-energie-dominieren-g20-abschluss",
+      "date": "2026-12-16",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T21:41:20Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T19:17:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+          "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+          "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
+          "url": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "G20-Gipfel in Miami – Eine grosse Show, doch ohne Drehbuch und Regie",
+          "url": "https://www.srf.ch/news/international/g20-gipfel-in-miami-eine-grosse-show-doch-ohne-drehbuch-und-regie"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Spitzentreffen in den USA – G20-Gipfel in Miami: Viel Prunk und ein breiter roter Teppich",
+          "url": "https://www.srf.ch/news/international/spitzentreffen-in-den-usa-g20-gipfel-in-miami-viel-prunk-und-ein-breiter-roter-teppich"
+        }
+      ]
+    },
+    {
+      "event_id": "b52a1277-ee9d-518a-a093-f193fe7b0ffe",
+      "slug": "2026-12-16-g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucra",
+      "date": "2026-12-16",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/15/g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucraina",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T07:24:29Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/15/news/putin_guerra_ucraina_non_invasione_vignetta_ellekappa-425795695/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T23:01:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews Italiano",
+          "titular": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
+          "url": "https://it.euronews.com/2026/12/15/g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucraina"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "La versione di Putin sulla guerra in Ucraina nella vignetta di Ellekappa",
+          "url": "https://www.repubblica.it/esteri/2026/12/15/news/putin_guerra_ucraina_non_invasione_vignetta_ellekappa-425795695/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "86648c16-081b-5f36-8c0d-482a8e0ca0ff",
+      "slug": "2026-12-16-europa-se-suma-a-la-carrera-espacial-la-ue-pone-en-marcha-su-programa-de",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Europa se suma a la carrera espacial: la UE pone en marcha su programa de vuelos tripulados y se encamina a tener su propia nave para 2036",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Tiempo Mundo, EL PAÍS América se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/europa/europa-se-suma-a-la-carrera-espacial-la-ue-pone-en-marcha-su-programa-de-vuelos-tripulados-y-se-encamina-a-tener-su-propia-nave-para-3609638",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T23:36:43Z"
+        },
+        {
+          "publisher_name": "EL PAÍS América",
+          "url": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T17:12:57Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Tiempo Mundo",
+          "titular": "Europa se suma a la carrera espacial: la UE pone en marcha su programa de vuelos tripulados y se encamina a tener su propia nave para 2036",
+          "url": "https://www.eltiempo.com/mundo/europa/europa-se-suma-a-la-carrera-espacial-la-ue-pone-en-marcha-su-programa-de-vuelos-tripulados-y-se-encamina-a-tener-su-propia-nave-para-3609638"
+        },
+        {
+          "medio": "EL PAÍS América",
+          "titular": "Europa da el primer paso para tener su propia nave espacial tripulada",
+          "url": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html"
+        }
+      ]
+    },
+    {
+      "event_id": "2104db09-2756-5c2d-9b52-47af8bbbdefb",
+      "slug": "2026-12-16-etats-unis-un-agent-de-lice-inculpe-pour-le-meurtre-dalex-pretti-a-minne",
+      "date": "2026-12-16",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "États-Unis: un agent de l'ICE inculpé pour le meurtre d'Alex Pretti à Minneapolis en janvier dernier",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-%C3%A9tats-unis-un-agent-de-l-ice-inculp%C3%A9-pour-le-meurtre-d-alex-pretti-%C3%A0-minneapolis-en-janvier-dernier",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T04:06:15Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T02:25:57Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "États-Unis: un agent de l'ICE inculpé pour le meurtre d'Alex Pretti à Minneapolis en janvier dernier",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-%C3%A9tats-unis-un-agent-de-l-ice-inculp%C3%A9-pour-le-meurtre-d-alex-pretti-%C3%A0-minneapolis-en-janvier-dernier"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "27b8d2ee-cc1c-52c9-b21e-682503746d32",
+      "slug": "2026-12-16-en-fosas-comunes-y-con-signos-de-violencia-los-muertos-en-las-carceles-d",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "En fosas comunes y con signos de violencia: los muertos en las cárceles de Bukele",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, France 24 América Latina, Clarín Mundo, El Comercio Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Español",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-15T23:56:35Z"
+        },
+        {
+          "publisher_name": "France 24 América Latina",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-15T23:56:35Z"
+        },
+        {
+          "publisher_name": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/fosas-comunes-signos-violencia-muertos-carceles-nayib-bukele-salvador_0_W74srwvAnA.html",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T22:11:30Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/centroamerica/el-salvador-en-fosas-comunes-y-con-signos-de-violencia-los-muertos-en-las-carceles-de-bukele-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-15T19:42:18Z"
+        },
+        {
+          "publisher_name": "Semana Mundo",
+          "url": "https://www.semana.com/mundo/articulo/gobierno-bukele-sepulto-los-muertos-de-las-carceles-en-fosas-y-con-signos-de-violencia-revela-afp/202654/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-15T21:15:54Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Español",
+          "titular": "Presos en cárceles de Bukele terminaron en fosas comunes, revela AFP",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp"
+        },
+        {
+          "medio": "France 24 América Latina",
+          "titular": "Presos en cárceles de Bukele terminaron en fosas comunes, revela AFP",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp"
+        },
+        {
+          "medio": "Clarín Mundo",
+          "titular": "En fosas comunes y con signos de violencia: los muertos en las cárceles de Nayib Bukele en El Salvador",
+          "url": "https://www.clarin.com/mundo/fosas-comunes-signos-violencia-muertos-carceles-nayib-bukele-salvador_0_W74srwvAnA.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "En fosas comunes y con signos de violencia: los muertos en las cárceles de Bukele",
+          "url": "https://elcomercio.pe/mundo/centroamerica/el-salvador-en-fosas-comunes-y-con-signos-de-violencia-los-muertos-en-las-carceles-de-bukele-noticia/"
+        },
+        {
+          "medio": "Semana Mundo",
+          "titular": "Gobierno Bukele sepultó los muertos de las cárceles en fosas y con signos de violencia, revela AFP",
+          "url": "https://www.semana.com/mundo/articulo/gobierno-bukele-sepulto-los-muertos-de-las-carceles-en-fosas-y-con-signos-de-violencia-revela-afp/202654/"
+        }
+      ]
+    },
+    {
+      "event_id": "845045c7-8586-531b-9b3e-02ccff7d4033",
+      "slug": "2026-12-16-el-parlamento-europeo-entrega-el-premio-sajarov-a-la-libertad-de-concien",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "El Parlamento Europeo entrega el Premio Sájarov a la libertad de conciencia al Tribunal Penal Internacional",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS América, EL PAÍS Internacional, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "EL PAÍS América",
+          "url": "https://elpais.com/internacional/2026-12-15/el-parlamento-europeo-entrega-el-premio-sajarov-al-tpi-quieren-silenciar-al-tribunal.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:14:38Z"
+        },
+        {
+          "publisher_name": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-15/el-parlamento-europeo-entrega-el-premio-sajarov-al-tpi-quieren-silenciar-al-tribunal.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:14:38Z"
+        },
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/parlamento-europeo-entrega-premio-sajarov-libertad-conciencia-20261215154610-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T14:46:10Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "EL PAÍS América",
+          "titular": "El Parlamento Europeo entrega el premio Sájarov al TPI: “Quieren silenciar al tribunal”",
+          "url": "https://elpais.com/internacional/2026-12-15/el-parlamento-europeo-entrega-el-premio-sajarov-al-tpi-quieren-silenciar-al-tribunal.html"
+        },
+        {
+          "medio": "EL PAÍS Internacional",
+          "titular": "El Parlamento Europeo entrega el premio Sájarov al TPI: “Quieren silenciar al tribunal”",
+          "url": "https://elpais.com/internacional/2026-12-15/el-parlamento-europeo-entrega-el-premio-sajarov-al-tpi-quieren-silenciar-al-tribunal.html"
+        },
+        {
+          "medio": "ABC Internacional",
+          "titular": "El Parlamento Europeo entrega el Premio Sájarov a la libertad de conciencia al Tribunal Penal Internacional",
+          "url": "https://www.abc.es/internacional/parlamento-europeo-entrega-premio-sajarov-libertad-conciencia-20261215154610-nt.html"
+        }
+      ]
+    },
+    {
+      "event_id": "cb39035d-7df7-5fc3-8f9b-abb6c24cde42",
+      "slug": "2026-12-16-el-g20-cerro-su-cumbre-con-una-declaracion-sin-el-respaldo-de-brasil-ni",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "El G20 cerró su cumbre con una declaración sin el respaldo de Brasil ni referencias a las guerras de Ucrania e Irán",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Español",
+          "url": "https://www.dw.com/es/declaración-final-del-g20-evita-menciones-a-la-guerra-en-ucrania/a-80234789?maca=spa-rss-sp-all-1122-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T21:59:00Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/15/el-g20-cerro-su-cumbre-con-una-declaracion-sin-el-respaldo-de-brasil-y-sin-referencias-a-las-guerras-de-ucrania-e-iran/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T20:58:50Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Español",
+          "titular": "Declaración final del G20 evita menciones a la guerra en Ucrania",
+          "url": "https://www.dw.com/es/declaración-final-del-g20-evita-menciones-a-la-guerra-en-ucrania/a-80234789?maca=spa-rss-sp-all-1122-xml-mrss"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "El G20 cerró su cumbre con una declaración sin el respaldo de Brasil ni referencias a las guerras de Ucrania e Irán",
+          "url": "https://www.infobae.com/america/mundo/2026/12/15/el-g20-cerro-su-cumbre-con-una-declaracion-sin-el-respaldo-de-brasil-y-sin-referencias-a-las-guerras-de-ucrania-e-iran/"
+        }
+      ]
+    },
+    {
+      "event_id": "5416df92-f3b6-5b6f-9b19-1e6e806e08f5",
+      "slug": "2026-12-16-delcy-rodriguez-amenaza-a-feijoo-por-sus-palabras-sobre-venezuela-no-pon",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Delcy Rodríguez amenaza a Feijóo por sus palabras sobre Venezuela: \"No ponga en riesgo inversiones españolas\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de 20minutos Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/delcy-rodriguez-advierte-feijoo-que-no-ponga-riesgo-las-inversiones-espanolas-venezuela_7073942_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T18:34:55Z"
+        },
+        {
+          "publisher_name": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-delcy-rodriguez-avisa-feijoo-insistencia-sanciones-pone-peligro-inversion-espanola-venezuela-20261215195732.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T18:57:32Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Delcy Rodríguez amenaza a Feijóo por sus palabras sobre Venezuela: \"No ponga en riesgo inversiones españolas\"",
+          "url": "https://www.20minutos.es/internacional/delcy-rodriguez-advierte-feijoo-que-no-ponga-riesgo-las-inversiones-espanolas-venezuela_7073942_0.html"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Indulto histórico en Venezuela: más de mil presos políticos liberados tras parar la UE el fin de las sanciones a Delcy Rodríguez",
+          "url": "https://www.20minutos.es/internacional/delcy-rodriguez-anuncia-mas-mil-indultos-comienzan-las-liberaciones-presos-politicos-venezuela_7073465_0.html"
+        },
+        {
+          "medio": "Europa Press Internacional",
+          "titular": "Rodríguez avisa a Feijóo que su insistencia en las sanciones hace peligrar la inversión española en Venezuela",
+          "url": "https://www.europapress.es/internacional/noticia-delcy-rodriguez-avisa-feijoo-insistencia-sanciones-pone-peligro-inversion-espanola-venezuela-20261215195732.html"
+        }
+      ]
+    },
+    {
+      "event_id": "887b68e3-dcd4-5620-ab05-a3ac52140355",
+      "slug": "2026-12-16-cuba-anuncia-el-indulto-de-709-presos-con-motivo-de-la-navidad",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, BBC Mundo, El Tiempo Mundo, El Espectador Mundo, ABC Internacional, El Mundo Internacional, 20minutos Internacional, BBC Mundo América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hnU0FZZ2EzTmY4eHVLR1VaT1VTZ2Z0Z1RNc2tHemdjN3RFRmxRSXpuQTZoUHg0dXVpSDdBNk1aLWJDc3UtXzZlTVN0czlNbjRBQl9kbEswY3RtWXBNVmNMd3QzVzRyVTI5Y3V4VnV1a0RIX0RKbGFQV2FLdWVLSGlzVTR5OU1F?oc=5",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "EFE",
+          "language": "es",
+          "published_at": "2026-12-16T02:00:59Z"
+        },
+        {
+          "publisher_name": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T03:08:45Z"
+        },
+        {
+          "publisher_name": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T04:14:31Z"
+        },
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/america/cuba-anuncia-el-indulto-de-mas-de-700-presos-por-las-fiestas-de-navidad/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T01:51:17Z"
+        },
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T00:59:41Z"
+        },
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T01:40:11Z"
+        },
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/gobierno-cuba-anuncia-indulto-709-presos-con-motivo-navidad_7074008_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T01:06:05Z"
+        },
+        {
+          "publisher_name": "BBC Mundo América Latina",
+          "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T03:08:45Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/centroamerica/cuba-el-gobierno-de-miguel-diaz-canel-anuncia-el-indulto-de-709-presos-con-motivo-de-la-navidad-papa-leon-xiv-vaticano-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T02:04:15Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Agencia EFE",
+          "titular": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad - EFE - Agencia de noticias",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hnU0FZZ2EzTmY4eHVLR1VaT1VTZ2Z0Z1RNc2tHemdjN3RFRmxRSXpuQTZoUHg0dXVpSDdBNk1aLWJDc3UtXzZlTVN0czlNbjRBQl9kbEswY3RtWXBNVmNMd3QzVzRyVTI5Y3V4VnV1a0RIX0RKbGFQV2FLdWVLSGlzVTR5OU1F?oc=5"
+        },
+        {
+          "medio": "BBC Mundo",
+          "titular": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+          "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "El Tiempo Mundo",
+          "titular": "Gobierno de Cuba anunció que indultará a más de 700 presos con motivo de festividades de Navidad: la decisión fue comunicada al papa León XIV",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670"
+        },
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "Cuba anuncia el indulto de más de 700 presos por las fiestas de Navidad",
+          "url": "https://www.elespectador.com/mundo/america/cuba-anuncia-el-indulto-de-mas-de-700-presos-por-las-fiestas-de-navidad/"
+        },
+        {
+          "medio": "ABC Internacional",
+          "titular": "Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+          "url": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Cuba sigue la estela venezolana y anuncia el indulto, de alcance desconocido, de 700 'sancionados'",
+          "url": "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+          "url": "https://www.20minutos.es/internacional/gobierno-cuba-anuncia-indulto-709-presos-con-motivo-navidad_7074008_0.html"
+        },
+        {
+          "medio": "BBC Mundo América Latina",
+          "titular": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+          "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+          "url": "https://elcomercio.pe/mundo/centroamerica/cuba-el-gobierno-de-miguel-diaz-canel-anuncia-el-indulto-de-709-presos-con-motivo-de-la-navidad-papa-leon-xiv-vaticano-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "4dfbf953-603d-5dc3-967d-9ae0f7a46a28",
+      "slug": "2026-12-16-colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espr",
+      "date": "2026-12-16",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/cuba-respinge-la-decisione-della-colombia-di-interrompere-relazioni-diplomatiche_4d75e940-692c-49fe-bee4-937adf9da710.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T17:42:48Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/15/colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espriella-annuncia",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T11:09:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Cuba respinge la decisione della Colombia di interrompere relazioni diplomatiche",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/cuba-respinge-la-decisione-della-colombia-di-interrompere-relazioni-diplomatiche_4d75e940-692c-49fe-bee4-937adf9da710.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
+          "url": "https://it.euronews.com/2026/12/15/colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espriella-annuncia"
+        }
+      ]
+    },
+    {
+      "event_id": "bb15bc29-1654-56d7-b9df-9f2d063ac9e4",
+      "slug": "2026-12-16-choque-entre-delcy-rodriguez-y-alberto-nunez-feijoo-tras-llamado-del-fut",
+      "date": "2026-12-16",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Choque entre Delcy Rodríguez y Alberto Núñez Feijóo tras llamado del futuro presidente de España a elecciones libres y mantener sanciones",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Tiempo Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/europa/choque-entre-delcy-rodriguez-y-alberto-nunez-feijoo-tras-llamado-del-futuro-presidente-de-espana-a-elecciones-libres-y-mantener-sanciones-3609644",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T00:27:30Z"
+        },
+        {
+          "publisher_name": "Semana Mundo",
+          "url": "https://www.semana.com/mundo/articulo/ue-espera-por-espana-para-levantar-sanciones-a-delcy-rodriguez/202610/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-14T11:53:10Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Tiempo Mundo",
+          "titular": "Choque entre Delcy Rodríguez y Alberto Núñez Feijóo tras llamado del futuro presidente de España a elecciones libres y mantener sanciones",
+          "url": "https://www.eltiempo.com/mundo/europa/choque-entre-delcy-rodriguez-y-alberto-nunez-feijoo-tras-llamado-del-futuro-presidente-de-espana-a-elecciones-libres-y-mantener-sanciones-3609644"
+        },
+        {
+          "medio": "Semana Mundo",
+          "titular": "UE espera por España para levantar sanciones a Delcy Rodríguez",
+          "url": "https://www.semana.com/mundo/articulo/ue-espera-por-espana-para-levantar-sanciones-a-delcy-rodriguez/202610/"
+        }
+      ]
+    },
+    {
+      "event_id": "b249bc72-0b23-51c3-9bdc-8fa93902e929",
+      "slug": "2026-12-16-carney-joins-brazil-and-mexico-to-take-on-trumps-trade-aggression",
+      "date": "2026-12-16",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CBC World, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CBC World",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546?cmp=rss",
+          "country": "CA",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-15T19:35:49Z"
+        },
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T02:01:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CBC World",
+          "titular": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546?cmp=rss"
+        },
+        {
+          "medio": "The Japan Times",
+          "titular": "Canada, Brazil and Mexico to deepen trade ties after G20 talks",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/"
+        }
+      ]
+    }
+  ]
+}
