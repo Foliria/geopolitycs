@@ -3,9 +3,9 @@
   "slug": "2026-12-16-takeaways-from-the-trump-hosted-g20-summit",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Takeaways from the Trump-hosted G20 summit",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Inquietud por la inteligencia artificial, retorno virtual de Putin y diplomacia personal marcan el balance del G20 en Miami",
+  "event_summary": "Associated Press, cables distribuidos vía AFP y NPR World resumen la cumbre del G20 presidida por Trump en torno a la IA, la intervención de Putin y el acercamiento con Xi Jinping.",
+  "informative_summary": "Associated Press, cables distribuidos vía AFP y NPR World resumen la cumbre del G20 presidida por Trump en torno a la IA, la intervención de Putin y el acercamiento con Xi Jinping.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Takeaways from the Trump-hosted G20 summit",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T17:01:00Z",
   "published_at": "2026-12-15T17:01:00Z",
-  "updated_at": "2026-12-15T17:01:00Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -145,13 +145,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_594e5876-48c",
+      "event_id": "594e5876-48c7-53d5-bafa-affbd2917ff3",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, Associated Press World, NPR World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La cumbre del G20 organizada por Donald Trump en Miami concluyó con un balance dominado por la preocupación en torno a la inteligencia artificial, la reaparición por videollamada del presidente ruso Vladímir Putin, una diplomacia marcada por el sello personal del anfitrión y un tono distendido con el mandatario chino Xi Jinping, según recogen despachos de Associated Press World y medios que reproducen cobertura de AFP Internacional, junto con el análisis de cierre de NPR World.",
+    "Aunque figuran varios portales regionales estadounidenses junto a Associated Press World y AFP Internacional, el encabezado idéntico reproducido en varios diarios muestra que parte de la difusión proviene del mismo cable de agencia, al que NPR World suma una síntesis propia sobre las conclusiones de la reunión en Miami. Esa estructura permite confirmar los ejes temáticos de la cumbre, manteniendo cautela sobre el grado de reporteo independiente detrás de cada nota.",
+    "El desenlace del encuentro refleja la tensión entre los mecanismos multilaterales clásicos del G20 y una agenda presidida por negociaciones bilaterales de alto perfil entre potencias. El seguimiento posterior dependerá de si los intercambios sobre gobernanza de inteligencia artificial y la relación Washington–Pekín derivan en compromisos verificables o permanecen en el plano declarativo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-16-colombia-rompe-le-relazioni-diplomatiche-con-cuba-e-nicaragua-de-la-espr",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Colombia anuncia la ruptura de relaciones diplomáticas con Cuba y Nicaragua y La Habana rechaza la medida",
+  "event_summary": "El anuncio atribuido a De la Espriella sobre el corte diplomático con La Habana y Managua provocó el rechazo oficial de Cuba, según Euronews Italiano y ANSA Mondo.",
+  "informative_summary": "El anuncio atribuido a De la Espriella sobre el corte diplomático con La Habana y Managua provocó el rechazo oficial de Cuba, según Euronews Italiano y ANSA Mondo.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Colombia rompe le relazioni diplomatiche con Cuba e Nicaragua, de la Espriella annuncia",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T11:09:20Z",
   "published_at": "2026-12-15T11:09:20Z",
-  "updated_at": "2026-12-15T11:09:20Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-2_4dfbf953-603",
+      "event_id": "4dfbf953-603d-5dc3-967d-9ae0f7a46a28",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Colombia anunció la ruptura de relaciones diplomáticas con Cuba y Nicaragua, según informó Euronews Italiano citando el anuncio de De la Espriella. Horas después, la agencia italiana ANSA Mondo reportó que el Gobierno de Cuba rechazó formalmente la decisión colombiana de interrumpir los vínculos diplomáticos entre ambos países.",
+    "Las dos cabeceras en lengua italiana, basadas en Francia e Italia, cubren los dos momentos sucesivos de la crisis bilateral: Euronews Italiano recoge el anuncio inicial que abarca tanto a La Habana como a Managua, mientras ANSA Mondo centra su despacho en la réplica diplomática cubana. La verificación con comunicados oficiales de las cancillerías involucradas permitirá precisar el alcance operativo sobre embajadas, servicios consulares y acuerdos vigentes.",
+    "La interrupción simultánea de relaciones con Cuba y Nicaragua reconfigura los alineamientos diplomáticos de Bogotá en el Caribe y Centroamérica, con efectos directos sobre canales de interlocución regional, cooperación migratoria y foros hemisféricos. Queda pendiente observar la respuesta oficial de Managua y la postura que adopten otros gobiernos latinoamericanos y Washington ante el viraje diplomático."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

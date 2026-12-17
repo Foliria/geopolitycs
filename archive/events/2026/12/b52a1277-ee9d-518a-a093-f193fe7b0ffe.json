@@ -3,9 +3,9 @@
   "slug": "2026-12-16-g20-di-trump-a-miami-i-leader-europei-sfidano-putin-sulla-guerra-in-ucra",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Los líderes europeos desafían a Putin en el G20 de Miami por su relato sobre la guerra en Ucrania",
+  "event_summary": "Dirigentes de Europa confrontaron a Vladímir Putin en la cumbre organizada por Trump, mientras la prensa italiana ironizó sobre su versión, según Euronews y La Repubblica.",
+  "informative_summary": "Dirigentes de Europa confrontaron a Vladímir Putin en la cumbre organizada por Trump, mientras la prensa italiana ironizó sobre su versión, según Euronews y La Repubblica.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "G20 di Trump a Miami, i leader europei sfidano Putin sulla guerra in Ucraina",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T23:01:00Z",
   "published_at": "2026-12-14T23:01:00Z",
-  "updated_at": "2026-12-14T23:01:00Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-2_b52a1277-ee9",
+      "event_id": "b52a1277-ee9d-518a-a093-f193fe7b0ffe",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Durante la cumbre del G20 celebrada en Miami bajo la presidencia de Donald Trump, los líderes europeos confrontaron públicamente a Vladímir Putin a propósito de la guerra en Ucrania, según informa Euronews Italiano. En la misma jornada, La Repubblica Esteri se hizo eco de la polémica mediante una viñeta de Ellekappa centrada en la versión del mandatario ruso sobre el conflicto.",
+    "Los dos medios en lengua italiana muestran registros claramente distintos: Euronews Italiano, editado desde Francia, aborda el episodio en clave estrictamente informativa sobre el pulso diplomático de los jefes de Estado y de Gobierno europeos, mientras La Repubblica Esteri, desde Italia, refleja la recepción crítica en la opinión pública europea a través de la sátira editorial. Al tratarse en un caso de una pieza de humor gráfico, la verificación de citas textuales exige acudir a las intervenciones completas en la cumbre.",
+    "El cruce abierto entre las delegaciones europeas y Moscú en una cumbre celebrada en suelo estadounidense pone de relieve la persistencia de líneas rojas irreconciliables respecto a la soberanía ucraniana. La capacidad de los gobiernos europeos para sostener una posición común condicionará su peso en cualquier eventual negociación sobre el conflicto."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

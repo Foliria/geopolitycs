@@ -3,9 +3,9 @@
   "slug": "2026-12-16-raoni-ancestralizou-e-caminhara-na-memoria-liderancas-politicas-e-impren",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Raoni 'ancestralizou' e caminhará na 'memória': lideranças políticas e imprensa internacional repercutem morte de líder indígena",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Lula decreta tres días de luto y Macron lamenta la muerte del líder indígena brasileño Raoni",
+  "event_summary": "Dirigentes internacionales y medios destacaron el legado amazónico del cacique Raoni tras su fallecimiento, con homenajes de Brasil y Francia según DW Brasil y G1 Mundo.",
+  "informative_summary": "Dirigentes internacionales y medios destacaron el legado amazónico del cacique Raoni tras su fallecimiento, con homenajes de Brasil y Francia según DW Brasil y G1 Mundo.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "Raoni 'ancestralizou' e caminhará na 'memória': lideranças políticas e imprensa internacional repercutem morte de líder indígena",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T18:53:51Z",
   "published_at": "2026-12-14T18:53:51Z",
-  "updated_at": "2026-12-14T18:53:51Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
-  "primary_region": "europa-eurasia",
-  "region_label": "Europa y Eurasia",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
   "regions": [
-    "europa-eurasia"
+    "america-latina"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_d5fc589c-e4e",
+      "event_id": "d5fc589c-e4ec-53e1-b8b7-f943e6362586",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La muerte del líder indígena brasileño Raoni generó reacciones de dirigentes políticos y cobertura internacional, mientras el presidente de Brasil, Luiz Inácio Lula da Silva, decretó tres días de luto oficial, según informan DW Brasil y G1 Mundo. El presidente de Francia, Emmanuel Macron, lamentó el fallecimiento afirmando que «el mundo pierde un gran defensor de la Amazonía», de acuerdo con ambos medios.",
+    "DW Brasil, editado desde Alemania, reúne en un mismo enfoque las reacciones de Macron y el decreto de luto de Lula, mientras el portal brasileño G1 Mundo —con apoyo de agencia Reuters en parte de su cobertura— subraya la repercusión política e internacional en torno a la figura del líder indígena. La concurrencia de una cabecera europea y otra brasileña refleja el alcance transnacional del personaje, con la salvedad del uso parcial de cables compartidos.",
+    "El peso diplomático de las condolencias de París y Brasilia refleja la centralidad de la Amazonía y de los liderazgos indígenas en la agenda ambiental internacional y en la cooperación bilateral entre Europa y América del Sur. La continuidad de los compromisos internacionales sobre protección amazónica y derechos territoriales seguirá siendo un eje relevante en las cumbres climáticas y comerciales venideras."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

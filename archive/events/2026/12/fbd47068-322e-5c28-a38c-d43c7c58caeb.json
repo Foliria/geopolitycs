@@ -3,9 +3,9 @@
   "slug": "2026-12-16-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La extrema derecha alemana impulsa una ofensiva política por la «remigración» en Sajonia-Anhalt",
+  "event_summary": "La ultraderecha en el estado federado de Sajonia-Anhalt promovió una campaña en torno a la «remigración», según informan RFI Español y El Comercio Mundo.",
+  "informative_summary": "La ultraderecha en el estado federado de Sajonia-Anhalt promovió una campaña en torno a la «remigración», según informan RFI Español y El Comercio Mundo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Sajonia-Anhalt: la extrema derecha alemana lanza su ofensiva en favor de la \"remigración\"",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T12:41:28Z",
   "published_at": "2026-12-15T12:41:28Z",
-  "updated_at": "2026-12-15T12:41:28Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_fbd47068-322",
+      "event_id": "fbd47068-322e-5c28-a38c-d43c7c58caeb",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La extrema derecha alemana lanzó en el estado federado de Sajonia-Anhalt una ofensiva política en favor de la llamada «remigración», según reportan RFI Español y El Comercio Mundo. Ambos medios dan cuenta de la iniciativa impulsada en ese territorio del este de Alemania como eje de movilización política local y nacional.",
+    "Aunque RFI Español, desde Francia, y El Comercio Mundo, desde Perú, operan en dos regiones distintas, la formulación casi idéntica de ambos titulares sugiere una posible base común de agencia que requiere verificación editorial sobre sus fuentes directas en Alemania. Los reportes enlazados confirman la relevancia mediática del episodio, pero remiten a las notas completas para detallar medidas concretas o apoyos parlamentarios.",
+    "Pese a originarse en un estado federado alemán, la agenda de la «remigración» tiene repercusiones directas en el ámbito de la Unión Europea al tensionar las normas comunes de asilo, la libre circulación en el espacio Schengen y los precedentes jurídicos sobre derechos de residencia en la mayor economía del bloque. La respuesta de los partidos federales en Berlín y de las instituciones europeas definirá si el discurso se traduce en cambios normativos o queda contenido en el plano electoral regional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

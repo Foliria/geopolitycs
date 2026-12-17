@@ -3,9 +3,9 @@
   "slug": "2026-12-16-en-fosas-comunes-y-con-signos-de-violencia-los-muertos-en-las-carceles-d",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "En fosas comunes y con signos de violencia: los muertos en las cárceles de Bukele",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Una investigación de AFP señala entierros en fosas comunes y signos de violencia entre fallecidos en cárceles de El Salvador",
+  "event_summary": "Reportes de France 24, El Comercio, Semana y Clarín recogen una investigación de AFP sobre reclusos muertos en prisiones salvadoreñas durante el gobierno de Nayib Bukele.",
+  "informative_summary": "Reportes de France 24, El Comercio, Semana y Clarín recogen una investigación de AFP sobre reclusos muertos en prisiones salvadoreñas durante el gobierno de Nayib Bukele.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "En fosas comunes y con signos de violencia: los muertos en las cárceles de Bukele",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T19:42:18Z",
   "published_at": "2026-12-15T19:42:18Z",
-  "updated_at": "2026-12-15T19:42:18Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -201,13 +201,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-2_27b8d2ee-cc1",
+      "event_id": "27b8d2ee-cc1c-52c9-b21e-682503746d32",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-2) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, France 24 América Latina, Clarín Mundo, El Comercio Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Una investigación de la agencia AFP reveló que personas fallecidas en cárceles de El Salvador durante el gobierno de Nayib Bukele fueron enterradas en fosas comunes y presentaban signos de violencia, según recogen France 24 Español, El Comercio Mundo, Semana Mundo y Clarín Mundo. La difusión del hallazgo alcanzó simultáneamente a medios europeos y de varios países sudamericanos.",
+    "Aunque participan cabeceras radicadas en Francia, Argentina, Perú y Colombia, cuatro de los cinco enlaces atribuibles comparten explícitamente el origen informativo de la agencia AFP, mientras Clarín Mundo aborda el mismo caso sin especificar cable compartido en los datos de publicación. Esa concentración en una misma investigación de agencia hace necesario contrastar la documentación forense citada y las eventuales respuestas oficiales del Ejecutivo salvadoreño.",
+    "El episodio trasciende el ámbito interno de El Salvador porque el modelo penitenciario y de seguridad de Bukele se ha convertido en referencia de debate político en toda América Latina y en objeto de escrutinio ante organismos internacionales y el sistema interamericano de derechos humanos. Las posibles reacciones de organismos multilaterales y de gobiernos vecinos que evalúan políticas similares marcarán el impacto diplomático de estas revelaciones."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

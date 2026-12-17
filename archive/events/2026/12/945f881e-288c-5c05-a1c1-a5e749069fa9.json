@@ -3,9 +3,9 @@
   "slug": "2026-12-16-japans-takaichi-secures-35-minutes-with-trump-at-g20-ahead-of-his-dinner",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La líder japonesa Takaichi logra 35 minutos con Trump en el G20 antes de la cena con Xi Jinping",
+  "event_summary": "Tokio aseguró una reunión bilateral con Trump previo al encuentro del mandatario estadounidense con Xi Jinping en el G20, según SCMP Asia y Foreign Policy.",
+  "informative_summary": "Tokio aseguró una reunión bilateral con Trump previo al encuentro del mandatario estadounidense con Xi Jinping en el G20, según SCMP Asia y Foreign Policy.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T21:23:08Z",
   "published_at": "2026-12-15T21:23:08Z",
-  "updated_at": "2026-12-15T21:23:08Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
   "regions": [
-    "global"
+    "indo-pacifico"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_945f881e-288",
+      "event_id": "945f881e-288c-5c05-a1c1-a5e749069fa9",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Foreign Policy, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La dirigente japonesa Takaichi obtuvo una reunión bilateral de 35 minutos con el presidente de Estados Unidos, Donald Trump, durante la cumbre del G20 y justo antes de la cena prevista entre el mandatario estadounidense y el presidente chino Xi Jinping, informó SCMP Asia. Por su parte, Foreign Policy destacó la llegada firme de Xi Jinping a la cita en torno a las negociaciones y fricciones comerciales entre Washington y Pekín.",
+    "Las dos cabeceras, radicadas en Hong Kong y Estados Unidos, iluminan el mismo cruce diplomático desde ángulos complementarios: SCMP Asia pone el foco en el gesto táctico de Tokio para asegurarse acceso directo a Trump antes del cara a cara con Pekín, mientras Foreign Policy analiza la posición negociadora china frente a Estados Unidos. Al no constar todavía los comunicados detallados de ambas reuniones bilaterales, los resultados concretos quedan pendientes de verificación.",
+    "En el equilibrio estratégico del Indo-Pacífico, la secuencia de reuniones en Miami refleja el interés de Japón por coordinar prioridades de seguridad y comercio con su principal aliado antes de cualquier entendimiento bilateral entre Washington y Pekín. Las señales que surjan tras ambos encuentros orientarán la lectura de otros socios asiáticos sobre la estabilidad de las alianzas regionales de Estados Unidos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

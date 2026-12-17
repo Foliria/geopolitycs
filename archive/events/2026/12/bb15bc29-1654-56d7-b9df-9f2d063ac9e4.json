@@ -2,7 +2,7 @@
   "event_id": "bb15bc29-1654-56d7-b9df-9f2d063ac9e4",
   "slug": "2026-12-16-choque-entre-delcy-rodriguez-y-alberto-nunez-feijoo-tras-llamado-del-fut",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Choque entre Delcy Rodríguez y Alberto Núñez Feijóo tras llamado del futuro presidente de España a elecciones libres y mantener sanciones",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-14T11:53:10Z",
   "published_at": "2026-12-14T11:53:10Z",
-  "updated_at": "2026-12-14T11:53:10Z",
+  "updated_at": "2026-12-17T21:03:15Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -112,7 +112,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_bb15bc29-165",
+      "event_id": "bb15bc29-1654-56d7-b9df-9f2d063ac9e4",
+      "date_utc": "2026-12-17T21:03:15Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado editorial en español del mismo día respecto a 2026-12-16-delcy-rodriguez-amenaza-a-feijoo-por-sus-palabras-sobre-venezuela-no-pon sobre el mismo cruce diplomático bilateral entre Delcy Rodríguez y Alberto Núñez Feijóo.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de El Tiempo Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

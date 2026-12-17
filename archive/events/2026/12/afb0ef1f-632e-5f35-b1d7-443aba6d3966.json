@@ -3,9 +3,9 @@
   "slug": "2026-12-16-ru-v-kieve-posle-udara-vs-rossii-pogibli-sem-chelovek-raneny-12",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "В Киеве после удара ВС России погибли семь человек, ранены 12",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Siete muertos y al menos una docena de heridos en Kiev tras un ataque ruso con misiles balísticos",
+  "event_summary": "El bombardeo sobre la capital ucraniana dejó siete fallecidos y entre 12 y 20 heridos según DW Russian y BBC Russian, mientras Meduza reporta evacuaciones en Zaporiyia.",
+  "informative_summary": "El bombardeo sobre la capital ucraniana dejó siete fallecidos y entre 12 y 20 heridos según DW Russian y BBC Russian, mientras Meduza reporta evacuaciones en Zaporiyia.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "В Киеве после удара ВС России погибли семь человек, ранены 12",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-15T14:42:21Z",
   "published_at": "2026-12-15T14:42:21Z",
-  "updated_at": "2026-12-15T14:42:21Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_afb0ef1f-632",
+      "event_id": "afb0ef1f-632e-5f35-b1d7-443aba6d3966",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un ataque con misiles balísticos lanzado por fuerzas rusas contra Kiev provocó la muerte de siete personas, según coinciden DW Russian y BBC Russian. Los balances iniciales de heridos presentan diferencias entre las redacciones: DW Russian contabiliza 12 lesionados, mientras BBC Russian eleva la cifra a 20 afectados tras el bombardeo sobre la capital ucraniana.",
+    "Al seguimiento del ataque en Kiev desde Alemania y Reino Unido se suma un despacho de Meduza Russian, editado desde Letonia, que informa sobre la orden ucraniana de evacuación obligatoria en Kamyshevaja, localidad de la región de Zaporiyia donde otro ataque ruso dejó más de 70 fallecidos. La discrepancia en el número de heridos en Kiev refleja la naturaleza preliminar de los reportes inmediatos tras un bombardeo, a la espera de balances consolidados por las autoridades locales.",
+    "La combinación de ataques con misiles balísticos sobre la capital y presión destructiva sobre localidades de Zaporiyia evidencia la persistencia de la ofensiva rusa sobre centros urbanos e infraestructura civil pese a las conversaciones diplomáticas en torno al G20. El desenlace de estas operaciones incide directamente en las necesidades urgentes de defensa aérea ucraniana y en la respuesta de sus socios occidentales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

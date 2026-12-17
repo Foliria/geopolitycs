@@ -3,9 +3,9 @@
   "slug": "2026-12-16-israels-regierung-setzt-untersuchungskommission-zu-hamas-uberfall-ein",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Gobierno de Israel crea una comisión de investigación sobre el ataque de Hamás del 7 de octubre",
+  "event_summary": "El Ejecutivo israelí instauró una comisión para esclarecer responsabilidades del 7 de octubre y Eisenkot habló de «aprender de los errores», según Tagesschau y SRF.",
+  "informative_summary": "El Ejecutivo israelí instauró una comisión para esclarecer responsabilidades del 7 de octubre y Eisenkot habló de «aprender de los errores», según Tagesschau y SRF.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-16",
   "captured_at": "2026-12-13T13:45:35Z",
   "published_at": "2026-12-13T13:45:35Z",
-  "updated_at": "2026-12-13T13:45:35Z",
+  "updated_at": "2026-12-17T21:02:07Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_PR39-Lote-1_808913d2-e36",
+      "event_id": "808913d2-e365-5927-882d-041e01655367",
+      "date_utc": "2026-12-17T21:02:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (PR39-Lote-1) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Israel instauró una comisión de investigación sobre el ataque perpetrado por Hamás el 7 de octubre, según informan Tagesschau Ausland y SRF International. De acuerdo con la cadena pública alemana Tagesschau, el dirigente israelí Gadi Eisenkot subrayó que el objetivo del proceso es «aprender de los errores» cometidos en torno a aquella jornada.",
+    "Las dos radiodifusoras públicas germanohablantes, con sede en Alemania y Suiza, convergen en la importancia política del paso dado por el nuevo Ejecutivo israelí: Tagesschau Ausland destaca la creación formal de la comisión y la declaración de Eisenkot, mientras SRF International ofrece un análisis explicativo sobre qué busca esclarecer el organismo y por qué el 7 de octubre sigue marcando la agenda política israelí.",
+    "Aunque la investigación es una decisión institucional interna de Israel, sus conclusiones tienen implicaciones directas para la doctrina de seguridad en Oriente Medio, la gobernanza de las fronteras con Gaza y la legitimidad internacional del Ejecutivo israelí ante sus socios occidentales y regionales. El alcance real del mandato y el nivel de independencia de la comisión determinarán su credibilidad interna y externa."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
