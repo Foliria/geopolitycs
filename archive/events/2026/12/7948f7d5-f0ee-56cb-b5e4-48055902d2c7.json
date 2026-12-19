@@ -1,0 +1,193 @@
+{
+  "event_id": "7948f7d5-f0ee-56cb-b5e4-48055902d2c7",
+  "slug": "2026-12-19-la-union-europea-condeno-los-ataques-rusos-contra-buques-en-el-mar-negro",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza para la seguridad marítima”",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza para la seguridad marítima”",
+  "original_summary": "El bloque continental se pronunció luego de que tres embarcaciones mercantes fueran alcanzadas por drones en aguas territoriales de Rumania, que responsabilizó a Moscú. Alemania dijo que la situación es “inaceptable”",
+  "event_date": "2026-12-19",
+  "captured_at": "2026-12-18T19:25:30Z",
+  "published_at": "2026-12-18T19:25:30Z",
+  "updated_at": "2026-12-18T19:25:30Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Espectador Mundo / 20minutos Internacional / Infobae Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f8d90401674a",
+      "url": "https://www.elespectador.com/mundo/europa/ataque-de-drones-rusos-a-petrolero-en-rumania-extiende-la-tension-de-la-guerra-al-mar-negro/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "Ataque de drones rusos a petrolero en Rumanía extiende la tensión de la guerra al mar Negro",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-19T14:31:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f18dd302deb1",
+      "url": "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "Rumanía confirma el impacto de un dron contra un petrolero en sus aguas territoriales del mar Negro",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-18T19:25:30Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f13b1abae370",
+      "url": "https://www.infobae.com/america/mundo/2026/12/19/la-union-europea-condeno-los-ataques-rusos-contra-buques-en-el-mar-negro-son-una-amenaza-para-la-seguridad-maritima/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza para la seguridad marítima”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-19T15:32:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f8d90401674a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f18dd302deb1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f13b1abae370",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Alemania",
+    "Rumanía",
+    "Rusia",
+    "Unión Europea"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Espectador Mundo, 20minutos Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Espectador Mundo",
+      "titular": "Ataque de drones rusos a petrolero en Rumanía extiende la tensión de la guerra al mar Negro",
+      "url": "https://www.elespectador.com/mundo/europa/ataque-de-drones-rusos-a-petrolero-en-rumania-extiende-la-tension-de-la-guerra-al-mar-negro/"
+    },
+    {
+      "medio": "20minutos Internacional",
+      "titular": "Rumanía confirma el impacto de un dron contra un petrolero en sus aguas territoriales del mar Negro",
+      "url": "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza para la seguridad marítima”",
+      "url": "https://www.infobae.com/america/mundo/2026/12/19/la-union-europea-condeno-los-ataques-rusos-contra-buques-en-el-mar-negro-son-una-amenaza-para-la-seguridad-maritima/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Espectador Mundo",
+      "titular": "Ataque de drones rusos a petrolero en Rumanía extiende la tensión de la guerra al mar Negro",
+      "url": "https://www.elespectador.com/mundo/europa/ataque-de-drones-rusos-a-petrolero-en-rumania-extiende-la-tension-de-la-guerra-al-mar-negro/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "20minutos Internacional",
+      "titular": "Rumanía confirma el impacto de un dron contra un petrolero en sus aguas territoriales del mar Negro",
+      "url": "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

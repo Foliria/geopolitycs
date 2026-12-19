@@ -1,0 +1,152 @@
+{
+  "event_id": "00963e80-933d-50a1-b7b7-825e5fe2a6c4",
+  "slug": "2026-12-19-india-coalmine-explosion-kills-42-as-toxic-gases-impede-rescue-mission",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+  "original_summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said. A ​1.2km (nearly 1 mile) stretch of a passage in the mine is proving difficult for the rescue teams to cross because of ⁠the presence of carbon monoxide and methane and the risk of further explosions, authorities said. Continue reading...",
+  "event_date": "2026-12-19",
+  "captured_at": "2026-12-18T05:33:27Z",
+  "published_at": "2026-12-18T05:33:27Z",
+  "updated_at": "2026-12-18T05:33:27Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · CBC World / The Guardian World",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_89b825904f9b",
+      "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
+      "publisher_id": "cbc",
+      "publisher_name": "CBC World",
+      "author": null,
+      "source_country": "CA",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:cbc",
+      "original_title": "India coal mine search crews encounter setback as death toll rises to 42",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-18T12:31:46Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_49c7c5aac717",
+      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+      "publisher_id": "guardian",
+      "publisher_name": "The Guardian World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:guardian",
+      "original_title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-18T05:33:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_89b825904f9b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_49c7c5aac717",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "India"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de CBC World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "CBC World",
+      "titular": "India coal mine search crews encounter setback as death toll rises to 42",
+      "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss"
+    },
+    {
+      "medio": "The Guardian World",
+      "titular": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "CBC World",
+      "titular": "India coal mine search crews encounter setback as death toll rises to 42",
+      "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Guardian World",
+      "titular": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

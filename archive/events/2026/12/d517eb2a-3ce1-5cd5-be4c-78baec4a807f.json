@@ -1,0 +1,161 @@
+{
+  "event_id": "d517eb2a-3ce1-5cd5-be4c-78baec4a807f",
+  "slug": "2026-12-19-former-german-chancellor-gerhard-schroder-steps-down-from-russian-hyperm",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+  "original_summary": "Former German Chancellor Gerhard Schröder has stepped down as head of the supervisory board of the Russian hypermarket chain Globus, the company told the Russian business news outlet RBC. The company attributed Schröder’s decision to “changes in the legal environment in the European Union.”",
+  "event_date": "2026-12-19",
+  "captured_at": "2026-12-17T12:09:21Z",
+  "published_at": "2026-12-17T12:09:21Z",
+  "updated_at": "2026-12-17T12:09:21Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Moscow Times / Meduza",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_a17cbc8e3a51",
+      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-18T11:01:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ea3bb3282da9",
+      "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-18T10:53:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_a17cbc8e3a51",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ea3bb3282da9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de The Moscow Times, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Moscow Times",
+      "titular": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
+      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "EU Adopts 22nd Package of Sanctions Against Russia",
+      "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+    },
+    {
+      "medio": "Meduza",
+      "titular": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+      "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "The Moscow Times",
+      "titular": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
+      "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Meduza",
+      "titular": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+      "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

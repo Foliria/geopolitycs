@@ -1,0 +1,150 @@
+{
+  "event_id": "a33769c6-9207-536d-9350-2272eef5aa1b",
+  "slug": "2026-12-19-trump-pacta-con-xi-cooperar-en-chips",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Trump pacta con Xi cooperar en chips",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Trump pacta con Xi cooperar en chips",
+  "original_summary": "Pekín difunde un acuerdo sobre semiconductores y evita mencionar una eventual prórroga de la tregua comercial entre ambas potencias, que expira el próximo 10 de enero",
+  "event_date": "2026-12-19",
+  "captured_at": "2026-12-16T05:34:11Z",
+  "published_at": "2026-12-16T05:34:11Z",
+  "updated_at": "2026-12-16T05:34:11Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Tecnología y soberanía"
+  ],
+  "event_type": "",
+  "tags": [
+    "Tecnología y soberanía"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Agencia EFE / La Vanguardia Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_4563dd1978c5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQNHFuNmRlakF0Y1BDUTl4cVd6RElaeXp4QlhBSFludFZrcW1EOGJoZDBrclhQbjViUU8taXFuSWlvcHp4dEF5ZUFPSVZULTBmX0xYdkZkcnJDVWUtVF9fVGx4R01CVlVLNXVCbThEdlZHbHNKa3c?oc=5",
+      "publisher_id": "efe",
+      "publisher_name": "Agencia EFE",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "EFE",
+      "origin_key": "agency:efe",
+      "original_title": "Trump pacta con Xi cooperar en chips y no avala «actos ni ideas» del presidente taiwanés - EFE - Agencia de noticias",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T05:34:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_243a04041d45",
+      "url": "https://www.lavanguardia.com/internacional/20261216/11709734/trump-pacta-xi-cooperar-chips-g-20.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "Trump pacta con Xi cooperar en chips",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T07:43:29Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_4563dd1978c5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_243a04041d45",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Nvidia",
+    "Taiwán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Agencia EFE, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Agencia EFE",
+      "titular": "Trump pacta con Xi cooperar en chips y no avala «actos ni ideas» del presidente taiwanés - EFE - Agencia de noticias",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQNHFuNmRlakF0Y1BDUTl4cVd6RElaeXp4QlhBSFludFZrcW1EOGJoZDBrclhQbjViUU8taXFuSWlvcHp4dEF5ZUFPSVZULTBmX0xYdkZkcnJDVWUtVF9fVGx4R01CVlVLNXVCbThEdlZHbHNKa3c?oc=5"
+    },
+    {
+      "medio": "Agencia EFE",
+      "titular": "Foxconn colabora en la investigación por un presunto robo de chips de Nvidia en Taiwán - EFE - Agencia de noticias",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDJUQ3p1eWJtdUh3bWpxWndFOFBRdDJrV0Jzc0tZMmt1a05PN2dsVEYzU0xtaHR1NXpWLU5RVGVLSE42MUJ5X2JoeUtmQXRmWmJGUF9hSndlRXhjc2Z6LTdkYlo3cnJJNDk0elpwZzNIcC1rMGhIN1kxSF9hMXJ1a2VWTHVoeTg?oc=5"
+    },
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "Trump pacta con Xi cooperar en chips",
+      "url": "https://www.lavanguardia.com/internacional/20261216/11709734/trump-pacta-xi-cooperar-chips-g-20.html"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

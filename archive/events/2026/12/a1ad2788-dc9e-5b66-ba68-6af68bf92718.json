@@ -1,0 +1,152 @@
+{
+  "event_id": "a1ad2788-dc9e-5b66-ba68-6af68bf92718",
+  "slug": "2026-12-19-francia-despliega-70000-policias-ante-el-temor-de-violencia-urbana-este",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+  "original_summary": "El Gobierno denuncia “llamadas a la insurrección” en las redes sociales y avisa de que será “inflexible”",
+  "event_date": "2026-12-19",
+  "captured_at": "2026-12-18T13:46:14Z",
+  "published_at": "2026-12-18T13:46:14Z",
+  "updated_at": "2026-12-18T13:46:14Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Mundo Internacional / La Vanguardia Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_309a213c8bf9",
+      "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-18T13:46:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ce2f0cd84657",
+      "url": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-19T05:00:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_309a213c8bf9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ce2f0cd84657",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Francia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
+      "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html"
+    },
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+      "url": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Mundo Internacional",
+      "titular": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
+      "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Vanguardia Internacional",
+      "titular": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+      "url": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

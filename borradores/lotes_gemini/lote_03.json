@@ -1,0 +1,444 @@
+{
+  "lote": 3,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-19T15:51:37Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 8,
+  "articulos": [
+    {
+      "event_id": "66a637f9-27b9-5ad3-a643-b201943cf7a7",
+      "slug": "2026-12-19-ee-uu-quita-sanciones-sobre-la-hija-de-diosdado-cabello-el-y-maduro-sigu",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "EE. UU. quita sanciones sobre la hija de Diosdado Cabello; él y Maduro siguen en la lista",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, El Espectador Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQem9tQ1JrY1NqdTNVSW05WXJvVjhjdkhEWm1OOXFTeGJHTDdFQWd4U2NiOEtod1hkR0FFNmZ6Ylo0QUlmbzRXNVM1ZFpDN2NpUC1qZEJsSF9rcFFNN2tTb3hlTGRfbmt4ZVhVeEFXeFZjaUZzX2U0aVRFaHQtOThwSnQ5dHk?oc=5",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "EFE",
+          "language": "es",
+          "published_at": "2026-12-17T21:47:46Z"
+        },
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/venezuela/ee-uu-quita-sanciones-sobre-la-hija-de-diosdado-cabello-el-y-maduro-siguen-en-la-lista/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T15:43:58Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Agencia EFE",
+          "titular": "EE.UU. levanta las sanciones contra la ministra de Turismo de Venezuela, hija de Diosdado Cabello - EFE - Agencia de noticias",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQem9tQ1JrY1NqdTNVSW05WXJvVjhjdkhEWm1OOXFTeGJHTDdFQWd4U2NiOEtod1hkR0FFNmZ6Ylo0QUlmbzRXNVM1ZFpDN2NpUC1qZEJsSF9rcFFNN2tTb3hlTGRfbmt4ZVhVeEFXeFZjaUZzX2U0aVRFaHQtOThwSnQ5dHk?oc=5"
+        },
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "EE. UU. quita sanciones sobre la hija de Diosdado Cabello; él y Maduro siguen en la lista",
+          "url": "https://www.elespectador.com/mundo/venezuela/ee-uu-quita-sanciones-sobre-la-hija-de-diosdado-cabello-el-y-maduro-siguen-en-la-lista/"
+        }
+      ]
+    },
+    {
+      "event_id": "138fec7f-3844-5f65-be6a-ebb7c76fa86f",
+      "slug": "2026-12-19-dune-3-la-premiere-en-chine-annulee-apres-une-controverse-autour-dun-cos",
+      "date": "2026-12-19",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-dune-3-la-premi%C3%A8re-en-chine-annul%C3%A9e-apr%C3%A8s-une-controverse-autour-d-un-costume",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T13:29:21Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T08:06:48Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T08:24:39Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-dune-3-la-premi%C3%A8re-en-chine-annul%C3%A9e-apr%C3%A8s-une-controverse-autour-d-un-costume"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html"
+        }
+      ]
+    },
+    {
+      "event_id": "a175af24-273f-5c0a-8d14-fcc987f73299",
+      "slug": "2026-12-19-bukele-ofrece-regreso-voluntario-de-militares-salvadorenos-en-haiti-tras",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Bukele ofrece regreso voluntario de militares salvadoreños en Haití tras muerte de compañeros",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Infobae América, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Infobae América",
+          "url": "https://www.infobae.com/el-salvador/2026/12/19/despiden-con-honores-a-jose-cruz-linares-subsargento-salvadoreno-que-perdio-la-vida-durante-enfrentamiento-con-pandillas-en-haiti/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T02:15:44Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/centroamerica/nayib-bukele-ofrece-regreso-voluntario-de-militares-salvadorenos-en-haiti-tras-muerte-de-companeros-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T20:47:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Infobae América",
+          "titular": "Despiden con honores a José Cruz Linares, subsargento salvadoreño que perdió la vida durante enfrentamiento con pandillas en Haití",
+          "url": "https://www.infobae.com/el-salvador/2026/12/19/despiden-con-honores-a-jose-cruz-linares-subsargento-salvadoreno-que-perdio-la-vida-durante-enfrentamiento-con-pandillas-en-haiti/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Bukele ofrece regreso voluntario de militares salvadoreños en Haití tras muerte de compañeros",
+          "url": "https://elcomercio.pe/mundo/centroamerica/nayib-bukele-ofrece-regreso-voluntario-de-militares-salvadorenos-en-haiti-tras-muerte-de-companeros-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "b86f6331-d61d-5176-bea7-f70b139f7cf4",
+      "slug": "2026-12-19-ar-atfaq-fy-mjls-alamn-ala-tayyn-amyn-aam-muqt-llamm-almthda-bad-alikhf",
+      "date": "2026-12-19",
+      "original_language": "ar",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "اتفاق في مجلس الأمن على تعيين أمين عام مؤقت للأمم المتحدة بعد الإخفاق في اختيار خليفة لغوتيريس",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/c68j4je0zdgdo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T00:36:50Z"
+        },
+        {
+          "publisher_name": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261219-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B3",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T07:37:37Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Arabic",
+          "titular": "توجه في مجلس الأمن الدولي نحو تعيين أمين عام مؤقت للأمم المتحدة",
+          "url": "https://www.bbc.com/arabic/articles/c68j4je0zdgdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "اتفاق في مجلس الأمن على تعيين أمين عام مؤقت للأمم المتحدة بعد الإخفاق في اختيار خليفة لغوتيريس",
+          "url": "https://www.france24.com/ar/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7/20261219-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%BA%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D8%B3"
+        }
+      ]
+    },
+    {
+      "event_id": "33d6ecde-fff4-5a0f-8e18-96437e777471",
+      "slug": "2026-12-19-analise-oposicao-a-trump-apos-veto-a-documentos-do-caso-epstein-e-previa",
+      "date": "2026-12-19",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T11:25:23Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/analise-oposicao-a-trump-apos-veto-a-documentos-do-caso-epstein-e-previa-do-que-ele-enfrentara-no-congresso.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T12:01:22Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC News Brasil",
+          "titular": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+          "url": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/analise-oposicao-a-trump-apos-veto-a-documentos-do-caso-epstein-e-previa-do-que-ele-enfrentara-no-congresso.ghtml"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Congresso dos EUA derruba veto de Trump e abre caminho para divulgação de mais documentos do caso Epstein",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/17/senado-dos-eua-comeca-a-votar-derrubada-de-veto-de-trump-a-divulgacao-de-novos-arquivos-do-caso-epstein.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "d5198d55-6dfc-537a-90cc-ef720b34f09b",
+      "slug": "2026-12-19-amministrazione-trump-approva-armi-per-israele-da-7-miliardi-critiche-da",
+      "date": "2026-12-19",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Amministrazione Trump approva armi per Israele da 7 miliardi, critiche dai democratici",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_92ff880a-fcae-4f4c-b867-65cc07b721c6.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T07:43:10Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/19/amministrazione-trump-approva-armi-per-israele-da-7-miliardi-critiche-dai-democratici",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T10:09:12Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_92ff880a-fcae-4f4c-b867-65cc07b721c6.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Amministrazione Trump approva armi per Israele da 7 miliardi, critiche dai democratici",
+          "url": "https://it.euronews.com/2026/12/19/amministrazione-trump-approva-armi-per-israele-da-7-miliardi-critiche-dai-democratici"
+        }
+      ]
+    },
+    {
+      "event_id": "1ff3ac58-e185-597a-bbea-6d1e1da28b88",
+      "slug": "2026-12-19-agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreeme",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Agreed, Not Settled: Decoding the India-US Interim Bilateral Trade Agreement",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, The Diplomat se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2FyNXpwT3ZZQ3JZSVk3SDJ0RVAxVzcxZGNVUEQwUjhvWWQ4ci0ycGlYSnZYSjR6aC1pcW5LcWJnRDZqM3FMbHYyMGdFenZDTzItOFhDUV9KRWthNjNPbXA1VW5XdXdOVlpWamE2Z0tnRy1XdmtyVlMzZU51MGRESnZOdXhVSFZTVlJfak5pcDdKaVExYlplaFFBbGZ2ZVN3MGg5OGF5QWdzTkxIRUpiNUhVdE5qT1p1c3FTM293YXdOOTlSS3fSAcsBQVVfeXFMTVFYeFprS0J2QjJIQXQ2SUxMV2tJMmZRSzZXWlNoRjlTT2VNR0RrbGd3Nktfdjl6T0lqRVBmcnNsZ09kd2JlMVNrQmxyM2RPd0hMdDRfNlIyNTdfQm9ueEhNcUVaS0tpRTdXOE5SR0dya3U3b0plWjd2OFBFM2p2VmNtcFBBc3dXSjdZZlNNcjE4YVNuWlFfZ3UxVkc5cjM1alM5VHg3VXZ0OU9wZ2JpeEQ4ZDNQMlNJcnI4Ri1CTjhkUVVQTUNDbzU2M2c?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-17T04:03:39Z"
+        },
+        {
+          "publisher_name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/12/agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreement/",
+          "country": "US",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T10:25:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "India-US interim trade deal: Dialogue over drama is the new grammar of diplomacy - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2FyNXpwT3ZZQ3JZSVk3SDJ0RVAxVzcxZGNVUEQwUjhvWWQ4ci0ycGlYSnZYSjR6aC1pcW5LcWJnRDZqM3FMbHYyMGdFenZDTzItOFhDUV9KRWthNjNPbXA1VW5XdXdOVlpWamE2Z0tnRy1XdmtyVlMzZU51MGRESnZOdXhVSFZTVlJfak5pcDdKaVExYlplaFFBbGZ2ZVN3MGg5OGF5QWdzTkxIRUpiNUhVdE5qT1p1c3FTM293YXdOOTlSS3fSAcsBQVVfeXFMTVFYeFprS0J2QjJIQXQ2SUxMV2tJMmZRSzZXWlNoRjlTT2VNR0RrbGd3Nktfdjl6T0lqRVBmcnNsZ09kd2JlMVNrQmxyM2RPd0hMdDRfNlIyNTdfQm9ueEhNcUVaS0tpRTdXOE5SR0dya3U3b0plWjd2OFBFM2p2VmNtcFBBc3dXSjdZZlNNcjE4YVNuWlFfZ3UxVkc5cjM1alM5VHg3VXZ0OU9wZ2JpeEQ4ZDNQMlNJcnI4Ri1CTjhkUVVQTUNDbzU2M2c?oc=5"
+        },
+        {
+          "medio": "The Diplomat",
+          "titular": "Agreed, Not Settled: Decoding the India-US Interim Bilateral Trade Agreement",
+          "url": "https://thediplomat.com/2026/12/agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreement/"
+        }
+      ]
+    },
+    {
+      "event_id": "7b3b321f-f606-569a-92cd-6f1eec14ad8b",
+      "slug": "2026-12-19-abdde-sigorta-sirketi-ceosu-cinayetinin-zanlisi-luigi-mangioneye-35-yil",
+      "date": "2026-12-19",
+      "original_language": "tr",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "ABD'de sigorta şirketi CEO'su cinayetinin zanlısı Luigi Mangione'ye 35 yıl hapis cezası",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T23:20:02Z"
+        },
+        {
+          "publisher_name": "DW Türkçe",
+          "url": "https://www.dw.com/tr/abd-sigorta-şirketi-ceo-sunu-öldüren-mangione-ye-35-yıl-hapis/a-80265903?maca=tur-rss-tur-all-1495-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T10:30:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Türkçe",
+          "titular": "ABD'de sigorta şirketi CEO'su cinayetinin zanlısı Luigi Mangione'ye 35 yıl hapis cezası",
+          "url": "https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Türkçe",
+          "titular": "ABD: Sigorta şirketi CEO'sunu öldüren Mangione'ye 35 yıl hapis",
+          "url": "https://www.dw.com/tr/abd-sigorta-şirketi-ceo-sunu-öldüren-mangione-ye-35-yıl-hapis/a-80265903?maca=tur-rss-tur-all-1495-xml-mrss"
+        }
+      ]
+    }
+  ]
+}
