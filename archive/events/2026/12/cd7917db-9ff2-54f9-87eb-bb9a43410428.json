@@ -1,0 +1,156 @@
+{
+  "event_id": "cd7917db-9ff2-54f9-87eb-bb9a43410428",
+  "slug": "2026-12-19-francia-elimina-definitivamente-el-deber-conyugal-en-los-matrimonios",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+  "original_summary": "Dos años después de que Francia fuera condenada por el Tribunal Europeo de Derechos Humanos, el Senado aprobó la iniciativa que establecerá explícitamente en el Código Civil que estar casados no obliga a mantener relaciones sexuales.",
+  "event_date": "2026-12-19",
+  "captured_at": "2026-12-17T18:01:21Z",
+  "published_at": "2026-12-17T18:01:21Z",
+  "updated_at": "2026-12-17T18:01:21Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Derechos humanos y gobernanza"
+  ],
+  "event_type": "",
+  "tags": [
+    "Derechos humanos y gobernanza"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · RFI Español / La Nación Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_17ed27c4b533",
+      "url": "https://www.rfi.fr/es/francia/20261218-francia-elimina-definitivamente-el-deber-conyugal-en-los-matrimonios",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-18T11:00:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e4649bd3f08a",
+      "url": "https://www.lanacion.com.ar/el-mundo/fin-al-deber-conyugal-en-francia-el-matrimonio-ya-no-implicara-una-obligacion-para-mantener-nid17122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Fin al “deber conyugal” en Francia: el matrimonio ya no implicará una obligación para mantener relaciones sexuales",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T18:01:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_17ed27c4b533",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e4649bd3f08a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Francia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de RFI Español, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "RFI Español",
+      "titular": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+      "url": "https://www.rfi.fr/es/francia/20261218-francia-elimina-definitivamente-el-deber-conyugal-en-los-matrimonios"
+    },
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Fin al “deber conyugal” en Francia: el matrimonio ya no implicará una obligación para mantener relaciones sexuales",
+      "url": "https://www.lanacion.com.ar/el-mundo/fin-al-deber-conyugal-en-francia-el-matrimonio-ya-no-implicara-una-obligacion-para-mantener-nid17122026/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "RFI Español",
+      "titular": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+      "url": "https://www.rfi.fr/es/francia/20261218-francia-elimina-definitivamente-el-deber-conyugal-en-los-matrimonios"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Nación Mundo",
+      "titular": "Fin al “deber conyugal” en Francia: el matrimonio ya no implicará una obligación para mantener relaciones sexuales",
+      "url": "https://www.lanacion.com.ar/el-mundo/fin-al-deber-conyugal-en-francia-el-matrimonio-ya-no-implicara-una-obligacion-para-mantener-nid17122026/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

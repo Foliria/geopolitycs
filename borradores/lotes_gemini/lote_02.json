@@ -1,0 +1,1121 @@
+{
+  "lote": 2,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-19T15:51:37Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "e090b68e-04ae-513e-afc2-19aa10139dd2",
+      "slug": "2026-12-19-mas-poderosa-que-cualquier-pais-europeo-asi-es-la-flota-aerea-de-250-caz",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Más poderosa que cualquier país europeo: así es la flota aérea de 250 cazas que unen los países nórdicos frente a Rusia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Clarín Mundo, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/poderosa-cualquier-pais-europeo-flota-aerea-250-cazas-unen-paises-nordicos-frente-rusia_0_nOUUn9SEny.html",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T15:53:07Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/17/los-paises-nordicos-unen-su-poder-aereo-para-disuadir-a-rusia-tras-decadas-de-diplomacia-de-paz/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T23:26:29Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Clarín Mundo",
+          "titular": "Más poderosa que cualquier país europeo: así es la flota aérea de 250 cazas que unen los países nórdicos frente a Rusia",
+          "url": "https://www.clarin.com/mundo/poderosa-cualquier-pais-europeo-flota-aerea-250-cazas-unen-paises-nordicos-frente-rusia_0_nOUUn9SEny.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Los países nórdicos unen su poder aéreo para disuadir a Rusia tras décadas de diplomacia de paz",
+          "url": "https://www.infobae.com/america/mundo/2026/12/17/los-paises-nordicos-unen-su-poder-aereo-para-disuadir-a-rusia-tras-decadas-de-diplomacia-de-paz/"
+        }
+      ]
+    },
+    {
+      "event_id": "2ccb1597-7814-535b-86c3-cd2b9961b542",
+      "slug": "2026-12-19-luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-por-assassinato-d",
+      "date": "2026-12-19",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC News Brasil, DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T21:49:26Z"
+        },
+        {
+          "publisher_name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss",
+          "country": "DE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T22:43:00Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-18T21:28:49Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC News Brasil",
+          "titular": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
+          "url": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Brasil",
+          "titular": "Luigi Mangione é condenado a 35 anos de prisão nos EUA",
+          "url": "https://www.dw.com/pt-br/luigi-mangione-é-condenado-a-35-anos-de-prisão-nos-eua/a-80265364?maca=bra-rss-br-all-1030-xml-mrss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "7948f7d5-f0ee-56cb-b5e4-48055902d2c7",
+      "slug": "2026-12-19-la-union-europea-condeno-los-ataques-rusos-contra-buques-en-el-mar-negro",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza para la seguridad marítima”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Espectador Mundo, 20minutos Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/europa/ataque-de-drones-rusos-a-petrolero-en-rumania-extiende-la-tension-de-la-guerra-al-mar-negro/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T14:31:34Z"
+        },
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T19:25:30Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/19/la-union-europea-condeno-los-ataques-rusos-contra-buques-en-el-mar-negro-son-una-amenaza-para-la-seguridad-maritima/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T15:32:21Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "Ataque de drones rusos a petrolero en Rumanía extiende la tensión de la guerra al mar Negro",
+          "url": "https://www.elespectador.com/mundo/europa/ataque-de-drones-rusos-a-petrolero-en-rumania-extiende-la-tension-de-la-guerra-al-mar-negro/"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Rumanía confirma el impacto de un dron contra un petrolero en sus aguas territoriales del mar Negro",
+          "url": "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "La Unión Europea condenó los ataques rusos contra buques en el Mar Negro: “Son una amenaza para la seguridad marítima”",
+          "url": "https://www.infobae.com/america/mundo/2026/12/19/la-union-europea-condeno-los-ataques-rusos-contra-buques-en-el-mar-negro-son-una-amenaza-para-la-seguridad-maritima/"
+        }
+      ]
+    },
+    {
+      "event_id": "e2cf0b44-aa8a-5eb1-9352-02578b52edf9",
+      "slug": "2026-12-19-la-roumanie-accuse-la-russie-apres-des-frappes-de-drones-contre-trois-na",
+      "date": "2026-12-19",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T14:43:55Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T15:10:04Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
+          "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire"
+        }
+      ]
+    },
+    {
+      "event_id": "57b23c9b-c3d1-5acf-b13e-50133d820162",
+      "slug": "2026-12-19-kremlin-claims-black-sea-excluded-from-proposed-christmas-new-year-cease",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Kremlin claims Black Sea excluded from proposed Christmas, New Year ceasefires, before reversing course",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Moscow Times, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+          "country": "NL",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T11:46:20Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T11:28:01Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Moscow Times",
+          "titular": "Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
+          "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Kremlin claims Black Sea excluded from proposed Christmas, New Year ceasefires, before reversing course",
+          "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
+        }
+      ]
+    },
+    {
+      "event_id": "d2512aae-b543-54b8-b792-bd7d4160ad5d",
+      "slug": "2026-12-19-ko-hanmi-jeongsang-mareoragoseo-maju-anneunda-hoedam-teibeule-oreul-uij",
+      "date": "2026-12-19",
+      "original_language": "ko",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "한미 정상, 마러라고서 마주 앉는다... 회담 테이블에 오를 의제는?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Korean",
+          "url": "https://www.bbc.com/korean/articles/cmwy0yqx918wo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T00:52:22Z"
+        },
+        {
+          "publisher_name": "Yonhap World KO",
+          "url": "https://www.yna.co.kr/view/AKR20261219014452071",
+          "country": "KR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T01:16:06Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Korean",
+          "titular": "트럼프, 한미 정상회담서 주한미군 철수 가능성 언급…이재명 '우리 스스로 방어'",
+          "url": "https://www.bbc.com/korean/articles/cmwy0yqx918wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Korean",
+          "titular": "한미 정상, 마러라고서 마주 앉는다... 회담 테이블에 오를 의제는?",
+          "url": "https://www.bbc.com/korean/articles/crjeqqgn5de9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "트럼프 \"무역적자 미해결시 주한미군 철수…韓에 공짜 軍지원\"(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20261219014452071"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "트럼프 \"무역적자 해결못하면 주한미군 철수…韓, 공짜 軍지원 받아\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261219014451071"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "트럼프 \"韓, 공짜 軍지원 받고 적자 안겨\"…주한미군 철수 거론",
+          "url": "https://www.yna.co.kr/view/AKR20261219014400071"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "트럼프 \"李대통령과는 친구…美무역적자 해소 논의할 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261219012100071"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "백악관, 한미회담前 기존성과 자료…알래스카 500억불 또 거론",
+          "url": "https://www.yna.co.kr/view/AKR20261219007800071"
+        }
+      ]
+    },
+    {
+      "event_id": "2df0e798-7a59-5d45-8ccd-90d1eb29ce09",
+      "slug": "2026-12-19-kast-reforma-por-cuarta-vez-su-gabinete-para-hacer-frente-a-la-recesion",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Kast reforma por cuarta vez su Gabinete para hacer frente a la recesión y el alto desempleo en Chile",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, RFI Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/kast-reforma-cuarta-vez-gabinete-frente-recesion-20261218174918-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T16:49:18Z"
+        },
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/programas/noticias-de-am%C3%A9rica/20261218-chile-renuncia-el-ministro-de-trabajo-en-medio-de-un-desempleo-r%C3%A9cord",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T10:20:46Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ABC Internacional",
+          "titular": "Kast reforma por cuarta vez su Gabinete para hacer frente a la recesión y el alto desempleo en Chile",
+          "url": "https://www.abc.es/internacional/kast-reforma-cuarta-vez-gabinete-frente-recesion-20261218174918-nt.html"
+        },
+        {
+          "medio": "RFI Español",
+          "titular": "Chile: Renuncia el ministro de Trabajo en medio de un desempleo récord",
+          "url": "https://www.rfi.fr/es/programas/noticias-de-am%C3%A9rica/20261218-chile-renuncia-el-ministro-de-trabajo-en-medio-de-un-desempleo-r%C3%A9cord"
+        }
+      ]
+    },
+    {
+      "event_id": "73dd34ce-3017-5907-aa85-82201b66a825",
+      "slug": "2026-12-19-japon-acelera-su-mayor-rearme-desde-la-segunda-guerra-mundial-y-se-prepa",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Japón acelera su mayor rearme desde la Segunda Guerra Mundial y se prepara para un conflicto prolongado",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Español",
+          "url": "https://www.dw.com/es/china-advierte-a-japón-sobre-las-líneas-rojas-en-taiwán/a-80265952?maca=spa-rss-sp-all-1122-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T15:18:00Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/japon-acelera-su-mayor-rearme-desde-la-segunda-guerra-mundial-y-se-prepara-para-un-conflicto-nid18122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T15:18:51Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Español",
+          "titular": "China advierte a Japón sobre las líneas rojas en Taiwán",
+          "url": "https://www.dw.com/es/china-advierte-a-japón-sobre-las-líneas-rojas-en-taiwán/a-80265952?maca=spa-rss-sp-all-1122-xml-mrss"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Japón acelera su mayor rearme desde la Segunda Guerra Mundial y se prepara para un conflicto prolongado",
+          "url": "https://www.lanacion.com.ar/el-mundo/japon-acelera-su-mayor-rearme-desde-la-segunda-guerra-mundial-y-se-prepara-para-un-conflicto-nid18122026/"
+        }
+      ]
+    },
+    {
+      "event_id": "ef9c44fb-089c-568a-ac8e-1e39e9788918",
+      "slug": "2026-12-19-japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-o",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Japan Overhauls Its Security and Defense Strategy for a Changing World Order",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, Foreign Policy, The Diplomat se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1BiRFN5b25HTUpnVUhMZmhPUldLWElpTEM0UWdCUjhmamVqSDFNbDhoQ1NicFpDdHh3WmpGNHI1UzNCejNjdFdGeFRNSnFQTVlzS1NjRmhncDFuMFZuUHRqcWJlNjlzRWI0SWFUMWdkc1ltMUVyQ2E5MnpaaWxPTnNVYklYV21qdmZuQU96NW5LRW11UlRDMEFDZTFySTRaXzR5T1MwNGx4TUxJYUZ2emM2RQ?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-18T15:38:00Z"
+        },
+        {
+          "publisher_name": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T20:57:46Z"
+        },
+        {
+          "publisher_name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/12/japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-order/",
+          "country": "US",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T13:23:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Japan adopts security strategy to boost the country's defense capability and weapons industry - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1BiRFN5b25HTUpnVUhMZmhPUldLWElpTEM0UWdCUjhmamVqSDFNbDhoQ1NicFpDdHh3WmpGNHI1UzNCejNjdFdGeFRNSnFQTVlzS1NjRmhncDFuMFZuUHRqcWJlNjlzRWI0SWFUMWdkc1ltMUVyQ2E5MnpaaWxPTnNVYklYV21qdmZuQU96NW5LRW11UlRDMEFDZTFySTRaXzR5T1MwNGx4TUxJYUZ2emM2RQ?oc=5"
+        },
+        {
+          "medio": "Foreign Policy",
+          "titular": "Is Japan Still a Pacifist Nation?",
+          "url": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/"
+        },
+        {
+          "medio": "The Diplomat",
+          "titular": "Japan Overhauls Its Security and Defense Strategy for a Changing World Order",
+          "url": "https://thediplomat.com/2026/12/japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-order/"
+        }
+      ]
+    },
+    {
+      "event_id": "12c4cca0-4ca5-5bd1-a135-4a09c16d4542",
+      "slug": "2026-12-19-iran-war-pushed-global-coal-use-to-a-record-high",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Iran War Pushed Global Coal Use to a Record High",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CNN World, New York Times World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CNN World",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlBBYUJsUlpZRVAxZDlfa1NCa0JnSnFnajdQaTE5T2pzNC0xQUFrSWhVNHVoRWZGMlVQUXhqNENmY0VlUWF6XzZUWjhtUDhKUE1XX1U0bDUwNDhOU1F0RVpoWFMwLXF1eFRIXzktXzVHak5NbmlNdWNCMHk3eFZFekFGNVkwUVBRZGNrdUdXcmpmX21MM2NUWkgxbw?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T05:01:21Z"
+        },
+        {
+          "publisher_name": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T06:00:06Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CNN World",
+          "titular": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlBBYUJsUlpZRVAxZDlfa1NCa0JnSnFnajdQaTE5T2pzNC0xQUFrSWhVNHVoRWZGMlVQUXhqNENmY0VlUWF6XzZUWjhtUDhKUE1XX1U0bDUwNDhOU1F0RVpoWFMwLXF1eFRIXzktXzVHak5NbmlNdWNCMHk3eFZFekFGNVkwUVBRZGNrdUdXcmpmX21MM2NUWkgxbw?oc=5"
+        },
+        {
+          "medio": "New York Times World",
+          "titular": "Iran War Pushed Global Coal Use to a Record High",
+          "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+        }
+      ]
+    },
+    {
+      "event_id": "00963e80-933d-50a1-b7b7-825e5fe2a6c4",
+      "slug": "2026-12-19-india-coalmine-explosion-kills-42-as-toxic-gases-impede-rescue-mission",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CBC World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CBC World",
+          "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
+          "country": "CA",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T12:31:46Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T05:33:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CBC World",
+          "titular": "India coal mine search crews encounter setback as death toll rises to 42",
+          "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+        }
+      ]
+    },
+    {
+      "event_id": "3bec6883-543f-5c39-8576-96c05c1bfc5a",
+      "slug": "2026-12-19-in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "In Cuba, solar power drive accelerates in face of US oil blockade",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 English, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T14:20:32Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T09:24:25Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 English",
+          "titular": "In Cuba, solar power drive accelerates in face of US oil blockade",
+          "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "Cuba’s solar power drive gains momentum amid US oil blockade",
+          "url": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/"
+        }
+      ]
+    },
+    {
+      "event_id": "cd7917db-9ff2-54f9-87eb-bb9a43410428",
+      "slug": "2026-12-19-francia-elimina-definitivamente-el-deber-conyugal-en-los-matrimonios",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/francia/20261218-francia-elimina-definitivamente-el-deber-conyugal-en-los-matrimonios",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T11:00:23Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/fin-al-deber-conyugal-en-francia-el-matrimonio-ya-no-implicara-una-obligacion-para-mantener-nid17122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T18:01:21Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Español",
+          "titular": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+          "url": "https://www.rfi.fr/es/francia/20261218-francia-elimina-definitivamente-el-deber-conyugal-en-los-matrimonios"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Fin al “deber conyugal” en Francia: el matrimonio ya no implicará una obligación para mantener relaciones sexuales",
+          "url": "https://www.lanacion.com.ar/el-mundo/fin-al-deber-conyugal-en-francia-el-matrimonio-ya-no-implicara-una-obligacion-para-mantener-nid17122026/"
+        }
+      ]
+    },
+    {
+      "event_id": "a1ad2788-dc9e-5b66-ba68-6af68bf92718",
+      "slug": "2026-12-19-francia-despliega-70000-policias-ante-el-temor-de-violencia-urbana-este",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T13:46:14Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T05:00:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+          "url": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
+        }
+      ]
+    },
+    {
+      "event_id": "75bd495e-30da-5c0c-a59d-297e6eb303b9",
+      "slug": "2026-12-19-france-deploys-70000-police-to-prevent-repeat-of-october-riots",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "France deploys 70,000 police to prevent repeat of October riots",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 English, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T10:18:49Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T01:47:26Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 English",
+          "titular": "France faces a new day of protests amid Christmas shopping rush",
+          "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "France deploys 70,000 police to prevent repeat of October riots",
+          "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots"
+        }
+      ]
+    },
+    {
+      "event_id": "d517eb2a-3ce1-5cd5-be4c-78baec4a807f",
+      "slug": "2026-12-19-former-german-chancellor-gerhard-schroder-steps-down-from-russian-hyperm",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Moscow Times, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564",
+          "country": "NL",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T11:01:34Z"
+        },
+        {
+          "publisher_name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T10:53:13Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Moscow Times",
+          "titular": "Ex-German Chancellor Schröder to Exit Board of German Chain in Russia",
+          "url": "https://www.themoscowtimes.com/2026/12/18/ex-german-chancellor-schroder-to-exit-board-of-german-chain-in-russia-a812564"
+        },
+        {
+          "medio": "The Moscow Times",
+          "titular": "EU Adopts 22nd Package of Sanctions Against Russia",
+          "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+        },
+        {
+          "medio": "Meduza",
+          "titular": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+          "url": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect"
+        }
+      ]
+    },
+    {
+      "event_id": "7691497a-6923-53c3-bd78-598e19dc3690",
+      "slug": "2026-12-19-fa-hshdar-wzart-kshwr-brytanya-bh-awaml-jmhwry-aslamy-ayran-dr-py-mhkwm",
+      "date": "2026-12-19",
+      "original_language": "fa",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "هشدار وزارت کشور بریتانیا به عوامل جمهوری اسلامی ایران در پی محکومیت متهمان پرونده جاسوسی در لندن",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Persian",
+          "url": "https://www.bbc.com/persian/articles/cv2d99z66j05o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T23:25:41Z"
+        },
+        {
+          "publisher_name": "RFI Persian",
+          "url": "https://www.rfi.fr/fa/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/20261218-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C%D8%A7-%D8%A8%D9%87-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D9%85%D8%AA%D9%87%D9%85%D8%A7%D9%86-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%D8%AC%D8%A7%D8%B3%D9%88%D8%B3%DB%8C-%D8%AF%D8%B1-%D9%84%D9%86%D8%AF%D9%86",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T16:15:43Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Persian",
+          "titular": "ام‌آی۵ چگونه طرح «ترور» منتسب به ایران را در لندن خنثی کرد؟",
+          "url": "https://www.bbc.com/persian/articles/cv2d99z66j05o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "RFI Persian",
+          "titular": "هشدار وزارت کشور بریتانیا به عوامل جمهوری اسلامی ایران در پی محکومیت متهمان پرونده جاسوسی در لندن",
+          "url": "https://www.rfi.fr/fa/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/20261218-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C%D8%A7-%D8%A8%D9%87-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%DB%8C-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D9%85%D8%AA%D9%87%D9%85%D8%A7%D9%86-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%D8%AC%D8%A7%D8%B3%D9%88%D8%B3%DB%8C-%D8%AF%D8%B1-%D9%84%D9%86%D8%AF%D9%86"
+        }
+      ]
+    },
+    {
+      "event_id": "57ee4f5a-2319-5ec8-a6b5-4926e4c16a58",
+      "slug": "2026-12-19-etats-unis-washington-autorise-pres-de-sept-milliards-de-dollars-de-vent",
+      "date": "2026-12-19",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "États-Unis: Washington autorise près de sept milliards de dollars de vente d'armes à Israël",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-washington-autorise-pr%C3%A8s-de-sept-milliards-de-dollars-de-vente-d-armes-%C3%A0-isra%C3%ABl",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T13:56:30Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T04:42:19Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "États-Unis: Washington autorise près de sept milliards de dollars de vente d'armes à Israël",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-washington-autorise-pr%C3%A8s-de-sept-milliards-de-dollars-de-vente-d-armes-%C3%A0-isra%C3%ABl"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "L’administration Trump approuve la vente d’armes à Israël pour près de 7 milliards de dollars",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "15fd4306-9b38-5e25-a56a-63837ca9bfb8",
+      "slug": "2026-12-19-etats-unis-un-militaire-du-commando-ayant-capture-maduro-reconnu-coupabl",
+      "date": "2026-12-19",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "États-Unis: un militaire du commando ayant capturé Maduro reconnu coupable d'avoir parié sur sa chute",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-un-militaire-du-commando-ayant-captur%C3%A9-maduro-reconnu-coupable-d-avoir-pari%C3%A9-sur-sa-chute",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T10:21:38Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T00:57:12Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "États-Unis: un militaire du commando ayant capturé Maduro reconnu coupable d'avoir parié sur sa chute",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-un-militaire-du-commando-ayant-captur%C3%A9-maduro-reconnu-coupable-d-avoir-pari%C3%A9-sur-sa-chute"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "755c58b8-8301-5de2-b823-3f3d4092c126",
+      "slug": "2026-12-19-etats-unis-luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-du",
+      "date": "2026-12-19",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T06:29:03Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T21:55:26Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1162 @@
+{
+  "lote": 1,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-19T15:51:37Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "546379b3-ed3c-5e04-9c48-a7c629f9458a",
+      "slug": "2026-12-19-zh-f54983f9a8",
+      "date": "2026-12-19",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "朝鲜劳动党九届三中全会开幕 是否促成新一轮美朝峰会引人关注",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T10:19:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E4%B9%9D%E5%B1%8A%E4%B8%89%E4%B8%AD%E5%85%A8%E4%BC%9A%E5%BC%80%E5%B9%95-%E6%98%AF%E5%90%A6%E4%BF%83%E6%88%90%E6%96%B0%E4%B8%80%E8%BD%AE%E7%BE%8E%E6%9C%9D%E5%B3%B0%E4%BC%9A%E5%BC%95%E4%BA%BA%E5%85%B3%E6%B3%A8",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T12:02:59Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
+          "url": "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "朝鲜劳动党九届三中全会开幕 是否促成新一轮美朝峰会引人关注",
+          "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E4%B9%9D%E5%B1%8A%E4%B8%89%E4%B8%AD%E5%85%A8%E4%BC%9A%E5%BC%80%E5%B9%95-%E6%98%AF%E5%90%A6%E4%BF%83%E6%88%90%E6%96%B0%E4%B8%80%E8%BD%AE%E7%BE%8E%E6%9C%9D%E5%B3%B0%E4%BC%9A%E5%BC%95%E4%BA%BA%E5%85%B3%E6%B3%A8"
+        }
+      ]
+    },
+    {
+      "event_id": "aff301ff-a5fb-5b53-aa9c-f81fa22ac2a4",
+      "slug": "2026-12-19-zh-ed0b54713b",
+      "date": "2026-12-19",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/四部门约谈哈尔滨官员，病猪肉事件追查升级/a-80265998?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T11:50:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261219-%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E5%90%8E%E7%BB%AD-%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%9C%89%E5%85%B3%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%8C%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%88%A0%E7%A8%BF%E5%BC%95%E5%8F%91%E6%B0%91%E4%BC%97%E4%B8%8D%E6%BB%A1",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T09:18:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "四部门约谈哈尔滨官员，病猪肉事件追查升级",
+          "url": "https://www.dw.com/zh/四部门约谈哈尔滨官员，病猪肉事件追查升级/a-80265998?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满",
+          "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261219-%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E5%90%8E%E7%BB%AD-%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%9C%89%E5%85%B3%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%8C%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%88%A0%E7%A8%BF%E5%BC%95%E5%8F%91%E6%B0%91%E4%BC%97%E4%B8%8D%E6%BB%A1"
+        }
+      ]
+    },
+    {
+      "event_id": "f2e99515-7c44-5e35-aad6-6f4cdb040634",
+      "slug": "2026-12-19-zh-981aa510b3",
+      "date": "2026-12-19",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "“强烈危机感” ：日本修订防务战略 大幅增加国防预算",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/强烈危机感-：日本修订防务战略-大幅增加国防预算/a-80262001?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T12:36:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E9%9D%A2%E5%AF%B9%E6%9C%80%E5%A4%A7%E6%8C%91%E6%88%98%E4%B8%AD%E5%9B%BD-%E6%97%A5%E6%9C%AC%E5%BC%BA%E5%8C%96%E5%9B%BD%E5%AE%89%E6%88%98%E7%95%A5%E5%BA%94%E5%AF%B9",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T22:53:25Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "“强烈危机感” ：日本修订防务战略 大幅增加国防预算",
+          "url": "https://www.dw.com/zh/强烈危机感-：日本修订防务战略-大幅增加国防预算/a-80262001?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "日本如何面对前所未有的最大挑战---中国",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E9%9D%A2%E5%AF%B9%E6%9C%80%E5%A4%A7%E6%8C%91%E6%88%98%E4%B8%AD%E5%9B%BD-%E6%97%A5%E6%9C%AC%E5%BC%BA%E5%8C%96%E5%9B%BD%E5%AE%89%E6%88%98%E7%95%A5%E5%BA%94%E5%AF%B9"
+        }
+      ]
+    },
+    {
+      "event_id": "cb2d639f-70b2-5a36-9fa2-6ba2e73a80c3",
+      "slug": "2026-12-19-zaluzhny-si-dimette-da-ambasciatore-a-londra-prepara-la-strada-per-sfida",
+      "date": "2026-12-19",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Zaluzhny si dimette da ambasciatore a Londra: prepara la strada per sfidare Zelensky alle elezioni",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_ef0bfdf7-5c17-407e-aa38-2caa2ad7ad67.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T19:22:59Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/19/news/ucraina_zaluzhny_si_dimette_ambasciatore_a_londra_prepara_strada_per_sfidare_zelensky_elezioni-425810300/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T14:15:45Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Si dimette Zaluzhny ambasciatore ucraino a Londra, considerato rivale di Zelensky",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_ef0bfdf7-5c17-407e-aa38-2caa2ad7ad67.html"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "Zaluzhny si dimette da ambasciatore a Londra: prepara la strada per sfidare Zelensky alle elezioni",
+          "url": "https://www.repubblica.it/esteri/2026/12/19/news/ucraina_zaluzhny_si_dimette_ambasciatore_a_londra_prepara_strada_per_sfidare_zelensky_elezioni-425810300/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "68ae45c0-c453-53f9-9013-587a941736bc",
+      "slug": "2026-12-19-war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russias-front-li",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Reuters World, France 24 English se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-19T02:15:49Z"
+        },
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T11:04:31Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Reuters World",
+          "titular": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+          "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines"
+        }
+      ]
+    },
+    {
+      "event_id": "83f2f79d-0309-5aa1-b6f3-fd480a3770cb",
+      "slug": "2026-12-19-union-europea-el-proceso-de-adhesion-de-ucrania-negociacion-real-o-postu",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Unión Europea: ¿El proceso de adhesión de Ucrania, negociación real o postura diplomática?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/europa/20261218-uni%C3%B3n-europea-el-proceso-de-adhesi%C3%B3n-de-ucrania-negociaci%C3%B3n-real-o-postura-diplom%C3%A1tica",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T09:26:16Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/volodymyr-zelensky-dice-en-la-union-europea-que-espera-lograr-la-paz-en-2027-y-acusa-a-donald-trump-de-ponerse-del-lado-de-rusia-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T18:11:34Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Español",
+          "titular": "Unión Europea: ¿El proceso de adhesión de Ucrania, negociación real o postura diplomática?",
+          "url": "https://www.rfi.fr/es/europa/20261218-uni%C3%B3n-europea-el-proceso-de-adhesi%C3%B3n-de-ucrania-negociaci%C3%B3n-real-o-postura-diplom%C3%A1tica"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Zelensky dice en la Unión Europea que espera lograr la paz en 2027 y acusa a Trump de ponerse “del lado de Rusia”",
+          "url": "https://elcomercio.pe/mundo/europa/volodymyr-zelensky-dice-en-la-union-europea-que-espera-lograr-la-paz-en-2027-y-acusa-a-donald-trump-de-ponerse-del-lado-de-rusia-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "5c10c5a3-f38d-5db3-8e36-f78392808f98",
+      "slug": "2026-12-19-uk-rubio-ignoruye-dzvinki-zelenskogo-cherez-yogo-kritiku-trampa-politic",
+      "date": "2026-12-19",
+      "original_language": "uk",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Рубіо ігнорує дзвінки Зеленського через його критику Трампа- Politico",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Ukrainian",
+          "url": "https://www.youtube.com/watch?v=uC9zgl7Sibk&at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "publisher_name": "DW Ukrainian",
+          "url": "https://www.dw.com/uk/рубіо-ігнорує-дзвінки-зеленського-через-його-критику-трампа-politico/a-80260709?maca=ukr-rss-ukr-all-1496-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T09:12:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Знову посварилися: чим Україні загрожує конфлікт Зеленського і Трампа",
+          "url": "https://www.youtube.com/watch?v=uC9zgl7Sibk&at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Ukrainian",
+          "titular": "Рубіо ігнорує дзвінки Зеленського через його критику Трампа- Politico",
+          "url": "https://www.dw.com/uk/рубіо-ігнорує-дзвінки-зеленського-через-його-критику-трампа-politico/a-80260709?maca=ukr-rss-ukr-all-1496-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "e5054f64-e3f6-5b57-ac1d-b7d93e32475c",
+      "slug": "2026-12-19-trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Guardian World, The Japan Times, The Hindu International, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-18T21:48:05Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T01:17:07Z"
+        },
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T04:30:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T22:20:06Z"
+        },
+        {
+          "publisher_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+          "country": "QA",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T08:55:02Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea - AP News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        },
+        {
+          "medio": "The Japan Times",
+          "titular": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
+          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titular": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "a33769c6-9207-536d-9350-2272eef5aa1b",
+      "slug": "2026-12-19-trump-pacta-con-xi-cooperar-en-chips",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Trump pacta con Xi cooperar en chips",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQNHFuNmRlakF0Y1BDUTl4cVd6RElaeXp4QlhBSFludFZrcW1EOGJoZDBrclhQbjViUU8taXFuSWlvcHp4dEF5ZUFPSVZULTBmX0xYdkZkcnJDVWUtVF9fVGx4R01CVlVLNXVCbThEdlZHbHNKa3c?oc=5",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "EFE",
+          "language": "es",
+          "published_at": "2026-12-16T05:34:11Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261216/11709734/trump-pacta-xi-cooperar-chips-g-20.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T07:43:29Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Agencia EFE",
+          "titular": "Trump pacta con Xi cooperar en chips y no avala «actos ni ideas» del presidente taiwanés - EFE - Agencia de noticias",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQNHFuNmRlakF0Y1BDUTl4cVd6RElaeXp4QlhBSFludFZrcW1EOGJoZDBrclhQbjViUU8taXFuSWlvcHp4dEF5ZUFPSVZULTBmX0xYdkZkcnJDVWUtVF9fVGx4R01CVlVLNXVCbThEdlZHbHNKa3c?oc=5"
+        },
+        {
+          "medio": "Agencia EFE",
+          "titular": "Foxconn colabora en la investigación por un presunto robo de chips de Nvidia en Taiwán - EFE - Agencia de noticias",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDJUQ3p1eWJtdUh3bWpxWndFOFBRdDJrV0Jzc0tZMmt1a05PN2dsVEYzU0xtaHR1NXpWLU5RVGVLSE42MUJ5X2JoeUtmQXRmWmJGUF9hSndlRXhjc2Z6LTdkYlo3cnJJNDk0elpwZzNIcC1rMGhIN1kxSF9hMXJ1a2VWTHVoeTg?oc=5"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Trump pacta con Xi cooperar en chips",
+          "url": "https://www.lavanguardia.com/internacional/20261216/11709734/trump-pacta-xi-cooperar-chips-g-20.html"
+        }
+      ]
+    },
+    {
+      "event_id": "a74ff647-ed92-5b3f-ba80-2beb7a8caf13",
+      "slug": "2026-12-19-trump-hablo-sobre-el-futuro-de-cuba-y-advirtio-algo-muy-dramatico-y-posi",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Trump habló sobre el futuro de Cuba y advirtió: \"Algo muy dramático y positivo pasará allí\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Tiempo Mundo, Clarín Mundo, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-donald-trump-advierte-que-algo-muy-dramatico-ocurrira-en-cuba-y-anticipa-una-fecha-aproximada-algunos-no-tendran-mas-opcion-que-caer-3610530",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T23:16:01Z"
+        },
+        {
+          "publisher_name": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/trump-hablo-futuro-cuba-advirtio-dramatico-positivo-pasara_0_zc3HOr7ivb.html",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T12:28:40Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/donald-trump-aseguro-que-en-los-proximos-dos-anos-pasara-algo-muy-dramatico-y-positivo-en-cuba-nid19122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T05:50:34Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Tiempo Mundo",
+          "titular": "Presidente Donald Trump advierte que algo ‘muy dramático’ ocurrirá en Cuba y anticipa una fecha aproximada: ‘Algunos no tendrán más opción que caer’",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-donald-trump-advierte-que-algo-muy-dramatico-ocurrira-en-cuba-y-anticipa-una-fecha-aproximada-algunos-no-tendran-mas-opcion-que-caer-3610530"
+        },
+        {
+          "medio": "Clarín Mundo",
+          "titular": "Trump habló sobre el futuro de Cuba y advirtió: \"Algo muy dramático y positivo pasará allí\"",
+          "url": "https://www.clarin.com/mundo/trump-hablo-futuro-cuba-advirtio-dramatico-positivo-pasara_0_zc3HOr7ivb.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Donald Trump aseguró que en los próximos dos años “pasará algo muy dramático y positivo” en Cuba",
+          "url": "https://www.lanacion.com.ar/el-mundo/donald-trump-aseguro-que-en-los-proximos-dos-anos-pasara-algo-muy-dramatico-y-positivo-en-cuba-nid19122026/"
+        }
+      ]
+    },
+    {
+      "event_id": "b6643e69-f995-5016-a599-7e8aed08838c",
+      "slug": "2026-12-19-tres-muertos-en-un-nuevo-ataque-de-estados-unidos-contra-una-lancha-en-e",
+      "date": "2026-12-19",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Tres muertos en un nuevo ataque de Estados Unidos contra una lancha en el Caribe",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711665/tres-muertos-nuevo-ataque-ee-uu-lancha-presuntos-narcos-caribe.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T07:01:43Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-tres-muertos-en-un-nuevo-ataque-estadounidense-contra-una-lancha-en-el-caribe-donald-trump-narcotrafico-comando-sur-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T04:14:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Tres muertos en un nuevo ataque de EE.UU. a una lancha de presuntos narcos en el Caribe",
+          "url": "https://www.lavanguardia.com/internacional/20261218/11711665/tres-muertos-nuevo-ataque-ee-uu-lancha-presuntos-narcos-caribe.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Tres muertos en un nuevo ataque de Estados Unidos contra una lancha en el Caribe",
+          "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-tres-muertos-en-un-nuevo-ataque-estadounidense-contra-una-lancha-en-el-caribe-donald-trump-narcotrafico-comando-sur-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "c223a23f-8197-54ac-aefc-56db19016deb",
+      "slug": "2026-12-19-taiwan-receives-three-more-delayed-us-fighter-jets",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Taiwan receives three more delayed U.S. fighter jets",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZ3OUtEaHA4M1U5NS1EWFZKLXA1Uy1uWUdjRmEyOE9ZaVFsNTV6TzJBb0hLYVdMSVlEYXdsZVdQb2tUaW9VUmNWQzcwQWNzb3BuOHd3STNKazFpTXp0bjBIZFBsWGp1VzlZM2F2a3dJU1JuNWY4eElXc2YyUTR3OGZCeWdTV19abEJQSklPN3ZlWnM3SnE0?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-18T11:44:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/taiwan-receives-three-more-delayed-us-fighter-jets/article71830042.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T06:19:25Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Taiwan receives 3 more delayed US fighter jets - AP News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZ3OUtEaHA4M1U5NS1EWFZKLXA1Uy1uWUdjRmEyOE9ZaVFsNTV6TzJBb0hLYVdMSVlEYXdsZVdQb2tUaW9VUmNWQzcwQWNzb3BuOHd3STNKazFpTXp0bjBIZFBsWGp1VzlZM2F2a3dJU1JuNWY4eElXc2YyUTR3OGZCeWdTV19abEJQSklPN3ZlWnM3SnE0?oc=5"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Taiwan receives three more delayed U.S. fighter jets",
+          "url": "https://www.thehindu.com/news/international/taiwan-receives-three-more-delayed-us-fighter-jets/article71830042.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "27050c7b-9aca-5d0e-81e4-a9daa05fd1d7",
+      "slug": "2026-12-19-saudi-linked-oil-tanker-still-afloat-but-on-fire-off-djibouti-maritime-m",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYWhBdzlxV1Z2UWVIRThycnl4U1dPOEd6ZElVTE1PZHh0SHVfMXhQRjhfZUNGWlhUZG9lM19MRUxkbklKUVZwck5fMGZITDI0X0xSLXlwVklZdkhRQmcyX1p6cG12OHZrR3dxQ24xaUdUUExqd20xUzZCSWhuOVFiYklRWmJ4dnpaeEFVUHEybjZiOVRVTnFuY2pwMFR4ajNrSjZvaEU4aG1sMEF2NWEzaTZfcmFFWkM3anlUekkzYTlqeVRwOVZtU0ljZFJzWXc?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-17T08:20:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/saudi-linked-oil-tanker-still-afloat-but-on-fire-off-djibouti-maritime-monitor-says/article71832453.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T16:33:01Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing - AP News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYWhBdzlxV1Z2UWVIRThycnl4U1dPOEd6ZElVTE1PZHh0SHVfMXhQRjhfZUNGWlhUZG9lM19MRUxkbklKUVZwck5fMGZITDI0X0xSLXlwVklZdkhRQmcyX1p6cG12OHZrR3dxQ24xaUdUUExqd20xUzZCSWhuOVFiYklRWmJ4dnpaeEFVUHEybjZiOVRVTnFuY2pwMFR4ajNrSjZvaEU4aG1sMEF2NWEzaTZfcmFFWkM3anlUekkzYTlqeVRwOVZtU0ljZFJzWXc?oc=5"
+        },
+        {
+          "medio": "Associated Press World",
+          "titular": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says - AP News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJUbFBvQVdab2wwdmJhVnNMQVA2bzNHSnN5SUptbTNOX1lrNGdnMFFNVGNlQVNtejc3THBGLUlKUXQtRERCUUdYSmdiVjN5YkFXaHczTWpySkpleEh6LURCVEdPc1QtYmV1TEZZQmJfa0xsWlJsdHgyVmY2QlpKcHBlQldGWVU2TkxHMGQwdUhqWDg4?oc=5"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+          "url": "https://www.thehindu.com/news/international/saudi-linked-oil-tanker-still-afloat-but-on-fire-off-djibouti-maritime-monitor-says/article71832453.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "95d86333-878d-5163-99d4-a678801e354a",
+      "slug": "2026-12-19-ru-zaluzhnyy-podal-v-otstavku-s-posta-posla-v-britanii-ofis-zelenskogo",
+      "date": "2026-12-19",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Залужный подал в отставку с поста посла в Британии. Офис Зеленского узнал об этом из СМИ",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/feature/2026/12/19/zelenskiy-mozhet-ne-prinyat-otstavku-zaluzhnogo-s-posta-posla-v-velikobritanii-istochnik-meduzy-blizkiy-k-ego-ofisu",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T14:28:38Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/c9gklk1nvzlvo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T19:08:22Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/сми-отставка-залужного-может-иметь-серьезные-последствия-для-киева/a-80265897?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T10:46:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Зеленский «может не принять» отставку Залужного с поста посла в Великобритании — источник «Медузы», близкий к его офису. Решение бывшего главкома ВСУ стало для руководства Украины «неожиданностью»",
+          "url": "https://meduza.io/feature/2026/12/19/zelenskiy-mozhet-ne-prinyat-otstavku-zaluzhnogo-s-posta-posla-v-velikobritanii-istochnik-meduzy-blizkiy-k-ego-ofisu"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Залужный подал в отставку с должности посла Украины в Великобритании",
+          "url": "https://meduza.io/news/2026/12/18/zaluzhnyy-podal-v-otstavku-s-dolzhnosti-posla-ukrainy-v-velikobritanii"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Залужный подал в отставку с поста посла в Британии. Офис Зеленского узнал об этом из СМИ",
+          "url": "https://www.bbc.com/russian/articles/c9gklk1nvzlvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "СМИ: Отставка Залужного может иметь серьезные последствия для Киева",
+          "url": "https://www.dw.com/ru/сми-отставка-залужного-может-иметь-серьезные-последствия-для-киева/a-80265897?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "2ab65b7d-ea5e-5d7a-b1e7-69d4c5802084",
+      "slug": "2026-12-19-ru-sbu-obvinila-66-letnego-urozhentsa-tomskoy-oblasti-v-organizatsii-po",
+      "date": "2026-12-19",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "СБУ обвинила 66-летнего уроженца Томской области в организации подрыва машины с военными в Киеве",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/19/sbu-obvinila-66-letnego-urozhentsa-tomskoy-oblasti-v-organizatsii-podryva-mashiny-s-voennymi-v-kieve",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T10:49:24Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/сбу-обвинила-во-взрыве-машины-в-киеве-уроженца-томской-области/a-80266417?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T14:14:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "СБУ обвинила 66-летнего уроженца Томской области в организации подрыва машины с военными в Киеве",
+          "url": "https://meduza.io/news/2026/12/19/sbu-obvinila-66-letnego-urozhentsa-tomskoy-oblasti-v-organizatsii-podryva-mashiny-s-voennymi-v-kieve"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "СБУ обвинила во взрыве машины в Киеве уроженца Томской области",
+          "url": "https://www.dw.com/ru/сбу-обвинила-во-взрыве-машины-в-киеве-уроженца-томской-области/a-80266417?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "05b9f69a-b4e0-5a33-a73c-c5b4b444ebb6",
+      "slug": "2026-12-19-ru-prigovor-po-delu-ob-ubiystve-glavy-strakhovoy-kompanii-unitedhealthc",
+      "date": "2026-12-19",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Приговор по делу об убийстве главы страховой компании UnitedHealthcare в США: Луиджи Манджоне получил 35 лет",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cmqj5jr20ye4o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T21:32:00Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/в-сша-убийцу-главы-unitedhealthcare-приговорили-к-35-годам-тюрьмы/a-80265466?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T04:53:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Russian",
+          "titular": "Приговор по делу об убийстве главы страховой компании UnitedHealthcare в США: Луиджи Манджоне получил 35 лет",
+          "url": "https://www.bbc.com/russian/articles/cmqj5jr20ye4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "В США убийцу главы UnitedHealthcare приговорили к 35 годам тюрьмы",
+          "url": "https://www.dw.com/ru/в-сша-убийцу-главы-unitedhealthcare-приговорили-к-35-годам-тюрьмы/a-80265466?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "d1ed799d-3a1d-5680-9788-0edf673a26c1",
+      "slug": "2026-12-19-ru-glava-genshtaba-rf-utverzhdaet-chto-nato-mozhet-za-mesyats-razvernut",
+      "date": "2026-12-19",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Глава Генштаба РФ утверждает, что НАТО может за месяц развернуть у границ России группировку до 300 тысяч человек и «прорабатывает мероприятия» по блокаде Калининграда",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/18/glava-genshtaba-rf-utverzhdaet-chto-nato-mozhet-za-mesyats-razvernut-u-granits-rossii-gruppirovku-do-300-tysyach-chelovek-i-prorabatyvaet-meropriyatiya-po-blokade-kaliningrada",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T17:33:34Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/герасимов-нато-за-месяц-развернет-у-границ-рф-до-300-тысяч-военных/a-80265130?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T20:02:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Глава Генштаба РФ утверждает, что НАТО может за месяц развернуть у границ России группировку до 300 тысяч человек и «прорабатывает мероприятия» по блокаде Калининграда",
+          "url": "https://meduza.io/news/2026/12/18/glava-genshtaba-rf-utverzhdaet-chto-nato-mozhet-za-mesyats-razvernut-u-granits-rossii-gruppirovku-do-300-tysyach-chelovek-i-prorabatyvaet-meropriyatiya-po-blokade-kaliningrada"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Герасимов: НАТО за месяц развернет у границ РФ до 300 тысяч военных",
+          "url": "https://www.dw.com/ru/герасимов-нато-за-месяц-развернет-у-границ-рф-до-300-тысяч-военных/a-80265130?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "77ef3a18-660c-5a05-9e0c-0bcf763cad0c",
+      "slug": "2026-12-19-ru-estoniya-zavershila-stroitelstvo-ukrepleniy-na-granitse-s-rossiey-s",
+      "date": "2026-12-19",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Эстония завершила строительство укреплений на границе с Россией. С 2015 года на это потратили более 160 миллионов евро",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/19/estoniya-zavershila-stroitelstvo-ukrepleniy-na-granitse-s-rossiey-s-2015-goda-na-eto-potratili-bolee-160-millionov-evro",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T09:56:00Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/эстония-завершила-десятилетний-проект-по-укреплению-границы-с-россией/a-80265407?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T01:33:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Эстония завершила строительство укреплений на границе с Россией. С 2015 года на это потратили более 160 миллионов евро",
+          "url": "https://meduza.io/news/2026/12/19/estoniya-zavershila-stroitelstvo-ukrepleniy-na-granitse-s-rossiey-s-2015-goda-na-eto-potratili-bolee-160-millionov-evro"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Эстония завершила десятилетний проект по укреплению границы с Россией",
+          "url": "https://www.dw.com/ru/эстония-завершила-десятилетний-проект-по-укреплению-границы-с-россией/a-80265407?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "0f36e33f-cb9d-5b59-ac56-b81a98dad0c5",
+      "slug": "2026-12-19-romania-says-it-foiled-multiple-russian-sabotage-plots-targeting-a-nato",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Romania says it foiled multiple Russian sabotage plots targeting a NATO air base, defense factories, and energy infrastructure",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, Meduza, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1VJUnZuYVhhcGZMYVpjYkJjY0RFZGRvdVdhbEYyQVA0VnJua2RMak9yVUlVRjNYc0pKQXhPM0x3eDJUVzlEeW1fbHNOSkxHcXBSNVM5cHhneWg4Zmh3dFF3TmhHMERPU0h6WFRyVGpobFZncFdPeHUwMW02MlpOTmRCMU1WbFF1UGVqRXdzakVvSk5BMnpFX0JiVWRfSTd3emh6SzhEczd3ZmM?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-17T19:09:00Z"
+        },
+        {
+          "publisher_name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/18/romania-says-it-foiled-multiple-russian-sabotage-plots-targeting-a-nato-air-base-defense-factories-and-energy-infrastructure",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T10:39:41Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T23:59:42Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1VJUnZuYVhhcGZMYVpjYkJjY0RFZGRvdVdhbEYyQVA0VnJua2RMak9yVUlVRjNYc0pKQXhPM0x3eDJUVzlEeW1fbHNOSkxHcXBSNVM5cHhneWg4Zmh3dFF3TmhHMERPU0h6WFRyVGpobFZncFdPeHUwMW02MlpOTmRCMU1WbFF1UGVqRXdzakVvSk5BMnpFX0JiVWRfSTd3emh6SzhEczd3ZmM?oc=5"
+        },
+        {
+          "medio": "Meduza",
+          "titular": "Romania says it foiled multiple Russian sabotage plots targeting a NATO air base, defense factories, and energy infrastructure",
+          "url": "https://meduza.io/en/news/2026/12/18/romania-says-it-foiled-multiple-russian-sabotage-plots-targeting-a-nato-air-base-defense-factories-and-energy-infrastructure"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Russian agents targeting Finnish government employees in phishing campaign, intelligence service says",
+          "url": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/"
+        }
+      ]
+    },
+    {
+      "event_id": "0f6202f1-86ee-5d0c-a106-d0914ba1ac4a",
+      "slug": "2026-12-19-protest-takes-place-in-jerusalem-against-the-israeli-government",
+      "date": "2026-12-19",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Protest takes place in Jerusalem against the Israeli government",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, CNN World, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-17T17:51:00Z"
+        },
+        {
+          "publisher_name": "CNN World",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWURMNnJPUGY5aW1COUtpb1BfQmtYalp6WFNXb0hKbTRybW1pdTRrdWNzOWFnUG9SMUhLb3U0X0JUakZFM01VNHI5UDBrMDdUV2I0QkZReGJweFE2ZUYxb1BNNF8wTEJnLVdMOTBqVUpEUHUySGc2dXphVHJaSnMzbnNRNzdJdW9wWk9aQjdna3hRWHFXRzVnSjZoMzNxOVByN3c?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T05:01:21Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/18/protest-takes-place-in-jerusalem-against-the-israeli-government/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T12:06:31Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5"
+        },
+        {
+          "medio": "CNN World",
+          "titular": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work? - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWURMNnJPUGY5aW1COUtpb1BfQmtYalp6WFNXb0hKbTRybW1pdTRrdWNzOWFnUG9SMUhLb3U0X0JUakZFM01VNHI5UDBrMDdUV2I0QkZReGJweFE2ZUYxb1BNNF8wTEJnLVdMOTBqVUpEUHUySGc2dXphVHJaSnMzbnNRNzdJdW9wWk9aQjdna3hRWHFXRzVnSjZoMzNxOVByN3c?oc=5"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "Protest takes place in Jerusalem against the Israeli government",
+          "url": "http://www.africanews.com/2026/12/18/protest-takes-place-in-jerusalem-against-the-israeli-government/"
+        }
+      ]
+    }
+  ]
+}
