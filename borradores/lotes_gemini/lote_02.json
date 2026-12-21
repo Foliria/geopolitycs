@@ -1,0 +1,1228 @@
+{
+  "lote": 2,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-21T20:12:07Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "e777d95c-7d9b-52a4-9745-61b3e90235dc",
+      "slug": "2026-12-21-protest-takes-place-in-jerusalem-against-the-israeli-government",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Protest takes place in Jerusalem against the Israeli government",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-17T17:51:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T07:05:01Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/18/protest-takes-place-in-jerusalem-against-the-israeli-government/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T12:06:31Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Twenty-nine police injured as protests against new Israeli Government turns violent",
+          "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "Protest takes place in Jerusalem against the Israeli government",
+          "url": "http://www.africanews.com/2026/12/18/protest-takes-place-in-jerusalem-against-the-israeli-government/"
+        }
+      ]
+    },
+    {
+      "event_id": "6fb049d4-15c9-5920-b085-498c7d304f4a",
+      "slug": "2026-12-21-o-que-a-reforma-em-casas-de-kim-jong-un-revela-sobre-a-coreia-do-norte",
+      "date": "2026-12-21",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T15:46:38Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/21/o-que-a-reforma-em-casas-de-kim-jong-un-revela-sobre-a-coreia-do-norte.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-21T16:11:19Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC News Brasil",
+          "titular": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+          "url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/21/o-que-a-reforma-em-casas-de-kim-jong-un-revela-sobre-a-coreia-do-norte.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "bb837176-5563-5a52-978d-3b5a4d2015fe",
+      "slug": "2026-12-21-lider-de-hezbola-en-libano-afirma-que-su-movimiento-de-protesta-contra-e",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Líder de Hezbolá en Líbano afirma que su movimiento de protesta contra el desarme \"no tiene límites\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, Euronews Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/oriente-medio/20261220-l%C3%ADder-de-hezbol%C3%A1-en-l%C3%ADbano-afirma-que-su-movimiento-de-protesta-contra-el-desarme-no-tiene-l%C3%ADmites",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T14:25:27Z"
+        },
+        {
+          "publisher_name": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/20/un-tiroteo-deja-2-muertos-tras-una-protesta-masiva-de-hezbola-contra-su-desarme-en-el-cent",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T20:16:16Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Español",
+          "titular": "Líder de Hezbolá en Líbano afirma que su movimiento de protesta contra el desarme \"no tiene límites\"",
+          "url": "https://www.rfi.fr/es/oriente-medio/20261220-l%C3%ADder-de-hezbol%C3%A1-en-l%C3%ADbano-afirma-que-su-movimiento-de-protesta-contra-el-desarme-no-tiene-l%C3%ADmites"
+        },
+        {
+          "medio": "Euronews Español",
+          "titular": "Un tiroteo deja 2 muertos tras una protesta masiva de Hezbolá contra su desarme en el centro de Beirut",
+          "url": "https://es.euronews.com/2026/12/20/un-tiroteo-deja-2-muertos-tras-una-protesta-masiva-de-hezbola-contra-su-desarme-en-el-cent"
+        }
+      ]
+    },
+    {
+      "event_id": "54323896-664b-5bdc-b349-10e1263f5831",
+      "slug": "2026-12-21-libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire-africa",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 English, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:01:14Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T18:01:24Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 English",
+          "titular": "Saddam Haftar takes over from his father as head of eastern Libya's military",
+          "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
+          "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/"
+        }
+      ]
+    },
+    {
+      "event_id": "e99c9de8-f98b-518a-b380-bf346b0f1df6",
+      "slug": "2026-12-21-kast-endurecio-su-postura-frente-a-una-minera-multinacional-por-un-derra",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Kast endureció su postura frente a una minera multinacional por un derrame tóxico que desató una crisis ambiental en Chile",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/kast-endurecio-su-postura-frente-a-una-minera-multinacional-por-un-derrame-toxico-que-desato-una-nid21122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:57:24Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/chile-jose-antonio-kast-exige-sanciones-ejemplares-para-minera-por-contaminacion-del-rio-mapocho-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T16:53:48Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Kast endureció su postura frente a una minera multinacional por un derrame tóxico que desató una crisis ambiental en Chile",
+          "url": "https://www.lanacion.com.ar/el-mundo/kast-endurecio-su-postura-frente-a-una-minera-multinacional-por-un-derrame-toxico-que-desato-una-nid21122026/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Chile: Kast exige “sanciones ejemplares” para minera por contaminación del río Mapocho",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/chile-jose-antonio-kast-exige-sanciones-ejemplares-para-minera-por-contaminacion-del-rio-mapocho-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "8dc3a029-de45-5e09-b91e-15e40447d9b8",
+      "slug": "2026-12-21-japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-o",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Japan Overhauls Its Security and Defense Strategy for a Changing World Order",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Diplomat se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1BiRFN5b25HTUpnVUhMZmhPUldLWElpTEM0UWdCUjhmamVqSDFNbDhoQ1NicFpDdHh3WmpGNHI1UzNCejNjdFdGeFRNSnFQTVlzS1NjRmhncDFuMFZuUHRqcWJlNjlzRWI0SWFUMWdkc1ltMUVyQ2E5MnpaaWxPTnNVYklYV21qdmZuQU96NW5LRW11UlRDMEFDZTFySTRaXzR5T1MwNGx4TUxJYUZ2emM2RQ?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-18T15:38:00Z"
+        },
+        {
+          "publisher_name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/12/japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-order/",
+          "country": "US",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T13:23:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Japan adopts security strategy to boost the country's defense capability and weapons industry - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1BiRFN5b25HTUpnVUhMZmhPUldLWElpTEM0UWdCUjhmamVqSDFNbDhoQ1NicFpDdHh3WmpGNHI1UzNCejNjdFdGeFRNSnFQTVlzS1NjRmhncDFuMFZuUHRqcWJlNjlzRWI0SWFUMWdkc1ltMUVyQ2E5MnpaaWxPTnNVYklYV21qdmZuQU96NW5LRW11UlRDMEFDZTFySTRaXzR5T1MwNGx4TUxJYUZ2emM2RQ?oc=5"
+        },
+        {
+          "medio": "The Diplomat",
+          "titular": "Japan Overhauls Its Security and Defense Strategy for a Changing World Order",
+          "url": "https://thediplomat.com/2026/12/japan-overhauls-its-security-and-defense-strategy-for-a-changing-world-order/"
+        }
+      ]
+    },
+    {
+      "event_id": "b1bca3dd-5555-536c-a18e-c69f774a02b0",
+      "slug": "2026-12-21-israel-proteste-gegen-regierung-von-eisenkot-in-tel-aviv",
+      "date": "2026-12-21",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Deutsch",
+          "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T11:26:00Z"
+        },
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T02:36:21Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Deutsch",
+          "titular": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+          "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html"
+        }
+      ]
+    },
+    {
+      "event_id": "99a7a330-8e97-5b6f-ba88-52bd17983b65",
+      "slug": "2026-12-21-iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-ga",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/20/iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-gas-en-medio-de-la-severa-crisis-energetica/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T13:26:43Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/iran-cerrara-los-organismos-publicos-el-martes-para-ahorrar-energia-reporta-tv-estatal-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T15:33:13Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
+          "url": "https://www.infobae.com/america/mundo/2026/12/20/iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-gas-en-medio-de-la-severa-crisis-energetica/"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "El régimen de Irán le exige a la población que ahorre gas en medio del frío y la escasez producida por el conflicto con EEUU",
+          "url": "https://www.infobae.com/america/mundo/2026/12/18/el-regimen-de-iran-le-exige-a-la-poblacion-que-ahorre-gas-en-medio-del-frio-y-la-escasez-producida-por-el-conflicto-con-eeuu/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Irán cerrará los organismos públicos el martes para ahorrar energía, reporta TV estatal",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/iran-cerrara-los-organismos-publicos-el-martes-para-ahorrar-energia-reporta-tv-estatal-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "14d66e2f-ac03-5bc6-b119-34181a8ca223",
+      "slug": "2026-12-21-hi-pakistana-ne-bharatiya-vimanon-ke-lie-apane-havai-kshetra-para-prati",
+      "date": "2026-12-21",
+      "original_language": "hi",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "पाकिस्तान ने भारतीय विमानों के लिए अपने हवाई क्षेत्र पर प्रतिबंध 24 जनवरी तक बढ़ाया",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Hindi, NDTV Hindi World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Hindi",
+          "url": "https://www.bbc.com/hindi/articles/c6eqq50lw12zo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T03:12:05Z"
+        },
+        {
+          "publisher_name": "NDTV Hindi World",
+          "url": "https://ndtv.in/world-news/india-direct-response-to-pakistan-allegations-reflect-on-why-you-are-on-the-brink-of-civil-war-12496379#publisher=newsstand",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T18:23:22Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Hindi",
+          "titular": "पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार",
+          "url": "https://www.bbc.com/hindi/articles/c6eqq50lw12zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "पाकिस्तान के आरोपों पर भारत का सीधा जवाब-आत्म-चिंतन करो क्यों हो गृहयुद्ध की कगार पर",
+          "url": "https://ndtv.in/world-news/india-direct-response-to-pakistan-allegations-reflect-on-why-you-are-on-the-brink-of-civil-war-12496379#publisher=newsstand"
+        },
+        {
+          "medio": "NDTV Hindi World",
+          "titular": "पाकिस्तान ने भारतीय विमानों के लिए अपने हवाई क्षेत्र पर प्रतिबंध 24 जनवरी तक बढ़ाया",
+          "url": "https://ndtv.in/world-news/pakistan-has-extended-the-restriction-on-its-airspace-for-indian-aircraft-until-january-24-12478056#publisher=newsstand"
+        }
+      ]
+    },
+    {
+      "event_id": "4ddd4629-274c-5a70-bf55-7128b00dddce",
+      "slug": "2026-12-21-haftar-deja-a-su-hijo-sadam-al-frente-del-ejercito-del-este-de-libia-y-c",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261221/11714191/jalifa-haftar-abdica-hijo-saddam-nuevo-presidente-libia.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T16:10:13Z"
+        },
+        {
+          "publisher_name": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-sadam-haftar-sucede-padre-jalifa-frente-ejercito-libia-confirma-sucesion-dinastica-20261221151313.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:13:13Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Jalifa Haftar ‘abdica’ en su hijo Saddam como nuevo presidente de Libia",
+          "url": "https://www.lavanguardia.com/internacional/20261221/11714191/jalifa-haftar-abdica-hijo-saddam-nuevo-presidente-libia.html"
+        },
+        {
+          "medio": "Europa Press Internacional",
+          "titular": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
+          "url": "https://www.europapress.es/internacional/noticia-sadam-haftar-sucede-padre-jalifa-frente-ejercito-libia-confirma-sucesion-dinastica-20261221151313.html"
+        }
+      ]
+    },
+    {
+      "event_id": "5e8ff310-6c6f-526e-afd3-44c7a6262c17",
+      "slug": "2026-12-21-gobernador-de-florida-sobre-posible-intervencion-militar-en-cuba-quiero",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Gobernador de Florida sobre posible intervención militar en Cuba: “Quiero ver caer al régimen. La cuestión es cómo hacerlo que realmente perdure”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Espectador Mundo, Infobae América se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/america/senador-y-gobernador-republicanos-cuestionan-una-intervencion-militar-de-trump-en-cuba/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T23:26:49Z"
+        },
+        {
+          "publisher_name": "Infobae América",
+          "url": "https://www.infobae.com/cuba/2026/12/21/gobernador-de-florida-sobre-posible-intervencion-militar-en-cuba-no-estoy-seguro-de-que-eso-vaya-a-tener-exito/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T04:00:56Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "Senador y gobernador republicanos cuestionan una intervención militar de Trump en Cuba",
+          "url": "https://www.elespectador.com/mundo/america/senador-y-gobernador-republicanos-cuestionan-una-intervencion-militar-de-trump-en-cuba/"
+        },
+        {
+          "medio": "Infobae América",
+          "titular": "Gobernador de Florida sobre posible intervención militar en Cuba: “Quiero ver caer al régimen. La cuestión es cómo hacerlo que realmente perdure”",
+          "url": "https://www.infobae.com/cuba/2026/12/21/gobernador-de-florida-sobre-posible-intervencion-militar-en-cuba-no-estoy-seguro-de-que-eso-vaya-a-tener-exito/"
+        }
+      ]
+    },
+    {
+      "event_id": "33fb9962-2c36-56c8-aad8-1252b3300899",
+      "slug": "2026-12-21-familiares-alemaes-de-trump-foram-membros-do-partido-nazista",
+      "date": "2026-12-21",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Familiares alemães de Trump foram membros do partido nazista",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/familiares-alemães-de-trump-foram-membros-do-partido-nazista/a-80269326?maca=bra-rss-br-all-1030-xml-mrss",
+          "country": "DE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T09:33:00Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/21/familiares-alemaes-de-trump-foram-membros-do-partido-nazista.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-21T10:02:51Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Brasil",
+          "titular": "Familiares alemães de Trump foram membros do partido nazista",
+          "url": "https://www.dw.com/pt-br/familiares-alemães-de-trump-foram-membros-do-partido-nazista/a-80269326?maca=bra-rss-br-all-1030-xml-mrss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Familiares alemães de Trump foram membros do partido nazista",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/21/familiares-alemaes-de-trump-foram-membros-do-partido-nazista.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "fd106cd0-361e-5b2a-87c0-ee6d18269eba",
+      "slug": "2026-12-21-fa-prwndh-apstyn-chra-jmhwrykhwahan-kngrh-dr-brabr-tramp-aystadnd",
+      "date": "2026-12-21",
+      "original_language": "fa",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "پرونده اپستین؛ چرا جمهوری‌خواهان کنگره در برابر ترامپ ایستادند؟",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Persian",
+          "url": "https://www.bbc.com/persian/articles/c6n90098vp58o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T01:21:58Z"
+        },
+        {
+          "publisher_name": "RFI Persian",
+          "url": "https://www.rfi.fr/fa/%D8%AC%D9%87%D8%A7%D9%86/20261218-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%DB%80-%D8%A7%D9%BE%D8%B3%D8%AA%DB%8C%D9%86%D8%9B-%DA%A9%D9%86%DA%AF%D8%B1%DB%80-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88%D8%AA%D9%88%DB%8C-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%B1%D8%A7-%D8%B1%D8%B3%D9%85%D8%A7%D9%8B-%D9%84%D8%BA%D9%88-%DA%A9%D8%B1%D8%AF",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T14:50:14Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Persian",
+          "titular": "پرونده اپستین؛ چرا جمهوری‌خواهان کنگره در برابر ترامپ ایستادند؟",
+          "url": "https://www.bbc.com/persian/articles/c6n90098vp58o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "RFI Persian",
+          "titular": "پروندۀ اپستین؛ کنگرۀ آمریکا وتوی ترامپ را رسماً لغو کرد",
+          "url": "https://www.rfi.fr/fa/%D8%AC%D9%87%D8%A7%D9%86/20261218-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%DB%80-%D8%A7%D9%BE%D8%B3%D8%AA%DB%8C%D9%86%D8%9B-%DA%A9%D9%86%DA%AF%D8%B1%DB%80-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88%D8%AA%D9%88%DB%8C-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%B1%D8%A7-%D8%B1%D8%B3%D9%85%D8%A7%D9%8B-%D9%84%D8%BA%D9%88-%DA%A9%D8%B1%D8%AF"
+        }
+      ]
+    },
+    {
+      "event_id": "08806fcc-977d-5153-bd8a-3175a00f6f4a",
+      "slug": "2026-12-21-explosion-dune-usine-en-serbie-une-equipe-dexperts-europeens-sur-place-p",
+      "date": "2026-12-21",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Explosion d'une usine en Serbie: une équipe d'experts européens sur place pour aider sur l'enquête",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T20:02:51Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T16:29:48Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et en l'UE",
+          "url": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Explosion d'une usine en Serbie: une équipe d'experts européens sur place pour aider sur l'enquête",
+          "url": "https://www.rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte"
+        }
+      ]
+    },
+    {
+      "event_id": "e4f5c93a-e714-5b9c-8817-ca2988d3f50a",
+      "slug": "2026-12-21-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-pr",
+      "date": "2026-12-21",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:59:08Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-proc%C3%A9dure-contre-l-ancien-pr%C3%A9sident-michel-aoun",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-21T15:05:36Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun-plusieurs-ex-responsables-sous-mandats-d-arret_6824057_3211.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T15:13:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "🔴 Explosion au port de Beyrouth en 2020 : procédure engagée contre l'ancien président Aoun, mandats d'arrêt émis contre d'anciens ministres",
+          "url": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-proc%C3%A9dure-contre-l-ancien-pr%C3%A9sident-michel-aoun"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Explosion dans le port de Beyrouth : la justice entame une procédure contre l’ancien président Michel Aoun ; plusieurs ex-responsables sous mandats d’arrêt",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun-plusieurs-ex-responsables-sous-mandats-d-arret_6824057_3211.html"
+        }
+      ]
+    },
+    {
+      "event_id": "6a1ed519-aab3-5052-afa0-7d9ea245012d",
+      "slug": "2026-12-21-eu-sends-experts-to-serbia-to-help-investigate-explosives-factory-blasts",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "EU sends experts to Serbia to help investigate explosives factory blasts",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, The Moscow Times, Meduza, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:49:50Z"
+        },
+        {
+          "publisher_name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+          "country": "NL",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T08:22:32Z"
+        },
+        {
+          "publisher_name": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/21/u-s-intelligence-suspects-russia-s-gru-was-behind-blasts-at-a-serbian-explosives-plant-bloomberg-reports-the-facility-was-on-a-russian-intelligence-target-list",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T11:29:06Z"
+        },
+        {
+          "publisher_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "country": "QA",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T17:08:05Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Guardian World",
+          "titular": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+        },
+        {
+          "medio": "The Moscow Times",
+          "titular": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+          "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577"
+        },
+        {
+          "medio": "Meduza",
+          "titular": "U.S. intelligence suspects Russia’s GRU was behind blasts at a Serbian explosives plant. Bloomberg reports the facility was on a Russian intelligence target list.",
+          "url": "https://meduza.io/en/feature/2026/12/21/u-s-intelligence-suspects-russia-s-gru-was-behind-blasts-at-a-serbian-explosives-plant-bloomberg-reports-the-facility-was-on-a-russian-intelligence-target-list"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titular": "Russia accused of involvement in deadly Serbia factory blasts",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "a64071eb-2754-53ab-b2d6-e7d82453c149",
+      "slug": "2026-12-21-el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-e",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Espectador Mundo, Clarín Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/europa/el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-en-espana/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T15:20:40Z"
+        },
+        {
+          "publisher_name": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/espana-pp-vox-alcanzan-primer-acuerdo-dirigir-parlamento_0_ap70VUYiPG.html",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T15:35:08Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/espana/el-pp-y-vox-alcanzan-un-primer-acuerdo-para-controlar-el-parlamento-de-espana-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T15:41:47Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
+          "url": "https://www.elespectador.com/mundo/europa/el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-en-espana/"
+        },
+        {
+          "medio": "Clarín Mundo",
+          "titular": "España: PP y Vox alcanzan un primer acuerdo para dirigir el Parlamento",
+          "url": "https://www.clarin.com/mundo/espana-pp-vox-alcanzan-primer-acuerdo-dirigir-parlamento_0_ap70VUYiPG.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "El PP y Vox alcanzan un primer acuerdo para controlar el Parlamento de España",
+          "url": "https://elcomercio.pe/mundo/espana/el-pp-y-vox-alcanzan-un-primer-acuerdo-para-controlar-el-parlamento-de-espana-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "25d11ce5-0333-5fb3-a047-8db53d9acb62",
+      "slug": "2026-12-21-el-gobierno-de-sanchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "El Gobierno de Sánchez indulta al ex fiscal general y tensa el traspaso de poder en España",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, RFI Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Español",
+          "url": "https://www.france24.com/es/europa/20261221-el-gobierno-de-s%C3%A1nchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso-de-poder-en-espa%C3%B1a",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T19:29:49Z"
+        },
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/europa/20261221-el-gobierno-espa%C3%B1ol-indulta-al-ex-fiscal-general-garc%C3%ADa-ortiz-condenado-tras-un-bulo",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T10:25:46Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Español",
+          "titular": "El Gobierno de Sánchez indulta al ex fiscal general y tensa el traspaso de poder en España",
+          "url": "https://www.france24.com/es/europa/20261221-el-gobierno-de-s%C3%A1nchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso-de-poder-en-espa%C3%B1a"
+        },
+        {
+          "medio": "France 24 Español",
+          "titular": "España: Pedro Sánchez indulta al exfiscal general del Estado Álvaro García Ortiz",
+          "url": "https://www.france24.com/es/video/20261221-espa%C3%B1a-pedro-s%C3%A1nchez-indulta-al-exfiscal-general-del-estado-%C3%A1lvaro-garc%C3%ADa-ortiz"
+        },
+        {
+          "medio": "RFI Español",
+          "titular": "El Gobierno español indulta al ex fiscal general García Ortiz, condenado tras un bulo",
+          "url": "https://www.rfi.fr/es/europa/20261221-el-gobierno-espa%C3%B1ol-indulta-al-ex-fiscal-general-garc%C3%ADa-ortiz-condenado-tras-un-bulo"
+        }
+      ]
+    },
+    {
+      "event_id": "84a6ba47-616e-56e2-b3da-fcf829f904c9",
+      "slug": "2026-12-21-el-canciller-frances-hace-una-visita-simbolica-a-gaza-la-primera-de-un-m",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "El canciller francés hace una visita \"simbólica\" a Gaza, la primera de un ministro de Exteriores en tres años",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, Infobae América, RFI Español, El Mundo Internacional, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Español",
+          "url": "https://www.france24.com/es/medio-oriente/20261221-el-canciller-franc%C3%A9s-hace-una-visita-simb%C3%B3lica-a-gaza-la-primera-de-un-ministro-de-exteriores-en-tres-a%C3%B1os",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T16:51:11Z"
+        },
+        {
+          "publisher_name": "Infobae América",
+          "url": "https://www.infobae.com/america/mundo/2026/12/21/el-canciller-frances-entro-brevemente-en-gaza-la-primera-visita-de-un-ministro-de-exteriores-extranjero-desde-que-comenzo-la-guerra/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:37:00Z"
+        },
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/oriente-medio/20261221-ministro-franc%C3%A9s-entra-a-la-franja-de-gaza-un-acto-sin-precedentes-desde-el-inicio-de-la-guerra",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T11:57:46Z"
+        },
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/21/6b28ea03e4d4d8fa0a8b4588.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T09:02:50Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/21/el-canciller-frances-entro-brevemente-en-gaza-la-primera-visita-de-un-ministro-de-exteriores-extranjero-desde-que-comenzo-la-guerra/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:37:00Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/ministro-de-exteriores-de-francia-el-primero-en-entrar-a-gaza-desde-inicio-de-la-guerra-jean-noel-barrot-israel-gadi-eisenkot-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T13:12:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Español",
+          "titular": "El canciller francés hace una visita \"simbólica\" a Gaza, la primera de un ministro de Exteriores en tres años",
+          "url": "https://www.france24.com/es/medio-oriente/20261221-el-canciller-franc%C3%A9s-hace-una-visita-simb%C3%B3lica-a-gaza-la-primera-de-un-ministro-de-exteriores-en-tres-a%C3%B1os"
+        },
+        {
+          "medio": "France 24 Español",
+          "titular": "Israel y Francia buscan recomponer sus relaciones, pero mantienen desacuerdos por Gaza",
+          "url": "https://www.france24.com/es/video/20261221-israel-y-francia-buscan-recomponer-sus-relaciones-pero-mantienen-desacuerdos-por-gaza"
+        },
+        {
+          "medio": "Infobae América",
+          "titular": "El canciller francés entró brevemente en Gaza, la primera visita de un ministro de Exteriores extranjero desde que comenzó la guerra",
+          "url": "https://www.infobae.com/america/mundo/2026/12/21/el-canciller-frances-entro-brevemente-en-gaza-la-primera-visita-de-un-ministro-de-exteriores-extranjero-desde-que-comenzo-la-guerra/"
+        },
+        {
+          "medio": "RFI Español",
+          "titular": "Ministro francés entra a la Franja de Gaza, un acto sin precedentes desde el inicio de la guerra",
+          "url": "https://www.rfi.fr/es/oriente-medio/20261221-ministro-franc%C3%A9s-entra-a-la-franja-de-gaza-un-acto-sin-precedentes-desde-el-inicio-de-la-guerra"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Barrot, primer ministro extranjero en entrar en Gaza después del 7-O",
+          "url": "https://www.elmundo.es/internacional/2026/12/21/6b28ea03e4d4d8fa0a8b4588.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "El canciller francés entró brevemente en Gaza, la primera visita de un ministro de Exteriores extranjero desde que comenzó la guerra",
+          "url": "https://www.infobae.com/america/mundo/2026/12/21/el-canciller-frances-entro-brevemente-en-gaza-la-primera-visita-de-un-ministro-de-exteriores-extranjero-desde-que-comenzo-la-guerra/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Ministro de Exteriores de Francia, el primero en entrar a Gaza desde inicio de la guerra",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/ministro-de-exteriores-de-francia-el-primero-en-entrar-a-gaza-desde-inicio-de-la-guerra-jean-noel-barrot-israel-gadi-eisenkot-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "c79a6377-16fc-5304-b029-11de31dd4e93",
+      "slug": "2026-12-21-eisenkot-insiste-a-la-junta-de-paz-que-hamas-no-puede-ser-soberano-de-ga",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Eisenkot insiste a la Junta de Paz que Hamás no puede ser soberano de Gaza y pide decisiones inmediatas",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS América, EL PAÍS Internacional, El Mundo Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. La dimensión humanitaria o sanitaria puede exigir coordinación transfronteriza y afectar la estabilidad regional; el texto disponible no permite atribuir resultados sin datos sobre la respuesta y los actores involucrados. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con impacto humanitario transfronterizo. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "EL PAÍS América",
+          "url": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T17:47:23Z"
+        },
+        {
+          "publisher_name": "EL PAÍS Internacional",
+          "url": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T17:47:23Z"
+        },
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/20/6b280228e85ececb798b4596.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:14:59Z"
+        },
+        {
+          "publisher_name": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-eisenkot-insiste-junta-paz-hamas-no-puede-ser-soberano-gaza-pide-decisiones-inmediatas-20261221134751.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:47:51Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "EL PAÍS América",
+          "titular": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
+          "url": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html"
+        },
+        {
+          "medio": "EL PAÍS Internacional",
+          "titular": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
+          "url": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Mueren otros dos bebés palestinos por \"hipotermia\" en plena caída de las temperaturas en la Franja de Gaza",
+          "url": "https://www.elmundo.es/internacional/2026/12/20/6b280228e85ececb798b4596.html"
+        },
+        {
+          "medio": "Europa Press Internacional",
+          "titular": "Eisenkot insiste a la Junta de Paz que Hamás no puede ser soberano de Gaza y pide decisiones inmediatas",
+          "url": "https://www.europapress.es/internacional/noticia-eisenkot-insiste-junta-paz-hamas-no-puede-ser-soberano-gaza-pide-decisiones-inmediatas-20261221134751.html"
+        }
+      ]
+    }
+  ]
+}

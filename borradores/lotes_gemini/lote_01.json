@@ -1,0 +1,1200 @@
+{
+  "lote": 1,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-21T20:12:07Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "bf40d896-68ba-5b9e-b2ff-ad677daead63",
+      "slug": "2026-12-21-zh-8d0c8458ae",
+      "date": "2026-12-21",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "防火墙开了扇窗？中国近千所高校推“官方翻墙”通道",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/防火墙开了扇窗？中国近千所高校推-官方翻墙-通道/a-80267537?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T10:20:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%A0%A1%E6%8E%A8%E5%87%BA-%E5%AE%98%E6%96%B9%E7%BF%BB%E5%A2%99-%E6%9C%8D%E5%8A%A1-%E5%B8%88%E7%94%9F%E5%8F%AF%E5%AE%9E%E5%90%8D%E8%AE%BF%E9%97%AE%E8%B0%B7%E6%AD%8C%E5%AD%A6%E6%9C%AF%E5%92%8C%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T21:22:03Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "防火墙开了扇窗？中国近千所高校推“官方翻墙”通道",
+          "url": "https://www.dw.com/zh/防火墙开了扇窗？中国近千所高校推-官方翻墙-通道/a-80267537?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%A0%A1%E6%8E%A8%E5%87%BA-%E5%AE%98%E6%96%B9%E7%BF%BB%E5%A2%99-%E6%9C%8D%E5%8A%A1-%E5%B8%88%E7%94%9F%E5%8F%AF%E5%AE%9E%E5%90%8D%E8%AE%BF%E9%97%AE%E8%B0%B7%E6%AD%8C%E5%AD%A6%E6%9C%AF%E5%92%8C%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91"
+        }
+      ]
+    },
+    {
+      "event_id": "af92ca6f-16a1-5df8-84cf-38b485e533d9",
+      "slug": "2026-12-21-zh-1f230fd611",
+      "date": "2026-12-21",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "乌军袭击后 克里米亚大桥铁路恢复运行",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/乌克兰再袭克里米亚大桥-俄称部分列车恢复运营/a-80271350?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:35:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261221-%E4%B9%8C%E5%86%9B%E8%A2%AD%E5%87%BB%E5%90%8E-%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E9%93%81%E8%B7%AF%E6%81%A2%E5%A4%8D%E8%BF%90%E8%A1%8C",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T09:36:55Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "乌克兰再袭克里米亚大桥 俄称部分列车恢复运营",
+          "url": "https://www.dw.com/zh/乌克兰再袭克里米亚大桥-俄称部分列车恢复运营/a-80271350?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "乌军袭击后 克里米亚大桥铁路恢复运行",
+          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261221-%E4%B9%8C%E5%86%9B%E8%A2%AD%E5%87%BB%E5%90%8E-%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E9%93%81%E8%B7%AF%E6%81%A2%E5%A4%8D%E8%BF%90%E8%A1%8C"
+        }
+      ]
+    },
+    {
+      "event_id": "18379d0b-9c6a-5baa-aa9e-963503ad1402",
+      "slug": "2026-12-21-what-a-viral-protest-over-papua-postings-reveals-about-indonesias-milita",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "What a viral protest over Papua postings reveals about Indonesia’s military",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T10:11:10Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T08:00:11Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "New York Times World",
+          "titular": "What We Know About Iran’s Military Budget",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "What a viral protest over Papua postings reveals about Indonesia’s military",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military"
+        }
+      ]
+    },
+    {
+      "event_id": "f8ab8cb9-d44e-581a-b81a-0052325c2152",
+      "slug": "2026-12-21-verhinderter-brandanschlag-mehrere-mutmassliche-russische-agenten-in-pol",
+      "date": "2026-12-21",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T13:45:29Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/minister-informiert-mehrere-mutmassliche-russische-agenten-in-polen-gefasst",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T14:13:48Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+          "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Minister informiert – Mehrere mutmassliche russische Agenten in Polen gefasst",
+          "url": "https://www.srf.ch/news/international/minister-informiert-mehrere-mutmassliche-russische-agenten-in-polen-gefasst"
+        }
+      ]
+    },
+    {
+      "event_id": "21ac80b8-5add-527d-8095-3d057b3b917c",
+      "slug": "2026-12-21-verbal-slip-or-signal-to-xi-trumps-made-in-china-chips-remark-unsettles",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, NPR World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-21T11:25:00Z"
+        },
+        {
+          "publisher_name": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:00:25Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T10:00:08Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - AP News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5"
+        },
+        {
+          "medio": "NPR World",
+          "titular": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
+          "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei"
+        }
+      ]
+    },
+    {
+      "event_id": "3c1b49f9-8b61-5a89-91ec-0b44b5cb9a3d",
+      "slug": "2026-12-21-un-despliegue-policial-masivo-en-francia-deja-mas-de-600-detenidos-duran",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Un despliegue policial masivo en Francia deja más de 600 detenidos durante unas protestas con menor movilización",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional, elDiario.es Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-18T13:46:14Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T05:00:00Z"
+        },
+        {
+          "publisher_name": "elDiario.es Internacional",
+          "url": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T08:56:35Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado",
+          "url": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
+        },
+        {
+          "medio": "elDiario.es Internacional",
+          "titular": "Un despliegue policial masivo en Francia deja más de 600 detenidos durante unas protestas con menor movilización",
+          "url": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html"
+        }
+      ]
+    },
+    {
+      "event_id": "a9e10c6b-d27d-58af-bca6-1a5ad6adfd0d",
+      "slug": "2026-12-21-ucrania-vuelve-a-atacar-el-puente-de-crimea-en-menos-de-48-horas-con-mas",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Ucrania vuelve a atacar el puente de Crimea en menos de 48 horas con más de 200 drones y misiles",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, 20minutos Internacional, La Nación Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T19:20:12Z"
+        },
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T07:32:24Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/ucrania-volvio-a-atacar-el-puente-de-crimea-con-mas-de-200-drones-y-misiles-nid20122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T15:50:02Z"
+        },
+        {
+          "publisher_name": "Semana Mundo",
+          "url": "https://www.semana.com/mundo/articulo/ofensiva-masiva-de-ucrania-mas-de-200-drones-y-misiles-golpean-de-nuevo-el-puente-de-crimea/202630/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T19:43:30Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Ucrania ataca de nuevo el puente de Crimea, con más de 200 drones y misiles, y deja inutilizado el transporte ferroviario",
+          "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b253b3ae9cf4a30158b4596.html"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Ucrania vuelve a atacar el puente de Crimea en menos de 48 horas con más de 200 drones y misiles",
+          "url": "https://www.20minutos.es/internacional/ucrania-vuelve-atacar-puente-crimea-menos-48-horas-con-mas-200-drones-misiles_7075783_0.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Ucrania volvió a atacar el puente de Crimea con más de 200 drones y misiles",
+          "url": "https://www.lanacion.com.ar/el-mundo/ucrania-volvio-a-atacar-el-puente-de-crimea-con-mas-de-200-drones-y-misiles-nid20122026/"
+        },
+        {
+          "medio": "Semana Mundo",
+          "titular": "Ofensiva masiva de Ucrania: más de 200 drones y misiles golpean de nuevo el puente de Crimea",
+          "url": "https://www.semana.com/mundo/articulo/ofensiva-masiva-de-ucrania-mas-de-200-drones-y-misiles-golpean-de-nuevo-el-puente-de-crimea/202630/"
+        }
+      ]
+    },
+    {
+      "event_id": "69af8ab5-ce50-51fa-bdf5-0cb30bd3feeb",
+      "slug": "2026-12-21-trump-sued-over-renaming-lake-ontario-lake-america-in-a-fit-of-pique",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, CBC World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-20T17:29:00Z"
+        },
+        {
+          "publisher_name": "CBC World",
+          "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss",
+          "country": "CA",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T17:26:14Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T23:07:02Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Upstate New York governments sue Trump over renaming Lake Ontario - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5"
+        },
+        {
+          "medio": "CBC World",
+          "titular": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
+          "url": "https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+        }
+      ]
+    },
+    {
+      "event_id": "c1d6cf8f-52b7-5278-9c7d-bc7c8481dc43",
+      "slug": "2026-12-21-trump-pacta-con-xi-cooperar-en-chips",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Trump pacta con Xi cooperar en chips",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Agencia EFE, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Agencia EFE",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQNHFuNmRlakF0Y1BDUTl4cVd6RElaeXp4QlhBSFludFZrcW1EOGJoZDBrclhQbjViUU8taXFuSWlvcHp4dEF5ZUFPSVZULTBmX0xYdkZkcnJDVWUtVF9fVGx4R01CVlVLNXVCbThEdlZHbHNKa3c?oc=5",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "EFE",
+          "language": "es",
+          "published_at": "2026-12-16T05:34:11Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261216/11709734/trump-pacta-xi-cooperar-chips-g-20.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T07:43:29Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Agencia EFE",
+          "titular": "Trump pacta con Xi cooperar en chips y no avala «actos ni ideas» del presidente taiwanés - EFE - Agencia de noticias",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQNHFuNmRlakF0Y1BDUTl4cVd6RElaeXp4QlhBSFludFZrcW1EOGJoZDBrclhQbjViUU8taXFuSWlvcHp4dEF5ZUFPSVZULTBmX0xYdkZkcnJDVWUtVF9fVGx4R01CVlVLNXVCbThEdlZHbHNKa3c?oc=5"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Trump pacta con Xi cooperar en chips",
+          "url": "https://www.lavanguardia.com/internacional/20261216/11709734/trump-pacta-xi-cooperar-chips-g-20.html"
+        }
+      ]
+    },
+    {
+      "event_id": "db2daf93-ec6a-59ec-a8c3-f9cf93a33d22",
+      "slug": "2026-12-21-trump-entrega-un-informe-sobre-fraude-electoral-e-injerencia-extranjera",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Trump entrega un informe sobre fraude electoral e injerencia extranjera que desclasificará «en el momento oportuno»",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, Europa Press Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/trump-entrega-informe-sobre-fraude-electoral-injerencia-20261220183401-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T17:34:01Z"
+        },
+        {
+          "publisher_name": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-trump-asegura-elecciones-eeuu-estan-amanadas-informe-posible-fraude-20261221085911.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T07:59:11Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-desclasificara-un-informe-sobre-fraude-electoral-en-los-comicios-de-medio-mandato-en-estados-unidos-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T15:26:22Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ABC Internacional",
+          "titular": "Trump entrega un informe sobre fraude electoral e injerencia extranjera que desclasificará «en el momento oportuno»",
+          "url": "https://www.abc.es/internacional/trump-entrega-informe-sobre-fraude-electoral-injerencia-20261220183401-nt.html"
+        },
+        {
+          "medio": "Europa Press Internacional",
+          "titular": "Trump asegura que las elecciones en EEUU \"están amañadas\" tras el informe sobre posible fraude",
+          "url": "https://www.europapress.es/internacional/noticia-trump-asegura-elecciones-eeuu-estan-amanadas-informe-posible-fraude-20261221085911.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Trump dice que desclasificará un informe sobre “fraude electoral” en los comicios de medio mandato en EE.UU.",
+          "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-desclasificara-un-informe-sobre-fraude-electoral-en-los-comicios-de-medio-mandato-en-estados-unidos-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "c710f8e2-7690-52a2-93ae-24ff3ed3000c",
+      "slug": "2026-12-21-trump-copia-a-obama-sus-dos-ultimas-urgencias-iran-y-cuba",
+      "date": "2026-12-21",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Trump copia a Obama sus dos últimas urgencias: Irán y Cuba",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, La Nación Mundo, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, impacto humanitario transfronterizo. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/trump-copia-obama-dos-ultimas-urgencias-iran-20261221164722-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T15:47:22Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/el-presidente-de-cuba-promete-el-infierno-en-la-tierra-para-cualquier-invasor-tras-las-amenazas-de-nid19122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T21:14:40Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/cuba/2026/12/19/china-amenazo-con-represalias-tras-las-sanciones-de-estados-unidos-a-empresas-vinculadas-con-la-dictadura-cubana/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T21:45:46Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/mexico/claudia-sheinbaum-rechaza-posible-intervencion-militar-en-cuba-ante-las-amenazas-de-estados-unidos-donald-trump-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T17:34:40Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ABC Internacional",
+          "titular": "Trump copia a Obama sus dos últimas urgencias: Irán y Cuba",
+          "url": "https://www.abc.es/internacional/trump-copia-obama-dos-ultimas-urgencias-iran-20261221164722-nt.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "El presidente de Cuba promete “el infierno en la Tierra para cualquier invasor” tras las amenazas de Trump",
+          "url": "https://www.lanacion.com.ar/el-mundo/el-presidente-de-cuba-promete-el-infierno-en-la-tierra-para-cualquier-invasor-tras-las-amenazas-de-nid19122026/"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "China amenazó con represalias tras las sanciones de Estados Unidos a empresas vinculadas con la dictadura cubana",
+          "url": "https://www.infobae.com/cuba/2026/12/19/china-amenazo-con-represalias-tras-las-sanciones-de-estados-unidos-a-empresas-vinculadas-con-la-dictadura-cubana/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Sheinbaum rechaza posible intervención militar en Cuba ante las amenazas de Estados Unidos",
+          "url": "https://elcomercio.pe/mundo/mexico/claudia-sheinbaum-rechaza-posible-intervencion-militar-en-cuba-ante-las-amenazas-de-estados-unidos-donald-trump-ultimas-noticia/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Senador republicano Tim Scott afirma que Donald Trump “no tiene interés en invadir Cuba”",
+          "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-senador-republicano-tim-scott-afirma-que-el-presidente-de-estados-unidos-no-tiene-interes-en-invadir-cuba-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "7f4727ea-1c59-5499-a3de-7df82c7d7f5e",
+      "slug": "2026-12-21-smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-a",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-20T05:11:00Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-19T05:50:47Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - AP News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack",
+          "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says",
+          "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/"
+        }
+      ]
+    },
+    {
+      "event_id": "b94585df-c204-52fb-a291-acc1fe2887ac",
+      "slug": "2026-12-21-russian-agents-targeting-finnish-government-employees-in-phishing-campai",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Russian agents targeting Finnish government employees in phishing campaign, intelligence service says",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1VJUnZuYVhhcGZMYVpjYkJjY0RFZGRvdVdhbEYyQVA0VnJua2RMak9yVUlVRjNYc0pKQXhPM0x3eDJUVzlEeW1fbHNOSkxHcXBSNVM5cHhneWg4Zmh3dFF3TmhHMERPU0h6WFRyVGpobFZncFdPeHUwMW02MlpOTmRCMU1WbFF1UGVqRXdzakVvSk5BMnpFX0JiVWRfSTd3emh6SzhEczd3ZmM?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-17T20:06:46Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-17T23:59:42Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1VJUnZuYVhhcGZMYVpjYkJjY0RFZGRvdVdhbEYyQVA0VnJua2RMak9yVUlVRjNYc0pKQXhPM0x3eDJUVzlEeW1fbHNOSkxHcXBSNVM5cHhneWg4Zmh3dFF3TmhHMERPU0h6WFRyVGpobFZncFdPeHUwMW02MlpOTmRCMU1WbFF1UGVqRXdzakVvSk5BMnpFX0JiVWRfSTd3emh6SzhEczd3ZmM?oc=5"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Russian agents targeting Finnish government employees in phishing campaign, intelligence service says",
+          "url": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/"
+        }
+      ]
+    },
+    {
+      "event_id": "bad07bce-e858-5dd1-9f6d-cb92f8d4d503",
+      "slug": "2026-12-21-russia-and-ukraine-begin-second-day-of-major-pow-exchange",
+      "date": "2026-12-21",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, The Moscow Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjZUbmdzS1NHTnk1NDNyODFhNThWQUhPVkpUaF82OWxxcGhxMzRQckR1ajl5UmNKQnM0V1JuYzRpbnI4emE3RHE0RTRLeEp1dWpvdHVZNG1zZVZGUnRTTzE2ZjYxb3FmUG10SVhrYUJwY3RVSzlFaVNnQjlvYU5aY3AtSG5zaUpYZXlfMFVGc0ZkWVg1S3ZGRE9aM3RZbXR3Y01sSkdXTkxIRkdxNE1ydUs1Tl8yUQ?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-17T01:33:54Z"
+        },
+        {
+          "publisher_name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
+          "country": "NL",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-16T09:55:16Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "US envoys Kushner, Witkoff confront limits of diplomacy in Ukraine - RFI",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjZUbmdzS1NHTnk1NDNyODFhNThWQUhPVkpUaF82OWxxcGhxMzRQckR1ajl5UmNKQnM0V1JuYzRpbnI4emE3RHE0RTRLeEp1dWpvdHVZNG1zZVZGUnRTTzE2ZjYxb3FmUG10SVhrYUJwY3RVSzlFaVNnQjlvYU5aY3AtSG5zaUpYZXlfMFVGc0ZkWVg1S3ZGRE9aM3RZbXR3Y01sSkdXTkxIRkdxNE1ydUs1Tl8yUQ?oc=5"
+        },
+        {
+          "medio": "The Moscow Times",
+          "titular": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+          "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
+        }
+      ]
+    },
+    {
+      "event_id": "a4738585-2739-5966-af08-b806a2c5680b",
+      "slug": "2026-12-21-rund-200000-hisbollah-anhanger-protestieren-im-libanon",
+      "date": "2026-12-21",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Deutsch",
+          "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T09:25:00Z"
+        },
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T20:43:17Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Deutsch",
+          "titular": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+          "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+          "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+        }
+      ]
+    },
+    {
+      "event_id": "a9d3e3cf-d4e9-5ed8-a467-6dee9f20d910",
+      "slug": "2026-12-21-ru-v-serbii-zaderzhan-milosh-vuchevich-byvshiy-premer-ministr-i-soratni",
+      "date": "2026-12-21",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "В Сербии задержан Милош Вучевич — бывший премьер-министр и соратник экс-президента страны Александра Вучича",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/21/v-serbii-zaderzhan-milosh-vuchevich-byvshiy-premier-ministr-i-soratnik-eks-prezidenta-strany-aleksandra-vuchicha",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:03:20Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/в-сербии-по-делу-о-коррупции-задержан-экс-премьер-милош-вучевич/a-80270436?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:11:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "В Сербии задержан Милош Вучевич — бывший премьер-министр и соратник экс-президента страны Александра Вучича",
+          "url": "https://meduza.io/news/2026/12/21/v-serbii-zaderzhan-milosh-vuchevich-byvshiy-premier-ministr-i-soratnik-eks-prezidenta-strany-aleksandra-vuchicha"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "В Сербии по делу о коррупции задержан экс-премьер Милош Вучевич",
+          "url": "https://www.dw.com/ru/в-сербии-по-делу-о-коррупции-задержан-экс-премьер-милош-вучевич/a-80270436?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "d468d581-b789-581a-b741-205dd31a182c",
+      "slug": "2026-12-21-ru-serbiya-provedet-mezhdunarodnoe-rassledovanie-vzryvov-na-zavode-v-ba",
+      "date": "2026-12-21",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/21/informatsionnaya-ataka-tak-v-moskve-otvetili-na-dannye-razvedki-ssha-chto-za-vzryvami-na-zavode-v-serbii-stoit-gru",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:45:02Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T01:59:23Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/за-взрывами-в-сербии-стоит-гру-что-узнали-американские-спецслужбы/a-80271714?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T18:25:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "«Информационная атака». Так в Москве ответили на данные разведки США, что за взрывами на заводе в Сербии стоит ГРУ",
+          "url": "https://meduza.io/news/2026/12/21/informatsionnaya-ataka-tak-v-moskve-otvetili-na-dannye-razvedki-ssha-chto-za-vzryvami-na-zavode-v-serbii-stoit-gru"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Трамп заявил, что промежуточные выборы в конгресс были сфальсифицированы. Демократы на них получили контроль над обеими палатами",
+          "url": "https://meduza.io/news/2026/12/21/tramp-zayavil-chto-promezhutochnye-vybory-v-kongress-byli-sfalsifitsirovany-demokraty-na-nih-poluchili-kontrol-nad-obeimi-palatami"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
+          "url": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "За взрывами в Сербии стоит ГРУ? Что узнали американские спецслужбы",
+          "url": "https://www.dw.com/ru/за-взрывами-в-сербии-стоит-гру-что-узнали-американские-спецслужбы/a-80271714?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "0f0c63cc-666d-594e-89b5-762d26accbc0",
+      "slug": "2026-12-21-ru-senat-ssha-uzhestochil-pravila-eksporta-ii-chipov-v-kitay",
+      "date": "2026-12-21",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/21/senat-ssha-posle-skandala-s-huangom-prinyal-paket-zakonov-ob-eksportnom-kontrole-oni-ogranichat-prodazhu-ii-chipov-v-kitay",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T07:35:43Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/сенат-сша-ужесточил-правила-экспорта-ии-чипов-в-китай/a-80268365?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T18:08:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Сенат США после скандала с Хуангом принял пакет законов об экспортном контроле. Они ограничат продажу ИИ-чипов в Китай",
+          "url": "https://meduza.io/news/2026/12/21/senat-ssha-posle-skandala-s-huangom-prinyal-paket-zakonov-ob-eksportnom-kontrole-oni-ogranichat-prodazhu-ii-chipov-v-kitay"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай",
+          "url": "https://www.dw.com/ru/сенат-сша-ужесточил-правила-экспорта-ии-чипов-в-китай/a-80268365?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "398eede2-3e50-533f-a4d6-3dc735c512b9",
+      "slug": "2026-12-21-ru-neprigoden-dlya-perevozok-chto-izvestno-o-poslednikh-atakakh-na-krym",
+      "date": "2026-12-21",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "«Непригоден для перевозок». Что известно о последних атаках на Крымский мост?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/20/genshtab-vsu-zayavil-chto-zheleznodorozhnaya-chast-krymskogo-mosta-neprigodna-dlya-ispolzovaniya-posle-novogo-udara",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T14:22:42Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cm3rrd9d3n8qo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-20T21:25:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Генштаб ВСУ: железнодорожная часть Крымского моста непригодна для использования после нового удара. Минтранс РФ: специалисты продолжают осмотр и восстановление конструкций",
+          "url": "https://meduza.io/news/2026/12/20/genshtab-vsu-zayavil-chto-zheleznodorozhnaya-chast-krymskogo-mosta-neprigodna-dlya-ispolzovaniya-posle-novogo-udara"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "«Непригоден для перевозок». Что известно о последних атаках на Крымский мост?",
+          "url": "https://www.bbc.com/russian/articles/cm3rrd9d3n8qo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "b00d9bb8-50a8-59bc-97b0-8c605109f7d6",
+      "slug": "2026-12-21-ru-khochu-zhit-33-rossiyskikh-voennykh-sdalis-v-plen-ukraine-povtorno",
+      "date": "2026-12-21",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "\"Хочу жить\": 33 российских военных сдались в плен Украине повторно",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/21/hochu-zhit-v-ukrainskom-plenu-nahodyatsya-33-rossiyanina-kotorye-sdalis-povtorno-posle-pervogo-osvobozhdeniya-iz-plena-ih-snova-otpravili-voevat",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T16:45:40Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/хочу-жить-33-российских-военных-сдались-в-плен-украине-повторно/a-80273061?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T19:50:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "«Хочу жить»: в украинском плену находятся 33 россиянина, которые сдались повторно. После первого освобождения из плена их снова отправили воевать",
+          "url": "https://meduza.io/news/2026/12/21/hochu-zhit-v-ukrainskom-plenu-nahodyatsya-33-rossiyanina-kotorye-sdalis-povtorno-posle-pervogo-osvobozhdeniya-iz-plena-ih-snova-otpravili-voevat"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "\"Хочу жить\": 33 российских военных сдались в плен Украине повторно",
+          "url": "https://www.dw.com/ru/хочу-жить-33-российских-военных-сдались-в-плен-украине-повторно/a-80273061?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    }
+  ]
+}

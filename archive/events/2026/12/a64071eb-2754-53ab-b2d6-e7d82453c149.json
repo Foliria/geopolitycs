@@ -1,0 +1,190 @@
+{
+  "event_id": "a64071eb-2754-53ab-b2d6-e7d82453c149",
+  "slug": "2026-12-21-el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-e",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
+  "original_summary": "El Partido Popular y Vox alcanzaron un primer acuerdo para dirigir el nuevo Parlamento español que se instalará el miércoles, mientras siguen negociando la formación de un gobierno para reemplazar al de Pedro Sánchez.",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-21T15:20:40Z",
+  "published_at": "2026-12-21T15:20:40Z",
+  "updated_at": "2026-12-21T15:20:40Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Espectador Mundo / Clarín Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_ba70f1d2da5c",
+      "url": "https://www.elespectador.com/mundo/europa/el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-en-espana/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T15:20:40Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_60d1848ed27d",
+      "url": "https://www.clarin.com/mundo/espana-pp-vox-alcanzan-primer-acuerdo-dirigir-parlamento_0_ap70VUYiPG.html",
+      "publisher_id": "clarin",
+      "publisher_name": "Clarín Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:clarin",
+      "original_title": "España: PP y Vox alcanzan un primer acuerdo para dirigir el Parlamento",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T15:35:08Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e7b5fd2ef337",
+      "url": "https://elcomercio.pe/mundo/espana/el-pp-y-vox-alcanzan-un-primer-acuerdo-para-controlar-el-parlamento-de-espana-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "El PP y Vox alcanzan un primer acuerdo para controlar el Parlamento de España",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T15:41:47Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_ba70f1d2da5c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_60d1848ed27d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e7b5fd2ef337",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "España"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Espectador Mundo, Clarín Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Espectador Mundo",
+      "titular": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
+      "url": "https://www.elespectador.com/mundo/europa/el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-en-espana/"
+    },
+    {
+      "medio": "Clarín Mundo",
+      "titular": "España: PP y Vox alcanzan un primer acuerdo para dirigir el Parlamento",
+      "url": "https://www.clarin.com/mundo/espana-pp-vox-alcanzan-primer-acuerdo-dirigir-parlamento_0_ap70VUYiPG.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "El PP y Vox alcanzan un primer acuerdo para controlar el Parlamento de España",
+      "url": "https://elcomercio.pe/mundo/espana/el-pp-y-vox-alcanzan-un-primer-acuerdo-para-controlar-el-parlamento-de-espana-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Espectador Mundo",
+      "titular": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
+      "url": "https://www.elespectador.com/mundo/europa/el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-en-espana/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Clarín Mundo",
+      "titular": "España: PP y Vox alcanzan un primer acuerdo para dirigir el Parlamento",
+      "url": "https://www.clarin.com/mundo/espana-pp-vox-alcanzan-primer-acuerdo-dirigir-parlamento_0_ap70VUYiPG.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos, cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

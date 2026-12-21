@@ -1,0 +1,152 @@
+{
+  "event_id": "4ddd4629-274c-5a70-bf55-7128b00dddce",
+  "slug": "2026-12-21-haftar-deja-a-su-hijo-sadam-al-frente-del-ejercito-del-este-de-libia-y-c",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
+  "original_summary": "El Parlamento del este de Libia ha confirmado este lunes a Sadam Haftar como nuevo comandante del Ejército Nacional Libio en sustitución de su padre, Jalifa, hasta ahora hombre fuerte, confirmando la sucesión dinástica en el este del país.",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-21T14:13:13Z",
+  "published_at": "2026-12-21T14:13:13Z",
+  "updated_at": "2026-12-21T14:13:13Z",
+  "read_time": "3 min",
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · La Vanguardia Internacional / Europa Press Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_1ac2dceef5d9",
+      "url": "https://www.lavanguardia.com/internacional/20261221/11714191/jalifa-haftar-abdica-hijo-saddam-nuevo-presidente-libia.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "Jalifa Haftar ‘abdica’ en su hijo Saddam como nuevo presidente de Libia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T16:10:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a0b4fa036928",
+      "url": "https://www.europapress.es/internacional/noticia-sadam-haftar-sucede-padre-jalifa-frente-ejercito-libia-confirma-sucesion-dinastica-20261221151313.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:europapress",
+      "original_title": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T14:13:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_1ac2dceef5d9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a0b4fa036928",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Libia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de La Vanguardia Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "Jalifa Haftar ‘abdica’ en su hijo Saddam como nuevo presidente de Libia",
+      "url": "https://www.lavanguardia.com/internacional/20261221/11714191/jalifa-haftar-abdica-hijo-saddam-nuevo-presidente-libia.html"
+    },
+    {
+      "medio": "Europa Press Internacional",
+      "titular": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
+      "url": "https://www.europapress.es/internacional/noticia-sadam-haftar-sucede-padre-jalifa-frente-ejercito-libia-confirma-sucesion-dinastica-20261221151313.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "La Vanguardia Internacional",
+      "titular": "Jalifa Haftar ‘abdica’ en su hijo Saddam como nuevo presidente de Libia",
+      "url": "https://www.lavanguardia.com/internacional/20261221/11714191/jalifa-haftar-abdica-hijo-saddam-nuevo-presidente-libia.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Europa Press Internacional",
+      "titular": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
+      "url": "https://www.europapress.es/internacional/noticia-sadam-haftar-sucede-padre-jalifa-frente-ejercito-libia-confirma-sucesion-dinastica-20261221151313.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

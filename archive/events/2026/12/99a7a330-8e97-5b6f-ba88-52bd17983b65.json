@@ -1,0 +1,164 @@
+{
+  "event_id": "99a7a330-8e97-5b6f-ba88-52bd17983b65",
+  "slug": "2026-12-21-iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-ga",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
+  "original_summary": "Las autoridades iraníes decretaron el cierre de todas las dependencias estatales del país para este martes, mientras las escuelas y universidades brindarán clases de forma virtual para evitar el colapso del suministro térmico invernal",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-18T16:35:31Z",
+  "published_at": "2026-12-18T16:35:31Z",
+  "updated_at": "2026-12-18T16:35:31Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Economía política internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Economía política internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Infobae Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_3de41d01c4b4",
+      "url": "https://www.infobae.com/america/mundo/2026/12/20/iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-gas-en-medio-de-la-severa-crisis-energetica/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T13:26:43Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_37efb65581b5",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/iran-cerrara-los-organismos-publicos-el-martes-para-ahorrar-energia-reporta-tv-estatal-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Irán cerrará los organismos públicos el martes para ahorrar energía, reporta TV estatal",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T15:33:13Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_3de41d01c4b4",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_37efb65581b5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Irán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Infobae Mundo",
+      "titular": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
+      "url": "https://www.infobae.com/america/mundo/2026/12/20/iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-gas-en-medio-de-la-severa-crisis-energetica/"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "El régimen de Irán le exige a la población que ahorre gas en medio del frío y la escasez producida por el conflicto con EEUU",
+      "url": "https://www.infobae.com/america/mundo/2026/12/18/el-regimen-de-iran-le-exige-a-la-poblacion-que-ahorre-gas-en-medio-del-frio-y-la-escasez-producida-por-el-conflicto-con-eeuu/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Irán cerrará los organismos públicos el martes para ahorrar energía, reporta TV estatal",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/iran-cerrara-los-organismos-publicos-el-martes-para-ahorrar-energia-reporta-tv-estatal-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Infobae Mundo",
+      "titular": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
+      "url": "https://www.infobae.com/america/mundo/2026/12/20/iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-gas-en-medio-de-la-severa-crisis-energetica/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Irán cerrará los organismos públicos el martes para ahorrar energía, reporta TV estatal",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/iran-cerrara-los-organismos-publicos-el-martes-para-ahorrar-energia-reporta-tv-estatal-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, recursos o dependencias estratégicas, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
