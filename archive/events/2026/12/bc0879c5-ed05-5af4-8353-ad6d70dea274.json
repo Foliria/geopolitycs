@@ -1,0 +1,152 @@
+{
+  "event_id": "bc0879c5-ed05-5af4-8353-ad6d70dea274",
+  "slug": "2026-12-22-ru-spor-s-ssha-v-grenlandii-byl-plan-na-sluchay-pokhishcheniya-premer-m",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Groenlandia preparó un plan de contingencia ante una eventual captura de su primer ministro por fuerzas de EE. UU.",
+  "event_summary": "El jefe de Gobierno groenlandés reveló el 21 de diciembre que las autoridades del territorio ártico diseñaron protocolos ante el riesgo de una intervención o captura estadounidense en plena disputa diplomática.",
+  "informative_summary": "El jefe de Gobierno groenlandés reveló el 21 de diciembre que las autoridades del territorio ártico diseñaron protocolos ante el riesgo de una intervención o captura estadounidense en plena disputa diplomática.",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "Спор с США: в Гренландии был план на случай похищения премьер-министра",
+  "original_summary": "Военная операция США в Венесуэле встревожила правительство Гренландии. Оно разработало план на случай обострения конфликта с Вашингтоном, рассказали премьер-министр и министр иностранных дел автономии - Нильсен и Эгеде.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-21T21:08:36Z",
+  "published_at": "2026-12-21T21:08:36Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_23d546705024",
+      "url": "https://www.bbc.com/russian/articles/c5y44lj038g9o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "У Гренландии был план на случай захвата острова американскими войсками, заявил премьер-министр Нильсен",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T21:08:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_27a698a1732a",
+      "url": "https://www.dw.com/ru/спор-с-сша-в-гренландии-был-план-на-случай-похищения-премьер-министра/a-80273249?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Спор с США: в Гренландии был план на случай похищения премьер-министра",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T22:19:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_23d546705024",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_27a698a1732a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Venezuela"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Adelantada 2026-12-22_bc0879c5-ed0",
+      "event_id": "bc0879c5-ed05-5af4-8353-ad6d70dea274",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Adelantada 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Las autoridades de Groenlandia llegaron a preparar un plan de contingencia ante la eventualidad de una captura de su primer ministro o una toma del territorio por tropas de Estados Unidos en medio de la disputa bilateral, según reportan BBC Russian y DW Russian el lunes 21 de diciembre. La revelación proviene de declaraciones del propio jefe del Ejecutivo groenlandés sobre las medidas preventivas consideradas durante el pico de tensión.",
+    "Las dos cadenas públicas en lengua rusa, con sedes en Reino Unido y Alemania sin dependencia editorial compartida verificada, recogen el episodio con matices complementarios. BBC Russian recoge el testimonio directo del primer ministro Nielsen sobre el escenario de una ocupación militar de la isla, mientras DW Russian destaca la existencia específica de un protocolo ante un eventual secuestro o captura del mandatario.",
+    "El reconocimiento público de estos preparativos refleja el grado de desconfianza generado en el Ártico por la retórica expansionista de Washington y tensiona aún más el equilibrio de seguridad entre Estados Unidos, Dinamarca y los socios europeos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Russian",
+      "titular": "У Гренландии был план на случай захвата острова американскими войсками, заявил премьер-министр Нильсен",
+      "url": "https://www.bbc.com/russian/articles/c5y44lj038g9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "Спор с США: в Гренландии был план на случай похищения премьер-министра",
+      "url": "https://www.dw.com/ru/спор-с-сша-в-гренландии-был-план-на-случай-похищения-премьер-министра/a-80273249?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

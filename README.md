@@ -15,7 +15,7 @@ Sitio web estático multipágina en **HTML5, CSS3 y JavaScript puro**, compilado
 
 ## Automatización diaria de noticias
 
-El workflow `.github/workflows/daily-geopolitics.yml` se ejecuta todos los días a las `11:00 UTC` (06:00 en Colombia) o manualmente desde **Actions**:
+El workflow `.github/workflows/daily-geopolitics.yml` está programado a las `10:17 UTC` (**05:17 AM en Colombia, UTC-5**, fuera del minuto `:00` para reducir retrasos de cola en GitHub Actions) y también puede lanzarse manualmente desde **Actions → Run workflow**:
 
 1. Ejecuta la suite de pruebas unitarias (`tests/`) y validaciones editoriales.
 2. Lee **93 feeds RSS en HTTPS** distribuidos en **15 idiomas** (incluidos 28 en español y 30 en inglés, además de francés, alemán, portugués, italiano, árabe, ruso, ucraniano, chino, japonés, coreano, turco, persa e hindi) configurados en `scripts/update_news.py` (`RSS_FEEDS` y `FEED_PROFILES`), con límite de 2 MB por feed y ventana temporal adaptativa (mínimo 3 días, hasta 14 días en recuperación).

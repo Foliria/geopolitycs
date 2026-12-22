@@ -1,0 +1,153 @@
+{
+  "event_id": "33e22888-6e1d-56d1-a051-2ca507332a29",
+  "slug": "2026-12-22-nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La OTAN despliega equipos antidrones en Rumanía ante la escalada de ataques en el mar Negro",
+  "event_summary": "La Alianza Atlántica reforzó el 22 de diciembre las defensas rumanas con sistemas de interceptación aérea tras el aumento de incursiones y ataques con drones en el litoral del mar Negro.",
+  "informative_summary": "La Alianza Atlántica reforzó el 22 de diciembre las defensas rumanas con sistemas de interceptación aérea tras el aumento de incursiones y ataques con drones en el litoral del mar Negro.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "NATO sends drone-interception equipment to Romania as Black Sea attacks mount",
+  "original_summary": "NATO allies have sent Romania drone-interception and jamming equipment over the past two weeks, a source told Reuters. The shipment follows a series of drone attacks on commercial ships in or near Romania’s territorial waters in the Black Sea.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-22T02:44:00Z",
+  "published_at": "2026-12-22T02:44:00Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza / The Japan Times",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_abcb92dd8454",
+      "url": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "Reuters",
+      "origin_key": "agency:reuters",
+      "original_title": "NATO sends drone-interception equipment to Romania as Black Sea attacks mount",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T15:20:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_05b9e6b57462",
+      "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/nato-drone-romania-black-sea/",
+      "publisher_id": "japan-times",
+      "publisher_name": "The Japan Times",
+      "author": null,
+      "source_country": "JP",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:japan-times",
+      "original_title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T02:44:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_abcb92dd8454",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_05b9e6b57462",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "OTAN",
+    "Rumanía",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Adelantada 2026-12-22_33e22888-6e1",
+      "event_id": "33e22888-6e1d-56d1-a051-2ca507332a29",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Adelantada 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "La OTAN comenzó a desplegar equipamiento de interceptación de drones en Rumanía en respuesta al repunte de los ataques aéreos en el entorno del mar Negro, según informan Meduza y The Japan Times el martes 22 de diciembre. El refuerzo se produce tras recientes incidentes contra buques y objetivos próximos a territorio rumano vinculados a la guerra en Ucrania.",
+    "Los dos medios, editados en Letonia —con cable de Reuters en el caso de Meduza— y Japón sin vínculos editoriales comunes verificados, coinciden en el objetivo defensivo del despliegue aliado. Ambos reportes vinculan directamente el envío de activos antidrones a Rumanía con la necesidad de blindar el espacio aéreo y marítimo del flanco sureste de la Alianza ante la intensificación de las hostilidades en el mar Negro.",
+    "El movimiento refuerza la postura disuasoria de la OTAN en la frontera con Ucrania y confirma la creciente preocupación aliada por el desbordamiento operativo de la guerra hacia infraestructuras energéticas y rutas comerciales de Estados miembros."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza",
+      "titular": "NATO sends drone-interception equipment to Romania as Black Sea attacks mount",
+      "url": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount"
+    },
+    {
+      "medio": "The Japan Times",
+      "titular": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+      "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/nato-drone-romania-black-sea/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

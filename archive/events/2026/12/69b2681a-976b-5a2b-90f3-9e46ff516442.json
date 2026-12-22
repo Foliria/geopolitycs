@@ -1,0 +1,152 @@
+{
+  "event_id": "69b2681a-976b-5a2b-90f3-9e46ff516442",
+  "slug": "2026-12-22-lo-scienziato-ucciso-a-teheran-era-a-capo-del-progetto-per-lo-sviluppo-d",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El científico asesinado en Teherán encabezaba un proyecto de armas químicas, según reportes citados en Italia",
+  "event_summary": "Informaciones atribuidas a Axios y difundidas el 22 de diciembre señalan que la víctima del reciente atentado en la capital iraní dirigía un programa para el desarrollo de armamento químico.",
+  "informative_summary": "Informaciones atribuidas a Axios y difundidas el 22 de diciembre señalan que la víctima del reciente atentado en la capital iraní dirigía un programa para el desarrollo de armamento químico.",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Lo scienziato ucciso a Teheran era a capo del progetto per lo sviluppo di armi chimiche",
+  "original_summary": "La rivelazione di Axios. Due giorni fa l’esplosione nella capitale iraniana, in cui erano morte due persone. L’Iran punta il dito contro Israele e promette vendetta",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-22T07:19:21Z",
+  "published_at": "2026-12-22T07:19:21Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_e941ebd15583",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/axios-vittima-attentato-teheran-era-capo-progetto-armi-chimiche_e4b75097-df52-4307-b27b-d8f318d93c1c.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Axios, 'vittima attentato Teheran era capo progetto armi chimiche'",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T07:19:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f263ab01bb17",
+      "url": "https://www.repubblica.it/esteri/2026/12/22/news/scienziato_ucciso_teheran_capo_progetto_armi_chimiche-425817134/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Lo scienziato ucciso a Teheran era a capo del progetto per lo sviluppo di armi chimiche",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T08:41:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e941ebd15583",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f263ab01bb17",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Irán",
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Adelantada 2026-12-22_69b2681a-976",
+      "event_id": "69b2681a-976b-5a2b-90f3-9e46ff516442",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Adelantada 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El científico asesinado recientemente en un atentado en Teherán estaba al frente de un proyecto destinado al desarrollo de armas químicas, según informan ANSA Mondo y La Repubblica Esteri el martes 22 de diciembre citando un reporte de Axios. La revelación eleva el perfil estratégico del ataque en un momento de intensa tensión regional en torno a Irán.",
+    "Los dos medios italianos coinciden en reproducir el dato central atribuido a Axios sobre el cargo del investigador fallecido, si bien al tratarse de cabeceras del mismo país con referencia a una misma fuente periodística externa la corroboración independiente permanece pendiente. Ambos despachos destacan la sensibilidad militar del programa atribuido al científico dentro del aparato de defensa iraní.",
+    "De confirmarse de forma independiente, el asesinato selectivo de un mando técnico vinculado a programas no convencionales ilustraría la continuidad de las operaciones encubiertas contra capacidades estratégicas iraníes en vísperas de las conversaciones entre Washington y Jerusalén."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Axios, 'vittima attentato Teheran era capo progetto armi chimiche'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/axios-vittima-attentato-teheran-era-capo-progetto-armi-chimiche_e4b75097-df52-4307-b27b-d8f318d93c1c.html"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Lo scienziato ucciso a Teheran era a capo del progetto per lo sviluppo di armi chimiche",
+      "url": "https://www.repubblica.it/esteri/2026/12/22/news/scienziato_ucciso_teheran_capo_progetto_armi_chimiche-425817134/?rss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

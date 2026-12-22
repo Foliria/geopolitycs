@@ -1,0 +1,166 @@
+{
+  "event_id": "2bf4425d-f01d-5f41-af62-94a08e5bfd3d",
+  "slug": "2026-12-22-ru-ssha-potrebovali-ot-evropy-dogovoritsya-s-rossiey-o-bezopasnosti-ina",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Estados Unidos exige a Europa negociar un acuerdo de seguridad con Rusia como condición para dar garantías a Ucrania",
+  "event_summary": "Washington advirtió a sus aliados europeos el 22 de diciembre que no ofrecerá garantías de posguerra a Kiev si las capitales del continente no pactan un entendimiento de seguridad con Moscú.",
+  "informative_summary": "Washington advirtió a sus aliados europeos el 22 de diciembre que no ofrecerá garantías de posguerra a Kiev si las capitales del continente no pactan un entendimiento de seguridad con Moscú.",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "США потребовали от Европы договориться с Россией о безопасности — иначе Вашингтон не предоставит Украине послевоенных гарантий",
+  "original_summary": "США смогут решить вопрос о предоставлении Украине послевоенных гарантий безопасности только после того, как Европа и Россия договорятся о новой системе безопасности, которая позволит предотвратить будущие конфликты в регионе. Об этом заявил спецпосланник Дональда Трампа Джаред Кушнер в комментарии Politico.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-22T03:11:00Z",
+  "published_at": "2026-12-22T03:11:00Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_233fb6b2cf85",
+      "url": "https://meduza.io/news/2026/12/22/ssha-potrebovali-ot-evropy-dogovoritsya-s-rossiey-o-bezopasnosti-inache-vashington-ne-predostavit-ukraine-poslevoennyh-garantiy",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "США потребовали от Европы договориться с Россией о безопасности — иначе Вашингтон не предоставит Украине послевоенных гарантий",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T05:50:31Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b2bb38c824ad",
+      "url": "https://www.dw.com/ru/politico-сша-требуют-от-европы-сделки-с-путиным-ради-гарантий-киеву/a-80273344?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Politico: США требуют от Европы сделки с Путиным ради гарантий Киеву",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T03:11:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_233fb6b2cf85",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b2bb38c824ad",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Adelantada 2026-12-22_2bf4425d-f01",
+      "event_id": "2bf4425d-f01d-5f41-af62-94a08e5bfd3d",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Adelantada 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Estados Unidos exigió a los países europeos que alcancen un acuerdo de seguridad con Rusia y advirtió que, de lo contrario, Washington no otorgará garantías de posguerra a Ucrania, según informan Meduza Russian y DW Russian el martes 22 de diciembre citando información de Politico. La condición introduce un giro sustancial en el reparto de responsabilidades dentro del bloque transatlántico.",
+    "Los dos medios en ruso, con sedes en Letonia y Alemania sin vínculos editoriales comunes verificados, coinciden en el carácter condicional del planteamiento estadounidense hacia las capitales europeas. Meduza Russian detalla la vinculación directa entre el entendimiento europeo con Moscú y las garantías de seguridad para Kiev, mientras DW Russian subraya que la exigencia apunta a empujar a Europa a una negociación directa con Vladímir Putin.",
+    "La presión de la Casa Blanca coloca a la Unión Europea y a los socios europeos de la OTAN ante una disyuntiva estratégica: asumir mayores compromisos de negociación con el Kremlin o arriesgarse a una arquitectura de posguerra sin respaldo estadounidense."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "США потребовали от Европы договориться с Россией о безопасности — иначе Вашингтон не предоставит Украине послевоенных гарантий",
+      "url": "https://meduza.io/news/2026/12/22/ssha-potrebovali-ot-evropy-dogovoritsya-s-rossiey-o-bezopasnosti-inache-vashington-ne-predostavit-ukraine-poslevoennyh-garantiy"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "Politico: США требуют от Европы сделки с Путиным ради гарантий Киеву",
+      "url": "https://www.dw.com/ru/politico-сша-требуют-от-европы-сделки-с-путиным-ради-гарантий-киеву/a-80273344?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Meduza Russian",
+      "titular": "США потребовали от Европы договориться с Россией о безопасности — иначе Вашингтон не предоставит Украине послевоенных гарантий",
+      "url": "https://meduza.io/news/2026/12/22/ssha-potrebovali-ot-evropy-dogovoritsya-s-rossiey-o-bezopasnosti-inache-vashington-ne-predostavit-ukraine-poslevoennyh-garantiy"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Russian",
+      "titular": "Politico: США требуют от Европы сделки с Путиным ради гарантий Киеву",
+      "url": "https://www.dw.com/ru/politico-сша-требуют-от-европы-сделки-с-путиным-ради-гарантий-киеву/a-80273344?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

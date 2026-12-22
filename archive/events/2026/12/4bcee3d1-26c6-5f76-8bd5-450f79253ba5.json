@@ -1,0 +1,166 @@
+{
+  "event_id": "4bcee3d1-26c6-5f76-8bd5-450f79253ba5",
+  "slug": "2026-12-22-le-congres-americain-restreint-lexportation-de-puces-informatiques-la-ch",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El Congreso de Estados Unidos restringe la exportación de chips de IA y provoca el malestar de China",
+  "event_summary": "Legisladores estadounidenses endurecieron entre el 21 y el 22 de diciembre los controles sobre semiconductores avanzados tras el escándalo de Nvidia, desatando protestas diplomáticas de Pekín.",
+  "informative_summary": "Legisladores estadounidenses endurecieron entre el 21 y el 22 de diciembre los controles sobre semiconductores avanzados tras el escándalo de Nvidia, desatando protestas diplomáticas de Pekín.",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+  "original_summary": "Le Congrès américain a adopté lundi 21 décembre un projet de loi phare pour restreindre les exportations de puces informatiques, un texte auquel Pékin a promis une réponse « vigoureuse », accentuant le risque de reprise du conflit commercial entre les deux puissances. Ces puces, particulièrement les plus avancées, sont des éléments cruciaux de la course mondiale à l'intelligence artificielle, et les États-Unis disposent actuellement d'une avance technologique qu'ils souhaitent jalousement conserver.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-21T23:29:05Z",
+  "published_at": "2026-12-21T23:29:05Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / RFI Français",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_59afb6b5fdf5",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T12:37:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_828aa818fabd",
+      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T23:29:05Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_59afb6b5fdf5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_828aa818fabd",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Estados Unidos",
+    "Nvidia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Adelantada 2026-12-22_4bcee3d1-26c",
+      "event_id": "4bcee3d1-26c6-5f76-8bd5-450f79253ba5",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Adelantada 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips informáticos avanzados tras el reciente escándalo vinculado a Nvidia, una medida que suscitó el malestar inmediato del Gobierno de China, según informan France 24 Français y RFI Français entre el lunes 21 y el martes 22 de diciembre.",
+    "Las dos emisoras públicas francesas, al pertenecer al mismo entorno editorial nacional, requieren verificación adicional sobre su independencia de origen, aunque ofrecen ángulos complementarios sobre la decisión en Washington. France 24 Français vincula el endurecimiento legislativo directamente con las revelaciones sobre el desvío de procesadores de Nvidia, mientras RFI Français pone el foco en la irritación de Pekín ante las nuevas barreras comerciales y tecnológicas.",
+    "El cerco legislativo sobre los semiconductores profundiza la fractura tecnológica entre Washington y Pekín y tensa la reciente tregua comercial pactada entre Donald Trump y Xi Jinping."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Français",
+      "titular": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

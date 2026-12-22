@@ -1,0 +1,165 @@
+{
+  "event_id": "e6acd399-7b48-5b29-aa43-c579e22f113f",
+  "slug": "2026-12-22-ru-spacex-i-mask-podarili-amerikanskim-detyam-po-aktsii-kompanii-eto-ch",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "SpaceX и Маск подарили американским детям по акции компании. Это часть программы «счетов Трампа»",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "SpaceX и Маск подарили американским детям по акции компании. Это часть программы «счетов Трампа»",
+  "original_summary": "Более девяти миллионов детей в США получили две акции компании Илона Маска SpaceX. Акции поступили на так называемые «счета Трампа» — специальные инвестиционные счета американцев, которым еще не исполнилось 18 лет.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-22T09:59:39Z",
+  "published_at": "2026-12-22T09:59:39Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / BBC Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f018ebc48f57",
+      "url": "https://meduza.io/news/2026/12/22/ilon-mask-i-spacex-razdali-aktsii-kompanii-devyati-millionam-amerikanskih-detey-ih-zachislili-na-scheta-trampa-kotorye-v-ssha-otkryli-kazhdomu-rebenku",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Илон Маск и SpaceX раздали акции компании девяти миллионам американских детей. Их зачислили на «счета Трампа», которые в США открыли каждому ребенку",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T11:48:06Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f45952ff6c5c",
+      "url": "https://www.bbc.com/russian/articles/cx4gg4mr27qvo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "SpaceX и Маск подарили американским детям по акции компании. Это часть программы «счетов Трампа»",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T09:59:39Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f018ebc48f57",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f45952ff6c5c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_e6acd399-7b4",
+      "event_id": "e6acd399-7b48-5b29-aa43-c579e22f113f",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Programa corporativo y fiscal doméstico en Estados Unidos (reparto de acciones de SpaceX en cuentas infantiles) sin vínculo geopolítico internacional demostrable (Regla Cero).",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "Илон Маск и SpaceX раздали акции компании девяти миллионам американских детей. Их зачислили на «счета Трампа», которые в США открыли каждому ребенку",
+      "url": "https://meduza.io/news/2026/12/22/ilon-mask-i-spacex-razdali-aktsii-kompanii-devyati-millionam-amerikanskih-detey-ih-zachislili-na-scheta-trampa-kotorye-v-ssha-otkryli-kazhdomu-rebenku"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "SpaceX и Маск подарили американским детям по акции компании. Это часть программы «счетов Трампа»",
+      "url": "https://www.bbc.com/russian/articles/cx4gg4mr27qvo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Meduza Russian",
+      "titular": "Илон Маск и SpaceX раздали акции компании девяти миллионам американских детей. Их зачислили на «счета Трампа», которые в США открыли каждому ребенку",
+      "url": "https://meduza.io/news/2026/12/22/ilon-mask-i-spacex-razdali-aktsii-kompanii-devyati-millionam-amerikanskih-detey-ih-zachislili-na-scheta-trampa-kotorye-v-ssha-otkryli-kazhdomu-rebenku"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC Russian",
+      "titular": "SpaceX и Маск подарили американским детям по акции компании. Это часть программы «счетов Трампа»",
+      "url": "https://www.bbc.com/russian/articles/cx4gg4mr27qvo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
