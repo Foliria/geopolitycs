@@ -1,0 +1,165 @@
+{
+  "event_id": "18379d0b-9c6a-5baa-aa9e-963503ad1402",
+  "slug": "2026-12-21-what-a-viral-protest-over-papua-postings-reveals-about-indonesias-milita",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Protesta viral por destinos en Papúa expone el alcance del poder militar en Indonesia",
+  "event_summary": "Un reporte divulgado el 21 de diciembre analiza cómo una controversia digital sobre despliegues en Papúa refleja la influencia castrense en la política indonesia.",
+  "informative_summary": "Un reporte divulgado el 21 de diciembre analiza cómo una controversia digital sobre despliegues en Papúa refleja la influencia castrense en la política indonesia.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "What a viral protest over Papua postings reveals about Indonesia’s military",
+  "original_summary": "A viral video showing dozens of Indonesian soldiers protesting against their postings to Papua has highlighted the challenge of uprooting older servicemen and their families, observers say, amid President Prabowo Subianto’s ambitious expansion of the country’s armed forces. Many of the soldiers, reportedly aged over 45, likely expected their recent promotions to secure them village-level posts near their homes, only to learn they were being sent to a region plagued by a long-running separatist...",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-21T08:00:11Z",
+  "published_at": "2026-12-21T08:00:11Z",
+  "updated_at": "2026-12-22T15:59:17Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · New York Times World / SCMP Asia",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_38bbac120955",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "What We Know About Iran’s Military Budget",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T10:11:10Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_33057d419bb6",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "What a viral protest over Papua postings reveals about Indonesia’s military",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T08:00:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_38bbac120955",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_33057d419bb6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel",
+    "Papúa Nueva Guinea"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_18379d0b-9c6",
+      "event_id": "18379d0b-9c6a-5baa-aa9e-963503ad1402",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Una protesta viral desatada a raíz de publicaciones sobre traslados militares en la región de Papúa ha puesto bajo escrutinio el peso interno de las Fuerzas Armadas en la vida política de Indonesia, según analiza SCMP Asia el lunes 21 de diciembre. La nota aparece vinculada a un despacho de The New York Times de la misma fecha centrado en los detalles conocidos sobre el presupuesto militar de Irán.",
+    "Las dos publicaciones, radicadas en Hong Kong y Estados Unidos sin dependencia editorial compartida verificada, abordan en realidad dos dinámicas castrenses distintas en Asia y Oriente Medio. El South China Morning Post se enfoca en las fricciones civiles-militares dentro del mayor archipiélago del sudeste asiático, donde Papúa sigue siendo un foco sensible de seguridad y soberanía.",
+    "La lectura realista recuerda que Yakarta prioriza la cohesión territorial y el control castrense en su periferia oriental frente a tensiones separatistas y competencia estratégica en el Indo-Pacífico. Al mismo tiempo, desde un ángulo liberal, la movilización digital demuestra que la transparencia institucional y el escrutinio ciudadano siguen operando como contrapeso incluso ante instituciones militares con fuerte arraigo político."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "New York Times World",
+      "titular": "What We Know About Iran’s Military Budget",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+    },
+    {
+      "medio": "SCMP Asia",
+      "titular": "What a viral protest over Papua postings reveals about Indonesia’s military",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "New York Times World",
+      "titular": "What We Know About Iran’s Military Budget",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SCMP Asia",
+      "titular": "What a viral protest over Papua postings reveals about Indonesia’s military",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

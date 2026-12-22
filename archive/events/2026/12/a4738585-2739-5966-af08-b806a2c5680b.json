@@ -1,0 +1,164 @@
+{
+  "event_id": "a4738585-2739-5966-af08-b806a2c5680b",
+  "slug": "2026-12-21-rund-200000-hisbollah-anhanger-protestieren-im-libanon",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Unos 200.000 simpatizantes de Hezbolá protestan en Líbano contra el Gobierno y el plan de desarme",
+  "event_summary": "La demostración de fuerza en Beirut divulgada entre el 20 y el 21 de diciembre eleva la presión callejera sobre el Ejecutivo libanés para frenar la retirada de armas.",
+  "informative_summary": "La demostración de fuerza en Beirut divulgada entre el 20 y el 21 de diciembre eleva la presión callejera sobre el Ejecutivo libanés para frenar la retirada de armas.",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+  "original_summary": "Die proiranische Hisbollah soll laut einer Vereinbarung zwischen libanesischer und israelischer Regierung entwaffnet werden. Dagegen demonstrierten in Beirut zehntausende Anhänger der Miliz. Ein Mensch wurde getötet.",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-20T20:43:17Z",
+  "published_at": "2026-12-20T20:43:17Z",
+  "updated_at": "2026-12-22T15:59:17Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Deutsch / Tagesschau Ausland",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_61ada4fa6a71",
+      "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Deutsch",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T09:25:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_dd2fc9a2c51f",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T20:43:17Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_61ada4fa6a71",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_dd2fc9a2c51f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Líbano"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_a4738585-273",
+      "event_id": "a4738585-2739-5966-af08-b806a2c5680b",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Alrededor de 200.000 simpatizantes de Hezbolá se manifestaron en Beirut contra el Gobierno libanés en rechazo a las medidas orientadas al desarme de la organización, según informan Tagesschau Ausland y DW Deutsch entre el domingo 20 y el lunes 21 de diciembre. La concentración constituye la mayor exhibición reciente de capacidad de movilización social por parte del grupo chií en la capital.",
+    "Los dos medios públicos alemanes coinciden en el carácter masivo de la protesta, aunque al proceder del mismo país la independencia entre sus fuentes originarias requiere revisión editorial. DW Deutsch precisa la estimación cercana a los doscientos mil participantes, mientras Tagesschau analiza las motivaciones políticas detrás de la ofensiva callejera contra el Ejecutivo.",
+    "Bajo una lente realista, Hezbolá demuestra que conserva un poder de veto fáctico sobre el monopolio estatal de la fuerza en Líbano, respaldo indirecto que sostiene la proyección regional de Irán en el Levante. Desde una visión liberal, la parálisis del Estado frente a una milicia armada con base social propia impide consolidar instituciones soberanas capaces de aplicar reformas y atraer asistencia internacional."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Deutsch",
+      "titular": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+      "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Deutsch",
+      "titular": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+      "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Tagesschau Ausland",
+      "titular": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

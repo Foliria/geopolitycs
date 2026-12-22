@@ -1,0 +1,169 @@
+{
+  "event_id": "b1bca3dd-5555-536c-a18e-c69f774a02b0",
+  "slug": "2026-12-21-israel-proteste-gegen-regierung-von-eisenkot-in-tel-aviv",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Protestas violentas en Tel Aviv contra el Gobierno de Eisenkot mientras Netanyahu exige su caída",
+  "event_summary": "La oposición derechista movilizó sus bases el 20 de diciembre en medio de disturbios callejeros que ponen a prueba al nuevo Ejecutivo israelí.",
+  "informative_summary": "La oposición derechista movilizó sus bases el 20 de diciembre en medio de disturbios callejeros que ponen a prueba al nuevo Ejecutivo israelí.",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+  "original_summary": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-18T13:45:53Z",
+  "published_at": "2026-12-18T13:45:53Z",
+  "updated_at": "2026-12-22T15:59:17Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Deutsch / Tagesschau Ausland",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_629ab708995b",
+      "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Deutsch",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T11:26:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c50afaec2b1d",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T02:36:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_629ab708995b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c50afaec2b1d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_b1bca3dd-555",
+      "event_id": "b1bca3dd-5555-536c-a18e-c69f774a02b0",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Violentas protestas sacudieron Tel Aviv el domingo 20 de diciembre en rechazo al Gobierno de Gadi Eisenkot, en una jornada en la que el ex primer ministro Benjamín Netanyahu exigió abiertamente la caída del nuevo Ejecutivo, según informan DW Deutsch y Tagesschau Ausland.",
+    "Los dos medios públicos alemanes coinciden en la escalada de tensión en las calles israelíes, aunque al tratarse de cabeceras del mismo país su independencia de origen requiere revisión adicional. DW Deutsch resalta el llamado directo de Netanyahu a derrocar al Gobierno recién formado, mientras Tagesschau documenta cómo el bloque opositor moviliza a sus seguidores tras los recientes disturbios.",
+    "Desde la lógica realista, la ofensiva interna liderada por Netanyahu busca impedir que Eisenkot consolide su autoridad y reoriente la doctrina de seguridad y alianzas de Israel. En clave liberal, los enfrentamientos callejeros contra un gabinete electo por la Knéset evidencian la profunda erosión de los consensos democráticos en Israel y dificultan cualquier iniciativa estable de paz regional."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Deutsch",
+      "titular": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+      "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Deutsch",
+      "titular": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+      "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Tagesschau Ausland",
+      "titular": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

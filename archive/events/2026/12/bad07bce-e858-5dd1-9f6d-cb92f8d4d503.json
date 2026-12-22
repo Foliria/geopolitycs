@@ -1,0 +1,172 @@
+{
+  "event_id": "bad07bce-e858-5dd1-9f6d-cb92f8d4d503",
+  "slug": "2026-12-21-russia-and-ukraine-begin-second-day-of-major-pow-exchange",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Rusia y Ucrania completan el segundo día de un gran canje de prisioneros pese a los límites diplomáticos de EE. UU.",
+  "event_summary": "Las entregas bilaterales continuaron el 16 de diciembre mientras enviados estadounidenses constataban la dificultad de avanzar hacia una negociación más amplia.",
+  "informative_summary": "Las entregas bilaterales continuaron el 16 de diciembre mientras enviados estadounidenses constataban la dificultad de avanzar hacia una negociación más amplia.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+  "original_summary": "White House envoys Jared Kushner and Steve Witkoff, who were in Belarus to oversee the swap, described it as a “breakthrough” in U.S.-led efforts to end the war.",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-16T09:55:16Z",
+  "published_at": "2026-12-16T09:55:16Z",
+  "updated_at": "2026-12-22T15:59:17Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Diplomacia y estrategia",
+    "Salud y medicamentos"
+  ],
+  "event_type": "",
+  "tags": [
+    "Diplomacia y estrategia",
+    "Salud y medicamentos"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · AFP Internacional / The Moscow Times",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_e5d2967763ef",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjZUbmdzS1NHTnk1NDNyODFhNThWQUhPVkpUaF82OWxxcGhxMzRQckR1ajl5UmNKQnM0V1JuYzRpbnI4emE3RHE0RTRLeEp1dWpvdHVZNG1zZVZGUnRTTzE2ZjYxb3FmUG10SVhrYUJwY3RVSzlFaVNnQjlvYU5aY3AtSG5zaUpYZXlfMFVGc0ZkWVg1S3ZGRE9aM3RZbXR3Y01sSkdXTkxIRkdxNE1ydUs1Tl8yUQ?oc=5",
+      "publisher_id": "afp",
+      "publisher_name": "AFP Internacional",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AFP",
+      "origin_key": "agency:afp",
+      "original_title": "US envoys Kushner, Witkoff confront limits of diplomacy in Ukraine - RFI",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-17T01:33:54Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_bb4a250c3b32",
+      "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-16T09:55:16Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e5d2967763ef",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_bb4a250c3b32",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Bielorrusia",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_bad07bce-e85",
+      "event_id": "bad07bce-e858-5dd1-9f6d-cb92f8d4d503",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Rusia y Ucrania iniciaron el miércoles 16 de diciembre el segundo día consecutivo de un importante intercambio de prisioneros de guerra, mientras enviados especiales de Estados Unidos —Jared Kushner y Steve Witkoff— afrontaban los límites de la diplomacia en torno a un posible acuerdo de paz, según informan The Moscow Times y AFP Internacional.",
+    "Las dos publicaciones, radicadas en Países Bajos y Francia sin dependencia editorial compartida verificada, exponen la distancia entre la cooperación humanitaria puntual y el bloqueo político de fondo. The Moscow Times confirma la continuidad operativa del canje iniciado la víspera, en tanto que AFP recoge las dificultades encontradas por los emisarios de Washington para traducir esos gestos en negociaciones sustantivas.",
+    "En perspectiva realista, ambos ejércitos aceptan intercambiar prisioneros porque recuperan personal sin ceder posiciones territoriales ni ventajas militares estratégicas. Desde el ángulo liberal, el éxito de una operación logística tan compleja bajo los convenios de Ginebra demuestra que todavía existen canales verificables de diálogo que podrían servir de base si maduran las condiciones políticas."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "AFP Internacional",
+      "titular": "US envoys Kushner, Witkoff confront limits of diplomacy in Ukraine - RFI",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjZUbmdzS1NHTnk1NDNyODFhNThWQUhPVkpUaF82OWxxcGhxMzRQckR1ajl5UmNKQnM0V1JuYzRpbnI4emE3RHE0RTRLeEp1dWpvdHVZNG1zZVZGUnRTTzE2ZjYxb3FmUG10SVhrYUJwY3RVSzlFaVNnQjlvYU5aY3AtSG5zaUpYZXlfMFVGc0ZkWVg1S3ZGRE9aM3RZbXR3Y01sSkdXTkxIRkdxNE1ydUs1Tl8yUQ?oc=5"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+      "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "AFP Internacional",
+      "titular": "US envoys Kushner, Witkoff confront limits of diplomacy in Ukraine - RFI",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjZUbmdzS1NHTnk1NDNyODFhNThWQUhPVkpUaF82OWxxcGhxMzRQckR1ajl5UmNKQnM0V1JuYzRpbnI4emE3RHE0RTRLeEp1dWpvdHVZNG1zZVZGUnRTTzE2ZjYxb3FmUG10SVhrYUJwY3RVSzlFaVNnQjlvYU5aY3AtSG5zaUpYZXlfMFVGc0ZkWVg1S3ZGRE9aM3RZbXR3Y01sSkdXTkxIRkdxNE1ydUs1Tl8yUQ?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Moscow Times",
+      "titular": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+      "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

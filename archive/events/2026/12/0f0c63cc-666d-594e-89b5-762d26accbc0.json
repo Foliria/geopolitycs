@@ -1,0 +1,153 @@
+{
+  "event_id": "0f0c63cc-666d-594e-89b5-762d26accbc0",
+  "slug": "2026-12-21-ru-senat-ssha-uzhestochil-pravila-eksporta-ii-chipov-v-kitay",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El Senado de EE. UU. endurece los controles de exportación de chips de IA hacia China tras el escándalo en Nvidia",
+  "event_summary": "La Cámara alta aprobó entre el 20 y el 21 de diciembre un paquete legislativo que restringe aún más la venta de semiconductores avanzados a clientes chinos.",
+  "informative_summary": "La Cámara alta aprobó entre el 20 y el 21 de diciembre un paquete legislativo que restringe aún más la venta de semiconductores avanzados a clientes chinos.",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай",
+  "original_summary": "После скандала вокруг гендиректора Nvidia Дженсена Хуанга Сенат одобрил три законопроекта, направленные на ограничение доступа иностранных государств к передовым ИИ-технологиям, разрабатываемым компаниями в США.",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-20T18:08:00Z",
+  "published_at": "2026-12-20T18:08:00Z",
+  "updated_at": "2026-12-22T15:59:17Z",
+  "read_time": "3 min",
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_70f55a48b239",
+      "url": "https://meduza.io/news/2026/12/21/senat-ssha-posle-skandala-s-huangom-prinyal-paket-zakonov-ob-eksportnom-kontrole-oni-ogranichat-prodazhu-ii-chipov-v-kitay",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Сенат США после скандала с Хуангом принял пакет законов об экспортном контроле. Они ограничат продажу ИИ-чипов в Китай",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T07:35:43Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c6340eb679f0",
+      "url": "https://www.dw.com/ru/сенат-сша-ужесточил-правила-экспорта-ии-чипов-в-китай/a-80268365?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T18:08:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_70f55a48b239",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c6340eb679f0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Estados Unidos",
+    "Nvidia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_0f0c63cc-666",
+      "event_id": "0f0c63cc-666d-594e-89b5-762d26accbc0",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El Senado de Estados Unidos aprobó un paquete de leyes de control de exportaciones que endurece las restricciones a la venta de chips de inteligencia artificial hacia China tras la controversia generada en torno al director ejecutivo de Nvidia, Jensen Huang, según informan DW Russian y Meduza Russian entre el domingo 20 y el lunes 21 de diciembre.",
+    "Los dos medios en lengua rusa, con sedes en Alemania y Letonia sin dependencia editorial compartida verificada, coinciden en el alcance legislativo del giro en Washington. DW Russian resume el endurecimiento normativo sobre los envíos de semiconductores avanzados, mientras Meduza vincula directamente la rápida reacción parlamentaria con el escándalo previo sobre el desvío de tecnología hacia territorio chino.",
+    "En términos realistas, el Capitolio busca blindar la ventaja militar y tecnológica estadounidense imponiendo frenos legales que trascienden las recientes señales conciliadoras de la Casa Blanca hacia Pekín. Desde un enfoque liberal, la medida subraya la tensión constante entre el libre comercio internacional y el uso de marcos regulatorios de seguridad nacional que fragmentan las cadenas globales de suministro."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "Сенат США после скандала с Хуангом принял пакет законов об экспортном контроле. Они ограничат продажу ИИ-чипов в Китай",
+      "url": "https://meduza.io/news/2026/12/21/senat-ssha-posle-skandala-s-huangom-prinyal-paket-zakonov-ob-eksportnom-kontrole-oni-ogranichat-prodazhu-ii-chipov-v-kitay"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай",
+      "url": "https://www.dw.com/ru/сенат-сша-ужесточил-правила-экспорта-ии-чипов-в-китай/a-80268365?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

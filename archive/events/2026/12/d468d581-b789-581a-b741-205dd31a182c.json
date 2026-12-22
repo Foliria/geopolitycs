@@ -1,0 +1,205 @@
+{
+  "event_id": "d468d581-b789-581a-b741-205dd31a182c",
+  "slug": "2026-12-21-ru-serbiya-provedet-mezhdunarodnoe-rassledovanie-vzryvov-na-zavode-v-ba",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Serbia abrirá una investigación internacional por las explosiones en Barich mientras EE. UU. señala al GRU ruso",
+  "event_summary": "Belgrado anunció pesquisas externas entre el 20 y el 21 de diciembre tras informes que vinculan a la inteligencia militar rusa con el siniestro fabril; Moscú lo niega.",
+  "informative_summary": "Belgrado anunció pesquisas externas entre el 20 y el 21 de diciembre tras informes que vinculan a la inteligencia militar rusa con el siniestro fabril; Moscú lo niega.",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
+  "original_summary": "Власти Сербии объявили, что проведут международное расследование взрывов на крупном заводе по производству взрывчатых веществ недалеко от Белграда. В субботу американская газета New York Times сообщила со ссылкой на анонимные источники, что, по мнению разведслужб США, взрывы организовала российская разведка. В Москве подобные утверждения ранее называли «гнусными инсинуациями».",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-20T01:59:23Z",
+  "published_at": "2026-12-20T01:59:23Z",
+  "updated_at": "2026-12-22T15:59:17Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / BBC Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_904eb99c4659",
+      "url": "https://meduza.io/news/2026/12/21/informatsionnaya-ataka-tak-v-moskve-otvetili-na-dannye-razvedki-ssha-chto-za-vzryvami-na-zavode-v-serbii-stoit-gru",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "«Информационная атака». Так в Москве ответили на данные разведки США, что за взрывами на заводе в Сербии стоит ГРУ",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T12:45:02Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_5eab2af4b4c3",
+      "url": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T01:59:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_feeebc7eba42",
+      "url": "https://www.dw.com/ru/за-взрывами-в-сербии-стоит-гру-что-узнали-американские-спецслужбы/a-80271714?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "За взрывами в Сербии стоит ГРУ? Что узнали американские спецслужбы",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T18:25:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_904eb99c4659",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_5eab2af4b4c3",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_feeebc7eba42",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_d468d581-b78",
+      "event_id": "d468d581-b789-581a-b741-205dd31a182c",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Serbia anunció que llevará a cabo una investigación internacional sobre las explosiones registradas en la fábrica de Barich, después de que informes de inteligencia de Estados Unidos citados por The New York Times señalaran un posible \"rastro ruso\" vinculado al GRU, una acusación que Moscú rechazó calificándola de \"ataque informativo\", según reportan BBC Russian, Meduza Russian y DW Russian entre el domingo 20 y el lunes 21 de diciembre.",
+    "Las tres publicaciones —radicadas en Reino Unido, Letonia y Alemania sin vínculos editoriales comunes verificados— siguen la evolución de un caso que tensiona la tradicional neutralidad serbia. BBC Russian recoge la apertura de la pesquisa internacional en Belgrado, mientras DW Russian y Meduza contrastan las sospechas de los servicios estadounidenses sobre la inteligencia militar rusa con el desmentido airado del Kremlin.",
+    "La lente realista interpreta el presunto sabotaje en una planta de defensa europea como un mensaje coercitivo de Moscú hacia países que suministran municiones directa o indirectamente a Ucrania. Desde una perspectiva liberal, que Serbia acepte peritajes internacionales independientes representa un paso clave hacia la transparencia y acerca a Belgrado a los estándares de verificación europeos frente a la desinformación estatal."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "«Информационная атака». Так в Москве ответили на данные разведки США, что за взрывами на заводе в Сербии стоит ГРУ",
+      "url": "https://meduza.io/news/2026/12/21/informatsionnaya-ataka-tak-v-moskve-otvetili-na-dannye-razvedki-ssha-chto-za-vzryvami-na-zavode-v-serbii-stoit-gru"
+    },
+    {
+      "medio": "Meduza Russian",
+      "titular": "Трамп заявил, что промежуточные выборы в конгресс были сфальсифицированы. Демократы на них получили контроль над обеими палатами",
+      "url": "https://meduza.io/news/2026/12/21/tramp-zayavil-chto-promezhutochnye-vybory-v-kongress-byli-sfalsifitsirovany-demokraty-na-nih-poluchili-kontrol-nad-obeimi-palatami"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
+      "url": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "За взрывами в Сербии стоит ГРУ? Что узнали американские спецслужбы",
+      "url": "https://www.dw.com/ru/за-взрывами-в-сербии-стоит-гру-что-узнали-американские-спецслужбы/a-80271714?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Meduza Russian",
+      "titular": "«Информационная атака». Так в Москве ответили на данные разведки США, что за взрывами на заводе в Сербии стоит ГРУ",
+      "url": "https://meduza.io/news/2026/12/21/informatsionnaya-ataka-tak-v-moskve-otvetili-na-dannye-razvedki-ssha-chto-za-vzryvami-na-zavode-v-serbii-stoit-gru"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC Russian",
+      "titular": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
+      "url": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

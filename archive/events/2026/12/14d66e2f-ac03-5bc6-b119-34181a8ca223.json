@@ -1,0 +1,170 @@
+{
+  "event_id": "14d66e2f-ac03-5bc6-b119-34181a8ca223",
+  "slug": "2026-12-21-hi-pakistana-ne-bharatiya-vimanon-ke-lie-apane-havai-kshetra-para-prati",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Pakistán extiende hasta el 24 de enero el cierre de su espacio aéreo a aviones indios en plena tensión fronteriza",
+  "event_summary": "Islamabad prorrogó las restricciones aéreas reportadas el 21 de diciembre mientras ambos países cruzan acusaciones por un incidente mortal en la frontera.",
+  "informative_summary": "Islamabad prorrogó las restricciones aéreas reportadas el 21 de diciembre mientras ambos países cruzan acusaciones por un incidente mortal en la frontera.",
+  "original_language": "hi",
+  "route_to_global": true,
+  "original_headline": "पाकिस्तान ने भारतीय विमानों के लिए अपने हवाई क्षेत्र पर प्रतिबंध 24 जनवरी तक बढ़ाया",
+  "original_summary": "नोटम में कहा गया है कि पाकिस्तान का हवाई क्षेत्र भारत में पंजीकृत विमानों, भारतीय एयरलाइनों/ऑपरेटरों के स्वामित्व वाले, उनके द्वारा संचालित या लीज पर लिए गए सैन्य सहित सभी तरह के विमानों के लिए उपलब्ध नहीं है.",
+  "event_date": "2026-12-21",
+  "captured_at": "2026-12-17T11:30:17Z",
+  "published_at": "2026-12-17T11:30:17Z",
+  "updated_at": "2026-12-22T15:59:17Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Hindi / NDTV Hindi World",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_78eab65911d8",
+      "url": "https://www.bbc.com/hindi/articles/c6eqq50lw12zo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Hindi",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T03:12:05Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1e6359dbefea",
+      "url": "https://ndtv.in/world-news/india-direct-response-to-pakistan-allegations-reflect-on-why-you-are-on-the-brink-of-civil-war-12496379#publisher=newsstand",
+      "publisher_id": "ndtv",
+      "publisher_name": "NDTV Hindi World",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:ndtv",
+      "original_title": "पाकिस्तान के आरोपों पर भारत का सीधा जवाब-आत्म-चिंतन करो क्यों हो गृहयुद्ध की कगार पर",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T18:23:22Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_78eab65911d8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1e6359dbefea",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "India",
+    "Pakistán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_14d66e2f-ac0",
+      "event_id": "14d66e2f-ac03-5bc6-b119-34181a8ca223",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Pakistán extendió hasta el 24 de enero la prohibición sobre su espacio aéreo para las aeronaves indias, en medio de una escalada verbal y fronteriza tras la muerte de una persona a la que Islamabad describe como agricultor y Nueva Delhi señala como infiltrado, según informan NDTV Hindi World y BBC Hindi el lunes 21 de diciembre.",
+    "Los dos servicios en lengua hindi, radicados en India y Reino Unido sin dependencia editorial compartida verificada, recogen distintos frentes del choque bilateral. NDTV Hindi detalla la prórroga del bloqueo aéreo y la respuesta directa de India reprochando a Pakistán sus crisis internas, mientras BBC Hindi contrasta las versiones opuestas sobre la víctima en la línea divisoria.",
+    "Desde la óptica realista, el cierre prolongado del espacio aéreo opera como una herramienta coercitiva de bajo costo que reafirma soberanía y eleva los costos logísticos del rival nuclear. En perspectiva liberal, la interrupción de rutas civiles aéreas perjudica el comercio y la conectividad del sur de Asia, alejando la posibilidad de restablecer canales diplomáticos estables entre ambas capitales."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Hindi",
+      "titular": "पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार",
+      "url": "https://www.bbc.com/hindi/articles/c6eqq50lw12zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "NDTV Hindi World",
+      "titular": "पाकिस्तान के आरोपों पर भारत का सीधा जवाब-आत्म-चिंतन करो क्यों हो गृहयुद्ध की कगार पर",
+      "url": "https://ndtv.in/world-news/india-direct-response-to-pakistan-allegations-reflect-on-why-you-are-on-the-brink-of-civil-war-12496379#publisher=newsstand"
+    },
+    {
+      "medio": "NDTV Hindi World",
+      "titular": "पाकिस्तान ने भारतीय विमानों के लिए अपने हवाई क्षेत्र पर प्रतिबंध 24 जनवरी तक बढ़ाया",
+      "url": "https://ndtv.in/world-news/pakistan-has-extended-the-restriction-on-its-airspace-for-indian-aircraft-until-january-24-12478056#publisher=newsstand"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Hindi",
+      "titular": "पाकिस्तान ने कहा किसान, भारत ने बताया घुसपैठिया- एक शख़्स की मौत पर दोनों देशों के बीच तकरार",
+      "url": "https://www.bbc.com/hindi/articles/c6eqq50lw12zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "NDTV Hindi World",
+      "titular": "पाकिस्तान के आरोपों पर भारत का सीधा जवाब-आत्म-चिंतन करो क्यों हो गृहयुद्ध की कगार पर",
+      "url": "https://ndtv.in/world-news/india-direct-response-to-pakistan-allegations-reflect-on-why-you-are-on-the-brink-of-civil-war-12496379#publisher=newsstand"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
