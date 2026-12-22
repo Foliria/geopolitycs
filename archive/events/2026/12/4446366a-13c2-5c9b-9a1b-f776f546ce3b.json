@@ -1,0 +1,240 @@
+{
+  "event_id": "4446366a-13c2-5c9b-9a1b-f776f546ce3b",
+  "slug": "2026-12-22-que-se-sabe-del-ataque-con-drones-que-dejo-cuatro-muertos-en-irak",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Un ataque con dron en Irak mata a un comandante de Kataeb Hezbolá y a tres ciudadanos iraníes",
+  "event_summary": "Cuatro personas murieron tras el impacto de un dron contra un vehículo en Irak, entre ellas un comandante de Kataeb Hezbolá y tres iraníes; Teherán atribuyó la acción a Estados Unidos.",
+  "informative_summary": "Cuatro personas murieron tras el impacto de un dron contra un vehículo en Irak, entre ellas un comandante de Kataeb Hezbolá y tres iraníes; Teherán atribuyó la acción a Estados Unidos.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "¿Qué se sabe del ataque con drones que dejó cuatro muertos en Irak?",
+  "original_summary": "Irak vive momentos de incertidumbre por un ataque en su territorio cuya autoría aún se desconoce. Este lunes 21 de diciembre el portal 'Axios' atribuyó a Estados Unidos la ofensiva y aseguró que se dirigió contra elementos iraníes. El primer ministro iraquí, Ali al-Zaidi, lo denunció como una “violación flagrante” del derecho internacional mientras que su Gobierno aseguró que investigará el caso que comenzó con el hallazgo de cuatro cuerpos carbonizados dentro de un vehículo quemado.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-21T23:45:31Z",
+  "published_at": "2026-12-21T23:45:31Z",
+  "updated_at": "2026-12-22T16:31:59Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Derechos humanos y gobernanza"
+  ],
+  "event_type": "",
+  "tags": [
+    "Derechos humanos y gobernanza"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Español / France 24 Español / Europa Press Internacional / Infobae Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_4a5812723302",
+      "url": "https://www.dw.com/es/un-comandante-de-kataeb-hezbolá-muere-en-ataque-con-dron-en-irak/a-80273395?maca=spa-rss-sp-all-1122-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Español",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Un comandante de Kataeb Hezbolá muere en ataque con dron en Irak",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T04:46:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_256bb48ab7eb",
+      "url": "https://www.france24.com/es/medio-oriente/20261221-qu%C3%A9-se-sabe-del-ataque-con-drones-que-dej%C3%B3-cuatro-muertos-en-irak",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "¿Qué se sabe del ataque con drones que dejó cuatro muertos en Irak?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T23:45:31Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0bb2977a92f5",
+      "url": "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:europapress",
+      "original_title": "Irán acusa a EEUU del ataque \"terrorista\" a un vehículo en Irak que mató a cuatro personas, incluidos tres iraníes",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T09:19:15Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f90306ab4e8a",
+      "url": "https://www.infobae.com/america/mundo/2026/12/21/un-ataque-con-dron-contra-un-vehiculo-en-irak-abatio-a-cuatro-personas-entre-ellas-tres-iranies/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres iraníes",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T00:50:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_4a5812723302",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_256bb48ab7eb",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0bb2977a92f5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f90306ab4e8a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Irak",
+    "Irán",
+    "Israel",
+    "Líbano"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote Extra Novedades 2026-12-22_4446366a-13c",
+      "event_id": "4446366a-13c2-5c9b-9a1b-f776f546ce3b",
+      "date_utc": "2026-12-22T16:31:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote Extra Novedades 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Un ataque con dron dirigido contra un vehículo en Irak causó la muerte de cuatro personas entre el 21 y el 22 de diciembre, según reportan DW Español, France 24 Español, Europa Press Internacional e Infobae Mundo. Las informaciones recogen que entre los fallecidos figuran un comandante de la milicia Kataeb Hezbolá y tres ciudadanos iraníes, lo que provocó una acusación directa de Teherán contra Estados Unidos.",
+    "Los cuatro medios, radicados en Alemania, Francia, España y Argentina, aportan piezas complementarias sobre el mismo episodio. DW Español centra el foco en la muerte del comandante de Kataeb Hezbolá, mientras que Infobae Mundo y Europa Press Internacional destacan que el ataque impactó un vehículo y dejó tres víctimas de nacionalidad iraní; Europa Press Internacional añade además que Irán calificó la operación de ataque «terrorista» atribuido a Washington, y France 24 Español recoge las incógnitas aún abiertas sobre la autoría y las circunstancias exactas del operativo.",
+    "La eliminación de mandos milicianos y ciudadanos iraníes en suelo iraquí amplía el riesgo de represalias asimétricas y tensiona la soberanía de Bagdad entre su relación de seguridad con Washington y la influencia de las facciones alineadas con Teherán. El alcance regional del incidente dependerá de la respuesta de las milicias iraquíes, de la posición oficial que adopte el Gobierno de Irak y de si Estados Unidos confirma o niega su participación en el ataque."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Español",
+      "titular": "Un comandante de Kataeb Hezbolá muere en ataque con dron en Irak",
+      "url": "https://www.dw.com/es/un-comandante-de-kataeb-hezbolá-muere-en-ataque-con-dron-en-irak/a-80273395?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "France 24 Español",
+      "titular": "¿Qué se sabe del ataque con drones que dejó cuatro muertos en Irak?",
+      "url": "https://www.france24.com/es/medio-oriente/20261221-qu%C3%A9-se-sabe-del-ataque-con-drones-que-dej%C3%B3-cuatro-muertos-en-irak"
+    },
+    {
+      "medio": "Europa Press Internacional",
+      "titular": "Irán acusa a EEUU del ataque \"terrorista\" a un vehículo en Irak que mató a cuatro personas, incluidos tres iraníes",
+      "url": "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "Un ataque con dron contra un vehículo en Irak abatió a cuatro personas, entre ellas tres iraníes",
+      "url": "https://www.infobae.com/america/mundo/2026/12/21/un-ataque-con-dron-contra-un-vehiculo-en-irak-abatio-a-cuatro-personas-entre-ellas-tres-iranies/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Español",
+      "titular": "Un comandante de Kataeb Hezbolá muere en ataque con dron en Irak",
+      "url": "https://www.dw.com/es/un-comandante-de-kataeb-hezbolá-muere-en-ataque-con-dron-en-irak/a-80273395?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "France 24 Español",
+      "titular": "¿Qué se sabe del ataque con drones que dejó cuatro muertos en Irak?",
+      "url": "https://www.france24.com/es/medio-oriente/20261221-qu%C3%A9-se-sabe-del-ataque-con-drones-que-dej%C3%B3-cuatro-muertos-en-irak"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
