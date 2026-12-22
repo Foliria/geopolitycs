@@ -1,0 +1,168 @@
+{
+  "event_id": "75efebc7-eaa4-5b06-8b56-28a99afa1291",
+  "slug": "2026-12-22-las-fuerzas-armadas-iranies-anuncian-tres-petroleros-incendiados-tras-ch",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Irán anuncia que tres petroleros se incendiaron tras chocar con minas navales en el estrecho de Ormuz",
+  "event_summary": "Las Fuerzas Armadas iraníes reportaron explosiones en tres buques cisterna en Ormuz entre el 20 y el 22 de diciembre, en paralelo a un ataque con dron que detuvo el bombeo de crudo en Basora.",
+  "informative_summary": "Las Fuerzas Armadas iraníes reportaron explosiones en tres buques cisterna en Ormuz entre el 20 y el 22 de diciembre, en paralelo a un ataque con dron que detuvo el bombeo de crudo en Basora.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Las Fuerzas Armadas iraníes anuncian tres petroleros incendiados tras chocar con minas navales en el estrecho de Ormuz",
+  "original_summary": "La Fuerza Naval de Guardia Revolucionaria Islámica de Irán ha afirmado en la madrugada de este martes que \"dos buques petroleros infractores\" de sus directrices para el tráfico marítimo en el estrecho de Ormuz \"han sufrido explosiones e incendios tras chocar contra una mina naval\", después de que la Armada de Irán anunciara la colisión de otro petrolero también en el estratégico paso.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-20T21:09:23Z",
+  "published_at": "2026-12-20T21:09:23Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Rutas e infraestructura estratégica"
+  ],
+  "event_type": "",
+  "tags": [
+    "Rutas e infraestructura estratégica"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews Español / Europa Press Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_d17fa01b1cde",
+      "url": "https://es.euronews.com/2026/12/20/un-dron-detiene-el-bombeo-de-crudo-en-basora-e-iran-reporta-explosiones-de-petroleros-en-o",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Un dron detiene el bombeo de crudo en Basora e Irán reporta explosiones de petroleros en Ormuz",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-20T21:09:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_25cde661d2e1",
+      "url": "https://www.europapress.es/internacional/noticia-fuerzas-armadas-iranies-anuncian-tres-petroleros-incendiados-chocar-minas-navales-estrecho-ormuz-20261222064227.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:europapress",
+      "original_title": "Las Fuerzas Armadas iraníes anuncian tres petroleros incendiados tras chocar con minas navales en el estrecho de Ormuz",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T05:42:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_d17fa01b1cde",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_25cde661d2e1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Irán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Adelantada 2026-12-22_75efebc7-eaa",
+      "event_id": "75efebc7-eaa4-5b06-8b56-28a99afa1291",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Adelantada 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Las Fuerzas Armadas de Irán anunciaron que tres petroleros resultaron incendiados tras chocar con minas navales en el estrecho de Ormuz, en un episodio que coincidió con un ataque con dron que obligó a detener el bombeo de crudo en Basora, según informan Euronews Español y Europa Press Internacional entre el 20 y el 22 de diciembre. El anuncio prolonga la serie de incidentes marítimos denunciados en la principal arteria petrolera del Golfo.",
+    "Las dos redacciones europeas, radicadas en Francia y España sin vínculos editoriales comunes verificados, reconstruyen la secuencia energética y naval del incidente. Europa Press Internacional recoge el parte oficial de las Fuerzas Armadas iraníes sobre los tres buques cisterna incendiados por minas, mientras Euronews Español vincula esas explosiones en Ormuz con la interrupción del bombeo petrolero en el sur de Irak tras un ataque con aeronave no tripulada.",
+    "La convergencia de minas navales en Ormuz y ataques contra instalaciones petroleras en Basora eleva el riesgo sobre el tráfico energético global y agudiza la disputa entre Teherán y Washington por la seguridad marítima en el Golfo Pérsico."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews Español",
+      "titular": "Un dron detiene el bombeo de crudo en Basora e Irán reporta explosiones de petroleros en Ormuz",
+      "url": "https://es.euronews.com/2026/12/20/un-dron-detiene-el-bombeo-de-crudo-en-basora-e-iran-reporta-explosiones-de-petroleros-en-o"
+    },
+    {
+      "medio": "Europa Press Internacional",
+      "titular": "Las Fuerzas Armadas iraníes anuncian tres petroleros incendiados tras chocar con minas navales en el estrecho de Ormuz",
+      "url": "https://www.europapress.es/internacional/noticia-fuerzas-armadas-iranies-anuncian-tres-petroleros-incendiados-chocar-minas-navales-estrecho-ormuz-20261222064227.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Euronews Español",
+      "titular": "Un dron detiene el bombeo de crudo en Basora e Irán reporta explosiones de petroleros en Ormuz",
+      "url": "https://es.euronews.com/2026/12/20/un-dron-detiene-el-bombeo-de-crudo-en-basora-e-iran-reporta-explosiones-de-petroleros-en-o"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Europa Press Internacional",
+      "titular": "Las Fuerzas Armadas iraníes anuncian tres petroleros incendiados tras chocar con minas navales en el estrecho de Ormuz",
+      "url": "https://www.europapress.es/internacional/noticia-fuerzas-armadas-iranies-anuncian-tres-petroleros-incendiados-chocar-minas-navales-estrecho-ormuz-20261222064227.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

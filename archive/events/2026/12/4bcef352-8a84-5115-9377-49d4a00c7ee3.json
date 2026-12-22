@@ -1,0 +1,173 @@
+{
+  "event_id": "4bcef352-8a84-5115-9377-49d4a00c7ee3",
+  "slug": "2026-12-22-eeuu-revoca-visas-a-9-latinoamericanos-acusados-de-ayudar-a-china-a-mina",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Estados Unidos revoca visas a nueve latinoamericanos acusados de ayudar a China a socavar intereses estadounidenses",
+  "event_summary": "La Administración de Donald Trump sancionó el 22 de diciembre con la retirada de visados a nueve personas de América Latina señaladas por colaborar con intereses chinos en detrimento de Washington.",
+  "informative_summary": "La Administración de Donald Trump sancionó el 22 de diciembre con la retirada de visados a nueve personas de América Latina señaladas por colaborar con intereses chinos en detrimento de Washington.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "EE.UU. revoca visas a 9 latinoamericanos acusados de ayudar a China a minar intereses estadounidenses",
+  "original_summary": "El gobierno del presidente Donald Trump revocó las visas de nueve exfuncionarios latinoamericanos y actuales ejecutivos empresariales de cuatro países que, dice, han estado trabajando con China y el Partido Comunista chino para socavar los intereses de seguridad nacional de Estados Unidos en el hemisferio occidental.",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-22T02:19:01Z",
+  "published_at": "2026-12-22T02:19:01Z",
+  "updated_at": "2026-12-22T16:19:18Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · EL PAÍS América / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_ee84d4809b4f",
+      "url": "https://elpais.com/us/2026-12-22/el-gobierno-de-trump-revoca-visas-a-nueve-personas-acusadas-de-ayudar-a-china-a-socavar-los-intereses-de-ee-uu.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS América",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "El Gobierno de Trump revoca visas a nueve personas acusadas de ayudar a China a “socavar los intereses de EE UU”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T15:27:15Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_8279b44e2980",
+      "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-revoca-visas-a-9-latinoamericanos-acusados-de-ayudar-a-china-a-minar-intereses-estadounidenses-marco-rubio-donald-trump-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "EE.UU. revoca visas a 9 latinoamericanos acusados de ayudar a China a minar intereses estadounidenses",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T02:19:01Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_ee84d4809b4f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_8279b44e2980",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Belice",
+    "China",
+    "Estados Unidos",
+    "Jamaica",
+    "Panamá",
+    "Trinidad y Tobago"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Adelantada 2026-12-22_4bcef352-8a8",
+      "event_id": "4bcef352-8a84-5115-9377-49d4a00c7ee3",
+      "date_utc": "2026-12-22T16:19:18Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Adelantada 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El Gobierno de Estados Unidos revocó las visas a nueve ciudadanos latinoamericanos acusados de colaborar con China para \"socavar los intereses estadounidenses\", según informan EL PAÍS América y El Comercio Mundo el martes 22 de diciembre. La decisión sancionatoria involucra la línea de política exterior impulsada por el presidente Donald Trump y el secretario de Estado Marco Rubio hacia el hemisferio occidental.",
+    "Las dos cabeceras, editadas en España y Perú sin vínculos editoriales comunes verificados, coinciden en el número de sancionados y en la acusación central formulada por Washington. EL PAÍS América recoge la formulación oficial sobre la presunta afectación a los intereses de Estados Unidos, mientras El Comercio Mundo precisa el origen latinoamericano de los nueve señalados y vincula la medida con la agenda de Rubio frente a la influencia china.",
+    "El uso de revocaciones de visado como herramienta de disuasión confirma la decisión de Washington de presionar directamente a actores políticos y económicos latinoamericanos que faciliten proyectos estratégicos de Pekín en la región."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "EL PAÍS América",
+      "titular": "El Gobierno de Trump revoca visas a nueve personas acusadas de ayudar a China a “socavar los intereses de EE UU”",
+      "url": "https://elpais.com/us/2026-12-22/el-gobierno-de-trump-revoca-visas-a-nueve-personas-acusadas-de-ayudar-a-china-a-socavar-los-intereses-de-ee-uu.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "EE.UU. revoca visas a 9 latinoamericanos acusados de ayudar a China a minar intereses estadounidenses",
+      "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-revoca-visas-a-9-latinoamericanos-acusados-de-ayudar-a-china-a-minar-intereses-estadounidenses-marco-rubio-donald-trump-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "EL PAÍS América",
+      "titular": "El Gobierno de Trump revoca visas a nueve personas acusadas de ayudar a China a “socavar los intereses de EE UU”",
+      "url": "https://elpais.com/us/2026-12-22/el-gobierno-de-trump-revoca-visas-a-nueve-personas-acusadas-de-ayudar-a-china-a-socavar-los-intereses-de-ee-uu.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "EE.UU. revoca visas a 9 latinoamericanos acusados de ayudar a China a minar intereses estadounidenses",
+      "url": "https://elcomercio.pe/mundo/eeuu/estados-unidos-revoca-visas-a-9-latinoamericanos-acusados-de-ayudar-a-china-a-minar-intereses-estadounidenses-marco-rubio-donald-trump-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
