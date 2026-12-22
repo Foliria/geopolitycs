@@ -3,9 +3,9 @@
   "slug": "2026-12-21-libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire-africa",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Saddam Haftar asume el mando militar en el este de Libia tras el relevo impulsado por su padre",
+  "event_summary": "El traspaso dinástico de poder en Bengasi confirmado el 21 de diciembre consolida el control de la familia Haftar sobre el oriente libio.",
+  "informative_summary": "El traspaso dinástico de poder en Bengasi confirmado el 21 de diciembre consolida el control de la familia Haftar sobre el oriente libio.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T14:01:14Z",
   "published_at": "2026-12-21T14:01:14Z",
-  "updated_at": "2026-12-21T14:01:14Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "africa",
   "region_label": "África",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_54323896-664",
+      "event_id": "54323896-664b-5bdc-b349-10e1263f5831",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 English, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Saddam Haftar asumió formalmente el mando de las fuerzas militares del este de Libia tras cederle su padre el puesto, consolidando un relevo generacional y familiar al frente del principal poder armado del oriente libio, según informan France 24 English y Africanews el lunes 21 de diciembre.",
+    "Los dos medios, radicados en Francia y República del Congo sin dependencia editorial compartida verificada, confirman el paso al costado del veterano mariscal Jalifa Haftar en favor de su hijo. France 24 centra su despacho exclusivamente en la sucesión castrense en Libia, mientras Africanews integra la noticia en su resumen continental junto al llamado de la OMS a un alto el fuego por el ébola.",
+    "En clave realista, la sucesión hereditaria busca garantizar la continuidad del control territorial sobre infraestructuras petroleras clave y preservar el respaldo de aliados externos interesados en la estabilidad del Mediterráneo central. Desde un enfoque liberal, este traspaso dinástico confirma el fracaso de los procesos de mediación internacional para reunificar Libia bajo instituciones civiles y elecciones competitivas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-21-ucrania-vuelve-a-atacar-el-puente-de-crimea-en-menos-de-48-horas-con-mas",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Ucrania vuelve a atacar el puente de Crimea en menos de 48 horas con más de 200 drones y misiles",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles e inutiliza la vía férrea",
+  "event_summary": "En menos de 48 horas Kiev lanzó una nueva ofensiva masiva sobre el enlace de Kerch reportada el 20 de diciembre, cortando el tránsito ferroviario ruso.",
+  "informative_summary": "En menos de 48 horas Kiev lanzó una nueva ofensiva masiva sobre el enlace de Kerch reportada el 20 de diciembre, cortando el tránsito ferroviario ruso.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Ucrania vuelve a atacar el puente de Crimea en menos de 48 horas con más de 200 drones y misiles",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-18T12:39:42Z",
   "published_at": "2026-12-18T12:39:42Z",
-  "updated_at": "2026-12-18T12:39:42Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -171,13 +171,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_a9e10c6b-d27",
+      "event_id": "a9e10c6b-d27d-58af-bca6-1a5ad6adfd0d",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Mundo Internacional, 20minutos Internacional, La Nación Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Ucrania volvió a atacar el puente de Crimea en menos de 48 horas empleando más de 200 drones y misiles, dejando inutilizado el transporte ferroviario tras haber interrumpido previamente la circulación de vehículos, según informan El Mundo Internacional, 20minutos Internacional, La Nación Mundo y Semana Mundo entre el viernes 18 y el domingo 20 de diciembre. La operación representa una de las ofensivas combinadas más intensas dirigidas contra esa infraestructura estratégica.",
+    "Las cuatro cabeceras, procedentes de España, Argentina y Colombia sin dependencia editorial compartida verificada, convergen tanto en el volumen de proyectiles empleado como en el impacto logístico sobre el enlace que une Rusia con la península ocupada. Mientras Semana, La Nación y 20minutos destacan la reiteración del golpe en menos de dos días, El Mundo detalla la parálisis simultánea de los carriles viales y ferroviarios.",
+    "Una lectura realista observa un golpe calculado al centro de gravedad logístico de Rusia en el mar Negro, diseñado para degradar su capacidad de sostener tropas en el sur durante el invierno. Desde la óptica liberal, el recrudecimiento de estos ataques confirma el fracaso de los marcos diplomáticos informales para contener una guerra de desgaste que sigue destruyendo infraestructura crítica en la región."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

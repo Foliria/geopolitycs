@@ -3,9 +3,9 @@
   "slug": "2026-12-21-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-pr",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La justicia libanesa abre causa contra el expresidente Michel Aoun por la explosión del puerto de Beirut en 2020",
+  "event_summary": "Los tribunales emitieron órdenes de arresto y detenciones contra ex altos mandos militares y exministros el 21 de diciembre en un giro histórico del caso.",
+  "informative_summary": "Los tribunales emitieron órdenes de arresto y detenciones contra ex altos mandos militares y exministros el 21 de diciembre en un giro histórico del caso.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T14:59:08Z",
   "published_at": "2026-12-21T14:59:08Z",
-  "updated_at": "2026-12-21T14:59:08Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -135,13 +135,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_e4f5c93a-e71",
+      "event_id": "e4f5c93a-e714-5b9c-8817-ca2988d3f50a",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La justicia de Líbano inició un procedimiento contra el expresidente Michel Aoun y emitió órdenes de arresto contra exministros y antiguos responsables militares —incluida la detención del exjefe del Ejército— en el marco de la investigación por la explosión del puerto de Beirut de 2020, según reportan France 24 Français, RFI Français y Le Monde International el lunes 21 de diciembre.",
+    "Los tres medios franceses publicaron sus despachos en la misma franja horaria, aunque al pertenecer al mismo país y compartir fuentes de agencia en uno de los reportes su independencia editorial requiere verificación adicional. Las crónicas coinciden en la magnitud inédita de las imputaciones contra la cúpula política y castrense que gobernaba Líbano durante la catástrofe.",
+    "En términos realistas, avanzar judicialmente contra figuras ligadas a las antiguas facciones de poder altera los equilibrios internos en Beirut y desafía la impunidad histórica de la élite armada y política libanesa. Desde una lectura liberal, reactivar la rendición de cuentas en un caso de impacto internacional constituye una condición básica para restaurar la legitimidad del Estado libanés ante sus ciudadanos y donantes extranjeros."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

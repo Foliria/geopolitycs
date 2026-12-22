@@ -3,9 +3,9 @@
   "slug": "2026-12-21-un-despliegue-policial-masivo-en-francia-deja-mas-de-600-detenidos-duran",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Un despliegue policial masivo en Francia deja más de 600 detenidos durante unas protestas con menor movilización",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Francia despliega 70.000 policías y detiene a más de 600 personas para contener protestas urbanas",
+  "event_summary": "Un operativo preventivo masivo entre el 18 y el 20 de diciembre frenó una jornada de violencia en Francia pese a una menor asistencia callejera.",
+  "informative_summary": "Un operativo preventivo masivo entre el 18 y el 20 de diciembre frenó una jornada de violencia en Francia pese a una menor asistencia callejera.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Un despliegue policial masivo en Francia deja más de 600 detenidos durante unas protestas con menor movilización",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-18T13:46:14Z",
   "published_at": "2026-12-18T13:46:14Z",
-  "updated_at": "2026-12-18T13:46:14Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -141,13 +141,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_3c1b49f9-8b6",
+      "event_id": "3c1b49f9-8b61-5a89-91ec-0b44b5cb9a3d",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional, elDiario.es Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un despliegue policial masivo de 70.000 agentes en Francia dejó más de 600 detenidos durante una jornada de protestas marcada por una menor movilización en las calles, según informan El Mundo Internacional, La Vanguardia Internacional y elDiario.es Internacional entre el viernes 18 y el domingo 20 de diciembre. El dispositivo buscó impedir el estallido de disturbios urbanos tras varios días de máxima alerta en París.",
+    "Los tres diarios españoles coinciden en el carácter preventivo del operativo, aunque al tratarse de cabeceras del mismo país la independencia entre sus fuentes primarias requiere revisión editorial. El Mundo recoge el temor oficial previo a una \"insurrección\" popular, La Vanguardia precisa el volumen de 70.000 efectivos movilizados y elDiario.es confirma el balance de más de seiscientos arrestos con menor concurrencia que en convocatorias anteriores.",
+    "En clave realista, la capacidad de Francia para contener el desorden interno condiciona su estabilidad fiscal y su margen de liderazgo en la seguridad europea en un momento de fuerte fricción con Rusia. Desde la perspectiva liberal, la tensión entre el derecho a la protesta social y el uso intensivo de detenciones preventivas pone a prueba la cohesión democrática de una de las principales economías de la Unión Europea."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

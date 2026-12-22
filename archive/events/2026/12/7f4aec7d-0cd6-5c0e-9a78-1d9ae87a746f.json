@@ -3,9 +3,9 @@
   "slug": "2026-12-21-ar-anfjar-mrfa-byrwt-mdhkrat-twqyf-ttal-msuwlyn-sabqyn-mn-bynhm-qayd-al",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "انفجار مرفأ بيروت: مذكرات توقيف تطال مسؤولين سابقين من بينهم قائد الجيش السابق جان قهوجي",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Órdenes de arresto en Líbano contra ex altos mandos militares, incluido el exjefe del Ejército, por el puerto de Beirut",
+  "event_summary": "La justicia libanesa detuvo e imputó el 21 de diciembre a nueve antiguos responsables de seguridad por la catástrofe portuaria de 2020.",
+  "informative_summary": "La justicia libanesa detuvo e imputó el 21 de diciembre a nueve antiguos responsables de seguridad por la catástrofe portuaria de 2020.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "انفجار مرفأ بيروت: مذكرات توقيف تطال مسؤولين سابقين من بينهم قائد الجيش السابق جان قهوجي",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T12:25:38Z",
   "published_at": "2026-12-21T12:25:38Z",
-  "updated_at": "2026-12-21T12:25:38Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_7f4aec7d-0cd",
+      "event_id": "7f4aec7d-0cd6-5c0e-9a78-1d9ae87a746f",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La justicia de Líbano emitió órdenes de arresto contra ex altos responsables militares y de seguridad —entre ellos el excomandante del Ejército Jean Kahwaji— en el marco del proceso por la explosión del puerto de Beirut de 2020, que incluyó la detención de nueve antiguos funcionarios, según informan BBC Arabic y France 24 Arabic el lunes 21 de diciembre.",
+    "Los dos servicios en lengua árabe, radicados en Reino Unido y Francia sin vínculos editoriales comunes verificados, coinciden en el giro judicial histórico contra la antigua cúpula militar libanesa. France 24 precisa la implicación directa del exjefe del Ejército en las órdenes de captura, mientras BBC Arabic examina el significado político de que nueve exmandos de seguridad queden bajo custodia.",
+    "Desde la óptica realista, quebrar el blindaje judicial de la antigua cúpula castrense refleja un desplazamiento real en las relaciones de poder internas dentro de Beirut. Bajo una lente liberal, procesar penalmente a ex responsables militares por negligencia masiva envía una señal indispensable de rendición de cuentas hacia la comunidad internacional y los organismos de reconstrucción."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

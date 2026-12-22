@@ -3,9 +3,9 @@
   "slug": "2026-12-21-trump-copia-a-obama-sus-dos-ultimas-urgencias-iran-y-cuba",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump copia a Obama sus dos últimas urgencias: Irán y Cuba",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump intensifica su presión sobre Irán y Cuba mientras China amenaza con represalias y México rechaza una invasión",
+  "event_summary": "Entre el 19 y el 21 de diciembre se multiplicaron las tensiones en torno a una posible acción militar en Cuba, con advertencias de La Habana, Pekín y Ciudad de México.",
+  "informative_summary": "Entre el 19 y el 21 de diciembre se multiplicaron las tensiones en torno a una posible acción militar en Cuba, con advertencias de La Habana, Pekín y Ciudad de México.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump copia a Obama sus dos últimas urgencias: Irán y Cuba",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-19T21:14:40Z",
   "published_at": "2026-12-19T21:14:40Z",
-  "updated_at": "2026-12-19T21:14:40Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -175,13 +175,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_c710f8e2-769",
+      "event_id": "c710f8e2-7690-52a2-93ae-24ff3ed3000c",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ABC Internacional, La Nación Mundo, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La escalada de amenazas de Donald Trump hacia Cuba e Irán provocó entre el sábado 19 y el lunes 21 de diciembre una ola de reacciones internacionales: el presidente cubano prometió \"el infierno en la Tierra\" ante cualquier invasión, China amenazó con represalias por las sanciones estadounidenses contra empresas vinculadas a la isla y la presidenta mexicana Claudia Sheinbaum rechazó una intervención militar, según informan ABC Internacional, La Nación Mundo, Infobae Mundo y El Comercio Mundo. En contraste, el senador republicano Tim Scott aseguró que Trump \"no tiene interés en invadir Cuba\".",
+    "Los cuatro medios —publicados en España, Argentina y Perú sin vínculos editoriales comunes verificados— muestran el entrecruzamiento entre la agenda de seguridad en Oriente Medio y el Caribe. ABC analiza el paralelismo histórico con las prioridades finales de Barack Obama, mientras los diarios sudamericanos documentan las respuestas inmediatas de La Habana, Pekín y Ciudad de México ante el temor de un desembarco.",
+    "Una lente realista ve en la presión sobre Cuba un intento estadounidense de eliminar un punto de apoyo chino y ruso en su perímetro cercano, replicando la estrategia de coerción extrema que aplica en Irán. Desde el ángulo liberal, el rechazo de México y los contrapesos en el propio Senado estadounidense demuestran que el respeto al principio de no intervención y los límites institucionales siguen frenando una escalada militar unilateral en el continente."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, impacto humanitario transfronterizo. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

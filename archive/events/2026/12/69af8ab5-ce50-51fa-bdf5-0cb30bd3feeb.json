@@ -3,9 +3,9 @@
   "slug": "2026-12-21-trump-sued-over-renaming-lake-ontario-lake-america-in-a-fit-of-pique",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Gobiernos locales de Nueva York demandan a Trump por rebautizar el lago Ontario como \"Lago América\"",
+  "event_summary": "Autoridades del norte neoyorquino llevaron a tribunales el 20 de diciembre la orden presidencial que cambió el nombre del lago fronterizo compartido con Canadá.",
+  "informative_summary": "Autoridades del norte neoyorquino llevaron a tribunales el 20 de diciembre la orden presidencial que cambió el nombre del lago fronterizo compartido con Canadá.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T17:26:14Z",
   "published_at": "2026-12-20T17:26:14Z",
-  "updated_at": "2026-12-20T17:26:14Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -137,13 +137,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_69af8ab5-ce5",
+      "event_id": "69af8ab5-ce50-51fa-bdf5-0cb30bd3feeb",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, CBC World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Gobiernos locales del norte del estado de Nueva York presentaron una demanda contra Donald Trump por la orden ejecutiva que rebautizó el lago Ontario como \"Lago América\", según reportan Associated Press World, CBC World y The Guardian World el domingo 20 de diciembre. El cambio de denominación unilateral afecta a una de las mayores masas de agua compartidas en la frontera entre Estados Unidos y Canadá.",
+    "Los tres medios anglosajones, radicados en Estados Unidos, Canadá y Reino Unido sin vínculos editoriales comunes verificados, coinciden en el origen del litigio judicial impulsado desde Rochester y el condado de Monroe. Mientras AP y CBC documentan la acción legal de las autoridades municipales y del condado, The Guardian destaca el tono de represalia política que rodeó la decisión presidencial.",
+    "Desde un enfoque realista, la disputa nominal prolonga la fricción simbólica y territorial con la que Washington presiona a Ottawa en plena redefinición comercial norteamericana. En clave liberal, el recurso a los tribunales muestra cómo las instituciones subnacionales y el derecho interno actúan como freno frente a decisiones ejecutivas unilaterales que alteran convenciones compartidas entre vecinos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

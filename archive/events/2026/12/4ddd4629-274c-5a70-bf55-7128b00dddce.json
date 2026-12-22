@@ -3,9 +3,9 @@
   "slug": "2026-12-21-haftar-deja-a-su-hijo-sadam-al-frente-del-ejercito-del-este-de-libia-y-c",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Jalifa Haftar cede a su hijo Sadam el mando militar en el este de Libia y sella la sucesión dinástica",
+  "event_summary": "El traspaso de poder confirmado el 21 de diciembre asegura la continuidad familiar al frente del Ejército oriental libio.",
+  "informative_summary": "El traspaso de poder confirmado el 21 de diciembre asegura la continuidad familiar al frente del Ejército oriental libio.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Haftar deja a su hijo Sadam al frente del Ejército del este de Libia y confirma la sucesión dinástica",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T14:13:13Z",
   "published_at": "2026-12-21T14:13:13Z",
-  "updated_at": "2026-12-21T14:13:13Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "africa",
   "region_label": "África",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_4ddd4629-274",
+      "event_id": "4ddd4629-274c-5a70-bf55-7128b00dddce",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El mariscal Jalifa Haftar cedió el lunes 21 de diciembre a su hijo Sadam el mando del Ejército del este de Libia, confirmando una sucesión dinástica al frente del principal aparato armado de esa región, según reportan Europa Press Internacional y La Vanguardia Internacional.",
+    "Las dos cabeceras españolas coinciden en el carácter hereditario del relevo en Bengasi, aunque al pertenecer al mismo país su independencia editorial requiere revisión adicional. Europa Press subraya la consolidación de la sucesión militar dinástica, mientras La Vanguardia interpreta el movimiento como una abdicación política de facto hacia la nueva jefatura libia.",
+    "En términos realistas, la continuidad familiar preserva la cadena de mando sobre un enclave estratégico rico en hidrocarburos y garantiza estabilidad predecible para las potencias extranjeras que respaldan al bando oriental. Desde una lectura liberal, la consolidación de un poder hereditario frustra las expectativas de reunificación institucional y dificulta una transición democrática supervisada por Naciones Unidas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

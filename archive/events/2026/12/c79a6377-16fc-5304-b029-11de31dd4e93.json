@@ -3,9 +3,9 @@
   "slug": "2026-12-21-eisenkot-insiste-a-la-junta-de-paz-que-hamas-no-puede-ser-soberano-de-ga",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Eisenkot insiste a la Junta de Paz que Hamás no puede ser soberano de Gaza y pide decisiones inmediatas",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Eisenkot exige a la Junta de Paz que Hamás no gobierne Gaza mientras dos bebés mueren por hipotermia",
+  "event_summary": "El primer ministro israelí reclamó decisiones inmediatas el 21 de diciembre en medio del agravamiento humanitario invernal en la Franja de Gaza.",
+  "informative_summary": "El primer ministro israelí reclamó decisiones inmediatas el 21 de diciembre en medio del agravamiento humanitario invernal en la Franja de Gaza.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Eisenkot insiste a la Junta de Paz que Hamás no puede ser soberano de Gaza y pide decisiones inmediatas",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T12:14:59Z",
   "published_at": "2026-12-21T12:14:59Z",
-  "updated_at": "2026-12-21T12:14:59Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -173,13 +173,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_c79a6377-16f",
+      "event_id": "c79a6377-16fc-5304-b029-11de31dd4e93",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS América, EL PAÍS Internacional, El Mundo Internacional, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. La dimensión humanitaria o sanitaria puede exigir coordinación transfronteriza y afectar la estabilidad regional; el texto disponible no permite atribuir resultados sin datos sobre la respuesta y los actores involucrados. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro de Israel, Gadi Eisenkot, insistió el lunes 21 de diciembre ante la Junta de Paz en que Hamás no puede ejercer soberanía sobre Gaza y pidió decisiones inmediatas, en la misma jornada en que otros dos bebés palestinos murieron por hipotermia en el enclave —sumando cinco en el último mes—, según informan Europa Press Internacional, EL PAÍS y El Mundo Internacional.",
+    "Los tres medios españoles abordan las dos caras simultáneas del drama de Gaza, aunque al proceder del mismo país su independencia de origen requiere revisión editorial. Europa Press recoge la exigencia política y de seguridad planteada por Eisenkot a los mediadores internacionales, mientras EL PAÍS y El Mundo documentan la emergencia mortal provocada por el frío extremo y la falta de refugios adecuados.",
+    "Una lectura realista evidencia que el nuevo Ejecutivo israelí no cederá el control de seguridad en Gaza mientras Hamás conserve capacidad de mando o armamento, priorizando la eliminación de amenazas estratégicas. Desde una perspectiva liberal, las muertes evitables de menores por hipotermia subrayan el fracaso colectivo para garantizar corredores humanitarios y refugio digno en pleno invierno."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con impacto humanitario transfronterizo. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-21-el-canciller-frances-hace-una-visita-simbolica-a-gaza-la-primera-de-un-m",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El canciller francés hace una visita \"simbólica\" a Gaza, la primera de un ministro de Exteriores en tres años",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El canciller francés Jean-Noël Barrot realiza una histórica visita a Gaza, la primera en tres años de guerra",
+  "event_summary": "El jefe de la diplomacia francesa entró brevemente en la Franja el 21 de diciembre en un gesto sin precedentes desde el inicio del conflicto mientras París y Jerusalén recompone lazos.",
+  "informative_summary": "El jefe de la diplomacia francesa entró brevemente en la Franja el 21 de diciembre en un gesto sin precedentes desde el inicio del conflicto mientras París y Jerusalén recompone lazos.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El canciller francés hace una visita \"simbólica\" a Gaza, la primera de un ministro de Exteriores en tres años",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T02:41:36Z",
   "published_at": "2026-12-21T02:41:36Z",
-  "updated_at": "2026-12-21T02:41:36Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -235,13 +235,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_84a6ba47-616",
+      "event_id": "84a6ba47-616e-56e2-b3da-fcf829f904c9",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, Infobae América, RFI Español, El Mundo Internacional, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El ministro de Exteriores de Francia, Jean-Noël Barrot, realizó el lunes 21 de diciembre una breve y simbólica visita a la Franja de Gaza, convirtiéndose en el primer canciller extranjero en ingresar al enclave desde el inicio de la guerra hace tres años, según informan France 24 Español, RFI Español, El Mundo Internacional, Infobae y El Comercio Mundo. La gestión busca recomponer la interlocución entre París y el nuevo Gobierno israelí pese a mantener desacuerdos de fondo sobre Gaza.",
+    "Las publicaciones —radicadas en Francia, España, Argentina y Perú sin dependencia editorial compartida verificada— coinciden en el carácter inédito de la entrada de un jefe diplomático europeo tras el 7 de octubre. Mientras El Mundo e Infobae subrayan la brevedad y el simbolismo del ingreso, France 24 y El Comercio destacan el equilibrio diplomático entre Francia y el nuevo primer ministro israelí Gadi Eisenkot.",
+    "Desde la óptica realista, París busca recuperar influencia propia en Oriente Medio y disputar centralidad diplomática frente a Washington aprovechando el cambio de liderazgo en Israel. En clave liberal, la presencia física de un canciller europeo en Gaza refuerza la exigencia de acceso humanitario, supervisión internacional y una salida política multilateral para el enclave."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

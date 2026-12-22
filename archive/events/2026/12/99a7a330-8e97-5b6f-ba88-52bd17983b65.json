@@ -3,9 +3,9 @@
   "slug": "2026-12-21-iran-paraliza-las-actividades-gubernamentales-por-un-dia-para-ahorrar-ga",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Irán paraliza la actividad estatal durante un día para ahorrar gas en medio de una severa crisis energética",
+  "event_summary": "Teherán ordenó cerrar organismos públicos el martes 22 de diciembre ante el frío y el déficit energético agravado por la confrontación con Estados Unidos.",
+  "informative_summary": "Teherán ordenó cerrar organismos públicos el martes 22 de diciembre ante el frío y el déficit energético agravado por la confrontación con Estados Unidos.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Irán paraliza las actividades gubernamentales por un día para ahorrar gas en medio de la severa crisis energética",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-18T16:35:31Z",
   "published_at": "2026-12-18T16:35:31Z",
-  "updated_at": "2026-12-18T16:35:31Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -115,13 +115,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_99a7a330-8e9",
+      "event_id": "99a7a330-8e97-5b6f-ba88-52bd17983b65",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Irán ordenó paralizar durante una jornada sus actividades gubernamentales y cerrar organismos públicos para ahorrar gas en medio de una severa crisis energética agravada por las bajas temperaturas y el desgaste del conflicto con Estados Unidos, según informan Infobae Mundo y El Comercio Mundo el domingo 20 de diciembre.",
+    "Los dos diarios sudamericanos, radicados en Argentina y Perú sin vínculos editoriales comunes verificados, coinciden en el alcance de la medida anunciada por la televisión estatal iraní. Infobae añade el contexto de los días previos, en los que el régimen ya había exigido a la población racionar el consumo doméstico de gas frente a la escasez invernal.",
+    "Para la perspectiva realista, el racionamiento energético revela la vulnerabilidad material de Teherán bajo la presión sostenida de sanciones y ataques, limitando su capacidad para proyectar fuerza militar prolongada. Desde el enfoque liberal, la parálisis recurrente de los servicios públicos deteriora el contrato social interno y afecta directamente los flujos energéticos y la estabilidad económica en Oriente Medio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

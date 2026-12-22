@@ -3,9 +3,9 @@
   "slug": "2026-12-21-russia-and-ukraine-begin-second-day-of-major-pow-exchange",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Russia and Ukraine Begin Second Day of Major POW Exchange",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia y Ucrania completan el segundo día de un gran canje de prisioneros pese a los límites diplomáticos de EE. UU.",
+  "event_summary": "Las entregas bilaterales continuaron el 16 de diciembre mientras enviados estadounidenses constataban la dificultad de avanzar hacia una negociación más amplia.",
+  "informative_summary": "Las entregas bilaterales continuaron el 16 de diciembre mientras enviados estadounidenses constataban la dificultad de avanzar hacia una negociación más amplia.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Russia and Ukraine Begin Second Day of Major POW Exchange",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-16T09:55:16Z",
   "published_at": "2026-12-16T09:55:16Z",
-  "updated_at": "2026-12-16T09:55:16Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_bad07bce-e85",
+      "event_id": "bad07bce-e858-5dd1-9f6d-cb92f8d4d503",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, The Moscow Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia y Ucrania iniciaron el miércoles 16 de diciembre el segundo día consecutivo de un importante intercambio de prisioneros de guerra, mientras enviados especiales de Estados Unidos —Jared Kushner y Steve Witkoff— afrontaban los límites de la diplomacia en torno a un posible acuerdo de paz, según informan The Moscow Times y AFP Internacional.",
+    "Las dos publicaciones, radicadas en Países Bajos y Francia sin dependencia editorial compartida verificada, exponen la distancia entre la cooperación humanitaria puntual y el bloqueo político de fondo. The Moscow Times confirma la continuidad operativa del canje iniciado la víspera, en tanto que AFP recoge las dificultades encontradas por los emisarios de Washington para traducir esos gestos en negociaciones sustantivas.",
+    "En perspectiva realista, ambos ejércitos aceptan intercambiar prisioneros porque recuperan personal sin ceder posiciones territoriales ni ventajas militares estratégicas. Desde el ángulo liberal, el éxito de una operación logística tan compleja bajo los convenios de Ginebra demuestra que todavía existen canales verificables de diálogo que podrían servir de base si maduran las condiciones políticas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

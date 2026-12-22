@@ -3,9 +3,9 @@
   "slug": "2026-12-21-fa-prwndh-apstyn-chra-jmhwrykhwahan-kngrh-dr-brabr-tramp-aystadnd",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "پرونده اپستین؛ چرا جمهوری‌خواهان کنگره در برابر ترامپ ایستادند؟",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Congreso de Estados Unidos anula formalmente el veto de Trump sobre el caso Epstein",
+  "event_summary": "Legisladores republicanos rompieron filas con la Casa Blanca entre el 18 y el 19 de diciembre para desbloquear la resolución parlamentaria sobre el expediente judicial.",
+  "informative_summary": "Legisladores republicanos rompieron filas con la Casa Blanca entre el 18 y el 19 de diciembre para desbloquear la resolución parlamentaria sobre el expediente judicial.",
   "original_language": "fa",
   "route_to_global": true,
   "original_headline": "پرونده اپستین؛ چرا جمهوری‌خواهان کنگره در برابر ترامپ ایستادند؟",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-18T14:50:14Z",
   "published_at": "2026-12-18T14:50:14Z",
-  "updated_at": "2026-12-18T14:50:14Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_fd106cd0-361",
+      "event_id": "fd106cd0-361e-5b2a-87c0-ee6d18269eba",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Persian, RFI Persian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Congreso de Estados Unidos anuló formalmente el veto de Donald Trump sobre el caso Epstein luego de que un grupo de legisladores republicanos se enfrentara al presidente, según informan RFI Persian y BBC Persian entre el viernes 18 y el sábado 19 de diciembre. La votación representa un revés institucional significativo para el liderazgo ejecutivo de la Casa Blanca.",
+    "Los dos servicios en lengua persa, radicados en Francia y Reino Unido sin dependencia editorial compartida verificada, coinciden en el desafío parlamentario sufrido por Trump dentro de su propio partido. RFI Persian subraya la anulación formal del veto presidencial, mientras BBC Persian analiza los motivos políticos que llevaron a los republicanos del Capitolio a distanciarse del mandatario.",
+    "Desde la óptica realista, la pérdida de disciplina partidaria en el Congreso debilita la capacidad negociadora del presidente estadounidense antes de la llegada de la mayoría demócrata en enero. Bajo una lente liberal, el uso efectivo de la anulación de veto reafirma la vigencia del sistema de pesos y contrapesos constitucionales frente a la concentración de poder ejecutivo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

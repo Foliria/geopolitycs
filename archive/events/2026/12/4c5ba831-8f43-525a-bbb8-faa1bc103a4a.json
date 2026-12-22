@@ -3,9 +3,9 @@
   "slug": "2026-12-21-7-killed-over-80-injured-in-fresh-clashes-in-bangladesh-amid-hasinas-pla",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Siete muertos y más de 80 heridos en nuevos choques en Bangladés ante el regreso previsto de Sheikh Hasina",
+  "event_summary": "Enfrentamientos entre fuerzas de seguridad y simpatizantes de la exmandataria dejaron decenas de bajas entre el 19 y el 20 de diciembre en plena crisis política.",
+  "informative_summary": "Enfrentamientos entre fuerzas de seguridad y simpatizantes de la exmandataria dejaron decenas de bajas entre el 19 y el 20 de diciembre en plena crisis política.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-19T21:10:43Z",
   "published_at": "2026-12-19T21:10:43Z",
-  "updated_at": "2026-12-19T21:10:43Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_4c5ba831-8f4",
+      "event_id": "4c5ba831-8f43-525a-bbb8-faa1bc103a4a",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Siete personas murieron y más de 80 resultaron heridas en nuevos enfrentamientos entre las fuerzas de seguridad de Bangladés y simpatizantes de la ex primera ministra Sheikh Hasina, en medio de la tensión desatada por su regreso planeado al país, según informan The Hindu International y Associated Press World entre el sábado 19 y el domingo 20 de diciembre.",
+    "Las dos publicaciones, radicadas en India y Estados Unidos sin vínculos editoriales comunes verificados, coinciden en el saldo de siete víctimas mortales y en la gravedad de los choques callejeros. The Hindu pone el foco en los más de ochenta heridos y en el clima de incertidumbre por el retorno de Hasina, mientras Associated Press destaca la confrontación directa entre la policía y las bases leales a la exdirigente.",
+    "Desde la lógica realista, la inestabilidad de Bangladés incide de forma directa en los equilibrios de seguridad de India —vecino inmediato y actor clave en el golfo de Bengala— frente a la influencia creciente de China en el sur de Asia. En clave liberal, la violencia política en torno a la transición de Daca pone a prueba el respeto a los derechos de manifestación y la viabilidad de un proceso electoral inclusivo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

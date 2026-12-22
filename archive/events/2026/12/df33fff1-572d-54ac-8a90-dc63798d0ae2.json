@@ -3,9 +3,9 @@
   "slug": "2026-12-21-detuvieron-a-dos-adolescentes-en-paris-por-planear-un-atentado-contra-el",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Detuvieron a dos adolescentes en París por planear un atentado contra el partido de izquierda de Mélenchon",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Detienen en París a dos adolescentes sospechosos de planear un atentado contra La Francia Insumisa",
+  "event_summary": "La Fiscalía antiterrorista francesa abrió una investigación entre el 20 y el 21 de diciembre por el presunto plan contra políticos del partido de izquierda.",
+  "informative_summary": "La Fiscalía antiterrorista francesa abrió una investigación entre el 20 y el 21 de diciembre por el presunto plan contra políticos del partido de izquierda.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Detuvieron a dos adolescentes en París por planear un atentado contra el partido de izquierda de Mélenchon",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T17:40:31Z",
   "published_at": "2026-12-20T17:40:31Z",
-  "updated_at": "2026-12-20T17:40:31Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_df33fff1-572",
+      "event_id": "df33fff1-572d-54ac-8a90-dc63798d0ae2",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de EL PAÍS Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Fiscalía antiterrorista de Francia investigó y detuvo a dos adolescentes en París acusados de planear un atentado contra dirigentes políticos del partido de izquierda La Francia Insumisa, liderado por Jean-Luc Mélenchon, según informan La Nación Mundo y EL PAÍS Internacional entre el domingo 20 y el lunes 21 de diciembre.",
+    "Las dos cabeceras, radicadas en Argentina y España sin vínculos editoriales comunes verificados, coinciden en el perfil juvenil de los sospechosos y en la intervención de la justicia antiterrorista francesa. El caso refleja la creciente radicalización política y digital que afecta a sectores cada vez más jóvenes en Europa occidental.",
+    "Desde la óptica realista, la violencia política interna erosiona la cohesión social de Francia en un periodo en que el país necesita estabilidad doméstica para sostener su liderazgo de seguridad en Europa. En clave liberal, desarticular complots contra partidos de oposición constituye una defensa elemental del pluralismo democrático y de la seguridad de la representación parlamentaria."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

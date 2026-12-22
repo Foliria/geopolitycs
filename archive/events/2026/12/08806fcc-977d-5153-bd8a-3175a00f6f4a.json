@@ -3,9 +3,9 @@
   "slug": "2026-12-21-explosion-dune-usine-en-serbie-une-equipe-dexperts-europeens-sur-place-p",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Explosion d'une usine en Serbie: une équipe d'experts européens sur place pour aider sur l'enquête",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Expertos europeos llegan a Serbia para asistir en la investigación por las explosiones en una fábrica",
+  "event_summary": "La Unión Europea desplegó un equipo técnico el 21 de diciembre con el fin de aportar transparencia y confianza judicial en torno al siniestro fabril.",
+  "informative_summary": "La Unión Europea desplegó un equipo técnico el 21 de diciembre con el fin de aportar transparencia y confianza judicial en torno al siniestro fabril.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Explosion d'une usine en Serbie: une équipe d'experts européens sur place pour aider sur l'enquête",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T16:29:48Z",
   "published_at": "2026-12-21T16:29:48Z",
-  "updated_at": "2026-12-21T16:29:48Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_08806fcc-977",
+      "event_id": "08806fcc-977d-5153-bd8a-3175a00f6f4a",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un equipo de expertos europeos se encuentra en Serbia para colaborar en la investigación sobre las explosiones en una fábrica local, con el objetivo de reforzar la confianza ciudadana en la justicia y en la cooperación con la Unión Europea, según informan France 24 Français y RFI Français el lunes 21 de diciembre.",
+    "Los dos medios franceses coinciden en la presencia de la misión técnica comunitaria en Belgrado, aunque al tratarse de cabeceras del mismo país su independencia de origen requiere revisión adicional. France 24 destaca el propósito institucional de restaurar la credibilidad judicial en plena tensión con Rusia, mientras RFI subraya el papel operativo del grupo de especialistas enviado desde Europa.",
+    "Desde el enfoque realista, la entrada de peritos comunitarios permite a Bruselas disputar la influencia política y narrativa sobre Serbia frente a los intereses de Moscú en los Balcanes. En clave liberal, la asistencia forense multilateral fortalece el Estado de derecho y acerca las investigaciones nacionales a estándares europeos de rendición de cuentas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-21-ru-khochu-zhit-33-rossiyskikh-voennykh-sdalis-v-plen-ukraine-povtorno",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "\"Хочу жить\": 33 российских военных сдались в плен Украине повторно",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Proyecto \"Quiero vivir\": 33 militares rusos se rindieron por segunda vez a Ucrania tras ser reenviados al frente",
+  "event_summary": "Datos divulgados el 21 de diciembre indican que decenas de soldados liberados en canjes previos volvieron a entregarse al ser desplegados nuevamente en combate.",
+  "informative_summary": "Datos divulgados el 21 de diciembre indican que decenas de soldados liberados en canjes previos volvieron a entregarse al ser desplegados nuevamente en combate.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "\"Хочу жить\": 33 российских военных сдались в плен Украине повторно",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T16:45:40Z",
   "published_at": "2026-12-21T16:45:40Z",
-  "updated_at": "2026-12-21T16:45:40Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_b00d9bb8-50a",
+      "event_id": "b00d9bb8-50a8-59bc-97b0-8c605109f7d6",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Treinta y tres militares rusos que ya habían sido capturados y liberados previamente en intercambios de prisioneros volvieron a rendirse ante las fuerzas ucranianas tras ser enviados de nuevo al frente, según datos del proyecto \"Quiero vivir\" recogidos el lunes 21 de diciembre por Meduza Russian y DW Russian.",
+    "Los dos medios independientes en lengua rusa, radicados en Letonia y Alemania sin dependencia editorial compartida verificada, coinciden en la cifra y en el patrón de reincidencia documentado en territorio ucraniano. Meduza subraya que los treinta y tres combatientes fueron reincorporados al campo de batalla pese a haber recuperado su libertad en canjes anteriores, confirmando el desgaste de personal en las filas rusas.",
+    "Desde la óptica realista, este fenómeno expone la escasez crítica de reservas humanas que obliga al mando ruso a reciclar tropas desmoralizadas para sostener el ritmo de la ofensiva. Una lectura liberal resalta el valor humanitario de los mecanismos de rendición segura y cuestiona cómo la reincorporación forzosa de ex prisioneros tensiona el espíritu protector de los acuerdos internacionales de canje."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

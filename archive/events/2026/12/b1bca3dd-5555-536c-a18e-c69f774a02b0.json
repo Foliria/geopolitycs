@@ -3,9 +3,9 @@
   "slug": "2026-12-21-israel-proteste-gegen-regierung-von-eisenkot-in-tel-aviv",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Protestas violentas en Tel Aviv contra el Gobierno de Eisenkot mientras Netanyahu exige su caída",
+  "event_summary": "La oposición derechista movilizó sus bases el 20 de diciembre en medio de disturbios callejeros que ponen a prueba al nuevo Ejecutivo israelí.",
+  "informative_summary": "La oposición derechista movilizó sus bases el 20 de diciembre en medio de disturbios callejeros que ponen a prueba al nuevo Ejecutivo israelí.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-18T13:45:53Z",
   "published_at": "2026-12-18T13:45:53Z",
-  "updated_at": "2026-12-18T13:45:53Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_b1bca3dd-555",
+      "event_id": "b1bca3dd-5555-536c-a18e-c69f774a02b0",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Violentas protestas sacudieron Tel Aviv el domingo 20 de diciembre en rechazo al Gobierno de Gadi Eisenkot, en una jornada en la que el ex primer ministro Benjamín Netanyahu exigió abiertamente la caída del nuevo Ejecutivo, según informan DW Deutsch y Tagesschau Ausland.",
+    "Los dos medios públicos alemanes coinciden en la escalada de tensión en las calles israelíes, aunque al tratarse de cabeceras del mismo país su independencia de origen requiere revisión adicional. DW Deutsch resalta el llamado directo de Netanyahu a derrocar al Gobierno recién formado, mientras Tagesschau documenta cómo el bloque opositor moviliza a sus seguidores tras los recientes disturbios.",
+    "Desde la lógica realista, la ofensiva interna liderada por Netanyahu busca impedir que Eisenkot consolide su autoridad y reoriente la doctrina de seguridad y alianzas de Israel. En clave liberal, los enfrentamientos callejeros contra un gabinete electo por la Knéset evidencian la profunda erosión de los consensos democráticos en Israel y dificultan cualquier iniciativa estable de paz regional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

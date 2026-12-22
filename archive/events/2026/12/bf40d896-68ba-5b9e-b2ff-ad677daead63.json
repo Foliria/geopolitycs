@@ -3,9 +3,9 @@
   "slug": "2026-12-21-zh-8d0c8458ae",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "防火墙开了扇窗？中国近千所高校推“官方翻墙”通道",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cerca de mil universidades chinas abren accesos \"oficiales\" para consultar Google Scholar y Wikipedia",
+  "event_summary": "Casi un millar de centros académicos en China habilitaron pasarelas con identidad verificada para acceder a portales científicos extranjeros el 20 de diciembre, abriendo una rendija controlada en el cortafuegos.",
+  "informative_summary": "Casi un millar de centros académicos en China habilitaron pasarelas con identidad verificada para acceder a portales científicos extranjeros el 20 de diciembre, abriendo una rendija controlada en el cortafuegos.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "防火墙开了扇窗？中国近千所高校推“官方翻墙”通道",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T10:20:00Z",
   "published_at": "2026-12-20T10:20:00Z",
-  "updated_at": "2026-12-20T10:20:00Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_bf40d896-68b",
+      "event_id": "bf40d896-68ba-5b9e-b2ff-ad677daead63",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Casi mil universidades en China han habilitado canales institucionales que permiten a profesores y estudiantes acceder mediante registro nominal a plataformas bloqueadas como Google Scholar y Wikipedia, según informan DW Chinese y RFI Chinese el domingo 20 de diciembre. La medida introduce una excepción técnica supervisada por las autoridades educativas dentro del estricto ecosistema digital chino.",
+    "Las dos redacciones en lengua china, radicadas en Alemania y Francia sin dependencia editorial compartida verificada, coinciden en el carácter regulado de la apertura. Mientras DW Chinese se pregunta si el mecanismo supone una pequeña ventana en el gran cortafuegos estatal, RFI Chinese precisa que la consulta exige autenticación con nombre real y se circunscribe a fines académicos.",
+    "Desde una óptica realista, Pekín evita quedar rezagado en la carrera científica y de inteligencia artificial sin renunciar al control de la información: abre el flujo técnico necesario para competir con Estados Unidos, pero mantiene la vigilancia sobre quién consulta cada contenido. Una lectura liberal, en cambio, advierte que incluso un acceso académico filtrado alimenta la interdependencia global del conocimiento y dificulta el aislamiento total de la comunidad científica china esta semana."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-21-agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreeme",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Agreed, Not Settled: Decoding the India-US Interim Bilateral Trade Agreement",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Acordado, pero no cerrado: las claves del pacto comercial interino entre India y Estados Unidos",
+  "event_summary": "Análisis divulgados entre el 16 y el 17 de diciembre evalúan el alcance del acuerdo bilateral interino que reduce la fricción tarifaria entre Washington y Nueva Delhi.",
+  "informative_summary": "Análisis divulgados entre el 16 y el 17 de diciembre evalúan el alcance del acuerdo bilateral interino que reduce la fricción tarifaria entre Washington y Nueva Delhi.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Agreed, Not Settled: Decoding the India-US Interim Bilateral Trade Agreement",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-16T10:25:00Z",
   "published_at": "2026-12-16T10:25:00Z",
-  "updated_at": "2026-12-16T10:25:00Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_f7646431-6d5",
+      "event_id": "f7646431-6d50-5366-a06c-c22ac589c50b",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, The Diplomat se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El acuerdo comercial bilateral interino alcanzado entre India y Estados Unidos apuesta por el diálogo pragmático en lugar de la confrontación arancelaria, aunque persisten asuntos estructurales sin resolver antes de un pacto definitivo, según analizan The Diplomat y AFP Internacional entre el miércoles 16 y el jueves 17 de diciembre.",
+    "Las dos publicaciones, radicadas en Estados Unidos y Francia sin dependencia editorial compartida verificada, coinciden en describir el convenio como una tregua diplomática constructiva pero incompleta. AFP resalta el giro hacia una nueva \"gramática diplomática\" privilegiando la negociación sobre el choque público, mientras The Diplomat desglosa las brechas regulatorias que siguen pendientes entre ambas capitales.",
+    "En términos realistas, Washington y Nueva Delhi protegen su convergencia estratégica en el Indo-Pacífico evitando que las disputas comerciales debiliten su contrapeso conjunto frente a China. Desde una perspectiva liberal, institucionalizar un acuerdo interino reduce la incertidumbre para el comercio global y mantiene abiertas reglas compartidas de negociación frente a la tentación proteccionista."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

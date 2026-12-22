@@ -3,9 +3,9 @@
   "slug": "2026-12-21-o-que-a-reforma-em-casas-de-kim-jong-un-revela-sobre-a-coreia-do-norte",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Qué revelan las reformas en las residencias de Kim Jong-un sobre el poder y la seguridad en Corea del Norte",
+  "event_summary": "Un análisis divulgado el 21 de diciembre examina los cambios en las propiedades del líder norcoreano como indicador de prioridades de seguridad del régimen.",
+  "informative_summary": "Un análisis divulgado el 21 de diciembre examina los cambios en las propiedades del líder norcoreano como indicador de prioridades de seguridad del régimen.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T15:46:38Z",
   "published_at": "2026-12-21T15:46:38Z",
-  "updated_at": "2026-12-21T15:46:38Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_6fb049d4-15c",
+      "event_id": "6fb049d4-15c9-5920-b085-498c7d304f4a",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las reformas estructurales detectadas en diversas residencias asociadas al líder norcoreano Kim Jong-un arrojan pistas relevantes sobre las prioridades de seguridad interna y la estabilidad del régimen en Pionyang, según reportan BBC News Brasil y G1 Mundo el lunes 21 de diciembre.",
+    "Las dos redacciones vinculadas a Brasil publicaron el análisis con apenas media hora de diferencia, aunque la presencia de un enlace de agencia compartida exige cautela respecto a la independencia absoluta entre sus fuentes. Ambas cabeceras coinciden en utilizar la evolución de la infraestructura presidencial como ventana indirecta para leer el hermetismo político norcoreano.",
+    "Bajo una mirada realista, el blindaje y modernización de los complejos de mando confirman la obsesión del régimen por la supervivencia dinástica y la disuasión frente a eventuales ataques de precisión en la península coreana. Desde una perspectiva liberal, la necesidad de recurrir a indicios satelitales y arquitectónicos evidencia la opacidad total de un Estado cerrado a cualquier escrutinio o verificación internacional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

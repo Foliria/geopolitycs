@@ -3,9 +3,9 @@
   "slug": "2026-12-21-ru-serbiya-provedet-mezhdunarodnoe-rassledovanie-vzryvov-na-zavode-v-ba",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Serbia abrirá una investigación internacional por las explosiones en Barich mientras EE. UU. señala al GRU ruso",
+  "event_summary": "Belgrado anunció pesquisas externas entre el 20 y el 21 de diciembre tras informes que vinculan a la inteligencia militar rusa con el siniestro fabril; Moscú lo niega.",
+  "informative_summary": "Belgrado anunció pesquisas externas entre el 20 y el 21 de diciembre tras informes que vinculan a la inteligencia militar rusa con el siniestro fabril; Moscú lo niega.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T01:59:23Z",
   "published_at": "2026-12-20T01:59:23Z",
-  "updated_at": "2026-12-20T01:59:23Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -139,13 +139,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_d468d581-b78",
+      "event_id": "d468d581-b789-581a-b741-205dd31a182c",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Serbia anunció que llevará a cabo una investigación internacional sobre las explosiones registradas en la fábrica de Barich, después de que informes de inteligencia de Estados Unidos citados por The New York Times señalaran un posible \"rastro ruso\" vinculado al GRU, una acusación que Moscú rechazó calificándola de \"ataque informativo\", según reportan BBC Russian, Meduza Russian y DW Russian entre el domingo 20 y el lunes 21 de diciembre.",
+    "Las tres publicaciones —radicadas en Reino Unido, Letonia y Alemania sin vínculos editoriales comunes verificados— siguen la evolución de un caso que tensiona la tradicional neutralidad serbia. BBC Russian recoge la apertura de la pesquisa internacional en Belgrado, mientras DW Russian y Meduza contrastan las sospechas de los servicios estadounidenses sobre la inteligencia militar rusa con el desmentido airado del Kremlin.",
+    "La lente realista interpreta el presunto sabotaje en una planta de defensa europea como un mensaje coercitivo de Moscú hacia países que suministran municiones directa o indirectamente a Ucrania. Desde una perspectiva liberal, que Serbia acepte peritajes internacionales independientes representa un paso clave hacia la transparencia y acerca a Belgrado a los estándares de verificación europeos frente a la desinformación estatal."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

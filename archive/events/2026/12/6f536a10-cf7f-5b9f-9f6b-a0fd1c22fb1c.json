@@ -3,9 +3,9 @@
   "slug": "2026-12-21-cientos-de-manifestantes-pro-netanyahu-acorralan-al-presidente-del-parla",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cientos de manifestantes pro Netanyahu acorralan al presidente del Parlamento israelí - EFE - Agencia de noticias",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cientos de manifestantes pro Netanyahu acorralan al presidente del Parlamento israelí en medio de la tensión política",
+  "event_summary": "Seguidores del ex primer ministro rodearon entre el 19 y el 20 de diciembre al titular de la Knéset, reflejando el rechazo derechista al relevo de poder.",
+  "informative_summary": "Seguidores del ex primer ministro rodearon entre el 19 y el 20 de diciembre al titular de la Knéset, reflejando el rechazo derechista al relevo de poder.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Cientos de manifestantes pro Netanyahu acorralan al presidente del Parlamento israelí - EFE - Agencia de noticias",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-19T21:02:39Z",
   "published_at": "2026-12-19T21:02:39Z",
-  "updated_at": "2026-12-19T21:02:39Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_6f536a10-cf7",
+      "event_id": "6f536a10-cf7f-5b9f-9f6b-a0fd1c22fb1c",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Agencia EFE, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Cientos de manifestantes partidarios de Benjamín Netanyahu acorralaron al presidente del Parlamento israelí, Matan Kahane, entre el sábado 19 y el domingo 20 de diciembre, según reportan Agencia EFE y El Comercio Mundo. El incidente ilustra la intensidad de la movilización opositora contra las nuevas autoridades surgidas tras la salida de Netanyahu del poder.",
+    "Los dos medios, radicados en España y Perú sin dependencia editorial compartida verificada, coinciden en la gravedad simbólica del acoso contra la máxima autoridad legislativa del país. El episodio confirma que la alternancia parlamentaria en Jerusalén todavía no logra calmar la crispación callejera entre los bloques políticos israelíes.",
+    "Bajo una mirada realista, el hostigamiento hacia el liderazgo de la Knéset busca desgastar la autoridad del Gobierno de Gadi Eisenkot y condicionar sus decisiones en materia de defensa y alianzas exteriores. Desde la perspectiva liberal, intimidar a representantes electos supone un deterioro peligroso de las normas democráticas básicas y dificulta la estabilidad institucional necesaria para cualquier arreglo político regional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

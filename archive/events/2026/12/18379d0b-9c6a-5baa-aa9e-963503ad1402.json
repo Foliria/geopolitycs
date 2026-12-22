@@ -3,9 +3,9 @@
   "slug": "2026-12-21-what-a-viral-protest-over-papua-postings-reveals-about-indonesias-milita",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "What a viral protest over Papua postings reveals about Indonesia’s military",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Protesta viral por destinos en Papúa expone el alcance del poder militar en Indonesia",
+  "event_summary": "Un reporte divulgado el 21 de diciembre analiza cómo una controversia digital sobre despliegues en Papúa refleja la influencia castrense en la política indonesia.",
+  "informative_summary": "Un reporte divulgado el 21 de diciembre analiza cómo una controversia digital sobre despliegues en Papúa refleja la influencia castrense en la política indonesia.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "What a viral protest over Papua postings reveals about Indonesia’s military",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T08:00:11Z",
   "published_at": "2026-12-21T08:00:11Z",
-  "updated_at": "2026-12-21T08:00:11Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_18379d0b-9c6",
+      "event_id": "18379d0b-9c6a-5baa-aa9e-963503ad1402",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Una protesta viral desatada a raíz de publicaciones sobre traslados militares en la región de Papúa ha puesto bajo escrutinio el peso interno de las Fuerzas Armadas en la vida política de Indonesia, según analiza SCMP Asia el lunes 21 de diciembre. La nota aparece vinculada a un despacho de The New York Times de la misma fecha centrado en los detalles conocidos sobre el presupuesto militar de Irán.",
+    "Las dos publicaciones, radicadas en Hong Kong y Estados Unidos sin dependencia editorial compartida verificada, abordan en realidad dos dinámicas castrenses distintas en Asia y Oriente Medio. El South China Morning Post se enfoca en las fricciones civiles-militares dentro del mayor archipiélago del sudeste asiático, donde Papúa sigue siendo un foco sensible de seguridad y soberanía.",
+    "La lectura realista recuerda que Yakarta prioriza la cohesión territorial y el control castrense en su periferia oriental frente a tensiones separatistas y competencia estratégica en el Indo-Pacífico. Al mismo tiempo, desde un ángulo liberal, la movilización digital demuestra que la transparencia institucional y el escrutinio ciudadano siguen operando como contrapeso incluso ante instituciones militares con fuerte arraigo político."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

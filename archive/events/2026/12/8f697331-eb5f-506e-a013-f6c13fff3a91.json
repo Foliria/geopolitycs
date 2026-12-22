@@ -3,9 +3,9 @@
   "slug": "2026-12-21-dez-anos-apos-tragedia-policia-prende-suspeito-de-planejar-novo-ataque-a",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Dez anos após tragédia, polícia prende suspeito de planejar novo ataque a feira de Natal em Berlim",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La policía alemana detiene a un sospechoso de planear un nuevo ataque contra un mercado navideño en Berlín",
+  "event_summary": "Diez años después del atentado de 2016, las autoridades capturaron al presunto implicado el 20 de diciembre en medio de la alerta antiterrorista en Europa.",
+  "informative_summary": "Diez años después del atentado de 2016, las autoridades capturaron al presunto implicado el 20 de diciembre en medio de la alerta antiterrorista en Europa.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "Dez anos após tragédia, polícia prende suspeito de planejar novo ataque a feira de Natal em Berlim",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T15:56:00Z",
   "published_at": "2026-12-20T15:56:00Z",
-  "updated_at": "2026-12-20T15:56:00Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_8f697331-eb5",
+      "event_id": "8f697331-eb5f-506e-a013-f6c13fff3a91",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La policía de Alemania detuvo el domingo 20 de diciembre a un sospechoso acusado de planear un nuevo ataque contra un mercado navideño en Berlín, exactamente diez años después de la tragedia que sacudió la capital alemana en diciembre de 2016, según informan DW Brasil y G1 Mundo.",
+    "Los dos medios en lengua portuguesa coinciden en el carácter preventivo de la captura y en el peso simbólico del décimo aniversario del atentado anterior, aunque la presencia de un despacho de agencia compartida exige cautela respecto a la independencia absoluta entre ambas fuentes. El operativo confirma que las redes de seguridad alemanas mantienen máxima vigilancia sobre objetivos civiles masivos durante el invierno.",
+    "En términos realistas, la amenaza del extremismo violento transnacional obliga a los Estados europeos a sostener inversiones continuas en inteligencia interior y control fronterizo. Desde el ángulo liberal, frustrar un atentado antes de su ejecución refuerza la importancia de la cooperación policial comunitaria y la protección de los espacios públicos sin renunciar a las garantías judiciales del Estado de derecho."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

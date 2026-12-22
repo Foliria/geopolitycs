@@ -3,9 +3,9 @@
   "slug": "2026-12-21-gobernador-de-florida-sobre-posible-intervencion-militar-en-cuba-quiero",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Gobernador de Florida sobre posible intervención militar en Cuba: “Quiero ver caer al régimen. La cuestión es cómo hacerlo que realmente perdure”",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El gobernador de Florida y un senador republicano cuestionan la eficacia de una intervención militar en Cuba",
+  "event_summary": "Referentes del propio partido de Trump expresaron dudas entre el 20 y el 21 de diciembre sobre si una operación armada en la isla lograría un cambio político duradero.",
+  "informative_summary": "Referentes del propio partido de Trump expresaron dudas entre el 20 y el 21 de diciembre sobre si una operación armada en la isla lograría un cambio político duradero.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Gobernador de Florida sobre posible intervención militar en Cuba: “Quiero ver caer al régimen. La cuestión es cómo hacerlo que realmente perdure”",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T23:26:49Z",
   "published_at": "2026-12-20T23:26:49Z",
-  "updated_at": "2026-12-20T23:26:49Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_5e8ff310-6c6",
+      "event_id": "5e8ff310-6c6f-526e-afd3-44c7a6262c17",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Espectador Mundo, Infobae América se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El gobernador de Florida expresó dudas sobre el éxito de una posible intervención militar de Estados Unidos en Cuba señalando que desea la caída del régimen pero cuestiona cómo lograr que el cambio \"realmente perdure\", sumándose a las objeciones planteadas por un senador republicano, según reportan Infobae América y El Espectador Mundo entre el domingo 20 y el lunes 21 de diciembre.",
+    "Los dos medios sudamericanos, con sedes en Argentina y Colombia sin vínculos editoriales comunes verificados, coinciden en destacar la fisura abierta dentro del propio oficialismo estadounidense. Mientras El Espectador subraya el cuestionamiento conjunto de ambos dirigentes republicanos hacia los planes de Donald Trump, Infobae recoge la cautela táctica del mandatario estatal de Florida.",
+    "Desde un prisma realista, las dudas en Florida reflejan un cálculo pragmático sobre el alto costo de ocupar un país vecino y el riesgo de desatar una crisis migratoria masiva hacia las costas estadounidenses. En clave liberal, el debate público dentro del partido gobernante muestra que los contrapesos políticos internos y la preocupación por la legitimidad de una transición siguen moderando el ímpetu intervencionista de la Casa Blanca."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

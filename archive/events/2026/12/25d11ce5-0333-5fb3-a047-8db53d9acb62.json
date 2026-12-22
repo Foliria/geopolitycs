@@ -3,9 +3,9 @@
   "slug": "2026-12-21-el-gobierno-de-sanchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Gobierno de Sánchez indulta al ex fiscal general y tensa el traspaso de poder en España",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Gobierno de Sánchez indulta al exfiscal general García Ortiz y tensa el traspaso de poder en España",
+  "event_summary": "La medida de gracia aprobada el 21 de diciembre eleva la crispación política en Madrid en plena transición hacia el nuevo Ejecutivo.",
+  "informative_summary": "La medida de gracia aprobada el 21 de diciembre eleva la crispación política en Madrid en plena transición hacia el nuevo Ejecutivo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Gobierno de Sánchez indulta al ex fiscal general y tensa el traspaso de poder en España",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T10:25:46Z",
   "published_at": "2026-12-21T10:25:46Z",
-  "updated_at": "2026-12-21T10:25:46Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_25d11ce5-033",
+      "event_id": "25d11ce5-0333-5fb3-a047-8db53d9acb62",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, RFI Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Pedro Sánchez concedió el indulto el lunes 21 de diciembre al exfiscal general del Estado Álvaro García Ortiz, condenado tras la difusión de un bulo, una decisión que tensó de forma inmediata el traspaso de poder en España, según informan France 24 Español y RFI Español.",
+    "Ambos medios en lengua española tienen sede en Francia, por lo que al tratarse de cabeceras del mismo país la independencia entre sus fuentes primarias requiere revisión adicional. France 24 subraya el impacto político inmediato sobre la transición institucional con el Ejecutivo entrante, mientras RFI precisa los antecedentes judiciales de la condena previa contra García Ortiz.",
+    "Aunque el hecho se origina en la política interna española, su lectura realista advierte que una transición fracturada debilita la continuidad estratégica de Madrid en momentos clave para la Unión Europea y América Latina. Desde un ángulo liberal, los indultos a ex altos cargos judiciales en vísperas del relevo alimentan el debate sobre la separación de poderes y los estándares de Estado de derecho supervisados por Bruselas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

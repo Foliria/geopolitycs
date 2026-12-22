@@ -3,9 +3,9 @@
   "slug": "2026-12-21-protest-takes-place-in-jerusalem-against-the-israeli-government",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Protest takes place in Jerusalem against the Israeli government",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Protestas masivas contra el nuevo Gobierno de Eisenkot en Jerusalén dejan 29 policías heridos",
+  "event_summary": "Miles de manifestantes chocaron con las fuerzas del orden entre el 18 y el 20 de diciembre mientras el nuevo Ejecutivo israelí intenta revertir políticas de Netanyahu.",
+  "informative_summary": "Miles de manifestantes chocaron con las fuerzas del orden entre el 18 y el 20 de diciembre mientras el nuevo Ejecutivo israelí intenta revertir políticas de Netanyahu.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Protest takes place in Jerusalem against the Israeli government",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-17T17:51:00Z",
   "published_at": "2026-12-17T17:51:00Z",
-  "updated_at": "2026-12-17T17:51:00Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -137,13 +137,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_e777d95c-7d9",
+      "event_id": "e777d95c-7d9b-52a4-9745-61b3e90235dc",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Veintinueve agentes de policía resultaron heridos durante la mayor protesta celebrada hasta ahora en Israel contra el Gobierno de Gadi Eisenkot, en una semana marcada por manifestaciones en Jerusalén mientras el nuevo Ejecutivo revierte medidas de la era Netanyahu para aliviar su aislamiento internacional, según informan The Hindu International, Africanews y Associated Press World entre el jueves 17 y el domingo 20 de diciembre.",
+    "Las tres cabeceras —con redacciones en India, República del Congo y Estados Unidos sin vínculos editoriales comunes verificados— combinan la dimensión callejera con el giro diplomático del gabinete. Africanews y The Hindu documentan la escalada de las marchas y el saldo de policías heridos, mientras Associated Press destaca el esfuerzo del nuevo Ejecutivo por reparar la imagen exterior del país.",
+    "En términos realistas, la polarización doméstica limita el margen de maniobra de Eisenkot para negociar concesiones de seguridad regional con Washington y sus vecinos sin fracturar su coalición parlamentaria. Desde un prisma liberal, revertir políticas controvertidas del mandato anterior abre espacio para recomponer la relación con socios democráticos y organismos internacionales, aunque la violencia en las calles pone a prueba la estabilidad institucional interna."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

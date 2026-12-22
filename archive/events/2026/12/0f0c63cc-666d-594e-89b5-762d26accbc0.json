@@ -3,9 +3,9 @@
   "slug": "2026-12-21-ru-senat-ssha-uzhestochil-pravila-eksporta-ii-chipov-v-kitay",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Senado de EE. UU. endurece los controles de exportación de chips de IA hacia China tras el escándalo en Nvidia",
+  "event_summary": "La Cámara alta aprobó entre el 20 y el 21 de diciembre un paquete legislativo que restringe aún más la venta de semiconductores avanzados a clientes chinos.",
+  "informative_summary": "La Cámara alta aprobó entre el 20 y el 21 de diciembre un paquete legislativo que restringe aún más la venta de semiconductores avanzados a clientes chinos.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Сенат США ужесточил правила экспорта ИИ-чипов в Китай",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T18:08:00Z",
   "published_at": "2026-12-20T18:08:00Z",
-  "updated_at": "2026-12-20T18:08:00Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "global",
   "region_label": "Agenda global",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_0f0c63cc-666",
+      "event_id": "0f0c63cc-666d-594e-89b5-762d26accbc0",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Senado de Estados Unidos aprobó un paquete de leyes de control de exportaciones que endurece las restricciones a la venta de chips de inteligencia artificial hacia China tras la controversia generada en torno al director ejecutivo de Nvidia, Jensen Huang, según informan DW Russian y Meduza Russian entre el domingo 20 y el lunes 21 de diciembre.",
+    "Los dos medios en lengua rusa, con sedes en Alemania y Letonia sin dependencia editorial compartida verificada, coinciden en el alcance legislativo del giro en Washington. DW Russian resume el endurecimiento normativo sobre los envíos de semiconductores avanzados, mientras Meduza vincula directamente la rápida reacción parlamentaria con el escándalo previo sobre el desvío de tecnología hacia territorio chino.",
+    "En términos realistas, el Capitolio busca blindar la ventaja militar y tecnológica estadounidense imponiendo frenos legales que trascienden las recientes señales conciliadoras de la Casa Blanca hacia Pekín. Desde un enfoque liberal, la medida subraya la tensión constante entre el libre comercio internacional y el uso de marcos regulatorios de seguridad nacional que fragmentan las cadenas globales de suministro."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

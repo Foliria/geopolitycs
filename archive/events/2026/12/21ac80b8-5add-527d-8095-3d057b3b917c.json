@@ -3,9 +3,9 @@
   "slug": "2026-12-21-verbal-slip-or-signal-to-xi-trumps-made-in-china-chips-remark-unsettles",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump llama \"hechos en China\" a los chips de Taiwán e inquieta a Taipéi sobre la política de EE. UU.",
+  "event_summary": "Un comentario presidencial del 21 de diciembre sobre semiconductores taiwaneses abrió dudas diplomáticas sobre el alcance real de la postura estadounidense hacia Pekín y la isla.",
+  "informative_summary": "Un comentario presidencial del 21 de diciembre sobre semiconductores taiwaneses abrió dudas diplomáticas sobre el alcance real de la postura estadounidense hacia Pekín y la isla.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T10:00:08Z",
   "published_at": "2026-12-21T10:00:08Z",
-  "updated_at": "2026-12-21T10:00:08Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -139,13 +139,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_21ac80b8-5ad",
+      "event_id": "21ac80b8-5add-527d-8095-3d057b3b917c",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, NPR World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump generó inquietud en Taipéi el lunes 21 de diciembre al referirse a los chips fabricados en Taiwán como productos \"hechos en China\", abriendo interrogantes inmediatos sobre si se trató de un desliz verbal o de una señal política hacia Xi Jinping, según reportan Associated Press World, NPR World y SCMP Asia. La frase resonó con fuerza apenas días después del acercamiento bilateral entre Washington y Pekín en la cumbre del G20.",
+    "Las tres publicaciones, radicadas en Estados Unidos y Hong Kong sin dependencia editorial compartida verificada, coinciden en el peso simbólico del comentario dentro de la diplomacia tecnológica. Associated Press y NPR subrayan las preguntas que la afirmación despierta sobre la vigencia de la tradicional ambigüedad estratégica de Washington, mientras el South China Morning Post destaca el nerviosismo provocado directamente en las autoridades taiwanesas.",
+    "Bajo una lente realista, la incertidumbre discursiva de la Casa Blanca erosiona la credibilidad de la disuasión estadounidense en el estrecho de Taiwán y podría alentar cálculos más arriesgados por parte de Pekín. Desde un enfoque liberal, el episodio evidencia cómo las cadenas globales de semiconductores y las normas tácitas que estabilizan el comercio del Indo-Pacífico quedan expuestas cuando se alteran los compromisos diplomáticos de palabra."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

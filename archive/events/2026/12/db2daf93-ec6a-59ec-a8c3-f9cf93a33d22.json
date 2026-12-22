@@ -3,9 +3,9 @@
   "slug": "2026-12-21-trump-entrega-un-informe-sobre-fraude-electoral-e-injerencia-extranjera",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump entrega un informe sobre fraude electoral e injerencia extranjera que desclasificará «en el momento oportuno»",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump recibe un informe sobre presunto fraude electoral e injerencia extranjera y anuncia que lo desclasificará",
+  "event_summary": "El presidente estadounidense afirmó entre el 20 y el 21 de diciembre que las elecciones de medio mandato estuvieron amañadas y prometió publicar el documento en el momento oportuno.",
+  "informative_summary": "El presidente estadounidense afirmó entre el 20 y el 21 de diciembre que las elecciones de medio mandato estuvieron amañadas y prometió publicar el documento en el momento oportuno.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump entrega un informe sobre fraude electoral e injerencia extranjera que desclasificará «en el momento oportuno»",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T15:26:22Z",
   "published_at": "2026-12-20T15:26:22Z",
-  "updated_at": "2026-12-20T15:26:22Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -137,13 +137,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_db2daf93-ec6",
+      "event_id": "db2daf93-ec6a-59ec-a8c3-f9cf93a33d22",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ABC Internacional, Europa Press Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump entregó un informe sobre presunto fraude electoral e injerencia extranjera en los comicios de medio mandato de Estados Unidos y aseguró que lo desclasificará \"en el momento oportuno\", afirmando que las elecciones \"están amañadas\", según reportan ABC Internacional, Europa Press Internacional y El Comercio Mundo entre el domingo 20 y el lunes 21 de diciembre.",
+    "Las tres cabeceras, radicadas en España y Perú sin dependencia editorial compartida verificada, recogen la secuencia de declaraciones presidenciales en torno al documento reservado. ABC destaca la referencia explícita a una supuesta injerencia externa, Europa Press recoge la denuncia de fraude electoral y El Comercio subraya la promesa de desclasificación vinculada al resultado de las legislativas de medio mandato.",
+    "Desde la óptica realista, invocar injerencia extranjera permite a la Casa Blanca trasladar una disputa de poder interno al terreno de la seguridad nacional frente a un Congreso que pasará a control demócrata en enero. Una lectura liberal advierte, en cambio, que cuestionar la legitimidad del proceso electoral debilita las instituciones democráticas estadounidenses y reduce la autoridad moral de Washington para promover normas de transparencia en el exterior."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

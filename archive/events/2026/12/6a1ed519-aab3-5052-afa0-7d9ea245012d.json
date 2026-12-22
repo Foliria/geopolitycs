@@ -3,9 +3,9 @@
   "slug": "2026-12-21-eu-sends-experts-to-serbia-to-help-investigate-explosives-factory-blasts",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "EU sends experts to Serbia to help investigate explosives factory blasts",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La UE envía expertos a Serbia para investigar las explosiones mientras EE. UU. sospecha del GRU ruso",
+  "event_summary": "Bruselas desplegó peritos técnicos entre el 20 y el 21 de diciembre ante reportes que vinculan a la inteligencia militar rusa con el ataque contra la planta serbia.",
+  "informative_summary": "Bruselas desplegó peritos técnicos entre el 20 y el 21 de diciembre ante reportes que vinculan a la inteligencia militar rusa con el ataque contra la planta serbia.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "EU sends experts to Serbia to help investigate explosives factory blasts",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-20T08:22:32Z",
   "published_at": "2026-12-20T08:22:32Z",
-  "updated_at": "2026-12-20T08:22:32Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -169,13 +169,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_6a1ed519-aab",
+      "event_id": "6a1ed519-aab3-5052-afa0-7d9ea245012d",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de The Guardian World, The Moscow Times, Meduza, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Unión Europea envió un equipo de expertos a Serbia para ayudar a investigar las explosiones registradas en una fábrica de explosivos, en medio de reportes de inteligencia de Estados Unidos que sospechan de la implicación del servicio militar ruso GRU en un complejo que figuraba en una lista de objetivos de Moscú, según informan The Guardian World, The Moscow Times, Meduza y Al Jazeera entre el domingo 20 y el lunes 21 de diciembre.",
+    "Las cuatro publicaciones —radicadas en Reino Unido, Países Bajos, Letonia y Catar sin dependencia editorial compartida verificada— coinciden en la internacionalización inmediata del caso. The Guardian destaca la respuesta técnica de Bruselas, mientras The Moscow Times, Meduza y Al Jazeera profundizan en las filtraciones de inteligencia estadounidense que apuntan al aparato encubierto ruso.",
+    "Bajo la lente realista, un sabotaje ruso en una planta de explosivos balcánica ilustra la guerra indirecta para cortar cualquier suministro europeo hacia Ucrania fuera de las fronteras de la OTAN. Desde un ángulo liberal, la cooperación técnica entre Belgrado y Bruselas demuestra el peso de la asistencia multilateral para esclarecer ataques híbridos y proteger infraestructuras industriales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

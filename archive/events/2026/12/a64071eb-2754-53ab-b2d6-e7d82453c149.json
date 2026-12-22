@@ -3,9 +3,9 @@
   "slug": "2026-12-21-el-partido-popular-de-feijoo-y-vox-de-abascal-logran-un-primer-acuerdo-e",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Partido Popular y Vox alcanzan un primer acuerdo en España para controlar la dirección del Parlamento",
+  "event_summary": "Alberto Núñez Feijóo y Santiago Abascal cerraron un pacto inicial el 21 de diciembre que ordena la nueva mayoría parlamentaria en Madrid.",
+  "informative_summary": "Alberto Núñez Feijóo y Santiago Abascal cerraron un pacto inicial el 21 de diciembre que ordena la nueva mayoría parlamentaria en Madrid.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Partido Popular, de Feijóo, y Vox, de Abascal, logran un primer acuerdo en España",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-21",
   "captured_at": "2026-12-21T15:20:40Z",
   "published_at": "2026-12-21T15:20:40Z",
-  "updated_at": "2026-12-21T15:20:40Z",
+  "updated_at": "2026-12-22T15:59:17Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -141,13 +141,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Diario 2026-12-22_a64071eb-275",
+      "event_id": "a64071eb-2754-53ab-b2d6-e7d82453c149",
+      "date_utc": "2026-12-22T15:59:17Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Diario 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Espectador Mundo, Clarín Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Partido Popular de Alberto Núñez Feijóo y la formación ultraderechista Vox liderada por Santiago Abascal alcanzaron un primer acuerdo el lunes 21 de diciembre para dirigir y controlar la mesa del Parlamento de España, según reportan El Espectador Mundo, Clarín Mundo y El Comercio Mundo. El entendimiento constituye el primer paso concreto hacia la nueva arquitectura institucional en Madrid.",
+    "Los tres diarios sudamericanos, radicados en Colombia, Argentina y Perú sin vínculos editoriales comunes verificados, coinciden en señalar la trascendencia del pacto para destrabar el arranque legislativo tras las elecciones. Las crónicas subrayan que el control parlamentario consolida el peso político de Vox como socio indispensable del bloque conservador.",
+    "Desde una perspectiva realista, el acuerdo anticipa un realineamiento de la política exterior española hacia una mayor sintonía atlántica y con Israel, junto a una postura más dura en inmigración. En clave liberal, la incorporación de la extrema derecha a los órganos de dirección del Congreso abre interrogantes sobre cómo se equilibrarán las consensos europeos y las políticas de derechos dentro del bloque comunitario."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
