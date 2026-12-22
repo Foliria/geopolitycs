@@ -1,0 +1,254 @@
+{
+  "event_id": "f978d755-6853-5cb7-9c9f-35571af63942",
+  "slug": "2026-12-22-zelensky-claims-first-successful-strike-on-russia-using-ukrainian-made-m",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Zelenski anuncia el primer ataque exitoso contra un objetivo ruso con el misil balístico ucraniano FP-7",
+  "event_summary": "Volodímir Zelenski afirmó que Ucrania alcanzó por primera vez un blanco ruso utilizando un misil balístico de fabricación nacional identificado como FP-7, según reportan cinco medios internacionales.",
+  "informative_summary": "Volodímir Zelenski afirmó que Ucrania alcanzó por primera vez un blanco ruso utilizando un misil balístico de fabricación nacional identificado como FP-7, según reportan cinco medios internacionales.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+  "original_summary": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in a significant milestone in Ukraine’s military build-up during the nearly five-year war with Russia. “The first 100 per cent effective strike with our own ballistic missile,” Zelensky wrote in a post on social media that included video footage that appeared to show a projectile hitting a target at an undisclosed...",
+  "event_date": "2026-12-22",
+  "captured_at": "2026-12-22T09:04:33Z",
+  "published_at": "2026-12-22T09:04:33Z",
+  "updated_at": "2026-12-22T16:31:59Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / Politico Europe / Meduza / Kyiv Independent / SCMP Asia",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_a901f6baeb87",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T15:58:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_88b966bbf9bc",
+      "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "publisher_id": "politico-eu",
+      "publisher_name": "Politico Europe",
+      "author": null,
+      "source_country": "BE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:politico-eu",
+      "original_title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T12:52:38Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e5c7888d80b1",
+      "url": "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Zelensky says Ukraine’s FP-7 ballistic missile hit a target successfully for the first time",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T10:27:42Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_9ff2aa25a4d8",
+      "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+      "publisher_id": "kyiv-independent",
+      "publisher_name": "Kyiv Independent",
+      "author": null,
+      "source_country": "UA",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:kyiv-independent",
+      "original_title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T09:04:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4e294270f48a",
+      "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T16:03:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_a901f6baeb87",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_88b966bbf9bc",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e5c7888d80b1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_9ff2aa25a4d8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4e294270f48a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote Extra Novedades 2026-12-22_f978d755-685",
+      "event_id": "f978d755-6853-5cb7-9c9f-35571af63942",
+      "date_utc": "2026-12-22T16:31:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote Extra Novedades 2026-12-22) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El presidente de Ucrania, Volodímir Zelenski, afirmó el 22 de diciembre que las fuerzas ucranianas ejecutaron su primer ataque exitoso contra un objetivo ruso mediante un misil balístico de producción nacional, según informan Associated Press World, Politico Europe, Meduza, Kyiv Independent y SCMP Asia. Los reportes atribuyen el anuncio directamente al mandatario ucraniano y precisan que se trata del primer empleo efectivo declarado de este sistema autóctono contra territorio o blancos rusos.",
+    "La cobertura desde Estados Unidos, Bélgica, Letonia, Ucrania y Hong Kong converge en el anuncio presidencial, aunque con distintos niveles de precisión técnica. Meduza identifica el proyectil como el misil balístico ucraniano FP-7, mientras que Kyiv Independent especifica que el blanco fue un objetivo militar ruso; por su parte, Associated Press World, Politico Europe y SCMP Asia encuadran el episodio como el primer uso exitoso reivindicado por Kiev de un misil balístico de fabricación propia contra Rusia, sin que exista todavía verificación independiente de los daños.",
+    "La entrada en operación de un vector balístico producido en Ucrania alteraría el margen de autonomía militar de Kiev frente a las restricciones políticas y logísticas asociadas al armamento suministrado por sus aliados occidentales. Quedan abiertas variables clave sobre el alcance real del FP-7, su cadencia industrial de fabricación bajo fuego y el grado en que Moscú pueda ajustar su defensa aérea o su respuesta estratégica ante ataques en profundidad ejecutados sin munición extranjera."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5"
+    },
+    {
+      "medio": "Politico Europe",
+      "titular": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+      "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+      "medio": "Meduza",
+      "titular": "Zelensky says Ukraine’s FP-7 ballistic missile hit a target successfully for the first time",
+      "url": "https://meduza.io/en/news/2026/12/22/zelensky-says-ukraine-s-fp-7-ballistic-missile-hit-a-target-successfully-for-the-first-time"
+    },
+    {
+      "medio": "Kyiv Independent",
+      "titular": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+      "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
+    },
+    {
+      "medio": "SCMP Asia",
+      "titular": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+      "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
