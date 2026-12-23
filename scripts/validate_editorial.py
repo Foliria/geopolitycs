@@ -29,6 +29,7 @@ from eje_global.ai.validator_stage9 import (
     detect_llm_cliches,
     is_robotic_rss_article,
 )
+from eje_global.images import validate_image_metadata
 
 DATA_FILE = ROOT / "data" / "articles.json"
 GUIDE_FILE = ROOT / "guia-editorial.html"
@@ -69,6 +70,14 @@ def validate_articles(articles: list[dict]) -> list[str]:
                 errors.append(f"{label}: falta el campo requerido {field}.")
         if not isinstance(article.get("body"), list):
             errors.append(f"{label}: body debe ser una lista.")
+        if article.get("image") is not None:
+            errors.extend(
+                validate_image_metadata(
+                    article.get("image"),
+                    label=label,
+                    check_exists=False,
+                )
+            )
 
         schema_version = article.get("editorial_schema_version")
         if schema_version not in {1, 2}:

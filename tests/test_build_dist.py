@@ -15,6 +15,12 @@ class BuildDistTests(unittest.TestCase):
                 self.assertTrue((dest / filename).is_file(), f"Falta {filename} en dist/")
             for dirname in build_dist.PUBLIC_DIRS:
                 self.assertTrue((dest / dirname).is_dir(), f"Falta {dirname}/ en dist/")
+            if (build_dist.ROOT / "assets").is_dir():
+                self.assertTrue((dest / "assets").is_dir(), "Falta assets/ en dist/")
+                self.assertFalse(
+                    (dest / "assets" / "images" / "articles" / ".gitkeep").exists(),
+                    ".gitkeep no debe copiarse en dist/",
+                )
             for forbidden in build_dist.FORBIDDEN_ENTRIES:
                 self.assertFalse(
                     (dest / forbidden).exists(),

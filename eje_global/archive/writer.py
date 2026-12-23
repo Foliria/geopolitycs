@@ -125,6 +125,7 @@ def upsert_event_from_article(
                 "current_analysis_version": existing.current_analysis_version,
                 "corrections": corrections,
                 "editorial_status": existing.editorial_status,
+                "image": candidate.image if candidate.image is not None else existing.image,
                 "route_to_global": (
                     candidate.route_to_global
                     or should_route_to_global(candidate.original_language)
@@ -185,6 +186,11 @@ def event_to_legacy_article(
             event.route_to_global or should_route_to_global(event.original_language)
         ),
     }
+
+    if event.image is not None:
+        projected["image"] = event.image.model_dump(mode="json", exclude_none=True)
+    else:
+        projected.pop("image", None)
 
     if event.original_headline:
         projected["original_title"] = event.original_headline

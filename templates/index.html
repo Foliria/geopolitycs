@@ -2,14 +2,34 @@
 {% block content %}
   <main>
     {%- if lead %}
+    {%- set lead_image = event_images.get(lead.slug) if event_images is defined else None %}
     <section class="lead-section">
       <div class="container lead-grid">
-        <article class="lead-story">
+        <article class="lead-story{{ ' has-media' if lead_image else '' }}">
           <div class="meta-line">
             <span class="kicker">PORTADA · {{ lead.region_label }}</span>
             <span>{{ lead.event_date }} · {{ lead.read_time }} lectura</span>
           </div>
           <h1><a href="articulos/{{ lead.slug }}.html">{{ lead.headline }}</a></h1>
+          {%- if lead_image %}
+          <figure class="lead-media">
+            <a href="articulos/{{ lead.slug }}.html" class="media-link">
+              <img
+                src="{{ lead_image.src }}"
+                alt="{{ lead_image.alt }}"
+                width="{{ lead_image.width }}"
+                height="{{ lead_image.height }}"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </a>
+            {%- if lead_image.source or lead_image.license %}
+            <figcaption class="media-caption">
+              {{ lead_image.source }}{% if lead_image.source and lead_image.license %} · {% endif %}{{ lead_image.license }}
+            </figcaption>
+            {%- endif %}
+          </figure>
+          {%- endif %}
           <p class="lead-excerpt">{{ lead.event_summary }}</p>
           <a class="btn btn-primary" href="articulos/{{ lead.slug }}.html">Leer análisis principal →</a>
           <a class="btn btn-outline" href="puntos-criticos.html?v={{ build_version }}">Explorar puntos críticos</a>
@@ -37,8 +57,28 @@
         </div>
         <div class="articles-grid">
           {%- for a in latest %}
-          <article class="editorial-card">
+          {%- set card_image = event_images.get(a.slug) if event_images is defined else None %}
+          <article class="editorial-card{{ ' has-media' if card_image else ' no-media' }}">
             <div>
+              {%- if card_image %}
+              <figure class="card-media">
+                <a href="articulos/{{ a.slug }}.html" class="media-link">
+                  <img
+                    src="{{ card_image.src }}"
+                    alt="{{ card_image.alt }}"
+                    width="{{ card_image.width }}"
+                    height="{{ card_image.height }}"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                {%- if card_image.source or card_image.license %}
+                <figcaption class="media-caption">
+                  {{ card_image.source }}{% if card_image.source and card_image.license %} · {% endif %}{{ card_image.license }}
+                </figcaption>
+                {%- endif %}
+              </figure>
+              {%- endif %}
               <div class="meta-line">
                 <span class="kicker">{{ a.region_label }}</span>
                 <span>{{ a.event_date }} · {{ a.read_time }}</span>

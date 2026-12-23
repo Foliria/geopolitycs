@@ -14,8 +14,28 @@
       </div>
       <div class="articles-grid">
         {%- for a in dossier_events %}
-        <article class="editorial-card">
+        {%- set card_image = event_images.get(a.slug) if event_images is defined else None %}
+        <article class="editorial-card{{ ' has-media' if card_image else ' no-media' }}">
           <div>
+            {%- if card_image %}
+            <figure class="card-media">
+              <a href="articulos/{{ a.slug }}.html" class="media-link">
+                <img
+                  src="{{ card_image.src }}"
+                  alt="{{ card_image.alt }}"
+                  width="{{ card_image.width }}"
+                  height="{{ card_image.height }}"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              {%- if card_image.source or card_image.license %}
+              <figcaption class="media-caption">
+                {{ card_image.source }}{% if card_image.source and card_image.license %} · {% endif %}{{ card_image.license }}
+              </figcaption>
+              {%- endif %}
+            </figure>
+            {%- endif %}
             <div class="meta-line">
               <span class="kicker">{{ a.region_label }}</span>
               <span>{{ a.event_date }} · {{ a.read_time }}</span>

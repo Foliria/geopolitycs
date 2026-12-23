@@ -11,14 +11,14 @@
   <meta property="og:title" content="{{ page_title }}" />
   <meta property="og:description" content="{{ page_description }}" />
   <meta property="og:site_name" content="EJE GLOBAL" />
-  <meta property="og:image" content="{{ site_url }}/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="EJE GLOBAL — Observatorio de Geopolítica y Estrategia Internacional" />
+  <meta property="og:image" content="{{ og_image | default(site_url ~ '/og-image.png', true) }}" />
+  <meta property="og:image:width" content="{{ og_image_width | default(1200, true) }}" />
+  <meta property="og:image:height" content="{{ og_image_height | default(630, true) }}" />
+  <meta property="og:image:alt" content="{{ og_image_alt | default('EJE GLOBAL — Observatorio de Geopolítica y Estrategia Internacional', true) }}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{{ page_title }}" />
   <meta name="twitter:description" content="{{ page_description }}" />
-  <meta name="twitter:image" content="{{ site_url }}/og-image.png" />
+  <meta name="twitter:image" content="{{ og_image | default(site_url ~ '/og-image.png', true) }}" />
   <link rel="icon" type="image/svg+xml" href="{{ rel_root }}favicon.svg?v={{ build_version }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

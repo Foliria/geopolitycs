@@ -15,6 +15,7 @@ if str(ROOT) not in sys.path:
 from eje_global import ARCHIVE_DIR
 from eje_global.ai.language import should_route_to_global
 from eje_global.archive.store import ArchiveStore
+from eje_global.images import validate_image_metadata
 
 
 def validate_archive_sync(
@@ -23,9 +24,15 @@ def validate_archive_sync(
     articles_json: Path = ROOT / "data" / "articles.json",
     dist_root: Path | None = None,
     expected_cname: str = "geopolitycs.com",
+    repo_root: Path | None = None,
 ) -> tuple[list[str], dict[str, int]]:
     """Valida la paridad entre archive/events/, data/articles.json y el artefacto dist/."""
     errors: list[str] = []
+    active_repo_root = (
+        Path(repo_root)
+        if repo_root is not None
+        else (ROOT if Path(archive_dir).resolve() == ARCHIVE_DIR.resolve() else Path(archive_dir).resolve().parent)
+    )
     store = ArchiveStore(archive_dir)
     all_events = store.load_all_events()
 
@@ -44,14 +51,35 @@ def validate_archive_sync(
                 f"Evento no-español '{slug}' (lang={event.original_language}) en archive/ sin route_to_global=True."
             )
 
+    # 0b. Validación de imágenes locales WebP CC0 / Dominio Público en archive/events/
+    events_with_image = 0
+    for event in all_events:
+        if event.image is None:
+            continue
+        events_with_image += 1
+        errors.extend(
+            validate_image_metadata(
+                event.image,
+                label=f"Evento '{event.slug}' en archive/events/",
+                repo_root=active_repo_root,
+                dist_root=dist_root,
+                check_exists=True,
+                check_dist=(event.editorial_status != "archived"),
+            )
+        )
+
     # 1. Paridad estricta con data/articles.json
     if not articles_json.is_file():
         errors.append(f"Falta proyección derivada {articles_json}.")
     else:
         raw = json.loads(articles_json.read_text(encoding="utf-8"))
         articles = raw if isinstance(raw, list) else raw.get("articles", [])
-        json_slugs = {str(a.get("slug") or "") for a in articles if isinstance(a, dict)}
-        json_slugs.discard("")
+        articles_by_slug = {
+            str(a.get("slug") or ""): a
+            for a in articles
+            if isinstance(a, dict) and a.get("slug")
+        }
+        json_slugs = set(articles_by_slug.keys())
         json_ids = {str(a.get("id") or "") for a in articles if isinstance(a, dict) and a.get("id")}
 
         orphans = sorted(json_slugs - set(published_by_slug.keys()) - set(archived_by_slug.keys()))
@@ -77,6 +105,23 @@ def validate_archive_sync(
             errors.append(
                 f"Eventos publicados en archive/events/ faltantes en data/articles.json: {missing_in_json[:10]}"
             )
+
+        # Paridad del bloque image entre archive/events/ y data/articles.json
+        for slug, event in published_by_slug.items():
+            json_entry = articles_by_slug.get(slug)
+            if json_entry is None:
+                continue
+            json_img = json_entry.get("image")
+            if event.image is not None:
+                if not isinstance(json_img, dict) or json_img.get("path") != event.image.path:
+                    errors.append(
+                        f"Bloque image desincronizado en data/articles.json para '{slug}' "
+                        f"(esperado '{event.image.path}')."
+                    )
+            elif json_img is not None:
+                errors.append(
+                    f"data/articles.json incluye campo image huérfano para '{slug}' ausente en archive/events/."
+                )
 
     # 2. Validación del artefacto público dist/
     if dist_root is not None and dist_root.exists():
@@ -127,6 +172,7 @@ def validate_archive_sync(
         "published": len(published_by_slug),
         "archived": len(archived_by_slug),
         "published_ids": len(published_ids),
+        "with_image": events_with_image,
     }
     return errors, stats
 
@@ -154,6 +200,12 @@ def main() -> int:
         help="Ruta al artefacto público dist/.",
     )
     parser.add_argument(
+        "--repo-root",
+        type=Path,
+        default=None,
+        help="Directorio raíz del repositorio donde se resuelven las rutas image.path.",
+    )
+    parser.add_argument(
         "--expected-cname",
         default="geopolitycs.com",
         help="Dominio esperado en dist/CNAME.",
@@ -165,6 +217,7 @@ def main() -> int:
         articles_json=args.articles_json,
         dist_root=args.dist_root,
         expected_cname=args.expected_cname,
+        repo_root=args.repo_root,
     )
     if errors:
         for err in errors:
@@ -173,7 +226,7 @@ def main() -> int:
 
     print(
         f"[OK] Sincronización verificada: {stats['published']} publicados, "
-        f"{stats['archived']} archivados, CNAME y dist/ consistentes."
+        f"{stats['archived']} archivados, {stats['with_image']} con imagen WebP, CNAME y dist/ consistentes."
     )
     return 0
 

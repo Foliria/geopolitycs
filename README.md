@@ -11,7 +11,7 @@ Sitio web estático multipágina en **HTML5, CSS3 y JavaScript puro**, compilado
 - `regiones/*.html`: Páginas dedicadas e indexables por región (Norteamérica, Indo-Pacífico, Europa y Eurasia, América Latina, Oriente Medio, África y Agenda global, donde además se enrutan las notas en idiomas distintos del español para contraste).
 - `articulos/*.html`: Cada noticia o análisis tiene su propia página HTML con `<title>`, `<meta description>`, `<link rel="canonical">`, OpenGraph (`og:image`), Twitter Card (`summary_large_image`) y datos estructurados `NewsArticle` (JSON-LD).
 - `puntos-criticos.html`, `dossiers.html`, `guia-editorial.html` y `404.html`: Secciones independientes y página de error personalizada.
-- `favicon.svg`, `og-image.png`, `sitemap.xml` y `robots.txt`: Activos de marca y SEO validados automáticamente para buscadores.
+- `favicon.svg`, `og-image.png`, `assets/images/articles/*.webp`, `sitemap.xml` y `robots.txt`: Activos de marca, imágenes locales WebP (CC0 / Dominio Público) y SEO validados automáticamente para buscadores.
 
 ## Automatización diaria de noticias
 
@@ -33,6 +33,48 @@ El workflow `.github/workflows/daily-geopolitics.yml` está programado a las `10
 > - `python scripts/build_site.py --dist` (reconstruye el índice SQLite+FTS5, renderiza las vistas Jinja2, incluida `404.html`, y ensambla el artefacto público limpio `dist/`)
 > - `python scripts/validate_archive_sync.py --dist-root dist`
 > - `python scripts/validate_navigation_and_routing.py --root dist`
+
+## Pipeline de imágenes CC0 / Dominio Público (WebP)
+
+Las imágenes editoriales de los artículos se almacenan localmente en `assets/images/articles/<slug>.webp` (sin hotlinking externo) y provienen exclusivamente de fuentes con licencias en lista blanca (`CC0`, `Public Domain`, `PD-USGov`, `Pexels`, `Unsplash`, `Pixabay`), como **NASA Earth Observatory**, **DVIDS**, **Wikimedia Commons (CC0/PD)**, **Openverse** o **Natural Earth**.
+
+### Ejemplo de uso de `scripts/ingest_image.py`
+
+```bash
+# Desde archivo local (genera WebP <=1200px, calidad 81, sin EXIF e imprime el bloque JSON `image`)
+python scripts/ingest_image.py ~/descargas/estrecho-ormuz-nasa.jpg \
+  --slug 2026-12-04-estrecho-ormuz \
+  --source "NASA Earth Observatory" \
+  --license "Public Domain" \
+  --alt "Vista satelital del estrecho de Ormuz y el golfo Pérsico" \
+  --origin-url "https://earthobservatory.nasa.gov/images/..."
+
+# Opcional: descargar desde URL directa y adjuntar el bloque `image` al evento en archive/events/ + data/articles.json
+python scripts/ingest_image.py "https://upload.wikimedia.org/wikipedia/commons/.../mapa.png" \
+  --slug 2026-12-04-estrecho-ormuz \
+  --source "Wikimedia Commons" \
+  --license "CC0" \
+  --alt "Mapa del corredor marítimo del estrecho de Ormuz" \
+  --update-event \
+  --rebuild-html
+```
+
+Bloque opcional resultante en `archive/events/YYYY/MM/<event_id>.json` (100% retrocompatible con fichas históricas sin imagen):
+
+```json
+"image": {
+  "path": "assets/images/articles/<slug>.webp",
+  "alt": "Descripción concisa de la imagen",
+  "source": "NASA Earth Observatory",
+  "license": "Public Domain",
+  "origin_url": "https://...",
+  "width": 1200,
+  "height": 675
+}
+```
+
+- `scripts/build_site.py --dist` copia `assets/` hacia `dist/assets/` (omitiendo `.gitkeep`), renderiza la imagen únicamente si el archivo `.webp` existe localmente (con `width`, `height`, `decoding="async"`, `loading="lazy"` en listados, `?v=<build_version>` y pie de foto de atribución) y mantiene un fallback CSS limpio si el evento no tiene imagen.
+- `scripts/validate_archive_sync.py` bloquea el CI si falta el archivo `.webp` referenciado, si hay hotlinking externo, si `image.alt` está vacío o si `image.license` está fuera de la lista blanca.
 
 ## Publicación segura y mantenimiento en GitHub Pages
 
