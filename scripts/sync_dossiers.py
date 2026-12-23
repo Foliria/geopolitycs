@@ -69,7 +69,8 @@ VALID_STATES = {
 
 MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^\s)]+)\)")
 URL_RE = re.compile(r"(https?://[^\s<>)\]]+)")
-ESCAPED_MD_PUNCT_RE = re.compile(r"\\([\\`*_{}\[\]()#+\-.!|])")
+ESCAPED_MD_PUNCT_RE = re.compile(r"\\([\\`*_{}\[\]()#+\-.!|:])")
+HORIZONTAL_RULE_RE = re.compile(r"^(?:-{3,}|\*{3,}|_{3,})$")
 
 
 @dataclass
@@ -193,11 +194,25 @@ def _parse_header_and_body(raw_text: str) -> tuple[dict[str, Any], list[str]]:
     current_list_key: str | None = None
     body_start_idx = idx
 
+    def _match_header_key(line_text: str) -> tuple[str | None, str]:
+        unwrapped = _clean_gdocs_text(line_text)
+        m = re.match(
+            r"^(?:\*\*|__|\*)?([A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 _-]+?)(?:\*\*|__|\*)?\s*:\s*(?:\*\*|__|\*)?\s*(.*)$",
+            unwrapped,
+        )
+        if not m:
+            return None, ""
+        raw_k = _norm_basic(m.group(1).strip())
+        canonical_k = HEADER_KEY_MAP.get(raw_k)
+        if canonical_k is None:
+            return None, ""
+        return canonical_k, _strip_wrapping_emphasis(m.group(2).strip())
+
     while idx < len(lines):
         raw_line = lines[idx]
         stripped = raw_line.strip()
 
-        if stripped == "---":
+        if HORIZONTAL_RULE_RE.match(stripped):
             idx += 1
             body_start_idx = idx
             break
@@ -206,6 +221,20 @@ def _parse_header_and_body(raw_text: str) -> tuple[dict[str, Any], list[str]]:
             if in_yaml_frontmatter:
                 idx += 1
                 continue
+            # Google Docs al exportar a Markdown suele insertar una línea en blanco
+            # entre **Fuentes:** y las viñetas, o entre metadatos contiguos.
+            peek = idx + 1
+            while peek < len(lines) and not lines[peek].strip():
+                peek += 1
+            if peek < len(lines):
+                next_s = lines[peek].strip()
+                if current_list_key == "sources" and re.match(r"^(?:[-*•]\s+|\d+\.\s+)", next_s):
+                    idx += 1
+                    continue
+                next_key, _ = _match_header_key(next_s)
+                if next_key is not None:
+                    idx += 1
+                    continue
             # En cabecera libre (Google Docs), la primera línea en blanco tras metadatos inicia el cuerpo
             if len(meta) > 1 or meta["sources"]:
                 idx += 1
@@ -224,28 +253,20 @@ def _parse_header_and_body(raw_text: str) -> tuple[dict[str, Any], list[str]]:
             continue
 
         # Detectar "Clave: Valor" (incluyendo **Clave:** Valor de Google Docs)
-        unwrapped = _clean_gdocs_text(stripped)
-        key_match = re.match(
-            r"^(?:\*\*|__|\*)?([A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 _-]+?)(?:\*\*|__|\*)?\s*:\s*(?:\*\*|__|\*)?\s*(.*)$",
-            unwrapped,
-        )
-        if key_match:
-            raw_key = _norm_basic(key_match.group(1).strip())
-            canonical_key = HEADER_KEY_MAP.get(raw_key)
-            if canonical_key is not None:
-                value = _strip_wrapping_emphasis(key_match.group(2).strip())
-                if canonical_key == "sources":
-                    current_list_key = "sources"
-                    if value:
-                        src = _parse_source_line(value)
-                        if src is not None:
-                            meta["sources"].append(src)
-                else:
-                    current_list_key = None
-                    meta[canonical_key] = value
-                idx += 1
-                body_start_idx = idx
-                continue
+        canonical_key, value = _match_header_key(stripped)
+        if canonical_key is not None:
+            if canonical_key == "sources":
+                current_list_key = "sources"
+                if value:
+                    src = _parse_source_line(value)
+                    if src is not None:
+                        meta["sources"].append(src)
+            else:
+                current_list_key = None
+                meta[canonical_key] = value
+            idx += 1
+            body_start_idx = idx
+            continue
 
         # Si ya estábamos leyendo cabecera libre y aparece un encabezado # o texto narrativo, empieza el cuerpo
         if not in_yaml_frontmatter:
@@ -269,7 +290,7 @@ def _parse_header_and_body(raw_text: str) -> tuple[dict[str, Any], list[str]]:
 
     for line in body_lines:
         s = line.strip()
-        if not s or s == "---":
+        if not s or HORIZONTAL_RULE_RE.match(s):
             _flush()
             continue
         # Subtítulos Markdown (## o ###) o Título 1 (#) en el cuerpo
@@ -294,70 +315,75 @@ def _parse_header_and_body(raw_text: str) -> tuple[dict[str, Any], list[str]]:
     return meta, paragraphs
 
 
-def parse_dossier_file(path: Path) -> tuple[ParsedDossier | None, list[str]]:
-    """Parsea y valida un archivo Markdown de dossier (compatible con exportación de Google Docs)."""
+def parse_dossier_text(
+    raw_text: str,
+    *,
+    source_path: Path,
+    status_override: str | None = None,
+) -> tuple[ParsedDossier | None, list[str]]:
+    """Parsea y valida el texto Markdown de un dossier (compatible con exportación de Google Docs)."""
     errors: list[str] = []
-    raw_text = path.read_text(encoding="utf-8")
     meta, body = _parse_header_and_body(raw_text)
 
-    status_raw = _norm_basic(str(meta.get("status") or "borrador"))
+    status_input = status_override if status_override is not None else str(meta.get("status") or "borrador")
+    status_raw = _norm_basic(status_input)
     status = VALID_STATES.get(status_raw)
     if status is None:
         errors.append(
-            f"{path.name}: estado no reconocido ({meta.get('status')!r}); usa borrador, publicado o archivado."
+            f"{source_path.name}: estado no reconocido ({meta.get('status')!r}); usa borrador, publicado o archivado."
         )
         return None, errors
 
     title = str(meta.get("title") or "").strip()
     subtitle = str(meta.get("subtitle") or "").strip()
     if not title:
-        errors.append(f"{path.name}: falta el campo obligatorio 'Título'.")
+        errors.append(f"{source_path.name}: falta el campo obligatorio 'Título'.")
     if not subtitle:
-        errors.append(f"{path.name}: falta el campo obligatorio 'Subtítulo'.")
+        errors.append(f"{source_path.name}: falta el campo obligatorio 'Subtítulo'.")
 
     alias_to_key, key_to_label = _load_region_lookup()
     region_raw = _norm_basic(str(meta.get("region") or ""))
     region = alias_to_key.get(region_raw, "")
     if not region:
         errors.append(
-            f"{path.name}: región no reconocida ({meta.get('region')!r}); válidas: {', '.join(sorted(key_to_label))}."
+            f"{source_path.name}: región no reconocida ({meta.get('region')!r}); válidas: {', '.join(sorted(key_to_label))}."
         )
     region_label = key_to_label.get(region, region)
 
     date_str = str(meta.get("date") or datetime.now(timezone.utc).strftime("%Y-%m-%d")).strip()
     if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_str):
-        errors.append(f"{path.name}: fecha inválida ({date_str!r}); usa formato YYYY-MM-DD.")
+        errors.append(f"{source_path.name}: fecha inválida ({date_str!r}); usa formato YYYY-MM-DD.")
 
-    slug_raw = str(meta.get("slug") or path.stem).strip()
+    slug_raw = str(meta.get("slug") or source_path.stem).strip()
     slug = _slugify(slug_raw or title)
     if not slug:
-        errors.append(f"{path.name}: no se pudo generar un slug válido.")
+        errors.append(f"{source_path.name}: no se pudo generar un slug válido.")
 
     sources: list[DossierSourceInput] = list(meta.get("sources") or [])
     for idx, src in enumerate(sources, 1):
         if src.url:
             parsed = urlparse(src.url)
             if parsed.scheme not in {"http", "https"} or not parsed.netloc:
-                errors.append(f"{path.name}: fuente #{idx} tiene URL inválida ({src.url!r}).")
+                errors.append(f"{source_path.name}: fuente #{idx} tiene URL inválida ({src.url!r}).")
 
     if status == "publicado":
         narrative_paragraphs = [p for p in body if not p.startswith(("## ", "### "))]
         if len(narrative_paragraphs) < 2:
-            errors.append(f"{path.name}: un dossier publicado debe tener al menos 2 párrafos narrativos.")
+            errors.append(f"{source_path.name}: un dossier publicado debe tener al menos 2 párrafos narrativos.")
 
         # Control de higiene editorial Etapa 9
         joined = "\n".join([title, subtitle, *body])
         leaks = detect_internal_leaks(joined) + detect_pipeline_jargon(joined)
         if leaks:
-            errors.append(f"{path.name}: fugas internas o jerga de pipeline detectadas: {leaks}")
+            errors.append(f"{source_path.name}: fugas internas o jerga de pipeline detectadas: {leaks}")
         chips = detect_attachment_chips(joined)
         if chips:
-            errors.append(f"{path.name}: marcadores de adjunto detectados: {chips}")
+            errors.append(f"{source_path.name}: marcadores de adjunto detectados: {chips}")
         det = DETERMINISTIC_PREDICTION_RE.findall(_norm_basic(joined))
         if det:
-            errors.append(f"{path.name}: lenguaje predictivo determinista detectado: {det}")
+            errors.append(f"{source_path.name}: lenguaje predictivo determinista detectado: {det}")
         if TRUNCATED_ELLIPSIS_RE.search(title) or TRUNCATED_ELLIPSIS_RE.search(subtitle):
-            errors.append(f"{path.name}: título o subtítulo termina en elipsis truncada.")
+            errors.append(f"{source_path.name}: título o subtítulo termina en elipsis truncada.")
 
     word_count = sum(len(p.split()) for p in body)
     default_read_time = f"{max(3, round(word_count / 200))} min" if word_count else "5 min"
@@ -369,7 +395,7 @@ def parse_dossier_file(path: Path) -> tuple[ParsedDossier | None, list[str]]:
 
     return (
         ParsedDossier(
-            source_path=path,
+            source_path=source_path,
             slug=slug,
             title=title,
             subtitle=subtitle,
@@ -384,6 +410,11 @@ def parse_dossier_file(path: Path) -> tuple[ParsedDossier | None, list[str]]:
         ),
         [],
     )
+
+
+def parse_dossier_file(path: Path) -> tuple[ParsedDossier | None, list[str]]:
+    """Parsea y valida un archivo Markdown de dossier (compatible con exportación de Google Docs)."""
+    return parse_dossier_text(path.read_text(encoding="utf-8"), source_path=path)
 
 
 def sync_dossiers(

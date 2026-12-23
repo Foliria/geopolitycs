@@ -156,6 +156,39 @@ class SyncDossiersTests(unittest.TestCase):
             self.assertIsNone(parsed)
             self.assertTrue(any("predictivo determinista" in e for e in errors))
 
+    def test_parse_real_gdrive_export_blank_line_and_escaped_colon(self) -> None:
+        real_export = """**Título:** Canal de Panamá y gestión hídrica  
+**Subtítulo:** Las restricciones de calado redefinen la logística marítima entre el Atlántico y el Pacífico.  
+**Región:** america-latina  
+**Estado:** publicado  
+**Fecha:** 2026-12-22  
+**Slug:** canal-panama-gestion-hidrica  
+**Fuentes:**
+
+* Autoridad del Canal de Panamá \\| https\\://pancanal.com/informe-hidrico  
+* UNCTAD \\| https\\://unctad.org/maritime-report
+
+## Contexto y planteamiento
+
+La variabilidad climática en la cuenca del lago Gatún ha obligado a ajustar el número de tránsitos diarios y los límites de calado para buques neopanamax.
+
+## Variables logísticas abiertas
+
+Las navieras evalúan rutas alternas y proyectos de nuevos reservorios, mientras la competitividad del corredor depende de inversiones de mediano plazo.
+"""
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "panama.md"
+            p.write_text(real_export, encoding="utf-8")
+            parsed, errors = parse_dossier_file(p)
+            self.assertEqual(errors, [])
+            self.assertIsNotNone(parsed)
+            assert parsed is not None
+            self.assertEqual(parsed.slug, "canal-panama-gestion-hidrica")
+            self.assertEqual(len(parsed.sources), 2)
+            self.assertEqual(parsed.sources[0].url, "https://pancanal.com/informe-hidrico")
+            self.assertEqual(parsed.sources[1].url, "https://unctad.org/maritime-report")
+            self.assertEqual(parsed.body[0], "## Contexto y planteamiento")
+
 
 if __name__ == "__main__":
     unittest.main()

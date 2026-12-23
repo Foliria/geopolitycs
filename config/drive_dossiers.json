@@ -1,0 +1,37 @@
+{
+  "root_folder_id": "16itiv2csE75l3Oo8ac5k_fGw6dbgVCPw",
+  "root_folder_name": "EJE GLOBAL — Dossiers",
+  "template_doc_id": "1PQ6JBWHfkVcJ0JDtvqVtYJ2oGH5jrP8qbd0Y-aE4JKM",
+  "template_doc_name": "_Plantilla Dossier — EJE GLOBAL",
+  "drive_account": "geopolitycs.observatorio@gmail.com",
+  "phases": {
+    "borrador": {
+      "folder_id": "1AC0tP0p2FRI2EGocWwAE7DENOYmmC2QR",
+      "folder_name": "Borradores",
+      "order": 1,
+      "next_phase": "publicado"
+    },
+    "publicado": {
+      "folder_id": "1u21KzVy0dV07qfnOdFLiZkS5Y4Z3sP49",
+      "folder_name": "Publicados",
+      "order": 2,
+      "next_phase": "archivado"
+    },
+    "archivado": {
+      "folder_id": "1LxU6OzSUEMOzBUeAMFpj0XvCVYnyfnh8",
+      "folder_name": "Archivados",
+      "order": 3,
+      "next_phase": null
+    }
+  },
+  "allowed_transitions": {
+    "borrador": [
+      "publicado",
+      "archivado"
+    ],
+    "publicado": [
+      "archivado"
+    ],
+    "archivado": []
+  }
+}
