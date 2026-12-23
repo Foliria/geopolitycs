@@ -1,0 +1,165 @@
+{
+  "event_id": "a21eae1f-a709-5a86-bff5-1e98bca19939",
+  "slug": "2026-12-23-trump-vende-la-sede-de-la-cruz-roja-en-washington-a-su-propia-fundacion",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
+  "original_summary": "Donald Trump se enfrenta a nuevas acusaciones de corrupción por la venta de un complejo histórico de Washington, de propiedad estatal, a su propia fundación por un precio irrisorio. Según 'The Washington Post', el Gobierno de Estados Unidos ha firmado un contrato para la venta de la sede de la Cruz Roja a la fundación de la biblioteca presidencial del multimillonario neoyorquino. Esta transacción permitirá a Trump garantizar que su presencia, su nombre y su huella en la capital de EE.UU. –algo en lo que ha puesto esfuerzos especiales en su segundo mandato– no sean borrados una vez deje la Casa Blanca en enero de 2029. La operación, que ha sido detallada al diario por la Administración General de Servicios... Ver Más",
+  "event_date": "2026-12-23",
+  "captured_at": "2026-12-22T18:45:33Z",
+  "published_at": "2026-12-22T18:45:33Z",
+  "updated_at": "2026-12-23T20:29:01Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ABC Internacional / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_c775b1f0580b",
+      "url": "https://www.abc.es/internacional/trump-vende-sede-cruz-roja-washington-propia-20261222194533-nt.html",
+      "publisher_id": "abc",
+      "publisher_name": "ABC Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:abc",
+      "original_title": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T18:45:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f5e672a7f396",
+      "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-adquirio-edificio-de-la-cruz-roja-en-washington-para-ampliar-la-casa-blanca-estados-unidos-hakeem-jeffries-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Trump dice que adquirió edificio de la Cruz Roja en Washington para ampliar la Casa Blanca",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T22:35:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_c775b1f0580b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f5e672a7f396",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_a21eae1f-a70",
+      "event_id": "a21eae1f-a709-5a86-bff5-1e98bca19939",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Controversia inmobiliaria y de política doméstica en Washington sin vínculo demostrable con relaciones internacionales, seguridad transfronteriza ni geoeconomía.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ABC Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ABC Internacional",
+      "titular": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
+      "url": "https://www.abc.es/internacional/trump-vende-sede-cruz-roja-washington-propia-20261222194533-nt.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Trump dice que adquirió edificio de la Cruz Roja en Washington para ampliar la Casa Blanca",
+      "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-adquirio-edificio-de-la-cruz-roja-en-washington-para-ampliar-la-casa-blanca-estados-unidos-hakeem-jeffries-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ABC Internacional",
+      "titular": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
+      "url": "https://www.abc.es/internacional/trump-vende-sede-cruz-roja-washington-propia-20261222194533-nt.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Trump dice que adquirió edificio de la Cruz Roja en Washington para ampliar la Casa Blanca",
+      "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-adquirio-edificio-de-la-cruz-roja-en-washington-para-ampliar-la-casa-blanca-estados-unidos-hakeem-jeffries-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

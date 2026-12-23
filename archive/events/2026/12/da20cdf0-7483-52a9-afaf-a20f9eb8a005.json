@@ -1,0 +1,165 @@
+{
+  "event_id": "da20cdf0-7483-52a9-afaf-a20f9eb8a005",
+  "slug": "2026-12-23-afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamaba",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Ataques aéreos de Pakistán en Afganistán dejan balances enfrentados entre Kabul e Islamabad",
+  "event_summary": "Autoridades afganas denunciaron la muerte de 12 civiles tras bombardeos paquistaníes, mientras Islamabad aseguró haber abatido a 19 militantes en ataques selectivos, según Euronews y The Hindu.",
+  "informative_summary": "Autoridades afganas denunciaron la muerte de 12 civiles tras bombardeos paquistaníes, mientras Islamabad aseguró haber abatido a 19 militantes en ataques selectivos, según Euronews y The Hindu.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+  "original_summary": "The latest strikes deepen tensions between the two neighbours following a deadly attack on a major mining project in Pakistan, with both sides offering conflicting accounts of the casualties.",
+  "event_date": "2026-12-23",
+  "captured_at": "2026-12-23T10:50:59Z",
+  "published_at": "2026-12-23T10:50:59Z",
+  "updated_at": "2026-12-23T20:29:01Z",
+  "read_time": "3 min",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_cc0e73531ca5",
+      "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T12:11:39Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_85e8ace5677d",
+      "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T10:50:59Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_cc0e73531ca5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_85e8ace5677d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Afganistán",
+    "Pakistán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_2_2026-12-23_da20cdf0-748",
+      "event_id": "da20cdf0-7483-52a9-afaf-a20f9eb8a005",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_2_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Nuevos ataques aéreos ejecutados por Pakistán en territorio de Afganistán provocaron denuncias de Kabul sobre la muerte de 12 civiles, mientras el gobierno de Islamabad afirmó haber abatido a 19 presuntos militantes en operaciones selectivas, según informan Euronews y The Hindu.",
+    "Las dos cabeceras, radicadas en Francia e India, evidencian la fuerte divergencia entre las versiones oficiales de ambos gobiernos: Euronews contrapone en su titular el balance afgano de 12 civiles fallecidos con la cifra paquistaní de 19 insurgentes muertos, mientras que The Hindu recoge el anuncio de Islamabad sobre 19 presuntos terroristas abatidos en ataques dirigidos dentro de Afganistán. Al no existir verificación independiente en terreno, las cifras de víctimas civiles y combatientes siguen en disputa.",
+    "Los bombardeos transfronterizos agravan la fricción entre Islamabad y las autoridades talibanes de Kabul a lo largo de la frontera afgano-paquistaní, con riesgo de represalias, interrupción de corredores comerciales en Asia Meridional y deterioro adicional de la seguridad regional. Queda por comprobar si las partes abren canales de desescalada o si los incidentes militares transfronterizos se intensifican en las próximas semanas."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews",
+      "titular": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+      "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+      "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Euronews",
+      "titular": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+      "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Hindu International",
+      "titular": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+      "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
