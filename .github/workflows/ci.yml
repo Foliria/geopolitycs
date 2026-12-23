@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write
 
 jobs:
   verify:
@@ -15,6 +16,8 @@ jobs:
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -28,6 +31,9 @@ jobs:
       - name: Ejecutar pruebas unitarias
         run: python -m unittest discover -s tests -v
 
+      - name: Validar dossiers fuente (contenido/dossiers/)
+        run: python scripts/sync_dossiers.py --dry-run
+
       - name: Validar metadatos editoriales y archivos SEO
         run: python scripts/validate_editorial.py
 
@@ -39,3 +45,29 @@ jobs:
 
       - name: Verificar cache busting de navegación y ruteo de idioma a Agenda Global
         run: python scripts/validate_navigation_and_routing.py --root dist
+
+      - name: Generar y publicar vista editorial legible en el Pull Request
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_REF: origin/${{ github.event.pull_request.base.ref }}
+        run: |
+          python scripts/pr_editorial_summary.py --base "$BASE_REF" --output /tmp/pr_editorial_summary.md
+          EXISTING_ID=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/comments" --paginate \
+            --jq '.[] | select(.body | contains("<!-- eje-global-editorial-preview -->")) | .id' | head -n 1)
+          if [ -n "$EXISTING_ID" ]; then
+            gh api --method PATCH "repos/${GITHUB_REPOSITORY}/issues/comments/${EXISTING_ID}" \
+              -F body=@/tmp/pr_editorial_summary.md >/dev/null
+          else
+            gh api --method POST "repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/comments" \
+              -F body=@/tmp/pr_editorial_summary.md >/dev/null
+          fi
+
+      - name: Subir vista previa compilada (dist/) del Pull Request
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-dist-pr-${{ github.event.pull_request.number }}
+          path: dist/
+          retention-days: 7

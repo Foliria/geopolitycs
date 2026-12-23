@@ -167,7 +167,13 @@
           <p class="editorial-label"><strong>Reporte e interpretación:</strong> el contenido automatizado parte de titulares y metadatos RSS; no sustituye la lectura y verificación de las fuentes completas.</p>
           {%- endif %}
           {%- for paragraph in event.body %}
+          {%- if event.is_dossier and paragraph.startswith('### ') %}
+          <h3>{{ paragraph[4:] }}</h3>
+          {%- elif event.is_dossier and paragraph.startswith('## ') %}
+          <h2>{{ paragraph[3:] }}</h2>
+          {%- else %}
           <p>{{ paragraph }}</p>
+          {%- endif %}
           {%- endfor %}
           {%- if event.selection_reason and not event.informative_summary %}
           <p class="selection-reason"><strong>Razón de selección:</strong> {{ event.selection_reason }}</p>

@@ -1,0 +1,11 @@
+# Marcar archivos compilados/generados para que GitHub los colapse por defecto en Pull Requests
+# y facilite la revisión de fuentes editables (contenido/dossiers/, prompts/, scripts/, templates/).
+articulos/*.html linguist-generated=true
+regiones/*.html linguist-generated=true
+data/articles.json linguist-generated=true
+index.html linguist-generated=true
+dossiers.html linguist-generated=true
+puntos-criticos.html linguist-generated=true
+guia-editorial.html linguist-generated=true
+404.html linguist-generated=true
+sitemap.xml linguist-generated=true
