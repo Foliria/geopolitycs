@@ -1,0 +1,198 @@
+{
+  "event_id": "e74b45bc-0013-5916-a85e-9311aa61b9a3",
+  "slug": "2026-12-23-sin-dormir-y-bajo-presion-de-trump-asi-vivio-el-lider-de-groenlandia-las",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
+  "original_summary": "El primer ministro groenlandés Jens-Frederik Nielsen contó que, tras la espectacular detención de Nicolás Maduro a comienzos de este año, barajó y temió seriamente la posibilidad de que él mismo fuera capturado por las fuerzas estadounidenses en medio de las ambiciones de Washington de tomar el control de la isla ártica",
+  "event_date": "2026-12-23",
+  "captured_at": "2026-12-21T11:14:19Z",
+  "published_at": "2026-12-21T11:14:19Z",
+  "updated_at": "2026-12-21T11:14:19Z",
+  "read_time": "3 min",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional",
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Mundo Internacional / La Vanguardia Internacional / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_0f3e66657a26",
+      "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aa2ede85ece6b728b4574.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "El primer ministro groenlandés reta a Trump pese a temer un secuestro a lo Maduro: \"No posee NADA de Groenlandia\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T16:24:41Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0ea54743b76f",
+      "url": "https://www.lavanguardia.com/internacional/20261221/11713994/lider-groenlandia-afirma-temio-captura-parte-ee-uu.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "El líder de Groenlandia afirma que temió su captura por parte de EE.UU.",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-21T12:30:56Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_450e9c4a1029",
+      "url": "https://elcomercio.pe/mundo/europa/sin-dormir-y-bajo-presion-de-trump-asi-vivieron-las-autoridades-de-groenlandia-las-amenazas-de-anexion-de-la-isla-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-22T19:06:46Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_0f3e66657a26",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0ea54743b76f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_450e9c4a1029",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Dinamarca",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "El primer ministro groenlandés reta a Trump pese a temer un secuestro a lo Maduro: \"No posee NADA de Groenlandia\"",
+      "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aa2ede85ece6b728b4574.html"
+    },
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "El Gobierno de Groenlandia preparó un plan por si EEUU secuestraba a su presidente tras la captura de Maduro",
+      "url": "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html"
+    },
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "El líder de Groenlandia afirma que temió su captura por parte de EE.UU.",
+      "url": "https://www.lavanguardia.com/internacional/20261221/11713994/lider-groenlandia-afirma-temio-captura-parte-ee-uu.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
+      "url": "https://elcomercio.pe/mundo/europa/sin-dormir-y-bajo-presion-de-trump-asi-vivieron-las-autoridades-de-groenlandia-las-amenazas-de-anexion-de-la-isla-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Mundo Internacional",
+      "titular": "El primer ministro groenlandés reta a Trump pese a temer un secuestro a lo Maduro: \"No posee NADA de Groenlandia\"",
+      "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aa2ede85ece6b728b4574.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Vanguardia Internacional",
+      "titular": "El líder de Groenlandia afirma que temió su captura por parte de EE.UU.",
+      "url": "https://www.lavanguardia.com/internacional/20261221/11713994/lider-groenlandia-afirma-temio-captura-parte-ee-uu.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

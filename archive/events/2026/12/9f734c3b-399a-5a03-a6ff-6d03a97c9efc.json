@@ -1,0 +1,157 @@
+{
+  "event_id": "9f734c3b-399a-5a03-a6ff-6d03a97c9efc",
+  "slug": "2026-12-23-presidentielle-en-2027-les-dates-avancees-par-lelysee",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+  "original_summary": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé l'Elysée. Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai. Pour en parler, Jean Garrigues, historien, était l'invité de FRANCE 24.",
+  "event_date": "2026-12-23",
+  "captured_at": "2026-12-23T15:09:36Z",
+  "published_at": "2026-12-23T15:09:36Z",
+  "updated_at": "2026-12-23T15:09:36Z",
+  "read_time": "3 min",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / RFI Français",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_9a893ab0f208",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T16:24:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_97c58fb5e1cf",
+      "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T15:09:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_9a893ab0f208",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_97c58fb5e1cf",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Francia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e"
+    },
+    {
+      "medio": "France 24 Français",
+      "titular": "Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour au 25 avril",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+      "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Français",
+      "titular": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+      "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

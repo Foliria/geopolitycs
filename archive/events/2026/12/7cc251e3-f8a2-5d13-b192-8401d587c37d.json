@@ -1,0 +1,152 @@
+{
+  "event_id": "7cc251e3-f8a2-5d13-b192-8401d587c37d",
+  "slug": "2026-12-23-un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+  "original_summary": "La policía detuvo a dos sospechosos e incautó explosivos y armas caseras; entre los posibles blancos figuraban el Congreso, el Palacio del Planalto, el aeropuerto y la red de subte de Brasilia",
+  "event_date": "2026-12-23",
+  "captured_at": "2026-12-23T15:34:36Z",
+  "published_at": "2026-12-23T15:34:36Z",
+  "updated_at": "2026-12-23T15:34:36Z",
+  "read_time": "3 min",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · La Nación Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_280bee9b8b1f",
+      "url": "https://www.lanacion.com.ar/el-mundo/un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de-ataques-para-la-asuncion-de-nid23122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T15:41:09Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_062a416b286b",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/brasil-policia-lanza-operacion-contra-15-sospechosos-de-planear-atentados-en-la-investidura-de-lula-da-silva-en-brasilia-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Brasil: policía lanza operación contra 15 sospechosos de planear atentados en la investidura de Lula en Brasilia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T15:34:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_280bee9b8b1f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_062a416b286b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Brasil"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+      "url": "https://www.lanacion.com.ar/el-mundo/un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de-ataques-para-la-asuncion-de-nid23122026/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Brasil: policía lanza operación contra 15 sospechosos de planear atentados en la investidura de Lula en Brasilia",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/brasil-policia-lanza-operacion-contra-15-sospechosos-de-planear-atentados-en-la-investidura-de-lula-da-silva-en-brasilia-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "La Nación Mundo",
+      "titular": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+      "url": "https://www.lanacion.com.ar/el-mundo/un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de-ataques-para-la-asuncion-de-nid23122026/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Brasil: policía lanza operación contra 15 sospechosos de planear atentados en la investidura de Lula en Brasilia",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/brasil-policia-lanza-operacion-contra-15-sospechosos-de-planear-atentados-en-la-investidura-de-lula-da-silva-en-brasilia-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

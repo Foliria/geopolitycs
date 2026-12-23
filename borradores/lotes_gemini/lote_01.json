@@ -1,0 +1,1182 @@
+{
+  "lote": 1,
+  "total_lotes": 2,
+  "generado_utc": "2026-12-23T17:20:53Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "f108d860-edf6-5037-936a-c6e2bb3df28b",
+      "slug": "2026-12-23-us-tells-europe-to-reach-a-new-security-agreement-with-russia-or-washing",
+      "date": "2026-12-23",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "U.S. tells Europe to reach a new security agreement with Russia or Washington won’t give Ukraine postwar security guarantees, Politico reports",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Foreign Policy, Meduza se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace/",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T09:51:07Z"
+        },
+        {
+          "publisher_name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/22/u-s-tells-europe-to-reach-a-new-security-agreement-with-russia-or-washington-won-t-give-ukraine-postwar-security-guarantees-politico-reports",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T09:44:30Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Foreign Policy",
+          "titular": "Europe Has Plans for a Security Deal With Russia",
+          "url": "https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace/"
+        },
+        {
+          "medio": "Meduza",
+          "titular": "U.S. tells Europe to reach a new security agreement with Russia or Washington won’t give Ukraine postwar security guarantees, Politico reports",
+          "url": "https://meduza.io/en/news/2026/12/22/u-s-tells-europe-to-reach-a-new-security-agreement-with-russia-or-washington-won-t-give-ukraine-postwar-security-guarantees-politico-reports"
+        }
+      ]
+    },
+    {
+      "event_id": "c998be2b-381a-56f6-b90c-5e5929059f9c",
+      "slug": "2026-12-23-us-military-conducts-exercises-in-caribbean-sea-amid-worsening-tensions",
+      "date": "2026-12-23",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, CBC World, Euronews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlgwYlVNQkNXM1p2SE1CbHR2VWY2czl2Q2lER1RpSklacWNZVnYzTmdnQjZYcVFzNGdQc3o2Y0M1Y3NOUU10ZFFXMEVGMzdyc3BPTTUxc3FyVFlvWmdsd0oxWnk0bG95SDFtcm9UYk9rc2JpQ2tzUGEtUlIybXlDbTdhNHZqZVVVTmpvS3N3Y19MZFd1ajYzVnhNbWVFeXc5MHc?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-22T23:55:00Z"
+        },
+        {
+          "publisher_name": "CBC World",
+          "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss",
+          "country": "CA",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T20:57:32Z"
+        },
+        {
+          "publisher_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T18:32:38Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "US holds military drills near Cuba as tensions grow - The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlgwYlVNQkNXM1p2SE1CbHR2VWY2czl2Q2lER1RpSklacWNZVnYzTmdnQjZYcVFzNGdQc3o2Y0M1Y3NOUU10ZFFXMEVGMzdyc3BPTTUxc3FyVFlvWmdsd0oxWnk0bG95SDFtcm9UYk9rc2JpQ2tzUGEtUlIybXlDbTdhNHZqZVVVTmpvS3N3Y19MZFd1ajYzVnhNbWVFeXc5MHc?oc=5"
+        },
+        {
+          "medio": "CBC World",
+          "titular": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+          "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss"
+        },
+        {
+          "medio": "Euronews",
+          "titular": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+          "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
+        }
+      ]
+    },
+    {
+      "event_id": "5e7fc252-d0d3-5147-9235-7c686b4b3983",
+      "slug": "2026-12-23-una-invasion-estadounidense-de-cuba-seria-una-invitacion-al-desastre-le",
+      "date": "2026-12-23",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Mundo, BBC Mundo América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T15:34:55Z"
+        },
+        {
+          "publisher_name": "BBC Mundo América Latina",
+          "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T15:34:55Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/centroamerica/una-invasion-de-estados-unidos-a-cuba-seria-una-invitacion-al-desastre-le-dice-a-la-bbc-un-destacado-senador-democrata-jack-reed-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T12:26:51Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Mundo",
+          "titular": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
+          "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Mundo América Latina",
+          "titular": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
+          "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Una invasión estadounidense de Cuba sería una “invitación al desastre”, le dice a la BBC un destacado senador demócrata",
+          "url": "https://elcomercio.pe/mundo/centroamerica/una-invasion-de-estados-unidos-a-cuba-seria-una-invitacion-al-desastre-le-dice-a-la-bbc-un-destacado-senador-democrata-jack-reed-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "7cc251e3-f8a2-5d13-b192-8401d587c37d",
+      "slug": "2026-12-23-un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de",
+      "date": "2026-12-23",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de-ataques-para-la-asuncion-de-nid23122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T15:41:09Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/brasil-policia-lanza-operacion-contra-15-sospechosos-de-planear-atentados-en-la-investidura-de-lula-da-silva-en-brasilia-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T15:34:36Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
+          "url": "https://www.lanacion.com.ar/el-mundo/un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de-ataques-para-la-asuncion-de-nid23122026/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Brasil: policía lanza operación contra 15 sospechosos de planear atentados en la investidura de Lula en Brasilia",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/brasil-policia-lanza-operacion-contra-15-sospechosos-de-planear-atentados-en-la-investidura-de-lula-da-silva-en-brasilia-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "a21eae1f-a709-5a86-bff5-1e98bca19939",
+      "slug": "2026-12-23-trump-vende-la-sede-de-la-cruz-roja-en-washington-a-su-propia-fundacion",
+      "date": "2026-12-23",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/trump-vende-sede-cruz-roja-washington-propia-20261222194533-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T18:45:33Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-adquirio-edificio-de-la-cruz-roja-en-washington-para-ampliar-la-casa-blanca-estados-unidos-hakeem-jeffries-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T22:35:03Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ABC Internacional",
+          "titular": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
+          "url": "https://www.abc.es/internacional/trump-vende-sede-cruz-roja-washington-propia-20261222194533-nt.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Trump dice que adquirió edificio de la Cruz Roja en Washington para ampliar la Casa Blanca",
+          "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-adquirio-edificio-de-la-cruz-roja-en-washington-para-ampliar-la-casa-blanca-estados-unidos-hakeem-jeffries-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "4adfa74e-647a-5f15-972b-1787e3f38b3f",
+      "slug": "2026-12-23-trump-sinaliza-ruptura-historica-na-ajuda-dos-eua-a-israel-e-critica-net",
+      "date": "2026-12-23",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/watch/cr866l6lj95lo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T22:21:45Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-23T11:15:17Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC News Brasil",
+          "titular": "Como está a vida na Arábia Saudita sob ataque dos houthis",
+          "url": "https://www.bbc.com/portuguese/watch/cr866l6lj95lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "e74b45bc-0013-5916-a85e-9311aa61b9a3",
+      "slug": "2026-12-23-sin-dormir-y-bajo-presion-de-trump-asi-vivio-el-lider-de-groenlandia-las",
+      "date": "2026-12-23",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aa2ede85ece6b728b4574.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T16:24:41Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261221/11713994/lider-groenlandia-afirma-temio-captura-parte-ee-uu.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T12:30:56Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/sin-dormir-y-bajo-presion-de-trump-asi-vivieron-las-autoridades-de-groenlandia-las-amenazas-de-anexion-de-la-isla-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T19:06:46Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "El primer ministro groenlandés reta a Trump pese a temer un secuestro a lo Maduro: \"No posee NADA de Groenlandia\"",
+          "url": "https://www.elmundo.es/internacional/2026/12/22/6b2aa2ede85ece6b728b4574.html"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "El Gobierno de Groenlandia preparó un plan por si EEUU secuestraba a su presidente tras la captura de Maduro",
+          "url": "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "El líder de Groenlandia afirma que temió su captura por parte de EE.UU.",
+          "url": "https://www.lavanguardia.com/internacional/20261221/11713994/lider-groenlandia-afirma-temio-captura-parte-ee-uu.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
+          "url": "https://elcomercio.pe/mundo/europa/sin-dormir-y-bajo-presion-de-trump-asi-vivieron-las-autoridades-de-groenlandia-las-amenazas-de-anexion-de-la-isla-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "9dfd6d14-42ad-51c7-bb86-3be4b09139a4",
+      "slug": "2026-12-23-ru-v-ukhodyashchem-godu-voyna-vse-taki-udarila-po-rossiyskoy-ekonomike",
+      "date": "2026-12-23",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "В уходящем году война все-таки ударила по российской экономике — цены выросли на все (и это не предел). Ваша привычная жизнь изменилась — и это пугает? Расскажите «Медузе»",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/feature/2026/12/23/v-uhodyaschem-godu-voyna-vse-taki-udarila-po-rossiyskoy-ekonomike-tseny-vyrosli-na-vse-i-eto-ne-predel-vasha-privychnaya-zhizn-izmenilas-i-eto-pugaet-rasskazhite-meduze",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T10:18:24Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/podcasts/p076qqzl/p0pvtt8w?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T00:00:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "В уходящем году война все-таки ударила по российской экономике — цены выросли на все (и это не предел). Ваша привычная жизнь изменилась — и это пугает? Расскажите «Медузе»",
+          "url": "https://meduza.io/feature/2026/12/23/v-uhodyaschem-godu-voyna-vse-taki-udarila-po-rossiyskoy-ekonomike-tseny-vyrosli-na-vse-i-eto-ne-predel-vasha-privychnaya-zhizn-izmenilas-i-eto-pugaet-rasskazhite-meduze"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Как война ударила по кошельку россиян и чего ждать в 2027 году?",
+          "url": "https://www.bbc.com/russian/podcasts/p076qqzl/p0pvtt8w?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "4da200b6-3c8a-55d7-89e9-0f61c30e58e2",
+      "slug": "2026-12-23-ru-leningradskuyu-oblast-vpervye-s-nachala-voyny-atakovali-raketoy",
+      "date": "2026-12-23",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Ленинградскую область впервые с начала войны атаковали ракетой",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/23/v-leningradskoy-oblasti-sbili-ukrainskuyu-raketu-vpervye-za-vremya-voyny",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T11:14:00Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/ленинградскую-область-впервые-с-начала-войны-атаковали-ракетой/a-80288055?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T14:22:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "В Ленинградской области сбили украинскую ракету. Впервые за время войны",
+          "url": "https://meduza.io/news/2026/12/23/v-leningradskoy-oblasti-sbili-ukrainskuyu-raketu-vpervye-za-vremya-voyny"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Ленинградскую область впервые с начала войны атаковали ракетой",
+          "url": "https://www.dw.com/ru/ленинградскую-область-впервые-с-начала-войны-атаковали-ракетой/a-80288055?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "64025995-3ed1-558a-a725-0125a6fd8732",
+      "slug": "2026-12-23-ru-kiev-330-000-semey-ostalis-bez-elektrichestva-iz-za-rossiyskoy-ataki",
+      "date": "2026-12-23",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Киев: 330 000 семей остались без электричества из-за российской атаки",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/23/ukraina-zayavila-chto-voyska-rossii-pytalis-povredit-plotinu-kievskoy-ges",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T12:09:10Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": null
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/киев-330-000-семей-остались-без-электричества-из-за-российской-атаки/a-80286907?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T12:25:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Украина заявила, что войска России пытались повредить плотину Киевской ГЭС",
+          "url": "https://meduza.io/news/2026/12/23/ukraina-zayavila-chto-voyska-rossii-pytalis-povredit-plotinu-kievskoy-ges"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Война в Украине: Россия заявила об ударах по двум мостам в Киеве и Киевской ГЭС, атаки продолжались весь день, число погибших выросло",
+          "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Война в Украине: Россия заявила об ударах по двум мостам в Киеве и Киевской ГЭС, атаки продолжались весь день, число погибших выросло",
+          "url": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Киев: 330 000 семей остались без электричества из-за российской атаки",
+          "url": "https://www.dw.com/ru/киев-330-000-семей-остались-без-электричества-из-за-российской-атаки/a-80286907?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "492de8c1-b750-5534-8091-900c00e6ea09",
+      "slug": "2026-12-23-ru-evrokomissiya-potrebuet-ot-serbii-prekratit-vydavat-grazhdanstvo-ros",
+      "date": "2026-12-23",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Еврокомиссия потребует от Сербии прекратить выдавать гражданство россиянам по ускоренной процедуре",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/23/evrokomissiya-potrebuet-ot-serbii-prekratit-vydavat-grazhdanstvo-rossiyanam-po-uskorennoy-protsedure",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T09:54:09Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/еврокомиссия-требует-от-сербии-проверить-выданные-россиянам-паспорта/a-80286209?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T11:55:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Еврокомиссия потребует от Сербии прекратить выдавать гражданство россиянам по ускоренной процедуре",
+          "url": "https://meduza.io/news/2026/12/23/evrokomissiya-potrebuet-ot-serbii-prekratit-vydavat-grazhdanstvo-rossiyanam-po-uskorennoy-protsedure"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Еврокомиссия требует от Сербии проверить выданные россиянам паспорта",
+          "url": "https://www.dw.com/ru/еврокомиссия-требует-от-сербии-проверить-выданные-россиянам-паспорта/a-80286209?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "9f734c3b-399a-5a03-a6ff-6d03a97c9efc",
+      "slug": "2026-12-23-presidentielle-en-2027-les-dates-avancees-par-lelysee",
+      "date": "2026-12-23",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T16:24:36Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T15:09:36Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour au 25 avril",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+          "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril"
+        }
+      ]
+    },
+    {
+      "event_id": "6f22a7a2-5636-53d5-9a98-cdae2d2bd4ad",
+      "slug": "2026-12-23-new-cold-war-in-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-ch",
+      "date": "2026-12-23",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, CBC World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakdzME9HVVVoaGRxVmVkU01pX1BuOU1saTZFZlVBVDB3Qi1HejBac0hucTVVU2g2dzBacF9OOUZobUJTWWh2QUNPN0tKdlpyMzBxVXpHREprbHZXaGQ3VkREeEVvd3FvaFB0YWhvdk9oZEUyN0h6VDUtR3NpeDR0ajJKSlgwQlJQbnlCd0ltblR3ZmRUSHRhYjhZNVRPVWxQ0gGmAUFVX3lxTE9oMWoza0l0UWRHR2xwZVlEdHVqNEQ3emJuZUVnaEp3MEJQcDNlWml0eTJnUXRuQ1ZqcjJ5a1ZnQ1E3UFRYOUNCc2ptQ1RhXzMwZ0dpWG1Sazl0aXNXblpVODV2NFNRVjlPY29JaV83bm50OUdDdktvbVhPY0RvdXYtekNzb1hhOHppeDNiTXN3Y2E4VFJXcEtnMVZfUnF4N2lXUTdhbGc?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-23T12:26:59Z"
+        },
+        {
+          "publisher_name": "CBC World",
+          "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+          "country": "CA",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T23:12:40Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T14:00:06Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "Trump warns US chip export curbs on China could trigger ‘large-scale trade war’: Report - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakdzME9HVVVoaGRxVmVkU01pX1BuOU1saTZFZlVBVDB3Qi1HejBac0hucTVVU2g2dzBacF9OOUZobUJTWWh2QUNPN0tKdlpyMzBxVXpHREprbHZXaGQ3VkREeEVvd3FvaFB0YWhvdk9oZEUyN0h6VDUtR3NpeDR0ajJKSlgwQlJQbnlCd0ltblR3ZmRUSHRhYjhZNVRPVWxQ0gGmAUFVX3lxTE9oMWoza0l0UWRHR2xwZVlEdHVqNEQ3emJuZUVnaEp3MEJQcDNlWml0eTJnUXRuQ1ZqcjJ5a1ZnQ1E3UFRYOUNCc2ptQ1RhXzMwZ0dpWG1Sazl0aXNXblpVODV2NFNRVjlPY29JaV83bm50OUdDdktvbVhPY0RvdXYtekNzb1hhOHppeDNiTXN3Y2E4VFJXcEtnMVZfUnF4N2lXUTdhbGc?oc=5"
+        },
+        {
+          "medio": "CBC World",
+          "titular": "Trump is caught between China and Congress on chip control bill",
+          "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+          "url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports"
+        }
+      ]
+    },
+    {
+      "event_id": "df4a218d-e232-5019-ab4d-a4f1e31174d4",
+      "slug": "2026-12-23-la-presion-de-eeuu-abre-las-primeras-grietas-en-el-regimen-cubano",
+      "date": "2026-12-23",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "La presión de EE.UU. abre las primeras grietas en el régimen cubano",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/presion-eeuu-abre-primeras-grietas-regimen-cubano-20261222012044-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T00:20:44Z"
+        },
+        {
+          "publisher_name": "Semana Mundo",
+          "url": "https://www.semana.com/mundo/articulo/como-en-venezuela-el-regimen-de-cuba-publica-video-de-su-preparacion-militar-frente-a-una-posible-invasion-de-ee-uu/202620/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T12:52:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ABC Internacional",
+          "titular": "La presión de EE.UU. abre las primeras grietas en el régimen cubano",
+          "url": "https://www.abc.es/internacional/presion-eeuu-abre-primeras-grietas-regimen-cubano-20261222012044-nt.html"
+        },
+        {
+          "medio": "Semana Mundo",
+          "titular": "Como en Venezuela, el régimen de Cuba publica video de su preparación militar frente a una posible invasión de EE. UU.",
+          "url": "https://www.semana.com/mundo/articulo/como-en-venezuela-el-regimen-de-cuba-publica-video-de-su-preparacion-militar-frente-a-una-posible-invasion-de-ee-uu/202620/"
+        }
+      ]
+    },
+    {
+      "event_id": "eaf5c4be-3663-57ae-a755-b9a20e73267b",
+      "slug": "2026-12-23-kiev-des-ukrainiens-se-refugient-dans-le-metro-a-quelques-heures-de-la-t",
+      "date": "2026-12-23",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T15:55:46Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-23T09:22:56Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "La Russie pilonne l'Ukraine juste avant la trêve de Noël",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-des-ukrainiens-se-r%C3%A9fugient-dans-le-m%C3%A9tro-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Guerre en Ukraine : de nouvelles alertes retentissent à Kiev, frappée par la Russie",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-de-nouvelles-alertes-retentissent-%C3%A0-kiev-frapp%C3%A9e-par-la-russie"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Kiev frappée par la Russie juste avant la trêve de Noël",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-frapp%C3%A9e-par-la-russie-juste-avant-la-tr%C3%AAve-de-no%C3%ABl"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "EN DIRECT - Ukraine: frappes russes meurtrières et Kiev privée d'électricité à la veille de la trêve de Noël",
+          "url": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev"
+        }
+      ]
+    },
+    {
+      "event_id": "7ce5b96c-06b5-55d2-9076-1a93422de3d2",
+      "slug": "2026-12-23-grieving-families-celebrate-as-senior-lebanese-officials-indicted-in-dea",
+      "date": "2026-12-23",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, CBC World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-21T20:05:00Z"
+        },
+        {
+          "publisher_name": "CBC World",
+          "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
+          "country": "CA",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-21T23:21:34Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5"
+        },
+        {
+          "medio": "CBC World",
+          "titular": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
+          "url": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "7ddaa988-7906-5f5e-97e7-7aa83164c73e",
+      "slug": "2026-12-23-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el",
+      "date": "2026-12-23",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1º de mayo",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, RFI Español, 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Español",
+          "url": "https://www.france24.com/es/francia/20261223-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T15:35:03Z"
+        },
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/europa/20261223-francia-adelanta-la-celebraci%C3%B3n-de-sus-elecciones-presidenciales-de-2027",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T15:14:31Z"
+        },
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/francia-adelanta-una-semana-sus-elecciones-presidenciales-primera-vuelta-sera-11-abril-segunda-25_7077299_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T16:07:15Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/francia-adelanta-una-semana-las-dos-jornadas-de-las-elecciones-presidenciales-para-evitar-el-1-de-mayo-emmanuel-macron-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T16:30:22Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Español",
+          "titular": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1º de mayo",
+          "url": "https://www.france24.com/es/francia/20261223-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo"
+        },
+        {
+          "medio": "RFI Español",
+          "titular": "Francia adelanta la celebración de sus elecciones presidenciales de 2027",
+          "url": "https://www.rfi.fr/es/europa/20261223-francia-adelanta-la-celebraci%C3%B3n-de-sus-elecciones-presidenciales-de-2027"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Francia adelanta una semana sus elecciones presidenciales: la primera vuelta será el 11 de abril y la segunda, el 25",
+          "url": "https://www.20minutos.es/internacional/francia-adelanta-una-semana-sus-elecciones-presidenciales-primera-vuelta-sera-11-abril-segunda-25_7077299_0.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Francia adelanta una semana las dos jornadas de las elecciones presidenciales para evitar el 1 de mayo",
+          "url": "https://elcomercio.pe/mundo/europa/francia-adelanta-una-semana-las-dos-jornadas-de-las-elecciones-presidenciales-para-evitar-el-1-de-mayo-emmanuel-macron-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "b8b70865-3318-5cd2-b026-7d67e3af017a",
+      "slug": "2026-12-23-france-stripped-of-mens-fencing-foil-world-cup-over-russian-belarusian-p",
+      "date": "2026-12-23",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "France Stripped of Men's Fencing Foil World Cup Over Russian, Belarusian Participation",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Moscow Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2pWU1h3NjVRY1M5NDN4NkJkMUs3SnNxRlNhTldRVElKbGlnbXBRbVg1NE03OXJCTS1yRDhaYjdOT3FBMFo2NkVKMEtyOTY1a0FRd1JTNHl0RkRuUHgtbUV0MGlCSG5UbHY2OG9DSllrSEVsMDdLUXZfRlIyV3BLVWZLOVZuTXk4b3N2Q3dRZEpPbjVySmFFa0ozVlZQdlJKY2ZmRktB?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-22T17:21:00Z"
+        },
+        {
+          "publisher_name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/22/france-stripped-of-mens-fencing-foil-world-cup-over-russian-belarusian-a812596",
+          "country": "NL",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T12:35:29Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Fencing events moved from Europe after sanctions clash with Russian athletes’ participation - AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2pWU1h3NjVRY1M5NDN4NkJkMUs3SnNxRlNhTldRVElKbGlnbXBRbVg1NE03OXJCTS1yRDhaYjdOT3FBMFo2NkVKMEtyOTY1a0FRd1JTNHl0RkRuUHgtbUV0MGlCSG5UbHY2OG9DSllrSEVsMDdLUXZfRlIyV3BLVWZLOVZuTXk4b3N2Q3dRZEpPbjVySmFFa0ozVlZQdlJKY2ZmRktB?oc=5"
+        },
+        {
+          "medio": "The Moscow Times",
+          "titular": "France Stripped of Men's Fencing Foil World Cup Over Russian, Belarusian Participation",
+          "url": "https://www.themoscowtimes.com/2026/12/22/france-stripped-of-mens-fencing-foil-world-cup-over-russian-belarusian-a812596"
+        }
+      ]
+    },
+    {
+      "event_id": "7190f73f-2e39-58bf-bde3-44b8a2c12f84",
+      "slug": "2026-12-23-eu-und-china-protestieren-us-kongress-verscharft-chip-exportkontrollen",
+      "date": "2026-12-23",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T06:42:13Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/schaerfere-exportgesetze-us-kongress-will-china-im-ki-rennen-auf-distanz-halten",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T19:47:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Schärfere Exportgesetze – US-Kongress will China im KI-Rennen auf Distanz halten",
+          "url": "https://www.srf.ch/news/international/schaerfere-exportgesetze-us-kongress-will-china-im-ki-rennen-auf-distanz-halten"
+        }
+      ]
+    },
+    {
+      "event_id": "8c1a0259-def4-5afb-b7e4-5a77698ca448",
+      "slug": "2026-12-23-el-vertido-contaminante-sobre-el-rio-mapocho-que-mantiene-en-jaque-la-in",
+      "date": "2026-12-23",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "El vertido contaminante sobre el río Mapocho que mantiene en jaque la industria minera de Chile",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Español, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con influencia transnacional. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261222-chile-anglo-american-se-ha-convertido-en-un-asesino-de-la-vida-denuncian-manifestantes-en-santiago",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T09:38:58Z"
+        },
+        {
+          "publisher_name": "France 24 América Latina",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-vertido-contaminante-sobre-el-r%C3%ADo-mapocho-que-mantiene-en-jaque-la-industria-minera-de-chile",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-22T00:20:08Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Español",
+          "titular": "Chile: “Anglo American se ha convertido en un asesino de la vida”, denuncian manifestantes en Santiago",
+          "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261222-chile-anglo-american-se-ha-convertido-en-un-asesino-de-la-vida-denuncian-manifestantes-en-santiago"
+        },
+        {
+          "medio": "France 24 América Latina",
+          "titular": "El vertido contaminante sobre el río Mapocho que mantiene en jaque la industria minera de Chile",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-vertido-contaminante-sobre-el-r%C3%ADo-mapocho-que-mantiene-en-jaque-la-industria-minera-de-chile"
+        }
+      ]
+    }
+  ]
+}
