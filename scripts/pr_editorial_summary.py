@@ -23,6 +23,7 @@ from eje_global.ai.validator_stage9 import (
     detect_llm_cliches,
     is_robotic_rss_article,
 )
+from eje_global.image_affinity import build_event_affinity_profile
 
 COMMENT_MARKER = "<!-- eje-global-editorial-preview -->"
 
@@ -125,6 +126,7 @@ def build_editorial_pr_summary(
     upd_pub = []
     archived_items = []
     robotic_count = 0
+    with_image_count = 0
     alert_items: list[str] = []
 
     for status, ev in event_entries:
@@ -135,6 +137,8 @@ def build_editorial_pr_summary(
             new_pub.append(ev)
         else:
             upd_pub.append(ev)
+        if isinstance(ev.get("image"), dict) and ev["image"].get("path"):
+            with_image_count += 1
         is_rob, alerts = _audit_event_dict(ev)
         if is_rob:
             robotic_count += 1
@@ -151,6 +155,7 @@ def build_editorial_pr_summary(
         "| :--- | :---: |",
         f"| Fichas nuevas publicadas | **{len(new_pub)}** |",
         f"| Fichas actualizadas | **{len(upd_pub)}** |",
+        f"| Fichas con imagen WebP CC0/PD | **{with_image_count}** |",
         f"| Fichas archivadas (inmutables) | **{len(archived_items)}** |",
         f"| Archivos de dossier (`contenido/dossiers/`) | **{len(dossier_md_paths)}** |",
         f"| Borradores robóticos RSS detectados en este PR | **{robotic_count}** |",
@@ -188,6 +193,7 @@ def build_editorial_pr_summary(
         open_attr = " open" if len(review_queue) <= 8 else ""
         for idx, (tag, ev) in enumerate(review_queue[:max_items], 1):
             headline = str(ev.get("headline") or ev.get("slug") or "Sin titular")
+            slug = str(ev.get("slug") or "")
             summary = str(ev.get("event_summary") or "")
             region_label = str(ev.get("region_label") or ev.get("primary_region") or "")
             event_date = str(ev.get("event_date") or "")
@@ -198,6 +204,7 @@ def build_editorial_pr_summary(
             body = [str(p) for p in (ev.get("body") or [])]
             word_count = sum(len(p.split()) for p in body)
             sources = ev.get("sources") or []
+            ev_image = ev.get("image") if isinstance(ev.get("image"), dict) else None
 
             lines.append(f"<details{open_attr}>")
             lines.append(
@@ -206,6 +213,27 @@ def build_editorial_pr_summary(
             lines.append("")
             if summary:
                 lines.append(f"**Resumen:** {summary}")
+                lines.append("")
+            if ev_image and ev_image.get("path"):
+                img_src = str(ev_image.get("source") or "Dominio público")
+                img_lic = str(ev_image.get("license") or "")
+                img_alt = str(ev_image.get("alt") or "")
+                lines.append(
+                    f"**Imagen WebP:** `{ev_image['path']}` ({img_src}"
+                    f"{f' · {img_lic}' if img_lic else ''}) — *{img_alt}*"
+                )
+                lines.append("")
+            elif slug:
+                try:
+                    affinity = build_event_affinity_profile(ev)
+                    queries_str = " | ".join(f"`{q}`" for q in affinity.queries[:2])
+                except Exception:
+                    queries_str = ""
+                hint = f" · Consultas sugeridas: {queries_str}" if queries_str else ""
+                lines.append(
+                    f"**Imagen WebP:** Sin imagen (fallback CSS){hint} · "
+                    f"Sugerir: `python scripts/ingest_image.py --suggest --slug {slug}`"
+                )
                 lines.append("")
             for para in body:
                 lines.append(para)

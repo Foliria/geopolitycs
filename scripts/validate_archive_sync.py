@@ -15,6 +15,7 @@ if str(ROOT) not in sys.path:
 from eje_global import ARCHIVE_DIR
 from eje_global.ai.language import should_route_to_global
 from eje_global.archive.store import ArchiveStore
+from eje_global.image_affinity import load_affinity_config
 from eje_global.images import validate_image_metadata
 
 
@@ -33,6 +34,13 @@ def validate_archive_sync(
         if repo_root is not None
         else (ROOT if Path(archive_dir).resolve() == ARCHIVE_DIR.resolve() else Path(archive_dir).resolve().parent)
     )
+    affinity_cfg_path = active_repo_root / "config" / "image_affinity.json"
+    if affinity_cfg_path.is_file():
+        try:
+            load_affinity_config(affinity_cfg_path)
+        except Exception as exc:
+            errors.append(f"config/image_affinity.json inválido: {exc}")
+
     store = ArchiveStore(archive_dir)
     all_events = store.load_all_events()
 

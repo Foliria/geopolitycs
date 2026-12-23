@@ -57,7 +57,29 @@ python scripts/ingest_image.py "https://upload.wikimedia.org/wikipedia/commons/.
   --alt "Mapa del corredor marítimo del estrecho de Ormuz" \
   --update-event \
   --rebuild-html
+
+# Perfilado offline de afinidad (sin red) para afinar reglas en config/image_affinity.json
+python scripts/ingest_image.py --profile --slug 2026-12-02-estrecho-ormuz-minas-navales-mercado-energetico
+
+# Búsqueda asistida CC0/PD ordenada por afinidad (Wikimedia Commons + Openverse)
+python scripts/ingest_image.py --suggest --slug 2026-12-02-estrecho-ormuz-minas-navales-mercado-energetico
+python scripts/ingest_image.py --suggest --search "Strait of Hormuz tanker satellite"
+
+# Selección automática condicionada al umbral editorial (`min_auto_select_score`):
+# si ningún candidato supera el umbral, omite la descarga y mantiene el fallback CSS limpio
+python scripts/ingest_image.py --auto-select --slug 2026-12-02-estrecho-ormuz-minas-navales-mercado-energetico --update-event
 ```
+
+### Parametrización de afinidad (`config/image_affinity.json`)
+
+Toda la búsqueda y puntuación por afinidad editorial se ajusta sin tocar código desde `config/image_affinity.json` (validado en CI por `scripts/validate_archive_sync.py`):
+
+- **`enabled_providers` y `allowed_licenses`:** proveedores públicos activos (`wikimedia`, `openverse`) y filtrado estricto a licencias `CC0` / `Public Domain` / `PD-USGov` (descarta automáticamente `CC-BY`, `CC-BY-SA`, `CC-BY-NC` y material con copyright).
+- **`quality_gates`:** resolución mínima (`800x450`), relación de aspecto horizontal editorial (`1.15`–`2.60`) y bloqueo de formatos no fotográficos (`.svg`, `.gif`, `.pdf`).
+- **`scoring_weights` y `thresholds`:** pesos transparentes (`geography`, `theme`, `actors`, `source_priority`, `technical_quality`) y umbrales separados para sugerencia (`min_suggest_score: 0.35`) y selección automática (`min_auto_select_score: 0.62`).
+- **`penalties`:** exclusión dura de ruido editorial (banderas planas, escudos, logos, capturas) y penalización blanda para grabados antiguos o retratos genéricos.
+- **`strategic_corridors_and_topics` y `sector_visual_queries`:** expansión bilingüe ES→EN para corredores estratégicos (Ormuz, Suez, Malaca, Panamá, Taiwán, Ártico, litio, semiconductores, ONU, UE) y los 10 sectores de `config/taxonomy.json`.
+- Además, `scripts/pr_editorial_summary.py` muestra en cada Pull Request cuántas fichas tienen imagen WebP y propone las consultas sugeridas (`--suggest`) para las fichas sin foto.
 
 Bloque opcional resultante en `archive/events/YYYY/MM/<event_id>.json` (100% retrocompatible con fichas históricas sin imagen):
 
@@ -74,7 +96,7 @@ Bloque opcional resultante en `archive/events/YYYY/MM/<event_id>.json` (100% ret
 ```
 
 - `scripts/build_site.py --dist` copia `assets/` hacia `dist/assets/` (omitiendo `.gitkeep`), renderiza la imagen únicamente si el archivo `.webp` existe localmente (con `width`, `height`, `decoding="async"`, `loading="lazy"` en listados, `?v=<build_version>` y pie de foto de atribución) y mantiene un fallback CSS limpio si el evento no tiene imagen.
-- `scripts/validate_archive_sync.py` bloquea el CI si falta el archivo `.webp` referenciado, si hay hotlinking externo, si `image.alt` está vacío o si `image.license` está fuera de la lista blanca.
+- `scripts/validate_archive_sync.py` bloquea el CI si `config/image_affinity.json` es inválido, si falta el archivo `.webp` referenciado, si hay hotlinking externo, si `image.alt` está vacío o si `image.license` está fuera de la lista blanca.
 
 ## Publicación segura y mantenimiento en GitHub Pages
 

@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "description": "Parametrización de búsqueda y evaluación de afinidad editorial para imágenes CC0 / Dominio Público en EJE GLOBAL.",
+  "enabled_providers": [
+    "wikimedia",
+    "openverse"
+  ],
+  "allowed_licenses": [
+    "CC0",
+    "Public Domain",
+    "PD-USGov",
+    "Pexels",
+    "Unsplash",
+    "Pixabay"
+  ],
+  "quality_gates": {
+    "min_width": 800,
+    "min_height": 450,
+    "min_aspect_ratio": 1.15,
+    "max_aspect_ratio": 2.6,
+    "max_candidates_per_provider": 12,
+    "top_k": 5,
+    "max_queries_per_event": 3,
+    "blocked_extensions": [
+      ".svg",
+      ".gif",
+      ".ico",
+      ".bmp",
+      ".tif",
+      ".tiff",
+      ".pdf"
+    ]
+  },
+  "thresholds": {
+    "min_suggest_score": 0.35,
+    "min_auto_select_score": 0.62
+  },
+  "scoring_weights": {
+    "geography": 0.35,
+    "theme": 0.30,
+    "actors": 0.15,
+    "source_priority": 0.10,
+    "technical_quality": 0.10
+  },
+  "penalties": {
+    "soft_term_penalty": 0.25,
+    "max_soft_penalty": 0.50,
+    "hard_exclude_terms": [
+      "flag of ",
+      "coat of arms",
+      "emblem of ",
+      "seal of ",
+      "logo",
+      "locator map",
+      "orthographic projection",
+      "blank map",
+      "icon",
+      "diagram",
+      "chart",
+      "graph",
+      "screenshot",
+      "stamp",
+      "coin",
+      "banknote",
+      "cartoon",
+      "caricature",
+      "meme",
+      "signature",
+      "autograph",
+      "grave",
+      "tombstone",
+      "mugshot",
+      "wikimedia logo",
+      "disambiguation"
+    ],
+    "soft_penalty_terms": [
+      "portrait",
+      "headshot",
+      "statue",
+      "painting",
+      "engraving",
+      "drawing",
+      "19th century",
+      "18th century",
+      "historical map",
+      "poster",
+      "book cover",
+      "document",
+      "manuscript",
+      "newspaper",
+      "monument"
+    ]
+  },
+  "preferred_sources": [
+    "nasa earth observatory",
+    "nasa",
+    "dvids",
+    "u.s. navy",
+    "u.s. air force",
+    "department of defense",
+    "noaa",
+    "usgs",
+    "esa",
+    "united nations",
+    "nato",
+    "natural earth"
+  ],
+  "strategic_corridors_and_topics": [
+    {
+      "id": "strait_of_hormuz",
+      "triggers": ["estrecho de ormuz", "ormuz", "hormuz", "golfo persico", "persian gulf"],
+      "visual_queries": ["Strait of Hormuz satellite", "Strait of Hormuz tanker ship"],
+      "geography_tags": ["strait of hormuz", "hormuz", "persian gulf", "oman", "iran"],
+      "theme_tags": ["maritime", "shipping", "tanker", "oil", "satellite", "strait"]
+    },
+    {
+      "id": "suez_red_sea",
+      "triggers": ["canal de suez", "suez", "bab el-mandeb", "mar rojo", "red sea", "huties", "houthis"],
+      "visual_queries": ["Suez Canal ship satellite", "Red Sea maritime shipping"],
+      "geography_tags": ["suez canal", "suez", "red sea", "bab el-mandeb", "egypt", "yemen"],
+      "theme_tags": ["canal", "container ship", "maritime", "shipping", "satellite", "naval"]
+    },
+    {
+      "id": "strait_of_malacca",
+      "triggers": ["estrecho de malaca", "malaca", "malacca"],
+      "visual_queries": ["Strait of Malacca shipping satellite", "Singapore Strait container ships"],
+      "geography_tags": ["strait of malacca", "malacca", "singapore", "malaysia", "indonesia"],
+      "theme_tags": ["maritime", "shipping", "container", "strait", "satellite"]
+    },
+    {
+      "id": "panama_canal",
+      "triggers": ["canal de panama", "panama canal"],
+      "visual_queries": ["Panama Canal locks cargo ship", "Panama Canal satellite"],
+      "geography_tags": ["panama canal", "panama", "gatun", "miraflores"],
+      "theme_tags": ["canal", "locks", "cargo ship", "maritime", "shipping"]
+    },
+    {
+      "id": "south_china_sea_taiwan",
+      "triggers": ["mar de china meridional", "south china sea", "estrecho de taiwan", "taiwan"],
+      "visual_queries": ["Taiwan Strait satellite", "South China Sea naval patrol"],
+      "geography_tags": ["south china sea", "taiwan strait", "taiwan", "indo-pacific"],
+      "theme_tags": ["naval", "maritime", "satellite", "patrol", "island"]
+    },
+    {
+      "id": "arctic_greenland",
+      "triggers": ["artico", "arctic", "groenlandia", "greenland", "rutas polares"],
+      "visual_queries": ["Arctic sea ice shipping NASA", "Greenland ice sheet satellite"],
+      "geography_tags": ["arctic", "greenland", "polar", "north pole"],
+      "theme_tags": ["icebreaker", "sea ice", "satellite", "shipping", "glacier"]
+    },
+    {
+      "id": "black_sea_nato_east",
+      "triggers": ["mar negro", "black sea", "otan", "nato", "ucrania", "ukraine"],
+      "visual_queries": ["NATO air naval patrol Europe", "Black Sea satellite view"],
+      "geography_tags": ["black sea", "ukraine", "europe", "nato", "baltic"],
+      "theme_tags": ["nato", "defense", "naval", "aircraft", "patrol", "satellite"]
+    },
+    {
+      "id": "lithium_critical_minerals",
+      "triggers": ["litio", "lithium", "minerales criticos", "critical minerals", "tierras raras", "rare earths", "cobre", "mineria"],
+      "visual_queries": ["lithium salt flat mining landscape", "open pit copper mine aerial"],
+      "geography_tags": [],
+      "theme_tags": ["lithium", "mining", "salt flat", "minerals", "copper", "satellite", "industrial"]
+    },
+    {
+      "id": "semiconductors_ai_cables",
+      "triggers": ["semiconductores", "semiconductors", "chips", "tsmc", "nvidia", "inteligencia artificial", "cables submarinos", "submarine cables", "centros de datos"],
+      "visual_queries": ["semiconductor wafer cleanroom", "submarine fiber optic cable ship", "data center server infrastructure"],
+      "geography_tags": [],
+      "theme_tags": ["semiconductor", "microchip", "wafer", "data center", "cable", "fiber optic", "technology"]
+    },
+    {
+      "id": "energy_lng_oil_nuclear",
+      "triggers": ["gnl", "lng", "petroleo", "oil", "gas natural", "oleoducto", "gasoducto", "energia nuclear", "fusion nuclear", "opep", "opec"],
+      "visual_queries": ["LNG tanker terminal port", "oil refinery pipeline energy infrastructure"],
+      "geography_tags": [],
+      "theme_tags": ["lng", "oil", "gas", "pipeline", "refinery", "tanker", "energy", "power plant", "nuclear"]
+    },
+    {
+      "id": "un_diplomacy_summits",
+      "triggers": ["onu", "naciones unidas", "united nations", "consejo de seguridad", "security council", "g20", "g7", "brics", "cumbre"],
+      "visual_queries": ["United Nations Security Council chamber", "United Nations headquarters New York"],
+      "geography_tags": [],
+      "theme_tags": ["united nations", "security council", "diplomacy", "summit", "assembly", "conference"]
+    },
+    {
+      "id": "european_union_brussels",
+      "triggers": ["union europea", "european union", "parlamento europeo", "comision europea", "bruselas", "brussels"],
+      "visual_queries": ["European Parliament Brussels", "European Commission Berlaymont building"],
+      "geography_tags": ["brussels", "european union", "europe", "strasbourg"],
+      "theme_tags": ["parliament", "commission", "diplomacy", "european union", "summit"]
+    },
+    {
+      "id": "trade_ports_tariffs",
+      "triggers": ["aranceles", "tariffs", "comercio", "trade", "puertos", "puerto", "mercosur", "tmec", "afcfta", "contenedores"],
+      "visual_queries": ["container port cargo ship maritime trade", "cargo cranes container terminal"],
+      "geography_tags": [],
+      "theme_tags": ["container", "port", "cargo", "shipping", "trade", "logistics", "crane"]
+    },
+    {
+      "id": "space_satellites",
+      "triggers": ["espacial", "satelite", "satellites", "orbita", "isro", "nasa", "cohete"],
+      "visual_queries": ["rocket launch space satellite orbit", "Earth observation satellite"],
+      "geography_tags": [],
+      "theme_tags": ["satellite", "rocket", "launch", "space", "orbit", "aerospace"]
+    }
+  ],
+  "sector_visual_queries": {
+    "Poder político y militar": [
+      "naval fleet maritime patrol",
+      "military aircraft defense exercise",
+      "government parliament building"
+    ],
+    "Soberanía y seguridad internacional": [
+      "maritime security patrol ship",
+      "diplomatic security summit",
+      "border infrastructure aerial view"
+    ],
+    "Economía política internacional": [
+      "central bank financial district",
+      "international economic summit",
+      "container port global trade"
+    ],
+    "Comercio y cadenas globales de suministro": [
+      "container ship port terminal",
+      "maritime freight cargo logistics",
+      "industrial rail port corridor"
+    ],
+    "Recursos naturales y energía": [
+      "LNG terminal tanker port",
+      "oil gas energy infrastructure",
+      "mining satellite landscape"
+    ],
+    "Infraestructuras estratégicas": [
+      "maritime strait shipping satellite",
+      "container port cranes infrastructure",
+      "power grid interconnector substation"
+    ],
+    "Tecnología e inteligencia artificial": [
+      "semiconductor wafer cleanroom",
+      "data center server infrastructure",
+      "telecommunications satellite dish"
+    ],
+    "Conflictos y cooperación internacional": [
+      "United Nations diplomacy chamber",
+      "international peacekeeping mission",
+      "diplomatic conference hall"
+    ],
+    "Hegemonía y transformaciones del orden mundial": [
+      "international diplomatic summit",
+      "United Nations assembly hall",
+      "global maritime shipping lanes"
+    ],
+    "Geopolítica del conocimiento": [
+      "scientific research laboratory",
+      "space observatory telescope",
+      "university research campus"
+    ]
+  },
+  "actor_aliases_en": {
+    "onu": "United Nations",
+    "naciones unidas": "United Nations",
+    "otan": "NATO",
+    "ue": "European Union",
+    "union europea": "European Union",
+    "eeuu": "United States",
+    "ee. uu.": "United States",
+    "estados unidos": "United States",
+    "reino unido": "United Kingdom",
+    "arabia saudi": "Saudi Arabia",
+    "arabia saudita": "Saudi Arabia",
+    "emiratos arabes unidos": "United Arab Emirates",
+    "corea del sur": "South Korea",
+    "corea del norte": "North Korea",
+    "sudafrica": "South Africa",
+    "rusia": "Russia",
+    "ucrania": "Ukraine",
+    "espana": "Spain",
+    "alemania": "Germany",
+    "francia": "France",
+    "japon": "Japan",
+    "brasil": "Brazil",
+    "mexico": "Mexico",
+    "turquia": "Turkey",
+    "egipto": "Egypt",
+    "iran": "Iran",
+    "irak": "Iraq",
+    "siria": "Syria",
+    "libano": "Lebanon",
+    "etopia": "Ethiopia",
+    "etiopia": "Ethiopia",
+    "argelia": "Algeria",
+    "marruecos": "Morocco",
+    "opep": "OPEC",
+    "fmi": "International Monetary Fund",
+    "banco mundial": "World Bank",
+    "oms": "World Health Organization",
+    "brics": "BRICS",
+    "g20": "G20",
+    "asean": "ASEAN",
+    "mercosur": "Mercosur"
+  },
+  "region_fallback_terms": {
+    "norteamerica": ["North America", "Washington", "Atlantic"],
+    "indo-pacifico": ["Indo-Pacific", "Pacific Ocean", "East Asia"],
+    "europa-eurasia": ["Europe", "Brussels", "Eurasia"],
+    "america-latina": ["Latin America", "South America", "Andes"],
+    "oriente-medio": ["Middle East", "Persian Gulf", "Red Sea"],
+    "africa": ["Africa", "African Union", "Sahel"],
+    "global": ["United Nations", "global maritime trade", "diplomatic summit"]
+  }
+}
