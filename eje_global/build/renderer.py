@@ -281,7 +281,11 @@ class SiteRenderer:
             "datePublished": event.event_date,
             "dateModified": event.updated_at,
             "author": {"@type": "Organization", "name": event.source_name or "EJE GLOBAL"},
-            "publisher": {"@type": "Organization", "name": "EJE GLOBAL"},
+            "publisher": {
+                "@type": "Organization",
+                "name": "EJE GLOBAL",
+                "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/assets/images/logo-192.png"},
+            },
             "mainEntityOfPage": f"{SITE_URL}/articulos/{event.slug}.html",
             "citation": citation_sources,
             "isBasedOn": [src.url for src in event.sources if src.url],
@@ -428,7 +432,7 @@ class SiteRenderer:
         return out
 
     def sync_article_navigation(self, events: list[EventRecord]) -> int:
-        """Actualiza únicamente enlaces internos de navegación y assets (?v=) en articulos/*.html existentes."""
+        """Actualiza únicamente cabecera de marca, navegación, favicons y assets (?v=) en articulos/*.html existentes."""
         articles_dir = self.root / "articulos"
         if not articles_dir.exists():
             return 0
@@ -437,6 +441,35 @@ class SiteRenderer:
             r'<nav class="nav-bar" id="main-nav" aria-label="Secciones principales">.*?</nav>',
             re.DOTALL,
         )
+        brand_pattern = re.compile(
+            r'<a\s+href="\.\./index\.html(?:\?v=[^"]*)?"\s+class="brand">.*?</a>',
+            re.DOTALL,
+        )
+        svg_favicon_pattern = re.compile(
+            r'  <link rel="(?:alternate )?icon" type="image/svg\+xml" href="\.\./favicon\.svg(?:\?v=[^"]*)?"\s*/>'
+        )
+        preconnect_anchor = '  <link rel="preconnect" href="https://fonts.googleapis.com" />'
+        favicon_block = (
+            f'  <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/logo-192.png?v={ver}" />\n'
+            f'  <link rel="apple-touch-icon" href="../assets/images/logo-192.png?v={ver}" />\n'
+            f'  <link rel="alternate icon" type="image/svg+xml" href="../favicon.svg?v={ver}" />'
+        )
+        new_brand = (
+            f'<a href="../index.html?v={ver}" class="brand">\n'
+            f'          <img\n'
+            f'            src="../assets/images/logo.webp?v={ver}"\n'
+            f'            alt="Logo de EJE GLOBAL — geopolitycs.com"\n'
+            f'            class="brand-logo"\n'
+            f'            width="56"\n'
+            f'            height="56"\n'
+            f'            decoding="async"\n'
+            f'          />\n'
+            f'          <span class="brand-text">\n'
+            f'            <span class="brand-title">EJE GLOBAL</span>\n'
+            f'            <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>\n'
+            f'          </span>\n'
+            f'        </a>'
+        )
         href_patterns = [
             (re.compile(r'href="\.\./index\.html(?:\?v=[^"]*)?"'), f'href="../index.html?v={ver}"'),
             (re.compile(r'href="\.\./puntos-criticos\.html(?:\?v=[^"]*)?"'), f'href="../puntos-criticos.html?v={ver}"'),
@@ -444,6 +477,8 @@ class SiteRenderer:
             (re.compile(r'href="\.\./guia-editorial\.html(?:\?v=[^"#]*)?(#[^"]*)?"'), rf'href="../guia-editorial.html?v={ver}\1"'),
             (re.compile(r'href="\.\./styles\.css(?:\?v=[^"]*)?"'), f'href="../styles.css?v={ver}"'),
             (re.compile(r'href="\.\./favicon\.svg(?:\?v=[^"]*)?"'), f'href="../favicon.svg?v={ver}"'),
+            (re.compile(r'href="\.\./assets/images/logo-192\.png(?:\?v=[^"]*)?"'), f'href="../assets/images/logo-192.png?v={ver}"'),
+            (re.compile(r'src="\.\./assets/images/logo\.webp(?:\?v=[^"]*)?"'), f'src="../assets/images/logo.webp?v={ver}"'),
             (re.compile(r'src="\.\./app\.js(?:\?v=[^"]*)?"'), f'src="../app.js?v={ver}"'),
             (
                 re.compile(r'src="\.\./assets/images/articles/([^"?#]+\.webp)(?:\?v=[^"]*)?"'),
@@ -470,6 +505,16 @@ class SiteRenderer:
                 f"{nav_links}\n      </nav>"
             )
             new_content = nav_pattern.sub(new_nav, original, count=1)
+            new_content = brand_pattern.sub(new_brand, new_content, count=1)
+            if "../assets/images/logo-192.png" not in new_content:
+                if svg_favicon_pattern.search(new_content):
+                    new_content = svg_favicon_pattern.sub(favicon_block, new_content, count=1)
+                elif preconnect_anchor in new_content:
+                    new_content = new_content.replace(
+                        preconnect_anchor,
+                        f"{favicon_block}\n{preconnect_anchor}",
+                        1,
+                    )
             for pattern, repl in href_patterns:
                 new_content = pattern.sub(repl, new_content)
             if new_content != original:

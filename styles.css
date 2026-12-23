@@ -159,6 +159,31 @@ a {
 
 .brand {
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.brand-logo {
+  display: block;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  filter: drop-shadow(0 2px 6px rgba(12, 15, 20, 0.18));
+  transition: transform 0.2s ease;
+}
+
+html[data-theme="dark"] .brand-logo {
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.48));
+}
+
+.brand:hover .brand-logo {
+  transform: scale(1.03);
+}
+
+.brand-text {
   display: flex;
   flex-direction: column;
 }
@@ -1032,6 +1057,15 @@ button:focus-visible {
 }
 
 @media (max-width: 680px) {
+  .brand {
+    gap: 0.65rem;
+  }
+
+  .brand-logo {
+    width: 44px;
+    height: 44px;
+  }
+
   .menu-toggle {
     display: flex;
   }
