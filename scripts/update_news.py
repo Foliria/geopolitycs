@@ -2409,6 +2409,9 @@ def layout_head(
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="{html.escape(title)}" />
   <meta name="twitter:description" content="{html.escape(description)}" />
+  <link rel="icon" type="image/png" sizes="192x192" href="{rel_root}assets/images/logo-192.png?v={ver}" />
+  <link rel="apple-touch-icon" href="{rel_root}assets/images/logo-192.png?v={ver}" />
+  <link rel="alternate icon" type="image/svg+xml" href="{rel_root}favicon.svg?v={ver}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -2455,8 +2458,18 @@ def layout_header(rel_root: str, active: str = "") -> str:
     <div class="container">
       <div class="masthead">
         <a href="{rel_root}index.html?v={ver}" class="brand">
-          <span class="brand-title">EJE GLOBAL</span>
-          <span class="brand-sub">Observatorio de Geopolítica y Estrategia</span>
+          <img
+            src="{rel_root}assets/images/logo.webp?v={ver}"
+            alt="Logo de EJE GLOBAL — geopolitycs.com"
+            class="brand-logo"
+            width="56"
+            height="56"
+            decoding="async"
+          />
+          <span class="brand-text">
+            <span class="brand-title">EJE GLOBAL</span>
+            <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
+          </span>
         </a>
         <div class="header-controls">
           <button class="theme-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro">☾ Modo Oscuro</button>
@@ -2985,13 +2998,15 @@ def build_sitemap(articles: list[dict]) -> None:
 
 
 def sync_navigation_chrome(articles: list[dict]) -> int:
-    """Sincroniza el bloque <nav class="nav-bar"> y enlaces de Portada/assets en páginas HTML existentes sin tocar su contenido."""
+    """Sincroniza el bloque <nav class="nav-bar"> y la cabecera .brand en páginas HTML existentes sin tocar su contenido."""
     nav_pattern = re.compile(
         r'<nav class="nav-bar" id="main-nav" aria-label="Secciones principales">.*?</nav>',
         re.DOTALL,
     )
-    brand_pattern = re.compile(r'href="\.\./index\.html(?:\?v=[^"]*)?" class="brand"')
-    ver = _build_version()
+    brand_pattern = re.compile(
+        r'<a\s+href="\.\./index\.html(?:\?v=[^"]*)?"\s+class="brand">.*?</a>',
+        re.DOTALL,
+    )
     updated = 0
     for article in articles:
         page_path = ARTICLES_DIR / f"{article['slug']}.html"
@@ -3001,10 +3016,12 @@ def sync_navigation_chrome(articles: list[dict]) -> int:
         active_key = "global" if _article_routed_to_global(article) else article.get("region", "")
         header_html = layout_header("../", active_key)
         nav_match = nav_pattern.search(header_html)
+        brand_match = brand_pattern.search(header_html)
         if not nav_match:
             continue
         new_content = nav_pattern.sub(nav_match.group(0), original, count=1)
-        new_content = brand_pattern.sub(f'href="../index.html?v={ver}" class="brand"', new_content, count=1)
+        if brand_match:
+            new_content = brand_pattern.sub(brand_match.group(0), new_content, count=1)
         if new_content != original:
             page_path.write_text(new_content, encoding="utf-8")
             updated += 1

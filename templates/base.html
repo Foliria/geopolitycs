@@ -19,7 +19,9 @@
   <meta name="twitter:title" content="{{ page_title }}" />
   <meta name="twitter:description" content="{{ page_description }}" />
   <meta name="twitter:image" content="{{ og_image | default(site_url ~ '/og-image.png', true) }}" />
-  <link rel="icon" type="image/svg+xml" href="{{ rel_root }}favicon.svg?v={{ build_version }}" />
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ rel_root }}assets/images/logo-192.png?v={{ build_version }}" />
+  <link rel="apple-touch-icon" href="{{ rel_root }}assets/images/logo-192.png?v={{ build_version }}" />
+  <link rel="alternate icon" type="image/svg+xml" href="{{ rel_root }}favicon.svg?v={{ build_version }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
@@ -47,8 +49,18 @@
     <div class="container">
       <div class="masthead">
         <a href="{{ rel_root }}index.html?v={{ build_version }}" class="brand">
-          <span class="brand-title">EJE GLOBAL</span>
-          <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
+          <img
+            src="{{ rel_root }}assets/images/logo.webp?v={{ build_version }}"
+            alt="Logo de EJE GLOBAL — geopolitycs.com"
+            class="brand-logo"
+            width="56"
+            height="56"
+            decoding="async"
+          />
+          <span class="brand-text">
+            <span class="brand-title">EJE GLOBAL</span>
+            <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
+          </span>
         </a>
         <div class="header-controls">
           <button class="theme-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro">☾ Modo Oscuro</button>

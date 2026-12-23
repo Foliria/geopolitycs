@@ -331,28 +331,32 @@ class CC0ImagesPipelineTests(unittest.TestCase):
             self.assertIn("Public Domain", lead_art_html)
             self.assertIn(f'https://geopolitycs.com/assets/images/articles/{lead_slug}.webp', lead_art_html)
 
-            # Verificar HTML de artículo SIN imagen (retrocompatibilidad sin <img> roto, mantiene og-image.png)
+            # Verificar HTML de artículo SIN imagen (retrocompatibilidad sin imagen editorial rota, conserva logo y og-image.png)
             no_img_html = (dist_dir / "articulos" / f"{legacy_no_img_slug}.html").read_text(encoding="utf-8")
-            self.assertNotIn("<img", no_img_html)
+            self.assertIn('src="../assets/images/logo.webp?v=imgver01"', no_img_html)
+            self.assertNotIn("assets/images/articles/", no_img_html)
             self.assertNotIn("article-hero-media", no_img_html)
             self.assertIn("https://geopolitycs.com/og-image.png", no_img_html)
 
             # Verificar portada (index.html): lead con hero y tarjeta con loading="lazy", sin foto con fallback .no-media
             index_html = (dist_dir / "index.html").read_text(encoding="utf-8")
+            self.assertIn('src="assets/images/logo.webp?v=imgver01"', index_html)
             self.assertIn(f'src="assets/images/articles/{lead_slug}.webp?v=imgver01"', index_html)
             self.assertIn(f'src="assets/images/articles/{card_img_slug}.webp?v=imgver01"', index_html)
             self.assertIn('loading="lazy"', index_html)
             self.assertIn("editorial-card has-media", index_html)
             self.assertIn("editorial-card no-media", index_html)
 
-            # Verificar páginas regionales: oriente-medio tiene tarjetas con WebP + lazy; europa-eurasia sin <img>
+            # Verificar páginas regionales: oriente-medio tiene tarjetas con WebP + lazy; europa-eurasia sin fotos de artículo
             om_html = (dist_dir / "regiones" / "oriente-medio.html").read_text(encoding="utf-8")
             self.assertIn(f'src="../assets/images/articles/{card_img_slug}.webp?v=imgver01"', om_html)
             self.assertIn('loading="lazy"', om_html)
             self.assertIn("DVIDS · PD-USGov", om_html)
 
             eu_html = (dist_dir / "regiones" / "europa-eurasia.html").read_text(encoding="utf-8")
-            self.assertNotIn("<img", eu_html)
+            self.assertIn('src="../assets/images/logo.webp?v=imgver01"', eu_html)
+            self.assertNotIn("assets/images/articles/", eu_html)
+            self.assertNotIn("card-media", eu_html)
             self.assertIn("editorial-card no-media", eu_html)
 
             # Verificar validadores CI en verde
@@ -437,9 +441,11 @@ class CC0ImagesPipelineTests(unittest.TestCase):
             SiteRenderer(root=tmp, build_version="badimg01").render_all(store, rebuild_articles=True)
             build_dist(tmp, dist_dir)
 
-            # Incluso si falta el .webp en disco, el HTML no debe renderizar un <img> roto
+            # Incluso si falta el .webp en disco, el HTML no debe renderizar una imagen editorial rota
             missing_html = (dist_dir / "articulos" / "2026-12-10-archivo-faltante.html").read_text(encoding="utf-8")
-            self.assertNotIn("<img", missing_html)
+            self.assertIn('src="../assets/images/logo.webp?v=badimg01"', missing_html)
+            self.assertNotIn("assets/images/articles/", missing_html)
+            self.assertNotIn("article-hero-media", missing_html)
 
             # validate_archive_sync debe detectar los 4 errores
             errors, _ = validate_archive_sync(
@@ -511,6 +517,74 @@ class CC0ImagesPipelineTests(unittest.TestCase):
                 repo_root=tmp,
             )
             self.assertTrue(any("falta la imagen pública en dist/" in e for e in dist_errors))
+
+    def test_site_logo_rendered_across_views_and_synced_on_legacy_articles(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = _prepare_temp_site_root(Path(tmpdir))
+            store = ArchiveStore(tmp / "archive")
+            slug_no_fav = "2026-10-16-articulo-historico-sin-favicon"
+            slug_svg_fav = "2026-12-15-articulo-con-favicon-svg"
+            for slug in (slug_no_fav, slug_svg_fav):
+                upsert_event_from_article(_sample_v2_article(slug=slug, title=f"Artículo {slug}"), store=store)
+            events = store.load_all_events()
+
+            body_marker = "<p>Cuerpo editorial inmutable de prueba.</p>"
+            legacy_no_fav_html = f"""<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="../styles.css?v=old00001" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="masthead">
+        <a href="../index.html?v=old00001" class="brand">
+          <span class="brand-title">EJE GLOBAL</span>
+          <span class="brand-sub">Observatorio de Geopolítica y Estrategia Internacional</span>
+        </a>
+      </div>
+      <nav class="nav-bar" id="main-nav" aria-label="Secciones principales">
+        <a href="../index.html?v=old00001" class="">Portada</a>
+      </nav>
+    </div>
+  </header>
+  <main>{body_marker}</main>
+  <script src="../app.js?v=old00001"></script>
+</body>
+</html>
+"""
+            legacy_svg_fav_html = legacy_no_fav_html.replace(
+                '  <link rel="preconnect" href="https://fonts.googleapis.com" />',
+                '  <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=old00001" />\n'
+                '  <link rel="preconnect" href="https://fonts.googleapis.com" />',
+            )
+            p_no_fav = tmp / "articulos" / f"{slug_no_fav}.html"
+            p_svg_fav = tmp / "articulos" / f"{slug_svg_fav}.html"
+            p_no_fav.write_text(legacy_no_fav_html, encoding="utf-8")
+            p_svg_fav.write_text(legacy_svg_fav_html, encoding="utf-8")
+
+            renderer = SiteRenderer(root=tmp, build_version="logo0001")
+            updated_first = renderer.sync_article_navigation(events)
+            self.assertEqual(updated_first, 2)
+            # La segunda pasada debe ser idempotente (0 cambios)
+            self.assertEqual(renderer.sync_article_navigation(events), 0)
+
+            for path in (p_no_fav, p_svg_fav):
+                rendered = path.read_text(encoding="utf-8")
+                self.assertIn('src="../assets/images/logo.webp?v=logo0001"', rendered)
+                self.assertIn('class="brand-logo"', rendered)
+                self.assertIn('href="../assets/images/logo-192.png?v=logo0001"', rendered)
+                self.assertIn('href="../favicon.svg?v=logo0001"', rendered)
+                self.assertEqual(rendered.count("logo-192.png"), 2)  # icon + apple-touch-icon
+                self.assertIn(body_marker, rendered)
+
+            # Verificar 404.html generado con logo y favicon PNG + fallback SVG
+            page_404 = renderer.render_404().read_text(encoding="utf-8")
+            self.assertIn('src="/assets/images/logo.webp?v=logo0001"', page_404)
+            self.assertIn('href="/assets/images/logo-192.png?v=logo0001"', page_404)
+            self.assertIn('href="/favicon.svg?v=logo0001"', page_404)
 
 
 if __name__ == "__main__":
