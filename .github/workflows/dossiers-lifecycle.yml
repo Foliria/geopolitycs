@@ -1,0 +1,135 @@
+name: Automatización de fases de Dossiers (PR de revisión)
+
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Acción a ejecutar sobre los dossiers en contenido/dossiers/"
+        required: true
+        default: "avanzar-siguiente"
+        type: choice
+        options:
+          - avanzar-siguiente
+          - cambiar-fase
+          - sincronizar-locales
+      slug:
+        description: "Slug del dossier (obligatorio para avanzar-siguiente o cambiar-fase)"
+        required: false
+        default: ""
+        type: string
+      fase_destino:
+        description: "Fase destino (solo aplica para accion=cambiar-fase)"
+        required: false
+        default: "publicado"
+        type: choice
+        options:
+          - publicado
+          - archivado
+          - borrador
+      solo_validar:
+        description: "Solo validar sin abrir Pull Request (dry-run)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: dossiers-lifecycle
+  cancel-in-progress: false
+
+jobs:
+  transition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Descargar repositorio (última versión de main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar pruebas unitarias
+        run: python -m unittest discover -s tests -v
+
+      - name: Ejecutar transición de fase de dossiers
+        id: lifecycle
+        env:
+          INPUT_ACCION: ${{ inputs.accion }}
+          INPUT_SLUG: ${{ inputs.slug }}
+          INPUT_FASE_DESTINO: ${{ inputs.fase_destino }}
+          INPUT_SOLO_VALIDAR: ${{ inputs.solo_validar }}
+        run: |
+          DRY_FLAG=""
+          if [ "$INPUT_SOLO_VALIDAR" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+
+          if [ "$INPUT_ACCION" = "sincronizar-locales" ]; then
+            python scripts/sync_dossiers.py $DRY_FLAG | tee /tmp/dossier_lifecycle_report.json
+          else
+            if [ -z "$INPUT_SLUG" ]; then
+              echo "::error::Debes indicar el 'slug' del dossier para la acción '$INPUT_ACCION'."
+              exit 1
+            fi
+            if [ "$INPUT_ACCION" = "avanzar-siguiente" ]; then
+              python scripts/dossier_lifecycle.py advance "$INPUT_SLUG" --next --local-only $DRY_FLAG | tee /tmp/dossier_lifecycle_report.json
+            else
+              python scripts/dossier_lifecycle.py move "$INPUT_SLUG" --to "$INPUT_FASE_DESTINO" --local-only $DRY_FLAG | tee /tmp/dossier_lifecycle_report.json
+            fi
+          fi
+
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from pathlib import Path
+          data = json.loads(Path("/tmp/dossier_lifecycle_report.json").read_text(encoding="utf-8"))
+          print("summary<<EOF")
+          print("```json")
+          print(json.dumps(data, ensure_ascii=False, indent=2))
+          print("```")
+          print("EOF")
+          PY
+
+      - name: Validar metadatos, compilación dist/, archive/ y navegación
+        if: inputs.solo_validar != true
+        run: |
+          python scripts/validate_editorial.py
+          python scripts/build_site.py --dist
+          python scripts/validate_archive_sync.py --dist-root dist
+          python scripts/validate_navigation_and_routing.py --root dist
+          git checkout -- index.html regiones puntos-criticos.html dossiers.html guia-editorial.html 404.html sitemap.xml
+          git diff --name-only --diff-filter=M articulos/ | xargs -r git checkout --
+
+      - name: Crear Pull Request de revisión para la transición de fase
+        if: inputs.solo_validar != true
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "feat(dossiers): transición de fase (${{ inputs.accion }} ${{ inputs.slug }})"
+          branch: feat/dossiers-fase
+          title: "Transición de fase de Dossiers (${{ inputs.accion }} ${{ inputs.slug }})"
+          add-paths: |
+            contenido/dossiers
+            archive/events
+            archive/dossiers
+            articulos
+            data/articles.json
+          body: |
+            Este Pull Request fue generado automáticamente por el flujo de **Automatización de fases de Dossiers**. No se fusiona ni se publica sin aprobación humana.
+
+            - **Acción:** `${{ inputs.accion }}`
+            - **Slug:** `${{ inputs.slug || 'todos los dossiers locales' }}`
+            - **Fase destino:** `${{ inputs.fase_destino }}`
+
+            ### Reporte de ejecución
+            ${{ steps.lifecycle.outputs.summary }}
