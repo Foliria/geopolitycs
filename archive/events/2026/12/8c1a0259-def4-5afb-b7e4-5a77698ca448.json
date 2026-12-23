@@ -3,9 +3,9 @@
   "slug": "2026-12-23-el-vertido-contaminante-sobre-el-rio-mapocho-que-mantiene-en-jaque-la-in",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El vertido contaminante sobre el río Mapocho que mantiene en jaque la industria minera de Chile",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El vertido contaminante en el río Mapocho intensifica protestas contra Anglo American y tensiona la minería chilena",
+  "event_summary": "Manifestantes en Santiago denunciaron a la multinacional Anglo American tras el derrame sobre el río Mapocho, un episodio que mantiene bajo presión a la industria minera de Chile, reportan France 24 y RFI.",
+  "informative_summary": "Manifestantes en Santiago denunciaron a la multinacional Anglo American tras el derrame sobre el río Mapocho, un episodio que mantiene bajo presión a la industria minera de Chile, reportan France 24 y RFI.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El vertido contaminante sobre el río Mapocho que mantiene en jaque la industria minera de Chile",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-22T00:20:08Z",
   "published_at": "2026-12-22T00:20:08Z",
-  "updated_at": "2026-12-22T00:20:08Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -112,13 +112,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_8c1a0259-def",
+      "event_id": "8c1a0259-def4-5afb-b7e4-5a77698ca448",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Español, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El vertido contaminante registrado sobre el río Mapocho mantiene en jaque a la industria minera de Chile y desató protestas en Santiago dirigidas contra la multinacional Anglo American, según informan France 24 América Latina y RFI Español.",
+    "Los dos medios coinciden en la gravedad del conflicto socioambiental pero aportan focos diferenciados: France 24 señala que el episodio mantiene bajo presión al conjunto del sector minero chileno, mientras que RFI recoge las consignas de los manifestantes en Santiago, que acusaron directamente a Anglo American por el impacto ambiental del derrame. Dado que ambas cabeceras pertenecen al mismo grupo público francés, los detalles técnicos y regulatorios del caso deberán seguirse en resoluciones oficiales de las autoridades ambientales chilenas.",
+    "Dado que Chile es un proveedor central en las cadenas internacionales de cobre y minerales críticos para la transición energética, los conflictos ambientales que involucran a grandes mineras multinacionales inciden directamente en la licencia social de operación, los estándares regulatorios y la seguridad de suministro global. Permanece abierto qué sanciones administrativas o judiciales impondrá el Estado chileno y cómo afectará el caso a futuras inversiones extractivas en la región andina."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con influencia transnacional. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

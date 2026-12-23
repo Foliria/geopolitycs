@@ -3,9 +3,9 @@
   "slug": "2026-12-23-sin-dormir-y-bajo-presion-de-trump-asi-vivio-el-lider-de-groenlandia-las",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El líder de Groenlandia revela planes de contingencia y presión extrema ante las amenazas de anexión de Trump",
+  "event_summary": "Autoridades groenlandesas afirmaron que temieron una captura estadounidense y prepararon un plan de contingencia, mientras el primer ministro rechazó cualquier reclamo de Washington sobre la isla.",
+  "informative_summary": "Autoridades groenlandesas afirmaron que temieron una captura estadounidense y prepararon un plan de contingencia, mientras el primer ministro rechazó cualquier reclamo de Washington sobre la isla.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Sin dormir y bajo presión de Trump: así vivió el líder de Groenlandia las amenazas de anexión de la isla",
@@ -13,12 +13,12 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-21T11:14:19Z",
   "published_at": "2026-12-21T11:14:19Z",
-  "updated_at": "2026-12-21T11:14:19Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
-  "primary_region": "norteamerica",
-  "region_label": "Norteamérica",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
   "regions": [
-    "norteamerica"
+    "europa-eurasia"
   ],
   "countries": [],
   "strategic_sectors": [
@@ -144,13 +144,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_e74b45bc-001",
+      "event_id": "e74b45bc-0013-5916-a85e-9311aa61b9a3",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro de Groenlandia rechazó las pretensiones de Donald Trump sobre el territorio autónomo danés —\"No posee nada de Groenlandia\"— y reveló que las autoridades locales llegaron a temer una captura por parte de Estados Unidos y diseñaron un plan de contingencia ante las amenazas de anexión, según reportan El Mundo, La Vanguardia y El Comercio.",
+    "Los reportes combinan cobertura española y latinoamericana con ángulos complementarios: El Mundo señala que el gobierno groenlandés preparó medidas ante el temor a una operación similar a la captura de Nicolás Maduro y recoge el desafío público del primer ministro; La Vanguardia resalta el temor expresado por el líder isleño a ser detenido por fuerzas estadounidenses, y El Comercio describe el desgaste vivido por las autoridades bajo la presión de Washington. Dado que dos de las cabeceras pertenecen a España, su coincidencia conviene contrastarse con comunicados oficiales de Nuuk y Copenhague.",
+    "El episodio subraya la tensión sobre la soberanía ártica y el estatus de Groenlandia dentro del Reino de Dinamarca y de la alianza transatlántica, en una zona clave por sus rutas polares, instalaciones de alerta temprana y recursos minerales. Permanecen abiertas las respuestas diplomáticas de Copenhague y de la Unión Europea para blindar la integridad territorial de la isla frente a presiones unilaterales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

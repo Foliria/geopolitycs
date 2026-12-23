@@ -2,7 +2,7 @@
   "event_id": "4adfa74e-647a-5f15-972b-1787e3f38b3f",
   "slug": "2026-12-23-trump-sinaliza-ruptura-historica-na-ajuda-dos-eua-a-israel-e-critica-net",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-21T22:21:45Z",
   "published_at": "2026-12-21T22:21:45Z",
-  "updated_at": "2026-12-21T22:21:45Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -117,7 +117,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_4adfa74e-647",
+      "event_id": "4adfa74e-647a-5f15-972b-1787e3f38b3f",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Agrupación RSS errónea de dos acontecimientos distintos: solo G1 Mundo (Reuters) informa sobre la ayuda de EE. UU. a Israel, mientras el enlace de BBC News Brasil corresponde a ataques hutíes en Arabia Saudita, por lo que no cumple la corroboración mínima.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de BBC News Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

@@ -3,9 +3,9 @@
   "slug": "2026-12-23-ar-isbanya-taln-mqataa-ywrwfyjn-2027-ahtjaja-ala-msharka-israyyl",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "إسبانيا تعلن مقاطعة \"يوروفيجن\" 2027 احتجاجا على مشاركة إسرائيل",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "España anuncia que boicoteará Eurovisión 2027 por segundo año consecutivo en protesta por la participación de Israel",
+  "event_summary": "Al Jazeera Arabic y France 24 Arabic informan que España mantendrá su retirada del certamen musical europeo en 2027 como protesta diplomática y cultural por la presencia israelí.",
+  "informative_summary": "Al Jazeera Arabic y France 24 Arabic informan que España mantendrá su retirada del certamen musical europeo en 2027 como protesta diplomática y cultural por la presencia israelí.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "إسبانيا تعلن مقاطعة \"يوروفيجن\" 2027 احتجاجا على مشاركة إسرائيل",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-23T13:25:32Z",
   "published_at": "2026-12-23T13:25:32Z",
-  "updated_at": "2026-12-23T13:25:32Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_2_2026-12-23_614768a3-ef7",
+      "event_id": "614768a3-ef77-57a1-8a11-59ebe361ccdb",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_2_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Al Jazeera Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "España anunció que boicoteará la edición de 2027 del festival de Eurovisión en protesta por la participación de Israel, confirmando su ausencia por segundo año consecutivo, según informan Al Jazeera Arabic y France 24 Arabic.",
+    "Las dos cadenas en lengua árabe, con sedes en Catar y Francia, coinciden en el anuncio y en su motivación política: France 24 Arabic subraya la declaración de boicot español a Eurovisión 2027 en protesta por la presencia israelí, mientras que Al Jazeera Arabic resalta que se trata del segundo año consecutivo en que España da la espalda al certamen por el mismo motivo. Los detalles institucionales de la decisión deberán contrastarse con los comunicados oficiales de la radiotelevisión pública española y de la Unión Europea de Radiodifusión.",
+    "Aunque ocurre en un espacio cultural, la retirada reiterada de un Estado miembro relevante de la Unión Europea refleja cómo la guerra en Gaza y las divergencias europeas respecto a Israel continúan proyectándose en la diplomacia cultural y en organismos multilaterales europeos. Queda por observar si otros países europeos adoptan medidas similares o si la organización del certamen revisa sus criterios de participación."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -2,7 +2,7 @@
   "event_id": "a21eae1f-a709-5a86-bff5-1e98bca19939",
   "slug": "2026-12-23-trump-vende-la-sede-de-la-cruz-roja-en-washington-a-su-propia-fundacion",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Trump vende la sede de la Cruz Roja en Washington a su propia fundación por un precio irrisorio",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-22T18:45:33Z",
   "published_at": "2026-12-22T18:45:33Z",
-  "updated_at": "2026-12-22T18:45:33Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "norteamerica",
   "region_label": "Norteamérica",
@@ -108,7 +108,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_a21eae1f-a70",
+      "event_id": "a21eae1f-a709-5a86-bff5-1e98bca19939",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Controversia inmobiliaria y de política doméstica en Washington sin vínculo demostrable con relaciones internacionales, seguridad transfronteriza ni geoeconomía.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de ABC Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

@@ -3,9 +3,9 @@
   "slug": "2026-12-23-kiev-des-ukrainiens-se-refugient-dans-le-metro-a-quelques-heures-de-la-t",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Bombardeos rusos obligan a refugiarse en el metro de Kiev y cortan la luz a horas de la tregua navideña",
+  "event_summary": "Residentes de la capital ucraniana buscaron refugio subterráneo bajo nuevas alertas aéreas y ataques rusos mortales que dejaron a Kiev sin electricidad en la víspera de la tregua de Navidad, reportan France 24 y RFI.",
+  "informative_summary": "Residentes de la capital ucraniana buscaron refugio subterráneo bajo nuevas alertas aéreas y ataques rusos mortales que dejaron a Kiev sin electricidad en la víspera de la tregua de Navidad, reportan France 24 y RFI.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-23T09:22:56Z",
   "published_at": "2026-12-23T09:22:56Z",
-  "updated_at": "2026-12-23T09:22:56Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_eaf5c4be-366",
+      "event_id": "eaf5c4be-3663-57ae-a755-b9a20e73267b",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Habitantes de Kiev se refugiaron en el metro ante nuevas alertas aéreas y bombardeos rusos mortales que golpearon a Ucrania y privaron de electricidad a amplias zonas de la capital pocas horas antes de la anunciada tregua de Navidad, según informan France 24 y RFI en francés.",
+    "Los dos medios franceses coinciden en la intensidad de los ataques en la víspera navideña: France 24 documenta en reportes audiovisuales el resguardo de civiles en las estaciones subterráneas y la reiteración de sirenas sobre Kiev, mientras que RFI —apoyado en cobertura de agencia Reuters— informa sobre víctimas mortales y el corte masivo del suministro eléctrico en más de 330.000 hogares. Al compartir país de origen y grupo público francés, su reporte se complementa con los despachos de medios internacionales en otros idiomas sobre la misma ofensiva.",
+    "El recrudecimiento de los ataques sobre la capital ucraniana y su red eléctrica justo antes de una tregua anunciada refleja la fragilidad de las pausas humanitarias y la continuidad de la presión rusa sobre la infraestructura civil crítica en invierno. Resta comprobar si el alto el fuego navideño logra sostenerse sobre el terreno y cómo incidirán estos ataques en las conversaciones diplomáticas en curso."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

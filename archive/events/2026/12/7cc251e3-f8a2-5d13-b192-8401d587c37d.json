@@ -3,9 +3,9 @@
   "slug": "2026-12-23-un-megaoperativo-en-ocho-estados-de-brasil-desbarata-un-presunto-plan-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Operativo policial en ocho estados de Brasil apunta contra 15 sospechosos de planear ataques en la investidura de Lula",
+  "event_summary": "Autoridades brasileñas lanzaron una operación de seguridad en ocho estados ante un presunto plan de atentados dirigido contra la toma de posesión presidencial en Brasilia, reportan La Nación y El Comercio.",
+  "informative_summary": "Autoridades brasileñas lanzaron una operación de seguridad en ocho estados ante un presunto plan de atentados dirigido contra la toma de posesión presidencial en Brasilia, reportan La Nación y El Comercio.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques para la asunción de Lula",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-23T15:34:36Z",
   "published_at": "2026-12-23T15:34:36Z",
-  "updated_at": "2026-12-23T15:34:36Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_7cc251e3-f8a",
+      "event_id": "7cc251e3-f8a2-5d13-b192-8401d587c37d",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La policía de Brasil desplegó un amplio operativo en ocho estados contra 15 sospechosos de planear atentados durante la ceremonia de investidura presidencial de Luiz Inácio Lula da Silva en Brasilia, según informan La Nación de Argentina y El Comercio de Perú.",
+    "Los dos diarios sudamericanos coinciden en la magnitud de la acción policial preventiva y en el objetivo señalado por los investigadores, con matices de enfoque: La Nación destaca la extensión territorial del operativo en ocho estados para desbaratar el presunto plan, mientras que El Comercio precisa que las diligencias apuntan a 15 sospechosos vinculados a posibles ataques en la capital brasileña. Al tratarse de cobertura regional, el alcance judicial de las imputaciones dependerá de los informes oficiales de la Policía Federal brasileña.",
+    "La protección de la transición y de la investidura presidencial en la mayor economía de Sudamérica tiene proyección directa sobre la seguridad de las delegaciones extranjeras invitadas y sobre la estabilidad institucional de un actor central del Mercosur y de la gobernanza hemisférica. Queda por verificar el grado de organización de la red investigada y el refuerzo definitivo del dispositivo de seguridad en Brasilia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

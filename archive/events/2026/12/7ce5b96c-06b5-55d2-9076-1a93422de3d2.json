@@ -3,9 +3,9 @@
   "slug": "2026-12-23-grieving-families-celebrate-as-senior-lebanese-officials-indicted-in-dea",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Líbano arresta e imputa a nueve ex altos cargos de seguridad por la explosión del puerto de Beirut de 2020",
+  "event_summary": "La apertura de una acusación judicial contra exfuncionarios de seguridad libaneses por el estallido portuario de 2020 desató celebraciones entre familiares de las víctimas, según AP y CBC.",
+  "informative_summary": "La apertura de una acusación judicial contra exfuncionarios de seguridad libaneses por el estallido portuario de 2020 desató celebraciones entre familiares de las víctimas, según AP y CBC.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-21T20:05:00Z",
   "published_at": "2026-12-21T20:05:00Z",
-  "updated_at": "2026-12-21T20:05:00Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "oriente-medio",
   "region_label": "Oriente Medio",
@@ -108,13 +108,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_7ce5b96c-06b",
+      "event_id": "7ce5b96c-06b5-55d2-9076-1a93422de3d2",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, CBC World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las autoridades judiciales de Líbano arrestaron a nueve ex altos cargos de seguridad tras levantarse el secreto de una acusación formal por la mortal explosión ocurrida en el puerto de Beirut en 2020, una decisión recibida con celebraciones por familiares de las víctimas, según informan Associated Press y la cadena canadiense CBC.",
+    "Los dos reportes norteamericanos complementan el hecho judicial y su repercusión social: el despacho de Associated Press precisa la detención de nueve exfuncionarios de seguridad al hacerse pública la imputación por la tragedia portuaria, mientras que CBC World recoge la reacción de las familias afectadas tras años de estancamiento procesal. Los nombres concretos y cargos penales detallados deberán confirmarse en los documentos judiciales libaneses.",
+    "El avance de la causa por el puerto de Beirut representa una prueba clave para la independencia judicial y la gobernabilidad de Líbano, un país atravesado por equilibrios confesionales frágiles, presiones de actores regionales y la exigencia de reformas institucionales por parte de donantes y organismos internacionales. Queda por ver si los procesos avanzan hasta juicio sin nuevos bloqueos políticos ni tensiones internas de seguridad."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

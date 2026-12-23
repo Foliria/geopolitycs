@@ -3,9 +3,9 @@
   "slug": "2026-12-23-la-presion-de-eeuu-abre-las-primeras-grietas-en-el-regimen-cubano",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La presión de EE.UU. abre las primeras grietas en el régimen cubano",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La presión de Estados Unidos tensiona al régimen cubano mientras La Habana difunde videos de preparación militar",
+  "event_summary": "ABC informa sobre señales de fisura interna en Cuba bajo la presión de Washington, mientras Semana reporta la difusión de material de preparación militar del gobierno cubano ante una posible invasión.",
+  "informative_summary": "ABC informa sobre señales de fisura interna en Cuba bajo la presión de Washington, mientras Semana reporta la difusión de material de preparación militar del gobierno cubano ante una posible invasión.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La presión de EE.UU. abre las primeras grietas en el régimen cubano",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-22T00:20:44Z",
   "published_at": "2026-12-22T00:20:44Z",
-  "updated_at": "2026-12-22T00:20:44Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_df4a218d-e23",
+      "event_id": "df4a218d-e232-5019-ab4d-a4f1e31174d4",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ABC Internacional, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El aumento de la presión política y militar de Estados Unidos sobre Cuba coincide con reportes de primeras grietas en el aparato gubernamental de La Habana y con la difusión, por parte de las autoridades cubanas, de un video que exhibe su preparación militar frente a una posible invasión estadounidense, según informan ABC de España y Semana de Colombia.",
+    "Ambas cabeceras de países distintos abordan el mismo episodio de tensión bilateral desde perspectivas complementarias: ABC se centra en los indicios de desgaste y fisuras internas que la presión de Washington estaría abriendo en el régimen cubano, mientras que Semana destaca la respuesta propagandística y defensiva de La Habana, comparando la difusión de imágenes militares con episodios recientes vinculados a Venezuela. Al basarse en fuentes de prensa sin documentos oficiales adjuntos, el alcance real de las divisiones internas requiere verificación adicional.",
+    "La combinación de presión estadounidense y señalización defensiva desde La Habana eleva la tensión geopolítica en el Caribe y reactiva el debate regional sobre soberanía, disuasión y riesgos de desestabilización hemisférica. Queda por observar si las demostraciones militares se limitan a mensajes de consumo interno o si derivan en nuevos roces diplomáticos y de seguridad en la cuenca caribeña."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

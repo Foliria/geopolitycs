@@ -3,9 +3,9 @@
   "slug": "2026-12-23-us-military-conducts-exercises-in-caribbean-sea-amid-worsening-tensions",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Fuerzas armadas de Estados Unidos realizan maniobras en el mar Caribe en medio de la escalada de tensión con Cuba",
+  "event_summary": "El despliegue de ejercicios militares estadounidenses cerca de la isla coincide con el endurecimiento de la presión de Washington sobre La Habana, según reportan CBC, Euronews y AFP.",
+  "informative_summary": "El despliegue de ejercicios militares estadounidenses cerca de la isla coincide con el endurecimiento de la presión de Washington sobre La Habana, según reportan CBC, Euronews y AFP.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-22T18:32:38Z",
   "published_at": "2026-12-22T18:32:38Z",
-  "updated_at": "2026-12-22T18:32:38Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -137,13 +137,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_c998be2b-381",
+      "event_id": "c998be2b-381a-56f6-b90c-5e5929059f9c",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, CBC World, Euronews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las fuerzas armadas de Estados Unidos llevaron a cabo ejercicios militares en el mar Caribe y en las proximidades de Cuba en medio del deterioro de las relaciones bilaterales, según informan CBC World, Euronews y un despacho de la agencia AFP reproducido por The Straits Times.",
+    "Las tres coberturas coinciden en el carácter militar del despliegue en el entorno inmediato de la isla, pero difieren en el énfasis: mientras CBC World ubica las maniobras en el mar Caribe en un clima de tensiones crecientes con La Habana y AFP resalta la cercanía geográfica de los ejercicios, Euronews vincula directamente la demostración de fuerza con la estrategia de presión sostenida de Donald Trump sobre el gobierno cubano. Al tratarse de cabeceras de Canadá y Francia con presencia de cable de agencia, los detalles operativos específicos deben contrastarse en comunicados oficiales del Departamento de Defensa.",
+    "La presencia militar activa en el Caribe incrementa la señalización disuasoria de Washington hacia Cuba y eleva la sensibilidad estratégica en las rutas marítimas hemisféricas. Persisten interrogantes sobre el alcance real de las maniobras, la respuesta diplomática de los países caribeños y latinoamericanos, y el riesgo de que la escalada retórica derive en incidentes navales o aéreos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

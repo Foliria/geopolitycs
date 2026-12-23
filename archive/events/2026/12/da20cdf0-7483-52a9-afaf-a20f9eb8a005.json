@@ -3,9 +3,9 @@
   "slug": "2026-12-23-afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamaba",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ataques aéreos de Pakistán en Afganistán dejan balances enfrentados entre Kabul e Islamabad",
+  "event_summary": "Autoridades afganas denunciaron la muerte de 12 civiles tras bombardeos paquistaníes, mientras Islamabad aseguró haber abatido a 19 militantes en ataques selectivos, según Euronews y The Hindu.",
+  "informative_summary": "Autoridades afganas denunciaron la muerte de 12 civiles tras bombardeos paquistaníes, mientras Islamabad aseguró haber abatido a 19 militantes en ataques selectivos, según Euronews y The Hindu.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-23T10:50:59Z",
   "published_at": "2026-12-23T10:50:59Z",
-  "updated_at": "2026-12-23T10:50:59Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_2_2026-12-23_da20cdf0-748",
+      "event_id": "da20cdf0-7483-52a9-afaf-a20f9eb8a005",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_2_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Nuevos ataques aéreos ejecutados por Pakistán en territorio de Afganistán provocaron denuncias de Kabul sobre la muerte de 12 civiles, mientras el gobierno de Islamabad afirmó haber abatido a 19 presuntos militantes en operaciones selectivas, según informan Euronews y The Hindu.",
+    "Las dos cabeceras, radicadas en Francia e India, evidencian la fuerte divergencia entre las versiones oficiales de ambos gobiernos: Euronews contrapone en su titular el balance afgano de 12 civiles fallecidos con la cifra paquistaní de 19 insurgentes muertos, mientras que The Hindu recoge el anuncio de Islamabad sobre 19 presuntos terroristas abatidos en ataques dirigidos dentro de Afganistán. Al no existir verificación independiente en terreno, las cifras de víctimas civiles y combatientes siguen en disputa.",
+    "Los bombardeos transfronterizos agravan la fricción entre Islamabad y las autoridades talibanes de Kabul a lo largo de la frontera afgano-paquistaní, con riesgo de represalias, interrupción de corredores comerciales en Asia Meridional y deterioro adicional de la seguridad regional. Queda por comprobar si las partes abren canales de desescalada o si los incidentes militares transfronterizos se intensifican en las próximas semanas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

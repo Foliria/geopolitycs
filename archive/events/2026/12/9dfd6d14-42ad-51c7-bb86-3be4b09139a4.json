@@ -3,9 +3,9 @@
   "slug": "2026-12-23-ru-v-ukhodyashchem-godu-voyna-vse-taki-udarila-po-rossiyskoy-ekonomike",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "В уходящем году война все-таки ударила по российской экономике — цены выросли на все (и это не предел). Ваша привычная жизнь изменилась — и это пугает? Расскажите «Медузе»",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El impacto de la guerra golpea la economía rusa con subidas generalizadas de precios de cara a 2027",
+  "event_summary": "Meduza y BBC Russian documentan el deterioro del poder adquisitivo en Rusia y el encarecimiento generalizado de bienes tras otro año de conflicto en Ucrania, con perspectivas inciertas para 2027.",
+  "informative_summary": "Meduza y BBC Russian documentan el deterioro del poder adquisitivo en Rusia y el encarecimiento generalizado de bienes tras otro año de conflicto en Ucrania, con perspectivas inciertas para 2027.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "В уходящем году война все-таки ударила по российской экономике — цены выросли на все (и это не предел). Ваша привычная жизнь изменилась — и это пугает? Расскажите «Медузе»",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-23T00:00:00Z",
   "published_at": "2026-12-23T00:00:00Z",
-  "updated_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_9dfd6d14-42a",
+      "event_id": "9dfd6d14-42ad-51c7-bb86-3be4b09139a4",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El esfuerzo bélico en Ucrania ha golpeado con mayor intensidad a la economía rusa durante el año que concluye, con aumentos generalizados de precios y un deterioro directo del bolsillo de los hogares, según reportan Meduza desde Letonia y BBC Russian desde el Reino Unido.",
+    "Ambos medios en lengua rusa abordan el mismo fenómeno económico desde formatos distintos: Meduza subraya que los precios han subido en prácticamente todos los rubros sin señales de techo y abrió una convocatoria de testimonios sobre el cambio en la vida cotidiana, mientras que BBC Russian analiza en formato de pódcast el golpe sobre las finanzas domésticas y las perspectivas económicas para 2027. Las cifras macroeconómicas detalladas deberán contrastarse con datos oficiales y evaluaciones independientes adicionales.",
+    "El desgaste inflacionario refleja las tensiones de una economía de guerra sometida a sanciones occidentales y a un elevado gasto militar, factores que condicionan tanto la cohesión interna en Rusia como el margen fiscal del Kremlin para sostener operaciones prolongadas en 2027. Queda por observar cómo evoluciona el equilibrio entre gasto de defensa, control de precios y capacidad financiera estatal."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

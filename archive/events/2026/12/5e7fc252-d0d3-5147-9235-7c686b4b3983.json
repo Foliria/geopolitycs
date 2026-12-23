@@ -3,9 +3,9 @@
   "slug": "2026-12-23-una-invasion-estadounidense-de-cuba-seria-una-invitacion-al-desastre-le",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un destacado senador demócrata advierte que una invasión estadounidense de Cuba sería una \"invitación al desastre\"",
+  "event_summary": "En declaraciones a la BBC recogidas también por El Comercio, un influyente legislador del Partido Demócrata cuestionó cualquier escenario de intervención militar de Estados Unidos contra la isla.",
+  "informative_summary": "En declaraciones a la BBC recogidas también por El Comercio, un influyente legislador del Partido Demócrata cuestionó cualquier escenario de intervención militar de Estados Unidos contra la isla.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-22T15:34:55Z",
   "published_at": "2026-12-22T15:34:55Z",
-  "updated_at": "2026-12-22T15:34:55Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "america-latina",
   "region_label": "América Latina",
@@ -141,13 +141,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_5e7fc252-d0d",
+      "event_id": "5e7fc252-d0d3-5147-9235-7c686b4b3983",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Mundo, BBC Mundo América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un destacado senador demócrata de Estados Unidos advirtió que una eventual invasión estadounidense de Cuba sería una \"invitación al desastre\", según declaraciones difundidas por BBC Mundo y retomadas por El Comercio de Perú.",
+    "Las publicaciones enlazadas remiten a la misma entrevista concedida a la cadena británica: BBC Mundo y su sección para América Latina difunden el mismo reporte original, mientras que El Comercio reproduce la advertencia del legislador desde Lima. Al partir todas las notas de una única entrevista periodística, el contraste entre cabeceras refleja su repercusión regional más que una verificación independiente adicional.",
+    "El pronunciamiento expone las fracturas dentro del Congreso estadounidense frente a las hipótesis de uso de la fuerza en el Caribe y muestra la cautela de sectores legislativos ante los costos militares, migratorios y diplomáticos de una intervención en Cuba. Resta observar si esta postura se traduce en límites parlamentarios concretos o en mayores consensos bipartidistas sobre la política hacia La Habana."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

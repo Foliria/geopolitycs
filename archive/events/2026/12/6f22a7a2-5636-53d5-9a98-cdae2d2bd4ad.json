@@ -3,9 +3,9 @@
   "slug": "2026-12-23-new-cold-war-in-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-ch",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El proyecto del Congreso de Estados Unidos sobre chips de IA tensiona a Trump y amenaza la tregua comercial con China",
+  "event_summary": "Una iniciativa legislativa para endurecer controles a la exportación de semiconductores hacia China enfrenta a Donald Trump con el Congreso y eleva el riesgo de represalias de Pekín, reportan SCMP, CBC y AFP.",
+  "informative_summary": "Una iniciativa legislativa para endurecer controles a la exportación de semiconductores hacia China enfrenta a Donald Trump con el Congreso y eleva el riesgo de represalias de Pekín, reportan SCMP, CBC y AFP.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-22T23:12:40Z",
   "published_at": "2026-12-22T23:12:40Z",
-  "updated_at": "2026-12-22T23:12:40Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -143,13 +143,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_6f22a7a2-563",
+      "event_id": "6f22a7a2-5636-53d5-9a98-cdae2d2bd4ad",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, CBC World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un proyecto de ley impulsado en el Congreso de Estados Unidos para restringir aún más las exportaciones de chips vinculados a la inteligencia artificial hacia China amenaza con romper la tregua comercial bilateral y coloca a Donald Trump entre la presión legislativa y el riesgo de una respuesta de Pekín, según informan South China Morning Post, CBC World y un despacho de AFP citado por Firstpost.",
+    "Las tres coberturas ilustran las aristas políticas y económicas del pulso tecnológico: mientras AFP recoge la advertencia atribuida a Trump de que nuevas restricciones a los chips podrían desencadenar una guerra comercial a gran escala, CBC World subraya la posición incómoda del mandatario entre China y el Congreso, y el diario hongkonés South China Morning Post analiza cómo el proyecto podría desencadenar contramedidas chinas en inteligencia artificial y cadenas de suministro estratégicas.",
+    "El choque en torno a los semiconductores avanzados confirma que los controles de exportación tecnológicos se han consolidado como un instrumento central de competencia estratégica entre Washington y Pekín, con repercusiones directas sobre fabricantes globales, mercados de IA y suministros de minerales críticos. Queda abierto si la Casa Blanca logrará moderar el texto en el Congreso y cuál sería el alcance de una eventual réplica comercial china."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

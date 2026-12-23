@@ -3,9 +3,9 @@
   "slug": "2026-12-23-burnham-urged-to-act-after-jailed-hong-kong-media-tycoon-reportedly-take",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Reino Unido pide la liberación del magnate mediático Jimmy Lai tras su hospitalización y China rechaza injerencias",
+  "event_summary": "La presunta hospitalización del empresario encarcelado en Hong Kong elevó la presión política en Londres para exigir su liberación, mientras Pekín acusó a fuerzas extranjeras de explotar el caso.",
+  "informative_summary": "La presunta hospitalización del empresario encarcelado en Hong Kong elevó la presión política en Londres para exigir su liberación, mientras Pekín acusó a fuerzas extranjeras de explotar el caso.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-23T10:30:22Z",
   "published_at": "2026-12-23T10:30:22Z",
-  "updated_at": "2026-12-23T10:30:22Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "indo-pacifico",
   "region_label": "Indo-Pacífico",
@@ -141,13 +141,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_2_2026-12-23_19301140-04c",
+      "event_id": "19301140-04c5-5317-a109-55e48084bdb4",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_2_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, The Guardian World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Reino Unido exigió la liberación del magnate mediático prodemocracia Jimmy Lai, encarcelado en Hong Kong, después de reportes sobre su traslado a un hospital, ante lo cual China acusó a \"fuerzas extranjeras\" de instrumentalizar su situación, según informan The New York Times, The Guardian y The Hindu.",
+    "Los tres medios, publicados desde Estados Unidos, Reino Unido e India, muestran el cruce diplomático desde ángulos complementarios: The New York Times destaca el llamado formal británico por la liberación de Lai; The Guardian informa sobre las presiones internas dirigidas al dirigente británico Andy Burnham para actuar tras la noticia de la hospitalización, y The Hindu recoge la réplica oficial de Pekín contra lo que califica de explotación externa del caso.",
+    "El caso de Jimmy Lai sigue funcionando como un termómetro político de las relaciones entre Londres y Pekín, así como del margen de autonomía jurídica y de libertad de prensa en Hong Kong bajo la legislación de seguridad nacional. Resta observar si el deterioro de su salud impulsa gestiones diplomáticas de mayor nivel desde el Reino Unido y socios occidentales o endurece las respuestas de China."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

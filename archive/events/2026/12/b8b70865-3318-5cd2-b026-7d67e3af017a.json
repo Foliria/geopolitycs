@@ -3,9 +3,9 @@
   "slug": "2026-12-23-france-stripped-of-mens-fencing-foil-world-cup-over-russian-belarusian-p",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "France Stripped of Men's Fencing Foil World Cup Over Russian, Belarusian Participation",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Retiran a Francia la sede de la Copa del Mundo de esgrima por el choque entre sanciones y atletas rusos y bielorrusos",
+  "event_summary": "Torneos europeos de esgrima fueron retirados de Francia y reubicados fuera de Europa ante el conflicto entre las sanciones vigentes y la participación de deportistas de Rusia y Bielorrusia, informan AP y The Moscow Times.",
+  "informative_summary": "Torneos europeos de esgrima fueron retirados de Francia y reubicados fuera de Europa ante el conflicto entre las sanciones vigentes y la participación de deportistas de Rusia y Bielorrusia, informan AP y The Moscow Times.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "France Stripped of Men's Fencing Foil World Cup Over Russian, Belarusian Participation",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-23",
   "captured_at": "2026-12-22T12:35:29Z",
   "published_at": "2026-12-22T12:35:29Z",
-  "updated_at": "2026-12-22T12:35:29Z",
+  "updated_at": "2026-12-23T20:29:01Z",
   "read_time": "3 min",
   "primary_region": "europa-eurasia",
   "region_label": "Europa y Eurasia",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_Lote_1_2026-12-23_b8b70865-331",
+      "event_id": "b8b70865-3318-5cd2-b026-7d67e3af017a",
+      "date_utc": "2026-12-23T20:29:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (Lote_1_2026-12-23) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Moscow Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Francia perdió la organización de la Copa del Mundo masculina de florete y varias pruebas de esgrima fueron trasladadas fuera de Europa debido al choque entre las sanciones vigentes y la participación de atletas rusos y bielorrusos, según informan Associated Press y The Moscow Times.",
+    "Las dos cabeceras, procedentes de Estados Unidos y Países Bajos, abordan el episodio desde escalas complementarias: Associated Press subraya que distintas competiciones de esgrima se reubicaron fuera de Europa por la colisión entre el régimen de sanciones y la presencia de competidores rusos, mientras que The Moscow Times concreta la retirada a Francia de la Copa del Mundo masculina de florete por la participación de deportistas de Rusia y Bielorrusia.",
+    "El conflicto evidencia cómo las sanciones internacionales vinculadas a la guerra en Ucrania siguen chocando con los reglamentos de las federaciones deportivas internacionales, convirtiendo las sedes competitivas y el otorgamiento de visados en un frente activo de diplomacia cultural y deportiva. Resta observar qué sedes alternativas absorberán el calendario y si otras federaciones olímpicas afrontan disputas legales similares en Europa."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
