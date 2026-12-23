@@ -4,7 +4,7 @@ Esta carpeta aloja los textos fuente Markdown (`contenido/dossiers/*.md`) y el m
 
 ## Estructura en Google Drive
 
-Los dossiers se organizan en la carpeta raíz [**EJE GLOBAL - Dossiers**](https://drive.google.com/drive/folders/16itiv2csE75l3Oo8ac5k_fGw6dbgVCPw) (`config/drive_dossiers.json`), dividida en 3 fases:
+Los dossiers se organizan en la carpeta raíz [**EJE GLOBAL — Dossiers**](https://drive.google.com/drive/folders/16itiv2csE75l3Oo8ac5k_fGw6dbgVCPw) (`config/drive_dossiers.json`), dividida en 3 fases:
 
 | Fase | Carpeta en Drive | Qué ocurre al sincronizar |
 | :--- | :--- | :--- |
@@ -12,7 +12,7 @@ Los dossiers se organizan en la carpeta raíz [**EJE GLOBAL - Dossiers**](https:
 | **2. `publicado`** | [**Publicados**](https://drive.google.com/drive/folders/1u21KzVy0dV07qfnOdFLiZkS5Y4Z3sP49) | Pasa la compuerta editorial Etapa 9; si aprueba, se compila a `archive/dossiers/`, `archive/events/`, `data/articles.json`, `dossiers.html` y `articulos/<slug>.html`. |
 | **3. `archivado`** | [**Archivados**](https://drive.google.com/drive/folders/1LxU6OzSUEMOzBUeAMFpj0XvCVYnyfnh8) | Retira el dossier del sitio preservando su historial inmutable y `CorrectionLog` en `archive/events/`. |
 
-En la raíz de la carpeta de Drive se encuentra la plantilla lista para duplicar: [**_Plantilla Dossier — EJE GLOBAL**](https://docs.google.com/document/d/1PQ6JBWHfkVcJ0JDtvqVtYJ2oGH5jrP8qbd0Y-aE4JKM/edit) (equivalente a [`_plantilla_dossier.md`](./_plantilla_dossier.md)).
+En la raíz de la carpeta de Drive se encuentra la plantilla lista para duplicar: [**_Plantilla Dossier — EJE GLOBAL**](https://docs.google.com/document/d/1PQ6JBWHfkVcJ0JDtvqVtYJ2oGH5jrP8qbd0Y-aE4JKM/edit) (equivalente a [`_plantilla_dossier.md`](./_plantilla_dossier.md)). Si duplicas o guardas un dossier directamente en la raíz de `EJE GLOBAL — Dossiers`, `sync-drive` también lo detecta y lo clasifica automáticamente en la subcarpeta que corresponda a su campo `Estado:`.
 
 ## Campos de cada dossier
 

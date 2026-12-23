@@ -466,6 +466,44 @@ class DossierLifecycleTests(unittest.TestCase):
             self.assertEqual(res["to"], "publicado")
             self.assertEqual(res["site_sync"]["published"], ["corredor-mar-rojo"])
 
+    def test_root_folder_doc_is_auto_classified_into_phase_subfolder(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = Path(tmp)
+            cfg_path = _write_test_config(tmp_root)
+            dossiers_dir = tmp_root / "contenido" / "dossiers"
+            archive_dir = tmp_root / "archive"
+            articles_json = tmp_root / "data" / "articles.json"
+
+            gw = FakeDriveGateway(
+                {
+                    "folder_borradores": "borrador",
+                    "folder_publicados": "publicado",
+                    "folder_archivados": "archivado",
+                }
+            )
+            gw.add_doc("doc_template", "_Plantilla Dossier — EJE GLOBAL", "folder_root", _sample_dossier_md())
+            gw.add_doc(
+                "doc_root_pub",
+                "Corredor del Mar Rojo",
+                "folder_root",
+                _sample_dossier_md(status="publicado", slug="mar-rojo-raiz"),
+            )
+
+            rep = sync_from_drive(
+                gateway=gw,
+                config_path=cfg_path,
+                dossiers_dir=dossiers_dir,
+                archive_dir=archive_dir,
+                root=tmp_root,
+                articles_json=articles_json,
+                render=False,
+            )
+            self.assertEqual(rep["errors"], [])
+            self.assertEqual(rep["scanned_drive"], 1)
+            self.assertEqual(gw.docs["doc_root_pub"]["folder_id"], "folder_publicados")
+            self.assertEqual(rep["drive_moved"][0]["to_folder"], "Publicados")
+            self.assertEqual(rep["site_sync"]["published"], ["mar-rojo-raiz"])
+
 
 if __name__ == "__main__":
     unittest.main()

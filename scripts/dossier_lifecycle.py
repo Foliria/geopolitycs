@@ -319,11 +319,19 @@ def resolve_effective_phase(
 
     Devuelve (fase_efectiva, mensaje_de_conflicto_o_None).
     """
+    # Documentos colocados directamente en la carpeta raíz (EJE GLOBAL — Dossiers) se clasifican por su Estado:
+    if folder_phase == "root":
+        if header_phase is None:
+            if source_of_truth == "header":
+                return None, "El campo Estado en el documento no es válido y se solicitó --source-of-truth header."
+            return "borrador", None
+        return header_phase, None
+
     if source_of_truth == "folder":
         return folder_phase, None
     if source_of_truth == "header":
         if header_phase is None:
-            return None, f"El campo Estado en el documento no es válido y se solicitó --source-of-truth header."
+            return None, "El campo Estado en el documento no es válido y se solicitó --source-of-truth header."
         return header_phase, None
 
     # Modo 'auto'
@@ -355,6 +363,48 @@ def resolve_effective_phase(
     return folder_phase, None
 
 
+def _discover_drive_docs(gateway: DriveGateway, config: dict[str, Any]) -> list[DriveFileEntry]:
+    """Escanea las 3 subcarpetas de fase y también la raíz de EJE GLOBAL — Dossiers (ignorando plantillas `_`)."""
+    discovered: list[DriveFileEntry] = []
+    seen_ids: set[str] = set()
+    template_id = str(config.get("template_doc_id") or "")
+
+    phases_cfg: dict[str, dict[str, Any]] = config["phases"]
+    for phase in PHASES_ORDER:
+        folder_id = phases_cfg[phase]["folder_id"]
+        for doc in gateway.list_folder_docs(folder_id):
+            if doc.file_id == template_id or doc.file_id in seen_ids:
+                continue
+            seen_ids.add(doc.file_id)
+            discovered.append(
+                DriveFileEntry(
+                    file_id=doc.file_id,
+                    name=doc.name,
+                    mime_type=doc.mime_type,
+                    modified_time=doc.modified_time,
+                    phase=phase,
+                )
+            )
+
+    root_folder_id = str(config.get("root_folder_id") or "")
+    if root_folder_id:
+        for doc in gateway.list_folder_docs(root_folder_id):
+            if doc.file_id == template_id or doc.file_id in seen_ids:
+                continue
+            seen_ids.add(doc.file_id)
+            discovered.append(
+                DriveFileEntry(
+                    file_id=doc.file_id,
+                    name=doc.name,
+                    mime_type=doc.mime_type,
+                    modified_time=doc.modified_time,
+                    phase="root",
+                )
+            )
+
+    return discovered
+
+
 def sync_from_drive(
     *,
     gateway: DriveGateway,
@@ -368,7 +418,7 @@ def sync_from_drive(
     render: bool = True,
     dry_run: bool = False,
 ) -> dict[str, Any]:
-    """Sincroniza dossiers desde las 3 carpetas de Google Drive hacia contenido/dossiers/, archive/ y el sitio."""
+    """Sincroniza dossiers desde Google Drive (raíz y las 3 carpetas de fase) hacia contenido/dossiers/, archive/ y el sitio."""
     config = load_drive_config(config_path)
     manifest = load_manifest(dossiers_dir)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -386,20 +436,7 @@ def sync_from_drive(
     }
 
     phases_cfg: dict[str, dict[str, Any]] = config["phases"]
-    discovered: list[DriveFileEntry] = []
-    for phase in PHASES_ORDER:
-        folder_id = phases_cfg[phase]["folder_id"]
-        docs = gateway.list_folder_docs(folder_id)
-        for doc in docs:
-            discovered.append(
-                DriveFileEntry(
-                    file_id=doc.file_id,
-                    name=doc.name,
-                    mime_type=doc.mime_type,
-                    modified_time=doc.modified_time,
-                    phase=phase,
-                )
-            )
+    discovered = _discover_drive_docs(gateway, config)
 
     report["scanned_drive"] = len(discovered)
     seen_slugs: dict[str, str] = {}
@@ -558,28 +595,18 @@ def _locate_target_dossier(
     clean_target = target.strip()
     target_slug = _slugify(Path(clean_target).stem if clean_target.endswith(".md") else clean_target)
 
-    # 1. Buscar en Drive en vivo si hay gateway
+    # 1. Buscar en Drive en vivo si hay gateway (subcarpetas de fase + raíz)
     if gateway is not None:
-        all_drive_entries: list[DriveFileEntry] = []
-        for phase in PHASES_ORDER:
-            folder_id = config["phases"][phase]["folder_id"]
-            for doc in gateway.list_folder_docs(folder_id):
-                entry = DriveFileEntry(
-                    file_id=doc.file_id,
-                    name=doc.name,
-                    mime_type=doc.mime_type,
-                    modified_time=doc.modified_time,
-                    phase=phase,
-                )
-                all_drive_entries.append(entry)
-                tracked = manifest["dossiers"].get(doc.file_id, {})
-                if (
-                    doc.file_id == clean_target
-                    or tracked.get("slug") == target_slug
-                    or _slugify(doc.name) == target_slug
-                ):
-                    slug = tracked.get("slug") or target_slug
-                    return slug, entry, dossiers_dir / f"{slug}.md"
+        all_drive_entries = _discover_drive_docs(gateway, config)
+        for entry in all_drive_entries:
+            tracked = manifest["dossiers"].get(entry.file_id, {})
+            if (
+                entry.file_id == clean_target
+                or tracked.get("slug") == target_slug
+                or _slugify(entry.name) == target_slug
+            ):
+                slug = tracked.get("slug") or target_slug
+                return slug, entry, dossiers_dir / f"{slug}.md"
 
         # 1b. Respaldo: inspeccionar campo Slug interno de documentos nuevos aún no registrados en el manifiesto
         with tempfile.TemporaryDirectory() as tmp_dir:
@@ -665,7 +692,11 @@ def advance_dossier(
         if parsed_probe is not None:
             slug = parsed_probe.slug
             local_path = dossiers_dir / f"{slug}.md"
-        current_phase = drive_entry.phase
+        if drive_entry.phase == "root":
+            raw_meta, _ = _parse_header_and_body(raw_md)
+            current_phase = VALID_STATES.get(_norm_basic(str(raw_meta.get("status") or "borrador"))) or "borrador"
+        else:
+            current_phase = drive_entry.phase
     elif local_path is not None and local_path.is_file():
         raw_md = local_path.read_text(encoding="utf-8")
         parsed_curr, _ = parse_dossier_text(raw_md, source_path=local_path)
@@ -936,53 +967,58 @@ def get_lifecycle_status(
             entry["ready_for_publish"] = len(pub_errs) == 0
             entry["validation_issues"] = list(dict.fromkeys([*errs, *pub_errs]))
 
-    # 3. Enriquecer con Drive en vivo si está conectado
+    # 3. Enriquecer con Drive en vivo si está conectado (subcarpetas de fase + raíz)
     drive_counts = {phase: 0 for phase in PHASES_ORDER}
+    root_unclassified = 0
     if gateway is not None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             tmp_path = Path(tmp_dir)
-            for phase in PHASES_ORDER:
-                folder_id = config["phases"][phase]["folder_id"]
-                docs = gateway.list_folder_docs(folder_id)
-                drive_counts[phase] = len(docs)
-                for doc in docs:
-                    exported = tmp_path / f"{doc.file_id}.md"
-                    gateway.export_markdown(doc.file_id, exported)
-                    raw_md = exported.read_text(encoding="utf-8")
-                    probe, _ = parse_dossier_text(raw_md, source_path=Path(f"{doc.name}.md"), status_override="borrador")
-                    tracked = manifest["dossiers"].get(doc.file_id, {})
-                    slug = (
-                        probe.slug
-                        if probe is not None
-                        else str(tracked.get("slug") or _slugify(doc.name) or doc.file_id)
-                    )
-                    _, pub_errs = parse_dossier_text(raw_md, source_path=Path(f"{slug}.md"), status_override="publicado")
-                    entry = board.setdefault(
-                        slug,
-                        {
-                            "slug": slug,
-                            "title": probe.title if probe else doc.name,
-                            "region": probe.region if probe else "",
-                            "drive_phase": None,
-                            "local_phase": None,
-                            "archive_status": None,
-                            "doc_id": None,
-                            "drive_url": None,
-                            "next_phase": None,
-                            "ready_for_publish": False,
-                            "validation_issues": [],
-                        },
-                    )
-                    entry["drive_phase"] = phase
-                    entry["doc_id"] = doc.file_id
-                    entry["drive_url"] = doc_edit_url(doc.file_id)
-                    entry["next_phase"] = config["phases"][phase].get("next_phase")
-                    entry["ready_for_publish"] = len(pub_errs) == 0
-                    entry["validation_issues"] = pub_errs
+            for doc in _discover_drive_docs(gateway, config):
+                if doc.phase in drive_counts:
+                    drive_counts[doc.phase] += 1
+                else:
+                    root_unclassified += 1
+                exported = tmp_path / f"{doc.file_id}.md"
+                gateway.export_markdown(doc.file_id, exported)
+                raw_md = exported.read_text(encoding="utf-8")
+                raw_meta, _ = _parse_header_and_body(raw_md)
+                header_phase = VALID_STATES.get(_norm_basic(str(raw_meta.get("status") or "borrador"))) or "borrador"
+                probe, _ = parse_dossier_text(raw_md, source_path=Path(f"{doc.name}.md"), status_override="borrador")
+                tracked = manifest["dossiers"].get(doc.file_id, {})
+                slug = (
+                    probe.slug
+                    if probe is not None
+                    else str(tracked.get("slug") or _slugify(doc.name) or doc.file_id)
+                )
+                _, pub_errs = parse_dossier_text(raw_md, source_path=Path(f"{slug}.md"), status_override="publicado")
+                entry = board.setdefault(
+                    slug,
+                    {
+                        "slug": slug,
+                        "title": probe.title if probe else doc.name,
+                        "region": probe.region if probe else "",
+                        "drive_phase": None,
+                        "local_phase": None,
+                        "archive_status": None,
+                        "doc_id": None,
+                        "drive_url": None,
+                        "next_phase": None,
+                        "ready_for_publish": False,
+                        "validation_issues": [],
+                    },
+                )
+                effective_for_next = header_phase if doc.phase == "root" else doc.phase
+                entry["drive_phase"] = doc.phase
+                entry["doc_id"] = doc.file_id
+                entry["drive_url"] = doc_edit_url(doc.file_id)
+                entry["next_phase"] = config["phases"][effective_for_next].get("next_phase")
+                entry["ready_for_publish"] = len(pub_errs) == 0
+                entry["validation_issues"] = pub_errs
 
     total_counts = {phase: 0 for phase in PHASES_ORDER}
     for item in board.values():
-        eff = item["drive_phase"] or item["local_phase"] or (
+        eff_drive = item["drive_phase"] if item["drive_phase"] in total_counts else None
+        eff = eff_drive or item["local_phase"] or (
             "publicado" if item["archive_status"] in {"published", "legacy_limited"} else (
                 "archivado" if item["archive_status"] == "archived" else "borrador"
             )
@@ -995,6 +1031,7 @@ def get_lifecycle_status(
             "name": config["root_folder_name"],
             "id": config["root_folder_id"],
             "url": folder_url(config["root_folder_id"]),
+            "unclassified_count": root_unclassified,
         },
         "phases": {
             phase: {
