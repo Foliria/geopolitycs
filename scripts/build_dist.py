@@ -38,6 +38,10 @@ PUBLIC_DIRS = (
     "articulos",
 )
 
+OPTIONAL_PUBLIC_DIRS = (
+    "assets",
+)
+
 FORBIDDEN_ENTRIES = (
     "scripts",
     "tests",
@@ -81,6 +85,15 @@ def build_dist(root: Path = ROOT, output_dir: Path | None = None) -> Path:
             missing.append(f"{dirname}/")
             continue
         shutil.copytree(src_dir, dest / dirname)
+
+    for dirname in OPTIONAL_PUBLIC_DIRS:
+        src_dir = root / dirname
+        if src_dir.is_dir():
+            shutil.copytree(
+                src_dir,
+                dest / dirname,
+                ignore=shutil.ignore_patterns(".gitkeep", ".DS_Store"),
+            )
 
     if missing:
         raise FileNotFoundError(

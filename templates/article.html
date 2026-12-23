@@ -24,6 +24,24 @@
           <p class="article-deck">{{ event.event_summary }}</p>
         </header>
 
+        {%- if article_image %}
+        <figure class="article-hero-media">
+          <img
+            src="{{ article_image.src }}"
+            alt="{{ article_image.alt }}"
+            width="{{ article_image.width }}"
+            height="{{ article_image.height }}"
+            decoding="async"
+            fetchpriority="high"
+          />
+          {%- if article_image.source or article_image.license %}
+          <figcaption class="media-caption">
+            Imagen: {% if article_image.origin_url %}<a href="{{ article_image.origin_url }}" target="_blank" rel="noopener noreferrer">{{ article_image.source or 'Dominio público' }}</a>{% else %}{{ article_image.source or 'Dominio público' }}{% endif %}{% if article_image.license %} · {{ article_image.license }}{% endif %}
+          </figcaption>
+          {%- endif %}
+        </figure>
+        {%- endif %}
+
         <div class="article-prose">
           {%- if event.schema_version == 3 and analysis %}
           {# =================================================================== #}

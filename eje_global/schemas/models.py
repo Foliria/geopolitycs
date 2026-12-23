@@ -354,6 +354,18 @@ class AITrace(BaseModel):
     human_edit_notes: str = ""
 
 
+class EventImage(BaseModel):
+    """Metadatos opcionales de imagen local WebP con licencia CC0 / Dominio Público."""
+
+    path: str
+    alt: str = ""
+    source: str = ""
+    license: str = ""
+    origin_url: str = ""
+    width: int | None = None
+    height: int | None = None
+
+
 class EventRecord(BaseModel):
     """Registro canónico acumulativo de un acontecimiento geopolítico (v0/v1/v2 legado y v3 completo)."""
 
@@ -375,6 +387,7 @@ class EventRecord(BaseModel):
     published_at: str | None = None
     updated_at: str
     read_time: str = "4 min"
+    image: EventImage | None = None
 
     # Clasificación temática y geográfica (Etapas 2 y 3)
     primary_region: RegionKey

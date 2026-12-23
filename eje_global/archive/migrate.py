@@ -11,6 +11,7 @@ from eje_global import ARCHIVE_DIR, ROOT, SITE_URL
 from eje_global.archive.store import ArchiveStore
 from eje_global.schemas.models import (
     Dossier,
+    EventImage,
     EventRecord,
     EventSource,
     SourceDocument,
@@ -186,6 +187,11 @@ def convert_legacy_article(raw: dict) -> EventRecord:
     )
     route_to_global = bool(raw.get("route_to_global")) or should_route_to_global(original_lang)
 
+    raw_image = raw.get("image")
+    image_record: EventImage | None = None
+    if isinstance(raw_image, dict) and raw_image.get("path"):
+        image_record = EventImage.model_validate(raw_image)
+
     return EventRecord(
         event_id=event_id,
         slug=slug,
@@ -203,6 +209,7 @@ def convert_legacy_article(raw: dict) -> EventRecord:
         published_at=published_at,
         updated_at=published_at,
         read_time=raw.get("read_time", "4 min"),
+        image=image_record,
         primary_region=region_key,
         region_label=raw.get("region_label") or raw.get("region_principal") or region_key,
         regions=[region_key],

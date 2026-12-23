@@ -13,6 +13,7 @@ from eje_global import CONFIG_DIR, ROOT, SITE_URL, TEMPLATES_DIR
 from eje_global.ai.language import detect_item_language, should_route_to_global
 from eje_global.archive.store import ArchiveStore
 from eje_global.build.version import resolve_build_version
+from eje_global.images import resolve_render_image
 from eje_global.schemas.models import EventRecord
 
 SPANISH_MONTHS = {
@@ -78,6 +79,27 @@ class SiteRenderer:
         self.regions: dict[str, dict[str, str]] = taxonomy["regions"]
         self.build_version = build_version or resolve_build_version(self.root)
 
+    def _resolve_event_images(
+        self,
+        events: list[EventRecord],
+        *,
+        rel_root: str,
+    ) -> dict[str, dict]:
+        resolved: dict[str, dict] = {}
+        for ev in events:
+            if ev is None or ev.image is None:
+                continue
+            img = resolve_render_image(
+                ev.image,
+                root=self.root,
+                rel_root=rel_root,
+                build_version=self.build_version,
+                fallback_alt=ev.headline,
+            )
+            if img is not None:
+                resolved[ev.slug] = img
+        return resolved
+
     def _base_context(
         self,
         *,
@@ -87,6 +109,10 @@ class SiteRenderer:
         canonical_path: str,
         active_nav: str,
         og_type: str = "website",
+        og_image: str | None = None,
+        og_image_width: int | None = None,
+        og_image_height: int | None = None,
+        og_image_alt: str | None = None,
         json_ld: dict | None = None,
         utility_badge: str = "RADAR GLOBAL",
         ticker_text: str = "Seguimiento estratégico internacional · Archivo acumulativo y análisis multidimensional",
@@ -99,6 +125,10 @@ class SiteRenderer:
             "canonical_path": canonical_path,
             "active_nav": active_nav,
             "og_type": og_type,
+            "og_image": og_image,
+            "og_image_width": og_image_width,
+            "og_image_height": og_image_height,
+            "og_image_alt": og_image_alt,
             "json_ld": json.dumps(json_ld, ensure_ascii=False, indent=2) if json_ld else None,
             "today_label": _format_spanish_date(),
             "nav_items": NAV_ITEMS,
@@ -141,6 +171,8 @@ class SiteRenderer:
             "url": f"{SITE_URL}/index.html",
             "description": "Observatorio de geopolítica y estrategia internacional: seguimiento informativo, contrastación documental, análisis histórico y perspectivas teóricas.",
         }
+        visible_events = ([lead] if lead else []) + briefs + latest
+        event_images = self._resolve_event_images(visible_events, rel_root="")
         ctx = self._base_context(
             page_title="EJE GLOBAL — Observatorio de Geopolítica y Estrategia Internacional",
             page_description="Observatorio editorial de geopolítica con cobertura diaria por regiones, corredores estratégicos, dossiers y archivo histórico.",
@@ -154,6 +186,7 @@ class SiteRenderer:
             "lead": lead,
             "briefs": briefs,
             "latest": latest,
+            "event_images": event_images,
             "region_summaries": region_summaries,
             "total_public_events": len(events),
         })
@@ -199,6 +232,7 @@ class SiteRenderer:
             event_languages = {e.slug: _event_language(e) for e in region_events}
             foreign_languages = sorted({lang for lang in event_languages.values() if lang != "es"})
             has_non_spanish = bool(foreign_languages)
+            event_images = self._resolve_event_images(region_events, rel_root="../")
             ctx = self._base_context(
                 page_title=f"{info['title']} | EJE GLOBAL",
                 page_description=info["description"],
@@ -215,6 +249,7 @@ class SiteRenderer:
                 "event_languages": event_languages,
                 "foreign_languages": foreign_languages,
                 "has_non_spanish": has_non_spanish,
+                "event_images": event_images,
             })
             target = regions_dir / f"{region_key}.html"
             target.write_text(template.render(**ctx), encoding="utf-8")
@@ -230,12 +265,19 @@ class SiteRenderer:
             for src in event.sources
             if src.url
         ]
+        article_image = resolve_render_image(
+            event.image,
+            root=self.root,
+            rel_root="../",
+            build_version=self.build_version,
+            fallback_alt=event.headline,
+        )
         json_ld = {
             "@context": "https://schema.org",
             "@type": "NewsArticle",
             "headline": event.headline,
             "description": event.event_summary,
-            "image": f"{SITE_URL}/og-image.png",
+            "image": article_image["abs_url"] if article_image else f"{SITE_URL}/og-image.png",
             "datePublished": event.event_date,
             "dateModified": event.updated_at,
             "author": {"@type": "Organization", "name": event.source_name or "EJE GLOBAL"},
@@ -251,10 +293,15 @@ class SiteRenderer:
             canonical_path=f"articulos/{event.slug}.html",
             active_nav=event.primary_region,
             og_type="article",
+            og_image=article_image["abs_url"] if article_image else None,
+            og_image_width=article_image["width"] if article_image else None,
+            og_image_height=article_image["height"] if article_image else None,
+            og_image_alt=article_image["alt"] if article_image else None,
             json_ld=json_ld,
         )
         ctx.update({
             "event": event,
+            "article_image": article_image,
             "analysis": event.current_analysis(),
             "related": related,
             "theory_labels": THEORY_LABELS,
@@ -295,6 +342,7 @@ class SiteRenderer:
 
     def render_dossiers(self, events: list[EventRecord]) -> Path:
         dossier_events = [e for e in events if e.is_dossier]
+        event_images = self._resolve_event_images(dossier_events, rel_root="")
         ctx = self._base_context(
             page_title="Dossiers Estratégicos | EJE GLOBAL",
             page_description="Informes temáticos en profundidad sobre minerales críticos, cables submarinos y rutas del Ártico.",
@@ -303,6 +351,7 @@ class SiteRenderer:
             active_nav="dossiers",
         )
         ctx["dossier_events"] = dossier_events
+        ctx["event_images"] = event_images
         out = self.root / "dossiers.html"
         out.write_text(self.env.get_template("dossiers.html").render(**ctx), encoding="utf-8")
         return out
@@ -396,6 +445,10 @@ class SiteRenderer:
             (re.compile(r'href="\.\./styles\.css(?:\?v=[^"]*)?"'), f'href="../styles.css?v={ver}"'),
             (re.compile(r'href="\.\./favicon\.svg(?:\?v=[^"]*)?"'), f'href="../favicon.svg?v={ver}"'),
             (re.compile(r'src="\.\./app\.js(?:\?v=[^"]*)?"'), f'src="../app.js?v={ver}"'),
+            (
+                re.compile(r'src="\.\./assets/images/articles/([^"?#]+\.webp)(?:\?v=[^"]*)?"'),
+                rf'src="../assets/images/articles/\1?v={ver}"',
+            ),
             (
                 re.compile(r'href="\.\./regiones/([a-z-]+)\.html(?:\?v=[^"]*)?"'),
                 rf'href="../regiones/\1.html?v={ver}"',

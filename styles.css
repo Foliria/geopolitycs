@@ -924,6 +924,82 @@ a {
   margin: 0;
 }
 
+/* ---------------- Imágenes Editoriales Locales (WebP CC0 / PD) ---------------- */
+.article-hero-media,
+.lead-media,
+.card-media {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--bg-alt) 0%, var(--accent-soft) 100%);
+}
+
+.article-hero-media {
+  margin: 0 0 1.8rem;
+}
+
+.lead-media {
+  margin: 0.9rem 0 1.25rem;
+}
+
+.card-media {
+  margin: 0 0 1rem;
+}
+
+.media-link {
+  display: block;
+  overflow: hidden;
+}
+
+.article-hero-media img,
+.lead-media img,
+.card-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.article-hero-media img,
+.lead-media img {
+  max-height: 520px;
+}
+
+.card-media img {
+  aspect-ratio: 16 / 9;
+  transition: transform 0.25s ease;
+}
+
+.editorial-card:hover .card-media img {
+  transform: scale(1.02);
+}
+
+.media-caption {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+  padding: 0.42rem 0.65rem;
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border);
+}
+
+.media-caption a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.media-caption a:hover {
+  color: var(--accent);
+}
+
+.editorial-card.no-media {
+  background-image: linear-gradient(180deg, var(--accent-soft) 0%, transparent 6px);
+  background-repeat: no-repeat;
+}
+
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--accent);
