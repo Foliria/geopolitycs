@@ -3,9 +3,9 @@
   "slug": "2026-12-24-zh-14f8bd2844",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El vicepresidente y el ministro de Defensa de China se reúnen con el titular saudí de Defensa con foco en seguridad y energía",
+  "event_summary": "El ministro de Defensa chino, Dong Jun, y el vicepresidente de China mantuvieron encuentros separados con su homólogo de Arabia Saudita el 24 de diciembre en una agenda centrada en seguridad y cooperación energética.",
+  "informative_summary": "El ministro de Defensa chino, Dong Jun, y el vicepresidente de China mantuvieron encuentros separados con su homólogo de Arabia Saudita el 24 de diciembre en una agenda centrada en seguridad y cooperación energética.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T09:41:59Z",
   "published_at": "2026-12-24T09:41:59Z",
-  "updated_at": "2026-12-24T09:41:59Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_29068b84-d98",
+      "event_id": "29068b84-d98a-5d2e-a20b-903c24abc8a4",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El vicepresidente de China y el ministro de Defensa, Dong Jun, recibieron por separado el 24 de diciembre al ministro de Defensa de Arabia Saudita durante su visita oficial, según informan DW Chinese y RFI Chinese. Las conversaciones colocaron la cooperación en seguridad y energía en el centro del diálogo bilateral entre Pekín y Riad.",
+    "Mientras DW Chinese pone el acento en el nivel protocolario de las reuniones al detallar que tanto el vicepresidente chino como el titular de Defensa mantuvieron encuentros por separado con el enviado saudí, RFI Chinese subraya el encuentro específico con Dong Jun y el eje temático de seguridad y energía. La cobertura converge desde dos redacciones en alemán y francés en lengua china, si bien las fichas disponibles recogen únicamente los encabezados sin ampliar acuerdos concretos.",
+    "El acercamiento castrense y energético entre China y Arabia Saudita refleja la ampliación de los vínculos de Riad con potencias asiáticas junto a sus alianzas tradicionales en Occidente. Queda por verificar si estas reuniones derivan en acuerdos formales de cooperación militar, compras de equipamiento o garantías vinculadas al suministro energético en el golfo Pérsico."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

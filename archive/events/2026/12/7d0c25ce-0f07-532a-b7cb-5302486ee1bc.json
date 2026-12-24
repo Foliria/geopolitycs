@@ -3,9 +3,9 @@
   "slug": "2026-12-24-spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-dron",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "SpaceX admite que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+  "event_summary": "La empresa estadounidense reconoció el 24 de diciembre que restringió el servicio satelital Starlink en territorio ucraniano para impedir su empleo en drones militares, en medio de alertas sobre el impacto en defensas aéreas.",
+  "informative_summary": "La empresa estadounidense reconoció el 24 de diciembre que restringió el servicio satelital Starlink en territorio ucraniano para impedir su empleo en drones militares, en medio de alertas sobre el impacto en defensas aéreas.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T00:02:48Z",
   "published_at": "2026-12-24T00:02:48Z",
-  "updated_at": "2026-12-24T00:02:48Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_7d0c25ce-0f0",
+      "event_id": "7d0c25ce-0f07-532a-b7cb-5302486ee1bc",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "SpaceX admitió el 24 de diciembre que impuso limitaciones al servicio de internet satelital Starlink en Ucrania con el objetivo de frenar su utilización en drones de combate, según informaron La Vanguardia e Infobae. La confirmación generó preocupación por las consecuencias operativas sobre la capacidad defensiva ucraniana frente a bombardeos rusos.",
+    "Las dos cabeceras en español —una española y otra argentina— ponen el énfasis en ángulos complementarios del mismo hecho: Infobae centra su cobertura en la justificación empresarial de impedir el empleo de la red en drones armados, mientras que La Vanguardia subraya que la restricción debilitó las defensas aéreas de Ucrania ante los ataques rusos.",
+    "El episodio vuelve a situar en el centro de la seguridad europea la dependencia operativa de un ejército estatal respecto a infraestructura espacial controlada por una compañía privada estadounidense. Permanecen abiertas las posibles respuestas regulatorias o contractuales de Kiev y de sus socios occidentales para garantizar comunicaciones resilientes en el campo de batalla."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

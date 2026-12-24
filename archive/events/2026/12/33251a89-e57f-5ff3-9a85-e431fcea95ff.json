@@ -3,9 +3,9 @@
   "slug": "2026-12-24-uk-chomu-rosiya-i-ukrayina-pochali-chastishe-y-tochnishe-biti-po-mostak",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Чому Росія і Україна почали частіше й точніше бити по мостах",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Entra en vigor la primera tregua navideña entre Ucrania y Rusia entre denuncias de bajas y ataques previos a puentes",
+  "event_summary": "El primer cese al fuego navideño entre Kiev y Moscú entró en vigor entre el 23 y el 24 de diciembre, pero el presidente Volodímir Zelenski denunció ucranianos fallecidos, según BBC Ukrainian y DW Ukrainian.",
+  "informative_summary": "El primer cese al fuego navideño entre Kiev y Moscú entró en vigor entre el 23 y el 24 de diciembre, pero el presidente Volodímir Zelenski denunció ucranianos fallecidos, según BBC Ukrainian y DW Ukrainian.",
   "original_language": "uk",
   "route_to_global": true,
   "original_headline": "Чому Росія і Україна почали частіше й точніше бити по мостах",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T16:05:00Z",
   "published_at": "2026-12-23T16:05:00Z",
-  "updated_at": "2026-12-23T16:05:00Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_33251a89-e57",
+      "event_id": "33251a89-e57f-5ff3-9a85-e431fcea95ff",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La primera tregua navideña acordada entre Ucrania y Rusia comenzó a regir entre el 23 y el 24 de diciembre, aunque el presidente ucraniano, Volodímir Zelenski, informó de ciudadanos ucranianos muertos durante la jornada, según reportan BBC Ukrainian y DW Ukrainian. El cese temporal llega tras una intensificación de los ataques de precisión contra puentes estratégicos documentada por la prensa en ucraniano.",
+    "DW Ukrainian destaca el inicio formal del primer alto el fuego festivo y plantea el interrogante de si puede evolucionar hacia un cese de hostilidades prolongado. Por su parte, BBC Ukrainian subraya la denuncia de Zelenski sobre víctimas ucranianas en plena tregua y acompaña su cobertura con un análisis sobre el aumento de ataques más frecuentes y precisos contra puentes por parte de ambos bandos.",
+    "La fragilidad de la pausa navideña pone a prueba la capacidad de Moscú y Kiev para sostener mecanismos de verificación en el frente y proteger infraestructuras de transporte vitales. Queda por observar si el cese temporal abre espacio para acuerdos humanitarios más amplios o si los combates se reanudan de inmediato al concluir la ventana festiva."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

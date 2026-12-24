@@ -3,9 +3,9 @@
   "slug": "2026-12-24-bangladesh-orders-j-10ce-fighters-in-boost-for-chinese-military-aircraft",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Bangladés firma la compra de cazas chinos J-10CE e impulsa las exportaciones militares aéreas de Pekín",
+  "event_summary": "Daca selló un acuerdo para adquirir aviones de combate J-10CE de fabricación china, un paso que fortalece la industria aeronáutica de defensa de China en el mercado exterior, según SCMP Asia y The Hindu.",
+  "informative_summary": "Daca selló un acuerdo para adquirir aviones de combate J-10CE de fabricación china, un paso que fortalece la industria aeronáutica de defensa de China en el mercado exterior, según SCMP Asia y The Hindu.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T08:02:33Z",
   "published_at": "2026-12-24T08:02:33Z",
-  "updated_at": "2026-12-24T08:02:33Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -116,13 +116,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_011c055b-c5d",
+      "event_id": "011c055b-c5de-56a2-baf1-bcfa0f65a742",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Bangladés firmó un acuerdo para comprar aviones de combate J-10CE de fabricación china, según informaron el 24 de diciembre South China Morning Post (SCMP Asia) y The Hindu International. El contrato confirma la apuesta de Daca por plataformas aéreas chinas para renovar su capacidad militar y amplía la cartera exportadora del complejo industrial de defensa de Pekín.",
+    "SCMP Asia, desde Hong Kong, subraya que el pedido representa un impulso para las exportaciones de aeronaves militares chinas, mientras The Hindu International, desde India, destaca la formalización del contrato de adquisición de los cazas J-10CE por parte del país vecino. Las dos cabeceras asiáticas ofrecen así una lectura complementaria desde la perspectiva industrial china y la atención estratégica india.",
+    "La incorporación de cazas J-10CE en Bangladés incide en el equilibrio aéreo de Asia del Sur y refuerza la red de vínculos militares de Pekín en el entorno del océano Índico. Queda por evaluar cómo responderá Nueva Delhi en su diplomacia de defensa regional y qué impacto tendrá la operación en futuras licitaciones militares en países en desarrollo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

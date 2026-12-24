@@ -3,9 +3,9 @@
   "slug": "2026-12-24-eua-e-brasil-chegam-a-acordo-para-por-fim-a-impasse-sobre-embaixadores",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Brasil y Estados Unidos alcanzan un acuerdo para cerrar la crisis diplomática sobre sus embajadores",
+  "event_summary": "Brasilia y Washington pactaron poner fin al impasse diplomático que afectaba a sus representaciones de embajadores, según reportaron DW Brasil y G1 Mundo entre el 22 y el 23 de diciembre.",
+  "informative_summary": "Brasilia y Washington pactaron poner fin al impasse diplomático que afectaba a sus representaciones de embajadores, según reportaron DW Brasil y G1 Mundo entre el 22 y el 23 de diciembre.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-22T23:01:31Z",
   "published_at": "2026-12-22T23:01:31Z",
-  "updated_at": "2026-12-22T23:01:31Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_8a94f1cd-fd8",
+      "event_id": "8a94f1cd-fd86-5565-818b-d0231f1f14b8",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Brasil y Estados Unidos alcanzaron un acuerdo para cerrar la crisis diplomática que mantenían en torno a sus embajadores, informaron entre el 22 y el 23 de diciembre DW Brasil y G1 Mundo. El entendimiento destraba una fricción bilateral que había tensionado los canales formales de representación entre Brasilia y Washington.",
+    "G1 Mundo, desde Brasil, pone el énfasis en el acuerdo bilateral para superar el bloqueo relativo a los embajadores, mientras que DW Brasil, desde Alemania, destaca el cierre formal de la crisis diplomática entre ambos gobiernos. Las dos cabeceras coinciden en el resultado del entendimiento sin detallar públicamente concesiones adicionales vinculadas a otros expedientes bilaterales.",
+    "La normalización de las jefaturas diplomáticas restablece canales directos de interlocución entre las dos mayores economías del continente americano en un momento de roces comerciales y debates regionales sobre seguridad y tecnología. Resta observar si el deshielo protocolario facilita acuerdos concretos en la agenda económica y política entre Washington y Brasilia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

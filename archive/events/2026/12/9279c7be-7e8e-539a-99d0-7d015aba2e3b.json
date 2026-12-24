@@ -3,9 +3,9 @@
   "slug": "2026-12-24-ru-kanada-vyzvala-rossiyskogo-posla-iz-za-udara-po-zdaniyu-v-kieve-gde",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Канада вызвала российского посла из-за удара по зданию в Киеве, где живут дипломаты. Тот заявил, что Россия не бьет по гражданским объектам",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Canadá convoca al embajador ruso tras un ataque aéreo contra un edificio en Kiev donde residen diplomáticos",
+  "event_summary": "Ottawa citó al representante diplomático de Moscú entre el 23 y el 24 de diciembre tras un bombardeo sobre un inmueble con residentes diplomáticos en Kiev; el embajador negó ataques contra objetivos civiles.",
+  "informative_summary": "Ottawa citó al representante diplomático de Moscú entre el 23 y el 24 de diciembre tras un bombardeo sobre un inmueble con residentes diplomáticos en Kiev; el embajador negó ataques contra objetivos civiles.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Канада вызвала российского посла из-за удара по зданию в Киеве, где живут дипломаты. Тот заявил, что Россия не бьет по гражданским объектам",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T23:12:00Z",
   "published_at": "2026-12-23T23:12:00Z",
-  "updated_at": "2026-12-23T23:12:00Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_9279c7be-7e8",
+      "event_id": "9279c7be-7e8e-539a-99d0-7d015aba2e3b",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Canadá convocó al embajador de Rusia en Ottawa tras un ataque aéreo ruso que alcanzó un edificio en Kiev donde residen diplomáticos, según informaron entre el 23 y el 24 de diciembre Meduza Russian y DW Russian. Durante la citación, el representante ruso sostuvo que las fuerzas de su país no atacan objetivos civiles.",
+    "DW Russian se centra en el gesto formal de protesta diplomática de Ottawa tras la ofensiva aérea sobre la capital ucraniana, mientras Meduza Russian precisa que el inmueble afectado alojaba personal diplomático y recoge la réplica del embajador ruso negando ataques contra infraestructura civil. Ambas redacciones europeas en lengua rusa corroboran la convocatoria oficial con una diferencia de horas.",
+    "El incidente eleva las fricciones bilaterales entre Canadá y Rusia y pone de relieve los riesgos directos que enfrentan las misiones extranjeras asentadas en Kiev ante ataques aéreos de largo alcance. Queda pendiente saber si Ottawa u otros países aliados coordinan protestas conjuntas adicionales o revisan sus protocolos de seguridad diplomática en Ucrania."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

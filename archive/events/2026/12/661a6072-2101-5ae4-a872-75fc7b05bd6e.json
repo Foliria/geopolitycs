@@ -3,9 +3,9 @@
   "slug": "2026-12-24-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-dune-vingtaine",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un atentado suicida en Pakistán deja al menos 27 muertos en medio de la escalada de violencia fronteriza",
+  "event_summary": "Un ataque suicida perpetrado el 24 de diciembre en Pakistán causó al menos 27 fallecidos, según informaron France 24, RFI y Le Monde, agravando el deterioro de la seguridad en el país.",
+  "informative_summary": "Un ataque suicida perpetrado el 24 de diciembre en Pakistán causó al menos 27 fallecidos, según informaron France 24, RFI y Le Monde, agravando el deterioro de la seguridad en el país.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T11:37:53Z",
   "published_at": "2026-12-24T11:37:53Z",
-  "updated_at": "2026-12-24T11:37:53Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_661a6072-210",
+      "event_id": "661a6072-2101-5ae4-a872-75fc7b05bd6e",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un atentado suicida causó al menos 27 muertos el 24 de diciembre en Pakistán, según reportaron France 24 Français, RFI Français y Le Monde International. El ataque sacudió al país en una jornada marcada por una fuerte presión sobre la seguridad interior y las zonas fronterizas.",
+    "France 24 y RFI —ambas apoyadas en despachos de la agencia AFP— sitúan el atentado en el noroeste de Pakistán, con balances de al menos 27 muertos y más de una veintena de víctimas mortales respectivamente, mientras Le Monde confirma la cifra de al menos 27 fallecidos aunque menciona el noreste en su titular. Dado que las tres cabeceras son francesas y dos comparten cable de AFP, la precisión geográfica y la autoría requieren seguimiento con fuentes locales e internacionales adicionales.",
+    "La magnitud del atentado se produce en un momento de alta fricción armada entre Islamabad y grupos insurgentes en la franja fronteriza con Afganistán. La respuesta militar y policial de las autoridades paquistaníes, así como la eventual reivindicación del ataque, condicionarán la estabilidad regional en Asia del Sur y la relación ya tensa con el régimen talibán en Kabul."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-24-france-2027-presidential-election-dates-changed",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "France: 2027 presidential election dates changed",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Francia adelanta al 11 y 25 de abril las fechas de las elecciones presidenciales de 2027",
+  "event_summary": "Las autoridades francesas fijaron las dos vueltas de los comicios presidenciales de 2027 para el 11 y el 25 de abril, según informaron el 24 de diciembre AFP Internacional y France 24 English.",
+  "informative_summary": "Las autoridades francesas fijaron las dos vueltas de los comicios presidenciales de 2027 para el 11 y el 25 de abril, según informaron el 24 de diciembre AFP Internacional y France 24 English.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "France: 2027 presidential election dates changed",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T02:02:42Z",
   "published_at": "2026-12-24T02:02:42Z",
-  "updated_at": "2026-12-24T02:02:42Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_6f93676f-e98",
+      "event_id": "6f93676f-e981-5380-ac9a-53506a886c94",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, France 24 English se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Francia modificó el calendario de sus elecciones presidenciales de 2027 y adelantó la celebración de las dos vueltas al 11 y el 25 de abril, según informaron el 24 de diciembre AFP Internacional y France 24 English. El cambio reorganiza los plazos oficiales de uno de los procesos electorales más relevantes de la Unión Europea.",
+    "AFP Internacional precisa las fechas exactas del 11 y el 25 de abril para las dos jornadas de votación, mientras France 24 English resume la confirmación oficial del cambio de calendario. Dado que ambos reportes provienen de medios franceses —con AFP como agencia de origen en uno de ellos—, la confirmación se apoya en fuentes del mismo país y coincide en los datos básicos del anuncio.",
+    "El nuevo calendario define el horizonte político de la sucesión en el Elíseo, un relevo seguido de cerca por los socios de la Unión Europea y la OTAN por el peso de Francia en la seguridad continental, la política comercial comunitaria y el Consejo de Seguridad de la ONU. Resta ver cómo incidirá el acortamiento de plazos en la configuración de candidaturas y debates sobre política europea."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

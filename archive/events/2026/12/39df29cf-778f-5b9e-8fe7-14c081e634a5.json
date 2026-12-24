@@ -2,7 +2,7 @@
   "event_id": "39df29cf-778f-5b9e-8fe7-14c081e634a5",
   "slug": "2026-12-24-ru-yura-borisov-v-filme-iskusstvennyy-ob-openai-i-pravda-velikolepen-a",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Юра Борисов в фильме «Искусственный» об OpenAI и правда великолепен. А сама картина Луки Гуаданьино сравнима с «Социальной сетью» Финчера",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T21:02:26Z",
   "published_at": "2026-12-23T21:02:26Z",
-  "updated_at": "2026-12-23T21:02:26Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -111,7 +111,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_39df29cf-778",
+      "event_id": "39df29cf-778f-5b9e-8fe7-14c081e634a5",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Agrupación RSS errónea que asignó como titular y slug una reseña cinematográfica de Meduza sobre el actor Yura Borísov y una película acerca de OpenAI, mezclada con despachos sobre la tregua navideña en Ucrania ya cubiertos en fichas específicas.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

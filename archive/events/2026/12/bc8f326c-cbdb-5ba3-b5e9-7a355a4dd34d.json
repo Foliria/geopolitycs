@@ -3,9 +3,9 @@
   "slug": "2026-12-24-onu-catherine-pollard-giura-come-segretaria-generale-ad-interim",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Onu, Catherine Pollard giura come segretaria generale ad interim",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Catherine Pollard jura como secretaria general interina de la ONU mientras América Latina y el Caribe reclaman el cargo",
+  "event_summary": "Tras su nombramiento formal por la Asamblea General, Catherine Pollard prestó juramento como secretaria general interina de Naciones Unidas el 24 de diciembre, en medio del reclamo regional latinoamericano y caribeño.",
+  "informative_summary": "Tras su nombramiento formal por la Asamblea General, Catherine Pollard prestó juramento como secretaria general interina de Naciones Unidas el 24 de diciembre, en medio del reclamo regional latinoamericano y caribeño.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Onu, Catherine Pollard giura come segretaria generale ad interim",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T20:30:27Z",
   "published_at": "2026-12-23T20:30:27Z",
-  "updated_at": "2026-12-23T20:30:27Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "america-latina",
-  "region_label": "América Latina",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "america-latina"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_bc8f326c-cbd",
+      "event_id": "bc8f326c-cbdb-5ba3-b5e9-7a355a4dd34d",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Catherine Pollard prestó juramento el 24 de diciembre como secretaria general interina de las Naciones Unidas tras su nombramiento formal por la Asamblea General, según informaron ANSA Mondo y Euronews Italiano. La toma de posesión temporal coincide con la presión diplomática de los países de América Latina y el Caribe para ocupar la próxima Secretaría General permanente.",
+    "Euronews Italiano pone el foco en el acto de juramento de Pollard al frente del organismo internacional, mientras ANSA Mondo desdobla su cobertura entre la designación formal en la Asamblea General y la reivindicación del bloque latinoamericano y caribeño para liderar el próximo mandato. Los reportes desde Italia y Francia coinciden en el carácter transitorio de la solución alcanzada en Nueva York.",
+    "La reivindicación de América Latina y el Caribe subraya el peso del principio de rotación geográfica en la gobernanza de Naciones Unidas y la disputa por influencia entre los bloques regionales frente al estancamiento del Consejo de Seguridad. Permanece abierto si el reclamo regional logrará articular una candidatura de consenso capaz de superar los vetos de las potencias permanentes."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

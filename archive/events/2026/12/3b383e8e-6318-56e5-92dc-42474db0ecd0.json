@@ -2,7 +2,7 @@
   "event_id": "3b383e8e-6318-56e5-92dc-42474db0ecd0",
   "slug": "2026-12-24-finland-shoots-down-suspect-drone-or-missile-in-its-airspace",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Finland shoots down suspect drone or missile in its airspace",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T15:31:00Z",
   "published_at": "2026-12-23T15:31:00Z",
-  "updated_at": "2026-12-23T15:31:00Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -113,7 +113,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_3b383e8e-631",
+      "event_id": "3b383e8e-6318-56e5-92dc-42474db0ecd0",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado en el mismo idioma (inglés) del derribo del objeto aéreo no identificado en el espacio aéreo finlandés, ya cubierto con mayor precisión geográfica en la ficha 2026-12-24-finland-shoots-down-unidentified-aerial-object-that-entered-airspace-fro.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de Associated Press World, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

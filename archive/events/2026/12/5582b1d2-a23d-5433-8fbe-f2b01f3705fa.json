@@ -3,9 +3,9 @@
   "slug": "2026-12-24-bm-catherine-pollardi-gecici-genel-sekreter-olarak-atadi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "BM, Catherine Pollard'ı geçici genel sekreter olarak atadı",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Naciones Unidas designa a Catherine Pollard como secretaria general interina por primera vez en su historia",
+  "event_summary": "La ONU nombró el 24 de diciembre a Catherine Pollard como secretaria general interina, un hecho sin precedentes en la historia del organismo, según reportaron DW Türkçe y Euronews Türkçe.",
+  "informative_summary": "La ONU nombró el 24 de diciembre a Catherine Pollard como secretaria general interina, un hecho sin precedentes en la historia del organismo, según reportaron DW Türkçe y Euronews Türkçe.",
   "original_language": "tr",
   "route_to_global": true,
   "original_headline": "BM, Catherine Pollard'ı geçici genel sekreter olarak atadı",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T06:25:01Z",
   "published_at": "2026-12-24T06:25:01Z",
-  "updated_at": "2026-12-24T06:25:01Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -107,13 +107,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_5582b1d2-a23",
+      "event_id": "5582b1d2-a23d-5433-8fbe-f2b01f3705fa",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las Naciones Unidas designaron el 24 de diciembre a Catherine Pollard como secretaria general interina del organismo, convirtiéndola en la primera figura en asumir ese encargo bajo esas características en la historia de la institución, según informaron DW Türkçe y Euronews Türkçe. La medida busca garantizar la continuidad administrativa mientras prosiguen las negociaciones sobre la sucesión definitiva.",
+    "DW Türkçe, con sede en Alemania, destaca el carácter inédito de la designación en la trayectoria de la ONU, mientras que Euronews Türkçe, con sede en Francia, recoge el nombramiento formal con un encuadre institucional directo. Ambas ediciones en lengua turca coinciden en el anuncio y su alcance formal sin aportar plazos cerrados para el interinato.",
+    "El recurso a una Secretaría General interina subraya la dificultad de los Estados miembros para consensuar un liderazgo permanente en un escenario multilateral fragmentado. La capacidad operativa de la ONU en crisis activas y presupuestos clave dependerá de cuánto se extienda esta transición y de si el Consejo de Seguridad logra desbloquear el proceso sucesorio."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

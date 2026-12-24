@@ -3,9 +3,9 @@
   "slug": "2026-12-24-en-direct-ukraine-la-treve-de-noel-respectee-par-les-deux-parties-selon",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "EN DIRECT - Ukraine: la trêve de Noël «respectée par les deux parties» selon Poutine, Zelensky dénonce des «violations»",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Tregua de Navidad en Ucrania: Putin afirma que se respeta mientras Zelenski denuncia violaciones",
+  "event_summary": "El alto el fuego navideño entre Rusia y Ucrania entró en vigor el 24 de diciembre con balances opuestos entre Moscú y Kiev y evacuaciones de civiles en el Donbás, según France 24, RFI y Le Monde.",
+  "informative_summary": "El alto el fuego navideño entre Rusia y Ucrania entró en vigor el 24 de diciembre con balances opuestos entre Moscú y Kiev y evacuaciones de civiles en el Donbás, según France 24, RFI y Le Monde.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "EN DIRECT - Ukraine: la trêve de Noël «respectée par les deux parties» selon Poutine, Zelensky dénonce des «violations»",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T07:53:32Z",
   "published_at": "2026-12-24T07:53:32Z",
-  "updated_at": "2026-12-24T07:53:32Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -140,13 +140,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_5de1df9b-53b",
+      "event_id": "5de1df9b-53b1-5fca-b9a8-59772bd53586",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La tregua de Navidad entre Rusia y Ucrania entró en vigor el 24 de diciembre con versiones contrapuestas sobre su cumplimiento: mientras el presidente ruso, Vladímir Putin, afirmó que el cese es respetado por ambas partes, el mandatario ucraniano, Volodímir Zelenski, denunció violaciones en el terreno, según informaron France 24 Français, RFI Français y Le Monde International.",
+    "Las tres cabeceras francesas documentan distintas dimensiones de la jornada: RFI Français registra el cruce de acusaciones entre Putin y Zelenski y destaca el aprovechamiento de la pausa en el Donbás para evacuar civiles bajo amenaza rusa; Le Monde muestra imágenes de una primera noche de tregua respetada; y France 24 Français contextualiza el alto el fuego en una población agotada por la guerra. Al tratarse de tres medios de Francia, la cobertura converge desde una misma perspectiva nacional y requiere contraste con verificaciones independientes en el frente.",
+    "La coexistencia de calma relativa en algunos sectores con denuncias de incumplimientos muestra los límites operativos de las pausas festivas en conflictos de desgaste. Permanece abierto si la ventana humanitaria permitirá sostener evacuaciones civiles y si la presión diplomática europea logrará traducir el respiro navideño en negociaciones más amplias."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

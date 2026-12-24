@@ -3,9 +3,9 @@
   "slug": "2026-12-24-el-grupo-terrorista-hamas-acuso-al-presidente-milei-de-decadencia-moral",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El grupo terrorista Hamas acusó al presidente Milei de \"decadencia moral\" por llamar \"neonazis\" a los palestinos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Hamás acusa al presidente argentino Javier Milei de «decadencia moral» tras sus declaraciones sobre Israel y los palestinos",
+  "event_summary": "La organización palestina respondió el 24 de diciembre con acusaciones de «decadencia moral» contra Javier Milei luego de declaraciones del mandatario argentino en respaldo a Israel y con calificativos hacia los palestinos.",
+  "informative_summary": "La organización palestina respondió el 24 de diciembre con acusaciones de «decadencia moral» contra Javier Milei luego de declaraciones del mandatario argentino en respaldo a Israel y con calificativos hacia los palestinos.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El grupo terrorista Hamas acusó al presidente Milei de \"decadencia moral\" por llamar \"neonazis\" a los palestinos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T14:59:32Z",
   "published_at": "2026-12-24T14:59:32Z",
-  "updated_at": "2026-12-24T14:59:32Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -169,13 +169,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_6b62a0e2-c51",
+      "event_id": "6b62a0e2-c516-50af-af8e-7ad3f58a0639",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae América, Clarín Mundo, Infobae Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Hamás acusó el 24 de diciembre al presidente de Argentina, Javier Milei, de «decadencia moral» en respuesta a declaraciones del mandatario en las que respaldó las acciones de Israel y profirió calificativos contra los palestinos, según informaron Clarín, Infobae y El Comercio. El cruce verbal traslada la polarización de la guerra en Oriente Medio al plano diplomático sudamericano.",
+    "Las cabeceras latinoamericanas —dos argentinas y una peruana— ponen el acento en pasajes distintos de las declaraciones de Milei que detonaron la réplica: Clarín y El Comercio destacan la acusación de Hamás por haber llamado «neonazis» a los palestinos —con Clarín denominando expresamente «grupo terrorista» a la organización—, mientras Infobae subraya la afirmación del mandatario argentino de que «todo lo que hace Israel es legítima defensa».",
+    "El intercambio evidencia el giro explícito de la política exterior argentina hacia un alineamiento estrecho con Israel y expone a Buenos Aires a una mayor visibilidad política y eventuales consideraciones de seguridad vinculadas al conflicto en Oriente Medio. Queda por evaluar si el pronunciamiento genera reacciones formales de otros gobiernos árabes o latinoamericanos en foros multilaterales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

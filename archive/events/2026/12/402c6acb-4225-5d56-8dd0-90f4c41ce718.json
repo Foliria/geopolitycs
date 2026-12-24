@@ -3,9 +3,9 @@
   "slug": "2026-12-24-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "SpaceX confirma que redujo la velocidad de Starlink en Ucrania por uso no autorizado en drones de combate",
+  "event_summary": "La compañía espacial de Elon Musk defendió las restricciones de velocidad impuestas al servicio satelital Starlink en Ucrania alegando su empleo no autorizado en drones militares, según seis medios internacionales.",
+  "informative_summary": "La compañía espacial de Elon Musk defendió las restricciones de velocidad impuestas al servicio satelital Starlink en Ucrania alegando su empleo no autorizado en drones militares, según seis medios internacionales.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T18:32:43Z",
   "published_at": "2026-12-23T18:32:43Z",
-  "updated_at": "2026-12-23T18:32:43Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -226,13 +226,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_402c6acb-422",
+      "event_id": "402c6acb-4225-5d56-8dd0-90f4c41ce718",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, BBC World, France 24 English, Kyiv Independent, The Hindu International, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "SpaceX confirmó entre el 23 y el 24 de diciembre que redujo la velocidad del servicio satelital Starlink en Ucrania tras señalar un uso no autorizado de la red en operaciones con drones de combate, según informan Associated Press, BBC World, France 24, Kyiv Independent, The Hindu y Al Jazeera. La medida reavivó la controversia sobre el papel de proveedores privados en infraestructuras críticas de defensa.",
+    "La cobertura de seis cabeceras radicadas en Estados Unidos, Reino Unido, Francia, Ucrania, India y Catar ofrece matices relevantes: Associated Press y The Hindu vinculan la limitación técnica directamente con la guerra de drones, BBC World destaca el liderazgo de Elon Musk al frente de SpaceX, Kyiv Independent enfatiza que la empresa defiende las restricciones alegando uso no autorizado, y Al Jazeera plantea si Kiev habría incumplido los términos contractuales con la firma.",
+    "La intervención directa de una corporación privada sobre las comunicaciones satelitales de un Estado en guerra expone la vulnerabilidad que genera depender de constelaciones comerciales no sujetas a mando militar público. El episodio reabre el debate entre gobiernos occidentales y aliados de Kiev sobre soberanía espacial, marcos contractuales de uso dual y alternativas satelitales estatales para operaciones de defensa."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

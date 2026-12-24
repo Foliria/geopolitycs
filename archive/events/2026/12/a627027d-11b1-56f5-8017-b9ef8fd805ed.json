@@ -3,9 +3,9 @@
   "slug": "2026-12-24-presidentielle-2027-apres-les-nouvelles-dates-du-scrutin-les-reactions-c",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El adelanto de las elecciones presidenciales francesas de 2027 provoca reacciones divididas en la clase política",
+  "event_summary": "La decisión de adelantar una semana las presidenciales de Francia en 2027 suscitó respuestas contrastadas entre los partidos políticos franceses, según informaron el 24 de diciembre France 24 y RFI.",
+  "informative_summary": "La decisión de adelantar una semana las presidenciales de Francia en 2027 suscitó respuestas contrastadas entre los partidos políticos franceses, según informaron el 24 de diciembre France 24 y RFI.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T08:16:00Z",
   "published_at": "2026-12-24T08:16:00Z",
-  "updated_at": "2026-12-24T08:16:00Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_a627027d-11b",
+      "event_id": "a627027d-11b1-56f5-8017-b9ef8fd805ed",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El anuncio de las nuevas fechas para las elecciones presidenciales francesas de 2027, adelantadas una semana respecto al calendario inicialmente previsto, desató reacciones divididas entre las fuerzas políticas de Francia el 24 de diciembre, según informan France 24 Français y RFI Français. El ajuste del calendario electoral abrió un debate inmediato sobre su impacto en la campaña y la participación.",
+    "France 24 Français subraya el tono matizado de las respuestas tras confirmarse el adelanto de una semana, mientras RFI Français destaca el contraste de posturas dentro de la clase política francesa ante las nuevas fechas. Ambas cabeceras pertenecen al ámbito mediático francés, por lo que su coincidencia parte de un mismo país de origen y refleja esencialmente el pulso interno del debate en París.",
+    "Al tratarse de una potencia nuclear, miembro permanente del Consejo de Seguridad de la ONU y uno de los motores políticos de la Unión Europea, el calendario y la dinámica de la sucesión presidencial en Francia tienen repercusiones directas para la coordinación europea en defensa y política exterior. Queda por observar cómo reajustan los partidos franceses sus calendarios de primarias y alianzas de cara a abril de 2027."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-24-onu-ce-que-dit-la-crise-de-succession-dantonio-guterres-sur-letat-des-na",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La crisis de sucesión de António Guterres y el interinato de Catherine Pollard exponen las fracturas en la ONU",
+  "event_summary": "El bloqueo para elegir sucesor definitivo de António Guterres derivó en el nombramiento interino de Catherine Pollard, un desenlace que refleja las tensiones actuales en Naciones Unidas, según RFI y BBC Afrique.",
+  "informative_summary": "El bloqueo para elegir sucesor definitivo de António Guterres derivó en el nombramiento interino de Catherine Pollard, un desenlace que refleja las tensiones actuales en Naciones Unidas, según RFI y BBC Afrique.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T11:49:18Z",
   "published_at": "2026-12-24T11:49:18Z",
-  "updated_at": "2026-12-24T11:49:18Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_982a03df-eef",
+      "event_id": "982a03df-eef7-5b35-89bf-b3334263441b",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Français, BBC Afrique se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La falta de consenso para suceder a António Guterres al frente de las Naciones Unidas desembocó en la designación de Catherine Pollard como responsable interina del organismo, un episodio analizado el 24 de diciembre por RFI Français y BBC Afrique como síntoma del estado actual del sistema multilateral.",
+    "RFI Français, desde Francia, examina lo que revela la crisis de sucesión de Guterres sobre la parálisis y los equilibrios políticos internos de la ONU, mientras BBC Afrique, desde Reino Unido, traza el perfil de Catherine Pollard y el significado de su llegada provisional a la Secretaría General. Ambos reportes convergen en la excepcionalidad institucional de recurrir a una conducción interina.",
+    "La dificultad para acordar una candidatura permanente evidencia la polarización entre las grandes potencias con derecho de veto en el Consejo de Seguridad y la pugna de los grupos regionales por la representación en la cúspide multilateral. Queda por determinar cuánto tiempo se prolongará el interinato y qué concesiones diplomáticas permitirán desbloquear la elección definitiva."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

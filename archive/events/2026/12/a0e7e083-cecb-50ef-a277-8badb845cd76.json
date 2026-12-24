@@ -3,9 +3,9 @@
   "slug": "2026-12-24-zh-03ea58183f",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "孟加拉国订购20架中国战机",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Bangladés encarga veinte aviones de combate chinos y refuerza la presencia industrial militar de Pekín en Asia del Sur",
+  "event_summary": "Daca acordó la adquisición de 20 aeronaves de combate fabricadas en China, según informaron el 24 de diciembre DW Chinese y RFI Chinese, ampliando la cooperación militar bilateral.",
+  "informative_summary": "Daca acordó la adquisición de 20 aeronaves de combate fabricadas en China, según informaron el 24 de diciembre DW Chinese y RFI Chinese, ampliando la cooperación militar bilateral.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "孟加拉国订购20架中国战机",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T10:21:11Z",
   "published_at": "2026-12-24T10:21:11Z",
-  "updated_at": "2026-12-24T10:21:11Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_a0e7e083-cec",
+      "event_id": "a0e7e083-cecb-50ef-a277-8badb845cd76",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Bangladés realizó un pedido de 20 aviones de combate de fabricación china, de acuerdo con la cobertura publicada el 24 de diciembre por DW Chinese y RFI Chinese. La operación consolida a Pekín como proveedor central en la modernización aérea de las fuerzas armadas bangladesíes.",
+    "Tanto DW Chinese como RFI Chinese coinciden en la cifra de 20 aeronaves encargadas por Daca y reportan el hecho desde redacciones radicadas en Alemania y Francia respectivamente. Aunque ambas cabeceras confirman la transacción, los titulares publicados no precisan el calendario de entregas, el costo financiero ni los términos de mantenimiento incluidos en el contrato.",
+    "La compra de cazas chinos por parte de Bangladés tiene repercusiones directas en el equilibrio de defensa de Asia del Sur y la bahía de Bengala, donde India sigue con atención la proyección militar y comercial de China. Permanecen abiertas cuestiones sobre la interoperabilidad de la flota bangladesí, la respuesta diplomática de Nueva Delhi y el alcance futuro de las exportaciones aeronáuticas chinas en la región."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

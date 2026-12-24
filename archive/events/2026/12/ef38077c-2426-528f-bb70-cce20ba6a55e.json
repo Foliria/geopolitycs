@@ -3,9 +3,9 @@
   "slug": "2026-12-24-ko-oegyobu-bandochebeopan-mijung-muyeokhapui-simgak-wibaesihaengmalaya",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "China condena el proyecto estadounidense de chips pese a prorrogar seis meses la tregua comercial con Washington",
+  "event_summary": "Pekín y Washington extendieron su tregua comercial hasta el 10 de julio del próximo año, pero el Ministerio de Exteriores chino denunció que la ley estadounidense de semiconductores viola el pacto bilateral, según BBC Korean y Yonhap.",
+  "informative_summary": "Pekín y Washington extendieron su tregua comercial hasta el 10 de julio del próximo año, pero el Ministerio de Exteriores chino denunció que la ley estadounidense de semiconductores viola el pacto bilateral, según BBC Korean y Yonhap.",
   "original_language": "ko",
   "route_to_global": true,
   "original_headline": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T22:19:49Z",
   "published_at": "2026-12-23T22:19:49Z",
-  "updated_at": "2026-12-23T22:19:49Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_ef38077c-242",
+      "event_id": "ef38077c-2426-528f-bb70-cce20ba6a55e",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos y China acordaron el 24 de diciembre prorrogar durante seis meses —hasta el 10 de julio del próximo año— su tregua comercial, aunque el Ministerio de Exteriores chino condenó el proyecto de ley estadounidense sobre semiconductores por considerarlo una violación grave del acuerdo bilateral y pidió no aplicarlo, según informaron BBC Korean y la agencia surcoreana Yonhap.",
+    "BBC Korean centra su despacho en el acuerdo de extensión semestral de la pausa comercial, mientras Yonhap ofrece una cobertura amplia desde Seúl que recoge la protesta diplomática de Pekín, la publicación de un informe chino sobre presuntos incumplimientos de Estados Unidos ante la OMC por alteración de cadenas de suministro, la persistencia de las disputas sobre semiconductores y tierras raras, y la declaración del presidente Donald Trump afirmando que la prórroga busca evitar una escalada adicional de tensiones.",
+    "El doble movimiento —alivio arancelario temporal acompañado de choque frontal en semiconductores, tierras raras y reglas de la OMC— muestra que la rivalidad tecnológica entre Washington y Pekín sigue intacta bajo la tregua comercial. Para economías altamente integradas en la industria de chips como Corea del Sur y otros socios asiáticos, la evolución legislativa en Estados Unidos y las eventuales represalias chinas en materias primas críticas siguen siendo variables de alto riesgo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

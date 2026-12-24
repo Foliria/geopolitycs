@@ -3,9 +3,9 @@
   "slug": "2026-12-24-usa-e-cina-prorogano-la-tregua-commerciale-fino-a-luglio-2027-nonostante",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Usa e Cina prorogano la tregua commerciale fino a luglio 2027 nonostante le tensioni sui chip",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos y China prorrogan su tregua comercial hasta el 10 de julio de 2027 pese a las fricciones por los semiconductores",
+  "event_summary": "Washington y Pekín extendieron su pausa arancelaria hasta el 10 de julio de 2027, según confirmaron ANSA Mondo y Euronews Italiano, aunque persisten las tensiones en torno a los chips.",
+  "informative_summary": "Washington y Pekín extendieron su pausa arancelaria hasta el 10 de julio de 2027, según confirmaron ANSA Mondo y Euronews Italiano, aunque persisten las tensiones en torno a los chips.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Usa e Cina prorogano la tregua commerciale fino a luglio 2027 nonostante le tensioni sui chip",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T21:04:46Z",
   "published_at": "2026-12-23T21:04:46Z",
-  "updated_at": "2026-12-23T21:04:46Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_e70f321e-421",
+      "event_id": "e70f321e-421f-5e1a-88dc-d70a91e72c8a",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos y China acordaron prorrogar su tregua comercial hasta el 10 de julio de 2027, según informó el secretario del Tesoro estadounidense, Scott Bessent, de acuerdo con despachos publicados entre el 23 y el 24 de diciembre por ANSA Mondo y Euronews Italiano. La extensión evita una reactivación inmediata de represalias arancelarias entre las dos mayores economías del mundo.",
+    "ANSA Mondo atribuye el anuncio de la fecha exacta del 10 de julio de 2027 directamente a declaraciones de Bessent, mientras que Euronews Italiano destaca el contraste entre la prolongación de la pausa comercial y la persistencia de las tensiones por los semiconductores. Ambos medios europeos —con sede en Italia y Francia— coinciden en el horizonte temporal del acuerdo, aunque no detallan los compromisos arancelarios específicos de cada parte.",
+    "La prórroga ofrece un margen temporal de previsibilidad a las cadenas de suministro globales, pero no resuelve la rivalidad estructural por la tecnología avanzada y el control de exportaciones de chips. El mantenimiento de la distensión dependerá de si Washington promulga nuevas restricciones tecnológicas y de cómo responda Pekín en sectores industriales sensibles durante el primer semestre de 2027."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

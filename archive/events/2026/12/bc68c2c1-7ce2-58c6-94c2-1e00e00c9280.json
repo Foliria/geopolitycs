@@ -3,9 +3,9 @@
   "slug": "2026-12-24-pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Pakistán rechaza como «frívola» la afirmación de los talibanes afganos de haber bombardeado Khyber Pakhtunkhwa",
+  "event_summary": "Islamabad desestimó el 24 de diciembre las declaraciones de los talibanes afganos, quienes aseguraron haber atacado objetivos del ISI y un campamento del Estado Islámico en respuesta a bombardeos paquistaníes previos.",
+  "informative_summary": "Islamabad desestimó el 24 de diciembre las declaraciones de los talibanes afganos, quienes aseguraron haber atacado objetivos del ISI y un campamento del Estado Islámico en respuesta a bombardeos paquistaníes previos.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T03:52:47Z",
   "published_at": "2026-12-24T03:52:47Z",
-  "updated_at": "2026-12-24T03:52:47Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_bc68c2c1-7ce",
+      "event_id": "bc68c2c1-7ce2-58c6-94c2-1e00e00c9280",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Pakistán calificó el 24 de diciembre de «frívola» la afirmación de los talibanes afganos de haber llevado a cabo ataques aéreos en la provincia paquistaní de Khyber Pakhtunkhwa, según informan AFP Internacional y The Hindu International. El cruce de declaraciones prolonga la escalada militar a lo largo de la frontera afgano-paquistaní.",
+    "AFP Internacional destaca la versión talibán, según la cual sus fuerzas habrían golpeado instalaciones de los servicios de inteligencia paquistaníes (ISI) y un campamento del Estado Islámico en represalia por ataques aéreos previos de Pakistán. The Hindu International, desde India, enfoca el rechazo oficial de Islamabad a esa reivindicación, ofreciendo dos encuadres complementarios desde Francia e India.",
+    "El intercambio de acusaciones sobre incursiones aéreas transfronterizas evidencia el deterioro profundo de la seguridad en la Línea Durand y la ausencia de mecanismos eficaces de contención entre Kabul e Islamabad. Sin verificación independiente sobre el terreno, permanece abierto el riesgo de nuevas represalias militares que desestabilicen el tráfico comercial y el equilibrio de seguridad en Asia del Sur."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

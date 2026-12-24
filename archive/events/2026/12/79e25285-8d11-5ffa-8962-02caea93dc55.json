@@ -2,7 +2,7 @@
   "event_id": "79e25285-8d11-5ffa-8962-02caea93dc55",
   "slug": "2026-12-24-el-divorcio-del-siglo-en-corea-del-sur-llega-a-su-fin-tras-la-confirmaci",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T12:28:58Z",
   "published_at": "2026-12-24T12:28:58Z",
-  "updated_at": "2026-12-24T12:28:58Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -138,7 +138,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_79e25285-8d1",
+      "event_id": "79e25285-8d11-5ffa-8962-02caea93dc55",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Litigio judicial civil y patrimonial por divorcio en Corea del Sur sin vínculo demostrable con relaciones internacionales, diplomacia, seguridad o política exterior.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de BBC Mundo, BBC Mundo América Latina, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

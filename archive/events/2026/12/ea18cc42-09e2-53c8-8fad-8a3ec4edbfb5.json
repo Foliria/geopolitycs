@@ -2,7 +2,7 @@
   "event_id": "ea18cc42-09e2-53c8-8fad-8a3ec4edbfb5",
   "slug": "2026-12-24-rescatan-a-al-menos-25-trabajadores-de-una-mina-inundada-en-bolivia",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Rescatan a al menos 25 trabajadores de una mina inundada en Bolivia",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T00:34:23Z",
   "published_at": "2026-12-24T00:34:23Z",
-  "updated_at": "2026-12-24T00:34:23Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -138,7 +138,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_ea18cc42-09e",
+      "event_id": "ea18cc42-09e2-53c8-8fad-8a3ec4edbfb5",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Accidente minero y operativo local de rescate tras lluvias en Bolivia sin dimensión diplomática, de seguridad transfronteriza ni impacto geoeconómico demostrable en las fuentes.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de El Mundo Internacional, La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

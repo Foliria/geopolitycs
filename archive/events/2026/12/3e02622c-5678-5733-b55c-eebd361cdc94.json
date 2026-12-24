@@ -3,9 +3,9 @@
   "slug": "2026-12-24-aussenhandel-usa-und-china-verlangern-pause-im-zollstreit",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos y China extienden seis meses la pausa en su disputa arancelaria",
+  "event_summary": "Washington y Pekín acordaron prolongar por seis meses la tregua en su conflicto arancelario, una paz comercial temporal reportada el 24 de diciembre por DW Deutsch, Tagesschau y SRF International.",
+  "informative_summary": "Washington y Pekín acordaron prolongar por seis meses la tregua en su conflicto arancelario, una paz comercial temporal reportada el 24 de diciembre por DW Deutsch, Tagesschau y SRF International.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Außenhandel: USA und China verlängern Pause im Zollstreit",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T05:26:01Z",
   "published_at": "2026-12-24T05:26:01Z",
-  "updated_at": "2026-12-24T05:26:01Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -139,13 +139,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_3e02622c-567",
+      "event_id": "3e02622c-5678-5733-b55c-eebd361cdc94",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos y China acordaron el 24 de diciembre prorrogar durante seis meses la pausa en su disputa arancelaria, según informaron DW Deutsch, Tagesschau Ausland y SRF International. La decisión congela temporalmente nuevas subidas generalizadas de tarifas entre las dos principales potencias comerciales.",
+    "DW Deutsch precisa la duración de seis meses de la prórroga, Tagesschau Ausland enfoca el anuncio desde la agenda del comercio exterior y la cadena suiza SRF International define el entendimiento como una «paz comercial temporal». Dos de las tres cabeceras corresponden a radiodifusoras públicas alemanas, complementadas por la cobertura suiza, todas coincidentes en el carácter transitorio del alivio arancelario.",
+    "La extensión semestral aporta respiro inmediato a las economías exportadoras europeas y asiáticas expuestas a las cadenas de valor entre Estados Unidos y China. Sin embargo, el carácter temporal de la pausa mantiene abierta la incertidumbre sobre si ambas capitales lograrán negociar reglas estables o si las restricciones tecnológicas y arancelarias volverán a escalar al vencer el plazo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

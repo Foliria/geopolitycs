@@ -3,9 +3,9 @@
   "slug": "2026-12-24-chile-extendio-el-cierre-de-la-mina-que-contamino-el-rio-mapocho",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Chile extendió el cierre de la mina que contaminó el río Mapocho",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Chile extiende el cierre de la mina que contaminó el río Mapocho y destituye al jefe de la petrolera estatal ENAP",
+  "event_summary": "Las autoridades chilenas prolongaron la clausura de la operación minera implicada en el vertido al río Mapocho y el Gobierno removió al titular de la estatal ENAP por su vínculo con la minera, según Infobae y El Comercio.",
+  "informative_summary": "Las autoridades chilenas prolongaron la clausura de la operación minera implicada en el vertido al río Mapocho y el Gobierno removió al titular de la estatal ENAP por su vínculo con la minera, según Infobae y El Comercio.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Chile extendió el cierre de la mina que contaminó el río Mapocho",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T17:24:26Z",
   "published_at": "2026-12-23T17:24:26Z",
-  "updated_at": "2026-12-23T17:24:26Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_ea0d4d1b-1a2",
+      "event_id": "ea0d4d1b-1a28-5483-b2e4-d8d5debfa9c5",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae América, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Chile extendió el cierre de la mina implicada en la contaminación del río Mapocho, en paralelo a la decisión del presidente José Antonio Kast de destituir al jefe de la petrolera estatal ENAP por sus nexos con la compañía minera, según informaron entre el 23 y el 24 de diciembre Infobae América y El Comercio. La doble medida profundiza el impacto político y regulatorio de la crisis ambiental en torno a la gran minería chilena.",
+    "Infobae América, desde Argentina, centra su reporte en la prolongación de la medida de clausura sobre la operación minera, mientras que El Comercio, desde Perú, informa sobre la destitución del titular de ENAP a raíz de su vinculación con la empresa responsable del vertido. Ambas cabeceras sudamericanas documentan aristas complementarias de la respuesta gubernamental en Santiago.",
+    "Al ser Chile un actor central en la oferta global de cobre y minerales estratégicos, la parálisis prolongada de faenas mineras y los relevos en la dirección de empresas energéticas estatales repercuten en la gobernanza extractiva y la percepción de riesgo regulatorio para inversores internacionales. Queda por determinar la duración efectiva del cierre y las exigencias ambientales que deberá cumplir la operadora para reanudar actividades."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

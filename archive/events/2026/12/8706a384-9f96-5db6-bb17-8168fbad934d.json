@@ -3,9 +3,9 @@
   "slug": "2026-12-24-belen-celebra-una-navidad-marcada-por-ataques-israelies-en-gaza-y-colono",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Belén celebra una Navidad marcada por ataques israelíes en Gaza y colonos en Cisjordania",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Belén vive una Navidad marcada por los ataques israelíes en Gaza y la presión de colonos en Cisjordania",
+  "event_summary": "Las conmemoraciones navideñas en Belén transcurrieron el 24 de diciembre bajo el peso de la ofensiva en Gaza y la violencia de colonos en Cisjordania, mientras el presidente israelí prometió protección a las comunidades cristianas.",
+  "informative_summary": "Las conmemoraciones navideñas en Belén transcurrieron el 24 de diciembre bajo el peso de la ofensiva en Gaza y la violencia de colonos en Cisjordania, mientras el presidente israelí prometió protección a las comunidades cristianas.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Belén celebra una Navidad marcada por ataques israelíes en Gaza y colonos en Cisjordania",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T13:03:44Z",
   "published_at": "2026-12-24T13:03:44Z",
-  "updated_at": "2026-12-24T13:03:44Z",
+  "updated_at": "2026-12-24T20:13:37Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -144,13 +144,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_8706a384-9f9",
+      "event_id": "8706a384-9f96-5db6-bb17-8168fbad934d",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Español, El Espectador Mundo, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Belén celebró el 24 de diciembre una Navidad marcada por los ataques israelíes en la Franja de Gaza y la presión de colonos en Cisjordania, mientras el presidente de Israel, Isaac Herzog, prometió que las autoridades harán todo lo necesario para proteger a las comunidades cristianas en territorio israelí, según informaron France 24 Español, El Espectador y Europa Press.",
+    "Los tres medios —con redacciones en Francia, Colombia y España— muestran contrastes claros en el encuadre de la jornada: France 24 Español y El Espectador enfatizan la situación en Belén tras años de guerra en Oriente Medio, la devastación en Gaza y las tensiones con colonos en Cisjordania, mientras Europa Press recoge el compromiso público de Herzog dirigido a las minorías cristianas en Israel.",
+    "La situación en Belén y Cisjordania conserva un fuerte peso simbólico y diplomático para gobiernos occidentales, iglesias internacionales y actores árabes que siguen de cerca la seguridad en los lugares santos y la situación humanitaria palestina. Permanecen abiertas las perspectivas sobre el acceso de peregrinos, la contención de incidentes en Cisjordania y la evolución militar en Gaza."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

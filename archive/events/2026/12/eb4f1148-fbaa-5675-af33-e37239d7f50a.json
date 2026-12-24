@@ -3,9 +3,9 @@
   "slug": "2026-12-24-ru-genassambleya-oon-utverdila-ketrin-pollard-na-post-io-genseka",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Генассамблея ООН утвердила Кэтрин Поллард на пост и.о. генсека",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Asamblea General de la ONU aprueba a Catherine Pollard como secretaria general interina",
+  "event_summary": "La Asamblea General de Naciones Unidas ratificó el 24 de diciembre a Catherine Pollard al frente de la Secretaría General de forma interina, convirtiéndola en la primera mujer en ocupar el cargo, según Meduza y DW Russian.",
+  "informative_summary": "La Asamblea General de Naciones Unidas ratificó el 24 de diciembre a Catherine Pollard al frente de la Secretaría General de forma interina, convirtiéndola en la primera mujer en ocupar el cargo, según Meduza y DW Russian.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Генассамблея ООН утвердила Кэтрин Поллард на пост и.о. генсека",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-24T00:12:00Z",
   "published_at": "2026-12-24T00:12:00Z",
-  "updated_at": "2026-12-24T00:12:00Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_eb4f1148-fba",
+      "event_id": "eb4f1148-fbaa-5675-af33-e37239d7f50a",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Asamblea General de las Naciones Unidas aprobó el 24 de diciembre el nombramiento de Catherine Pollard como secretaria general interina del organismo, según informan Meduza Russian y DW Russian. La designación temporal convierte a Pollard en la primera mujer en dirigir la Secretaría General desde la fundación de la ONU.",
+    "DW Russian reporta la decisión institucional de la Asamblea General con un enfoque conciso en la ratificación formal del interinato. Meduza Russian añade el carácter inédito de la designación al destacar que Pollard es la primera mujer en asumir la jefatura de Naciones Unidas, aunque advierte que su mandato al frente del organismo sería previsiblemente breve.",
+    "El recurso a un interinato refleja las dificultades políticas para consensuar la sucesión definitiva de la Secretaría General entre los Estados miembros y el Consejo de Seguridad. El desempeño de Pollard y la duración de su encargo dependerán de la rapidez con que los bloques regionales logren destrabar la elección de una titularidad permanente."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

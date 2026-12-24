@@ -3,9 +3,9 @@
   "slug": "2026-12-24-ru-rossiya-i-ukraina-dogovorilis-srazu-o-trekh-peremiriyakh-no-po-planu",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Россия и Украина договорились сразу о трех перемириях — но по плану они будут чередоваться с периодами боевых действий. Соцсети ответили на это вирусной картинкой про «график отключения войны»",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia y Ucrania pactan tres treguas alternadas con combates mientras surgen dudas sobre un alto el fuego duradero",
+  "event_summary": "Moscú y Kiev acordaron un esquema de tres pausas festivas intercaladas con periodos de hostilidades, un formato cuestionado por su fragilidad y objeto de sátira en redes, según Meduza Russian y DW Russian.",
+  "informative_summary": "Moscú y Kiev acordaron un esquema de tres pausas festivas intercaladas con periodos de hostilidades, un formato cuestionado por su fragilidad y objeto de sátira en redes, según Meduza Russian y DW Russian.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Россия и Украина договорились сразу о трех перемириях — но по плану они будут чередоваться с периодами боевых действий. Соцсети ответили на это вирусной картинкой про «график отключения войны»",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-24",
   "captured_at": "2026-12-23T11:40:00Z",
   "published_at": "2026-12-23T11:40:00Z",
-  "updated_at": "2026-12-23T11:40:00Z",
+  "updated_at": "2026-12-24T20:13:00Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_4fa08895-5cf",
+      "event_id": "4fa08895-5cf1-529c-b4d4-c6bf3ea7874b",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia y Ucrania acordaron un calendario compuesto por tres treguas sucesivas que, según el diseño previsto, se alternarán con periodos de combates activos, informaron entre el 23 y el 24 de diciembre Meduza Russian y DW Russian. El anuncio generó interrogantes inmediatos sobre la sostenibilidad práctica de pausas intermitentes en un frente de alta intensidad.",
+    "Meduza Russian, desde Letonia, pone el foco en el carácter fragmentado del pacto y en la reacción social que provocó en redes, donde circuló de forma viral la imagen de un supuesto «calendario de cortes de la guerra». Por su parte, DW Russian, desde Alemania, aborda la coyuntura desde una perspectiva analítica al preguntarse si la tregua navideña puede abrir paso a un cese al fuego prolongado.",
+    "La arquitectura de treguas breves intercaladas con combates ilustra las dificultades diplomáticas para transformar gestos festivos en negociaciones sustantivas sobre el fin de la guerra. El desarrollo de estas tres ventanas mostrará si alguna de las partes utiliza las pausas para reagrupamiento militar o si logran consolidar canales de negociación política."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
