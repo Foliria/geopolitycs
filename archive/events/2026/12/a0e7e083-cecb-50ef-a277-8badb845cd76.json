@@ -1,0 +1,141 @@
+{
+  "event_id": "a0e7e083-cecb-50ef-a277-8badb845cd76",
+  "slug": "2026-12-24-zh-03ea58183f",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "孟加拉国订购20架中国战机",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "zh",
+  "route_to_global": true,
+  "original_headline": "孟加拉国订购20架中国战机",
+  "original_summary": "孟加拉国军方周四宣布，已与中方签署采购20架歼-10CE战机的协议。自前总理哈西娜2024年下台以来，孟加拉国与印度关系趋紧，中国则不断扩大在该国的经济和军事影响力。",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T10:21:11Z",
+  "published_at": "2026-12-24T10:21:11Z",
+  "updated_at": "2026-12-24T10:21:11Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Chinese / RFI Chinese",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_49ba74c26c9e",
+      "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Chinese",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "孟加拉国订购20架中国战机",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:12:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7ea53b59f19f",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Chinese",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "孟加拉国购20架中国战机",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T10:21:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_49ba74c26c9e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7ea53b59f19f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "India"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Chinese",
+      "titular": "孟加拉国订购20架中国战机",
+      "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "medio": "RFI Chinese",
+      "titular": "孟加拉国购20架中国战机",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

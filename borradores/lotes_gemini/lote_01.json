@@ -1,0 +1,1197 @@
+{
+  "lote": 1,
+  "total_lotes": 2,
+  "generado_utc": "2026-12-24T17:19:35Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "29068b84-d98a-5d2e-a20b-903c24abc8a4",
+      "slug": "2026-12-24-zh-14f8bd2844",
+      "date": "2026-12-24",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T15:39:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E8%91%A3%E5%86%9B%E4%BC%9A%E8%A7%81%E6%B2%99%E7%89%B9%E9%98%B2%E9%95%BF-%E4%B8%AD%E6%B2%99%E5%85%B3%E7%B3%BB%E8%81%9A%E7%84%A6%E5%AE%89%E5%85%A8%E4%B8%8E%E8%83%BD%E6%BA%90",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T09:41:59Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
+          "url": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "董军会见沙特防长 中沙关系聚焦安全与能源",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E8%91%A3%E5%86%9B%E4%BC%9A%E8%A7%81%E6%B2%99%E7%89%B9%E9%98%B2%E9%95%BF-%E4%B8%AD%E6%B2%99%E5%85%B3%E7%B3%BB%E8%81%9A%E7%84%A6%E5%AE%89%E5%85%A8%E4%B8%8E%E8%83%BD%E6%BA%90"
+        }
+      ]
+    },
+    {
+      "event_id": "a0e7e083-cecb-50ef-a277-8badb845cd76",
+      "slug": "2026-12-24-zh-03ea58183f",
+      "date": "2026-12-24",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "孟加拉国订购20架中国战机",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T12:12:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T10:21:11Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "孟加拉国订购20架中国战机",
+          "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "孟加拉国购20架中国战机",
+          "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA"
+        }
+      ]
+    },
+    {
+      "event_id": "e70f321e-421f-5e1a-88dc-d70a91e72c8a",
+      "slug": "2026-12-24-usa-e-cina-prorogano-la-tregua-commerciale-fino-a-luglio-2027-nonostante",
+      "date": "2026-12-24",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Usa e Cina prorogano la tregua commerciale fino a luglio 2027 nonostante le tensioni sui chip",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/bessent-usa-e-cina-prorogano-la-tregua-commerciale-fino-al-10-luglio-2027_36331b35-f31f-43c6-b239-54952a26b230.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T21:04:46Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/24/usa-e-cina-prorogano-la-tregua-commerciale-fino-a-luglio-2027-nonostante-le-tensioni-sui-c",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T15:04:14Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Bessent, 'Usa e Cina prorogano la tregua commerciale fino al 10 luglio 2027'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/bessent-usa-e-cina-prorogano-la-tregua-commerciale-fino-al-10-luglio-2027_36331b35-f31f-43c6-b239-54952a26b230.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Usa e Cina prorogano la tregua commerciale fino a luglio 2027 nonostante le tensioni sui chip",
+          "url": "https://it.euronews.com/2026/12/24/usa-e-cina-prorogano-la-tregua-commerciale-fino-a-luglio-2027-nonostante-le-tensioni-sui-c"
+        }
+      ]
+    },
+    {
+      "event_id": "33251a89-e57f-5ff3-9a85-e431fcea95ff",
+      "slug": "2026-12-24-uk-chomu-rosiya-i-ukrayina-pochali-chastishe-y-tochnishe-biti-po-mostak",
+      "date": "2026-12-24",
+      "original_language": "uk",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Чому Росія і Україна почали частіше й точніше бити по мостах",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Ukrainian",
+          "url": "https://www.bbc.com/ukrainian/articles/ck7vv3re6dn4o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T12:24:39Z"
+        },
+        {
+          "publisher_name": "DW Ukrainian",
+          "url": "https://www.dw.com/uk/між-україною-і-рф-почало-діяти-перше-святкове-перемир-я-різдвяне/a-80290037?maca=ukr-rss-ukr-all-1496-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T21:01:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Різдвяне перемир'я між Україною і Росією: Зеленський заявив про загиблих українців",
+          "url": "https://www.bbc.com/ukrainian/articles/ck7vv3re6dn4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Чому Росія і Україна почали частіше й точніше бити по мостах",
+          "url": "https://www.bbc.com/ukrainian/articles/cmdee7dg4zz6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Ukrainian",
+          "titular": "Між Україною і РФ почало діяти перше \"святкове\" перемир'я - різдвяне",
+          "url": "https://www.dw.com/uk/між-україною-і-рф-почало-діяти-перше-святкове-перемир-я-різдвяне/a-80290037?maca=ukr-rss-ukr-all-1496-xml-mrss"
+        },
+        {
+          "medio": "DW Ukrainian",
+          "titular": "Чи може різдвяне перемир'я перерости у тривале припинення вогню",
+          "url": "https://www.dw.com/uk/чи-може-різдвяне-перемир-я-перерости-у-тривале-припинення-вогню/a-80288085?maca=ukr-rss-ukr-all-1496-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "402c6acb-4225-5d56-8dd0-90f4c41ce718",
+      "slug": "2026-12-24-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+      "date": "2026-12-24",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, BBC World, France 24 English, Kyiv Independent, The Hindu International, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-23T23:16:27Z"
+        },
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T12:52:12Z"
+        },
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T11:08:00Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T18:32:43Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T12:35:53Z"
+        },
+        {
+          "publisher_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+          "country": "QA",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T14:36:36Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5"
+        },
+        {
+          "medio": "BBC World",
+          "titular": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+          "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titular": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "7d0c25ce-0f07-532a-b7cb-5302486ee1bc",
+      "slug": "2026-12-24-spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-dron",
+      "date": "2026-12-24",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T08:06:57Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/24/spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-drones-de-combate/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T00:02:48Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+          "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+          "url": "https://www.infobae.com/america/mundo/2026/12/24/spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-drones-de-combate/"
+        }
+      ]
+    },
+    {
+      "event_id": "39df29cf-778f-5b9e-8fe7-14c081e634a5",
+      "slug": "2026-12-24-ru-yura-borisov-v-filme-iskusstvennyy-ob-openai-i-pravda-velikolepen-a",
+      "date": "2026-12-24",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Юра Борисов в фильме «Искусственный» об OpenAI и правда великолепен. А сама картина Луки Гуаданьино сравнима с «Социальной сетью» Финчера",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/24/putin-prekraschenie-ognya-v-tselom-soblyudaetsya-rossii-nikto-ne-predlagal-ob-edinit-tri-korotkih-peremiriya-v-edinoe",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T16:47:43Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cmd66vxpvq1lo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T16:38:34Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Путин: прекращение огня в целом соблюдается. России никто не предлагал объединить три коротких перемирия в единое",
+          "url": "https://meduza.io/news/2026/12/24/putin-prekraschenie-ognya-v-tselom-soblyudaetsya-rossii-nikto-ne-predlagal-ob-edinit-tri-korotkih-peremiriya-v-edinoe"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Юра Борисов в фильме «Искусственный» об OpenAI и правда великолепен. А сама картина Луки Гуаданьино сравнима с «Социальной сетью» Финчера",
+          "url": "https://meduza.io/feature/2026/12/24/rabota-yury-borisova-v-filme-iskusstvennyy-ob-openai-i-pravda-velikolepna"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Вступило в силу первое рождественское перемирие между Россией и Украиной. Оно должно продлиться двое суток",
+          "url": "https://meduza.io/news/2026/12/24/vstupilo-v-silu-pervoe-rozhdestvenskoe-peremirie-mezhdu-rossiey-i-ukrainoy-ono-dolzhno-prodlitsya-dvoe-sutok"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Рождественское перемирие в Украине в целом соблюдается, но Зеленский говорит о гибели людей; Европа призывает продлить прекращение огня",
+          "url": "https://www.bbc.com/russian/articles/cmd66vxpvq1lo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "4fa08895-5cf1-529c-b4d4-c6bf3ea7874b",
+      "slug": "2026-12-24-ru-rossiya-i-ukraina-dogovorilis-srazu-o-trekh-peremiriyakh-no-po-planu",
+      "date": "2026-12-24",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Россия и Украина договорились сразу о трех перемириях — но по плану они будут чередоваться с периодами боевых действий. Соцсети ответили на это вирусной картинкой про «график отключения войны»",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/feature/2026/12/24/rossiya-i-ukraina-dogovorilis-srazu-o-treh-peremiriyah-no-po-planu-oni-budut-cheredovatsya-s-periodami-boevyh-deystviy",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T15:52:42Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/рождественское-перемирие-приведет-к-длительному-прекращению-огня/a-80284847?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T11:40:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Россия и Украина договорились сразу о трех перемириях — но по плану они будут чередоваться с периодами боевых действий. Соцсети ответили на это вирусной картинкой про «график отключения войны»",
+          "url": "https://meduza.io/feature/2026/12/24/rossiya-i-ukraina-dogovorilis-srazu-o-treh-peremiriyah-no-po-planu-oni-budut-cheredovatsya-s-periodami-boevyh-deystviy"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Рождественское перемирие приведет к длительному прекращению огня?",
+          "url": "https://www.dw.com/ru/рождественское-перемирие-приведет-к-длительному-прекращению-огня/a-80284847?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "80edf32d-6bd2-56a6-9777-23059098ce2d",
+      "slug": "2026-12-24-ru-kiev-ssha-budut-kontrolirovat-soblyudenie-peremiriya-na-rozhdestvo",
+      "date": "2026-12-24",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Киев: США будут контролировать соблюдение перемирия на Рождество",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T09:37:30Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/киев-сша-будут-контролировать-соблюдение-перемирия-на-рождество/a-80291615?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T10:32:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "США начали следить за соблюдением рождественского перемирия, заявили в Киеве. Москва утверждает, что ей об этом ничего не известно",
+          "url": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Киев: США будут контролировать соблюдение перемирия на Рождество",
+          "url": "https://www.dw.com/ru/киев-сша-будут-контролировать-соблюдение-перемирия-на-рождество/a-80291615?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "9279c7be-7e8e-539a-99d0-7d015aba2e3b",
+      "slug": "2026-12-24-ru-kanada-vyzvala-rossiyskogo-posla-iz-za-udara-po-zdaniyu-v-kieve-gde",
+      "date": "2026-12-24",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Канада вызвала российского посла из-за удара по зданию в Киеве, где живут дипломаты. Тот заявил, что Россия не бьет по гражданским объектам",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/24/kanada-vyzvala-rossiyskogo-posla-iz-za-udara-po-zdaniyu-v-kieve-gde-zhivut-diplomat-tot-zayavil-chto-rossiya-ne-biet-po-grazhdanskim-ob-ektam",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T06:11:50Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/канада-вызвала-посла-рф-после-воздушной-атаки-на-киев/a-80290273?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-23T23:12:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Канада вызвала российского посла из-за удара по зданию в Киеве, где живут дипломаты. Тот заявил, что Россия не бьет по гражданским объектам",
+          "url": "https://meduza.io/news/2026/12/24/kanada-vyzvala-rossiyskogo-posla-iz-za-udara-po-zdaniyu-v-kieve-gde-zhivut-diplomat-tot-zayavil-chto-rossiya-ne-biet-po-grazhdanskim-ob-ektam"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Канада вызвала посла РФ после воздушной атаки на Киев",
+          "url": "https://www.dw.com/ru/канада-вызвала-посла-рф-после-воздушной-атаки-на-киев/a-80290273?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "eb4f1148-fbaa-5675-af33-e37239d7f50a",
+      "slug": "2026-12-24-ru-genassambleya-oon-utverdila-ketrin-pollard-na-post-io-genseka",
+      "date": "2026-12-24",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Генассамблея ООН утвердила Кэтрин Поллард на пост и.о. генсека",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/24/oon-vremenno-vozglavila-ketrin-pollard-ona-stanet-pervoy-zhenschinoy-na-etom-postu-za-vsyu-istoriyu-organizatsii",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T06:49:39Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/генассамблея-оон-утвердила-кэтрин-поллард-на-пост-и-о-генсека/a-80290284?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T00:12:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "ООН временно возглавит Кэтрин Поллард. Она станет первой женщиной на этом посту за всю историю организации (но, видимо, ненадолго)",
+          "url": "https://meduza.io/news/2026/12/24/oon-vremenno-vozglavila-ketrin-pollard-ona-stanet-pervoy-zhenschinoy-na-etom-postu-za-vsyu-istoriyu-organizatsii"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Генассамблея ООН утвердила Кэтрин Поллард на пост и.о. генсека",
+          "url": "https://www.dw.com/ru/генассамблея-оон-утвердила-кэтрин-поллард-на-пост-и-о-генсека/a-80290284?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "ea18cc42-09e2-53c8-8fad-8a3ec4edbfb5",
+      "slug": "2026-12-24-rescatan-a-al-menos-25-trabajadores-de-una-mina-inundada-en-bolivia",
+      "date": "2026-12-24",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Rescatan a al menos 25 trabajadores de una mina inundada en Bolivia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T00:34:23Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/video-el-rescate-con-vida-de-26-operarios-atrapados-durante-dos-dias-en-una-mina-inundada-en-bolivia-nid24122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T14:53:56Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/bolivia-rescatan-a-al-menos-25-trabajadores-de-una-mina-inundada-en-san-lorenzo-de-luriacani-sorata-la-paz-fenomeno-el-nino-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T03:30:02Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
+          "url": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada en Bolivia",
+          "url": "https://www.lanacion.com.ar/el-mundo/video-el-rescate-con-vida-de-26-operarios-atrapados-durante-dos-dias-en-una-mina-inundada-en-bolivia-nid24122026/"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Rescatan a al menos 25 trabajadores de una mina inundada en Bolivia",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/bolivia-rescatan-a-al-menos-25-trabajadores-de-una-mina-inundada-en-san-lorenzo-de-luriacani-sorata-la-paz-fenomeno-el-nino-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "a627027d-11b1-56f5-8017-b9ef8fd805ed",
+      "slug": "2026-12-24-presidentielle-2027-apres-les-nouvelles-dates-du-scrutin-les-reactions-c",
+      "date": "2026-12-24",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T14:10:16Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/france/20261224-pr%C3%A9sidentielle-2027-apr%C3%A8s-les-nouvelles-dates-du-scrutin-les-r%C3%A9actions-contrast%C3%A9es-de-la-classe-politique",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T08:16:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Présidentielle française avancée d'une semaine, des réactions mitigées",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
+          "url": "https://www.rfi.fr/fr/france/20261224-pr%C3%A9sidentielle-2027-apr%C3%A8s-les-nouvelles-dates-du-scrutin-les-r%C3%A9actions-contrast%C3%A9es-de-la-classe-politique"
+        }
+      ]
+    },
+    {
+      "event_id": "661a6072-2101-5ae4-a872-75fc7b05bd6e",
+      "slug": "2026-12-24-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-dune-vingtaine",
+      "date": "2026-12-24",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-24T11:37:53Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-24T12:30:53Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T12:51:41Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "bc68c2c1-7ce2-58c6-94c2-1e00e00c9280",
+      "slug": "2026-12-24-pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber",
+      "date": "2026-12-24",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZHhGemkxZUhtajNLcjNsSWd2aUVSX1N3ZlY4MERIUm1XazBhdG5BS1ozWjkxZVZXeEgteGhLSkY0OG9uTXhXZjVvOWRTTkpvRmM2cE5IMG1oMzRGZ3dra2JTZEFweUJHeEU5NExZNXpfUS1HZjJ5NW1mblBhMC0wc1dHcmRPX2l1ME9YdGt0cFNiczNUQ3NTNWlwaGI2a09WYVgwWW5hcU9yeUU0UXFGeTU3NTJJLWFwUlJlZUVPYzNUYWg0aEc1RTJMQU9kYlYwdUFXWnBtMTBqMDkwc2doU0pYczRpU1VxX1JuT3JuR0h4UndTWkV5dtIB_gFBVV95cUxNbzRhYk01QjJGRDFaR1YyWWRUMmY3Y2VfMGM0TE5OZi1IbjNYcUFoRDJza21ybmhFMmxDTlFLUmtFR1BndU8wRW1oMGFGNmVzTElxMjlVTThZZkhJTUt6NWxFelN1NzdUOFg1VElXSDlBd0tPbC10MVUweVM2NWp5M3hhaWRyUjlpRmRnYUg5MXFkVTZaTW9xSnhsVThvVHE2MEJIUUdRdmR4Tm4xMkdrcEFxV1pCLVBhbk1Ba0ZjWTZ5WFRINWF3cjViVHdONGRhS05ueTkwajdvZlA3TTQ2cGF2Wmltc3drVUQ3TUpaMFhxTHhhd2M2d0NiWjlTQQ?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-24T03:52:47Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T16:26:55Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "After Pakistani airstrikes, Afghan Taliban claim hitting ISI, Islamic State camp - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZHhGemkxZUhtajNLcjNsSWd2aUVSX1N3ZlY4MERIUm1XazBhdG5BS1ozWjkxZVZXeEgteGhLSkY0OG9uTXhXZjVvOWRTTkpvRmM2cE5IMG1oMzRGZ3dra2JTZEFweUJHeEU5NExZNXpfUS1HZjJ5NW1mblBhMC0wc1dHcmRPX2l1ME9YdGt0cFNiczNUQ3NTNWlwaGI2a09WYVgwWW5hcU9yeUU0UXFGeTU3NTJJLWFwUlJlZUVPYzNUYWg0aEc1RTJMQU9kYlYwdUFXWnBtMTBqMDkwc2doU0pYczRpU1VxX1JuT3JuR0h4UndTWkV5dtIB_gFBVV95cUxNbzRhYk01QjJGRDFaR1YyWWRUMmY3Y2VfMGM0TE5OZi1IbjNYcUFoRDJza21ybmhFMmxDTlFLUmtFR1BndU8wRW1oMGFGNmVzTElxMjlVTThZZkhJTUt6NWxFelN1NzdUOFg1VElXSDlBd0tPbC10MVUweVM2NWp5M3hhaWRyUjlpRmRnYUg5MXFkVTZaTW9xSnhsVThvVHE2MEJIUUdRdmR4Tm4xMkdrcEFxV1pCLVBhbk1Ba0ZjWTZ5WFRINWF3cjViVHdONGRhS05ueTkwajdvZlA3TTQ2cGF2Wmltc3drVUQ3TUpaMFhxTHhhd2M2d0NiWjlTQQ?oc=5"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
+          "url": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "77c6017e-55ac-56fd-9ed2-5bc2a8235e01",
+      "slug": "2026-12-24-ousted-bangladesh-pm-sheikh-hasina-plans-to-return-home-on-saturday-her",
+      "date": "2026-12-24",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, France 24 English, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T13:11:49Z"
+        },
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T11:37:09Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-24T02:00:38Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "New York Times World",
+          "titular": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "Bangladesh: Hasina plans return despite death sentence",
+          "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+          "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+        }
+      ]
+    },
+    {
+      "event_id": "982a03df-eef7-5b35-89bf-b3334263441b",
+      "slug": "2026-12-24-onu-ce-que-dit-la-crise-de-succession-dantonio-guterres-sur-letat-des-na",
+      "date": "2026-12-24",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, BBC Afrique se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/monde/20261224-onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-%C3%A9tat-des-nations-unies",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T15:41:24Z"
+        },
+        {
+          "publisher_name": "BBC Afrique",
+          "url": "https://www.bbc.com/afrique/articles/cqm22zd1xyp8o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T11:49:18Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
+          "url": "https://www.rfi.fr/fr/monde/20261224-onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-%C3%A9tat-des-nations-unies"
+        },
+        {
+          "medio": "BBC Afrique",
+          "titular": "Qui est Catherine Pollard, nommée à la tête de l'ONU par intérim ?",
+          "url": "https://www.bbc.com/afrique/articles/cqm22zd1xyp8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "bc8f326c-cbdb-5ba3-b5e9-7a355a4dd34d",
+      "slug": "2026-12-24-onu-catherine-pollard-giura-come-segretaria-generale-ad-interim",
+      "date": "2026-12-24",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Onu, Catherine Pollard giura come segretaria generale ad interim",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-america-latina-e-caraibi-rivendicano-il-prossimo-segretario-generale_efa4b782-3dc9-4640-9115-a034778fe866.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T01:04:56Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/24/onu-catherine-pollard-giura-come-segretaria-generale-ad-interim",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T05:43:44Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Onu, America Latina e Caraibi rivendicano il prossimo segretario generale",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-america-latina-e-caraibi-rivendicano-il-prossimo-segretario-generale_efa4b782-3dc9-4640-9115-a034778fe866.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_dfa1128d-5977-4b6c-8c6e-fd4657633c3b.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Onu, Catherine Pollard giura come segretaria generale ad interim",
+          "url": "https://it.euronews.com/2026/12/24/onu-catherine-pollard-giura-come-segretaria-generale-ad-interim"
+        }
+      ]
+    },
+    {
+      "event_id": "ef38077c-2426-528f-bb70-cce20ba6a55e",
+      "slug": "2026-12-24-ko-oegyobu-bandochebeopan-mijung-muyeokhapui-simgak-wibaesihaengmalaya",
+      "date": "2026-12-24",
+      "original_language": "ko",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Korean",
+          "url": "https://www.bbc.com/korean/articles/cm0jj8n4v7e5o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T02:11:09Z"
+        },
+        {
+          "publisher_name": "Yonhap World KO",
+          "url": "https://www.yna.co.kr/view/AKR20261224144500083",
+          "country": "KR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T07:59:50Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Korean",
+          "titular": "미국-중국, 무역 휴전 6개월 연장 합의",
+          "url": "https://www.bbc.com/korean/articles/cm0jj8n4v7e5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261224144500083"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "中, '미국의 WTO 의무 위반' 보고서 공개…\"공급망 교란\"",
+          "url": "https://www.yna.co.kr/view/AKR20261224107600009"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "美中, 무역휴전 6개월 연장…반도체·희토류 갈등은 여전(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20261224007552071"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "中도 美와 무역휴전 6개월 연장 확인…\"안정적 무역관계 추진\"",
+          "url": "https://www.yna.co.kr/view/AKR20261224094800083"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261224016600071"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261224007551071"
+        }
+      ]
+    },
+    {
+      "event_id": "6f93676f-e981-5380-ac9a-53506a886c94",
+      "slug": "2026-12-24-france-2027-presidential-election-dates-changed",
+      "date": "2026-12-24",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "France: 2027 presidential election dates changed",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, France 24 English se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1RqeVp4N3hyeGxsajkyM0hIbEQ5OEs2N3plYnpZOVM0R2FEUHg0SHBMY3BnTEhrdktWWkRZOG50T0R5Rmh2cVF4Z09FZE90TGpjSHJrOG4yVFdndU5qVWJ2OHNsb0ZGa0liR1EzNVBlQ05FZXV6QXo2T0dWa29qZ3ZFNWtITG15RmMyYVlwWmpSdE1ZRUF1ZXFyWmszZHk2R0lLZEo5LXFXdXRzWHJOTHFNWdIBuAFBVV95cUxObmtNMEFJSDh2RnhEWDAxQ0RnT21RX3J6R3hRR0w1TC1JOF9CNmdCSHk1LWV6cGF1U1Q2RS01bFpaS2xqNGFpRG5tYzg2R18wQmltX2RxMmRuUmpJWndCMFpRc25RWVlYaHdlSmNWT2JQak5iOE1McWxkLXVsMTh1eFB0STVpMVIwUDNjWGg1VDdyUjMtcmVYdU1FdHN2RFpBM2hSSjZ1aFBRVVhwQzdkRkZzN3habG1l?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-24T02:02:42Z"
+        },
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T09:59:54Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "France advances 2027 presidential election dates to April 11 and 25 - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1RqeVp4N3hyeGxsajkyM0hIbEQ5OEs2N3plYnpZOVM0R2FEUHg0SHBMY3BnTEhrdktWWkRZOG50T0R5Rmh2cVF4Z09FZE90TGpjSHJrOG4yVFdndU5qVWJ2OHNsb0ZGa0liR1EzNVBlQ05FZXV6QXo2T0dWa29qZ3ZFNWtITG15RmMyYVlwWmpSdE1ZRUF1ZXFyWmszZHk2R0lLZEo5LXFXdXRzWHJOTHFNWdIBuAFBVV95cUxObmtNMEFJSDh2RnhEWDAxQ0RnT21RX3J6R3hRR0w1TC1JOF9CNmdCSHk1LWV6cGF1U1Q2RS01bFpaS2xqNGFpRG5tYzg2R18wQmltX2RxMmRuUmpJWndCMFpRc25RWVlYaHdlSmNWT2JQak5iOE1McWxkLXVsMTh1eFB0STVpMVIwUDNjWGg1VDdyUjMtcmVYdU1FdHN2RFpBM2hSSjZ1aFBRVVhwQzdkRkZzN3habG1l?oc=5"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "France: 2027 presidential election dates changed",
+          "url": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed"
+        }
+      ]
+    }
+  ]
+}

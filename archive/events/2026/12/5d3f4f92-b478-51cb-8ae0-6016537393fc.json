@@ -1,0 +1,221 @@
+{
+  "event_id": "5d3f4f92-b478-51cb-8ae0-6016537393fc",
+  "slug": "2026-12-24-dozens-missing-in-peru-as-mountain-mudslide-death-toll-passes-60",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+  "original_summary": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61 confirmed deaths and 60 people missing from Monday’s mudslide, civil defence officials said in a report. The previous toll put the number of dead at 54. Crushed vehicles lay overturned in a riverbed filled with rocks and mud, while relatives of the missing assisted in search efforts using picks...",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T05:46:50Z",
+  "published_at": "2026-12-24T05:46:50Z",
+  "updated_at": "2026-12-24T05:46:50Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 English / Euronews / SCMP Asia / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_0621100ae8e8",
+      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 English",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:22:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_971fef1bbf73",
+      "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Peru: Rescuers search for 60 missing after landslide kills 61",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T10:13:54Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_59b73f1df97f",
+      "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T05:46:50Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_9e7a9b69986f",
+      "url": "http://www.africanews.com/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "Peru: Rescuers search for 60 missing after landslide kills 61",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T10:14:01Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_0621100ae8e8",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_971fef1bbf73",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_59b73f1df97f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_9e7a9b69986f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Perú"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 English, Euronews, SCMP Asia, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 English",
+      "titular": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino"
+    },
+    {
+      "medio": "Euronews",
+      "titular": "Peru: Rescuers search for 60 missing after landslide kills 61",
+      "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61"
+    },
+    {
+      "medio": "SCMP Asia",
+      "titular": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+      "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "Peru: Rescuers search for 60 missing after landslide kills 61",
+      "url": "http://www.africanews.com/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 English",
+      "titular": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews",
+      "titular": "Peru: Rescuers search for 60 missing after landslide kills 61",
+      "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

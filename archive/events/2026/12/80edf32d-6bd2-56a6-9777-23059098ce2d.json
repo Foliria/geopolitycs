@@ -1,0 +1,154 @@
+{
+  "event_id": "80edf32d-6bd2-56a6-9777-23059098ce2d",
+  "slug": "2026-12-24-ru-kiev-ssha-budut-kontrolirovat-soblyudenie-peremiriya-na-rozhdestvo",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Киев: США будут контролировать соблюдение перемирия на Рождество",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "Киев: США будут контролировать соблюдение перемирия на Рождество",
+  "original_summary": "Глава фракции \"Слуга народа\" в Раде Давид Арахамия заявил, что США запустили механизм мониторинга соблюдения рождественского перемирия с участием представителей ГУР и российского ГРУ. Накануне в Киеве погибли 10 человек.",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T09:37:30Z",
+  "published_at": "2026-12-24T09:37:30Z",
+  "updated_at": "2026-12-24T09:37:30Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / DW Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_c58fb0a204c2",
+      "url": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "США начали следить за соблюдением рождественского перемирия, заявили в Киеве. Москва утверждает, что ей об этом ничего не известно",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T09:37:30Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b7be68c3b76a",
+      "url": "https://www.dw.com/ru/киев-сша-будут-контролировать-соблюдение-перемирия-на-рождество/a-80291615?maca=rus-rss-ru-all-1126-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Russian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Киев: США будут контролировать соблюдение перемирия на Рождество",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T10:32:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_c58fb0a204c2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b7be68c3b76a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "США начали следить за соблюдением рождественского перемирия, заявили в Киеве. Москва утверждает, что ей об этом ничего не известно",
+      "url": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu"
+    },
+    {
+      "medio": "DW Russian",
+      "titular": "Киев: США будут контролировать соблюдение перемирия на Рождество",
+      "url": "https://www.dw.com/ru/киев-сша-будут-контролировать-соблюдение-перемирия-на-рождество/a-80291615?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Meduza Russian",
+      "titular": "США начали следить за соблюдением рождественского перемирия, заявили в Киеве. Москва утверждает, что ей об этом ничего не известно",
+      "url": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Russian",
+      "titular": "Киев: США будут контролировать соблюдение перемирия на Рождество",
+      "url": "https://www.dw.com/ru/киев-сша-будут-контролировать-соблюдение-перемирия-на-рождество/a-80291615?maca=rus-rss-ru-all-1126-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
