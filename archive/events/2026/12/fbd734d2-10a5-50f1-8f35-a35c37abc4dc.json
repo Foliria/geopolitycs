@@ -1,0 +1,170 @@
+{
+  "event_id": "fbd734d2-10a5-50f1-8f35-a35c37abc4dc",
+  "slug": "2026-12-24-alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "La Alianza de Estados del Sahel condena las iniciativas diplomáticas y de seguridad de la Unión Europea",
+  "event_summary": "Burkina Faso, Malí y Níger rechazaron el 24 de diciembre los movimientos diplomáticos y de seguridad de la Unión Europea y advirtieron contra presuntos complots para desestabilizar su bloque regional, según Al Jazeera y Africanews.",
+  "informative_summary": "Burkina Faso, Malí y Níger rechazaron el 24 de diciembre los movimientos diplomáticos y de seguridad de la Unión Europea y advirtieron contra presuntos complots para desestabilizar su bloque regional, según Al Jazeera y Africanews.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Alliance of Sahel States condemn EU's diplomatic and security moves",
+  "original_summary": "Leaders of Mali, Burkina Faso, and Niger accused the Europeans of seeking to contain the Alliance as Brussels prepares initiatives in Chad and Mauritania.",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T08:06:20Z",
+  "published_at": "2026-12-24T08:06:20Z",
+  "updated_at": "2026-12-24T20:13:37Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Al Jazeera / Africanews",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_92b3caad2a0d",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+      "publisher_id": "aljazeera",
+      "publisher_name": "Al Jazeera",
+      "author": null,
+      "source_country": "QA",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:aljazeera",
+      "original_title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:00:14Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3a471a1ab318",
+      "url": "http://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/",
+      "publisher_id": "africanews",
+      "publisher_name": "Africanews",
+      "author": null,
+      "source_country": "CG",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:africanews",
+      "original_title": "Alliance of Sahel States condemn EU's diplomatic and security moves",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T08:06:20Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_92b3caad2a0d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3a471a1ab318",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Burkina Faso",
+    "Bélgica",
+    "Chad",
+    "Malí",
+    "Mauritania",
+    "Níger"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_fbd734d2-10a",
+      "event_id": "fbd734d2-10a5-50f1-8f35-a35c37abc4dc",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "La Alianza de Estados del Sahel (AES), integrada por Burkina Faso, Malí y Níger, condenó el 24 de diciembre las iniciativas diplomáticas y de seguridad de la Unión Europea y advirtió sobre presuntos planes para desestabilizar el bloque, según informaron Al Jazeera y Africanews. El pronunciamiento ahonda la fractura política entre los gobiernos militares sahelianos y las instituciones europeas.",
+    "Africanews, desde la República del Congo, destaca la condena directa de la AES contra los movimientos diplomáticos y de seguridad de Bruselas, mientras Al Jazeera, desde Catar, subraya la advertencia conjunta de Burkina Faso, Malí y Níger contra supuestos complots orientados a socavar la cohesión de la alianza. Ambas cabeceras coinciden en el tono confrontativo del comunicado emitido por el bloque.",
+    "El choque consolida el distanciamiento estratégico del Sahel respecto a la arquitectura de seguridad europea, con implicaciones directas para el control migratorio hacia el Mediterráneo, la cooperación antiterrorista y la disputa por influencia diplomática y militar en África Occidental. Queda por observar cómo responderá la Unión Europea y si la AES estrecha aún más sus alianzas con actores externos alternativos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Al Jazeera",
+      "titular": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
+    },
+    {
+      "medio": "Africanews",
+      "titular": "Alliance of Sahel States condemn EU's diplomatic and security moves",
+      "url": "http://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Al Jazeera",
+      "titular": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Africanews",
+      "titular": "Alliance of Sahel States condemn EU's diplomatic and security moves",
+      "url": "http://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

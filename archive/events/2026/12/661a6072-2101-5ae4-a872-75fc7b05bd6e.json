@@ -1,0 +1,186 @@
+{
+  "event_id": "661a6072-2101-5ae4-a872-75fc7b05bd6e",
+  "slug": "2026-12-24-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-dune-vingtaine",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Un atentado suicida en Pakistán deja al menos 27 muertos en medio de la escalada de violencia fronteriza",
+  "event_summary": "Un ataque suicida perpetrado el 24 de diciembre en Pakistán causó al menos 27 fallecidos, según informaron France 24, RFI y Le Monde, agravando el deterioro de la seguridad en el país.",
+  "informative_summary": "Un ataque suicida perpetrado el 24 de diciembre en Pakistán causó al menos 27 fallecidos, según informaron France 24, RFI y Le Monde, agravando el deterioro de la seguridad en el país.",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
+  "original_summary": "Un attentat-suicide jeudi 24 décembre pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l'AFP un porte-parole du gouvernement provincial.",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T11:37:53Z",
+  "published_at": "2026-12-24T11:37:53Z",
+  "updated_at": "2026-12-24T20:13:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / RFI Français / Le Monde International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_98d255b4b1b0",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "AFP",
+      "origin_key": "agency:afp",
+      "original_title": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T11:37:53Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7cb4ffc1af42",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "AFP",
+      "origin_key": "agency:afp",
+      "original_title": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:30:53Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_651884bf61a9",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
+      "publisher_id": "lemonde",
+      "publisher_name": "Le Monde International",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lemonde",
+      "original_title": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:51:41Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_98d255b4b1b0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7cb4ffc1af42",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_651884bf61a9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Pakistán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_661a6072-210",
+      "event_id": "661a6072-2101-5ae4-a872-75fc7b05bd6e",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Un atentado suicida causó al menos 27 muertos el 24 de diciembre en Pakistán, según reportaron France 24 Français, RFI Français y Le Monde International. El ataque sacudió al país en una jornada marcada por una fuerte presión sobre la seguridad interior y las zonas fronterizas.",
+    "France 24 y RFI —ambas apoyadas en despachos de la agencia AFP— sitúan el atentado en el noroeste de Pakistán, con balances de al menos 27 muertos y más de una veintena de víctimas mortales respectivamente, mientras Le Monde confirma la cifra de al menos 27 fallecidos aunque menciona el noreste en su titular. Dado que las tres cabeceras son francesas y dos comparten cable de AFP, la precisión geográfica y la autoría requieren seguimiento con fuentes locales e internacionales adicionales.",
+    "La magnitud del atentado se produce en un momento de alta fricción armada entre Islamabad y grupos insurgentes en la franja fronteriza con Afganistán. La respuesta militar y policial de las autoridades paquistaníes, así como la eventual reivindicación del ataque, condicionarán la estabilidad regional en Asia del Sur y la relación ya tensa con el régimen talibán en Kabul."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d'une vingtaine de morts",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

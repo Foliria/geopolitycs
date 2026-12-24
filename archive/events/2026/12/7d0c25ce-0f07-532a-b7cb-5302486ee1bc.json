@@ -1,0 +1,166 @@
+{
+  "event_id": "7d0c25ce-0f07-532a-b7cb-5302486ee1bc",
+  "slug": "2026-12-24-spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-dron",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "SpaceX admite que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+  "event_summary": "La empresa estadounidense reconoció el 24 de diciembre que restringió el servicio satelital Starlink en territorio ucraniano para impedir su empleo en drones militares, en medio de alertas sobre el impacto en defensas aéreas.",
+  "informative_summary": "La empresa estadounidense reconoció el 24 de diciembre que restringió el servicio satelital Starlink en territorio ucraniano para impedir su empleo en drones militares, en medio de alertas sobre el impacto en defensas aéreas.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+  "original_summary": "La empresa de Elon Musk asegura que el contrato con la Fuerza Aérea estadounidense excluye las aeronaves. Kiev responde que sus aparatos estaban contemplados y que nadie le advirtió de un uso indebido",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T00:02:48Z",
+  "published_at": "2026-12-24T00:02:48Z",
+  "updated_at": "2026-12-24T20:13:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · La Vanguardia Internacional / Infobae Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_33e69f52f405",
+      "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T08:06:57Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3d709ec22626",
+      "url": "https://www.infobae.com/america/mundo/2026/12/24/spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-drones-de-combate/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T00:02:48Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_33e69f52f405",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3d709ec22626",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Elon Musk",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_7d0c25ce-0f0",
+      "event_id": "7d0c25ce-0f07-532a-b7cb-5302486ee1bc",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "SpaceX admitió el 24 de diciembre que impuso limitaciones al servicio de internet satelital Starlink en Ucrania con el objetivo de frenar su utilización en drones de combate, según informaron La Vanguardia e Infobae. La confirmación generó preocupación por las consecuencias operativas sobre la capacidad defensiva ucraniana frente a bombardeos rusos.",
+    "Las dos cabeceras en español —una española y otra argentina— ponen el énfasis en ángulos complementarios del mismo hecho: Infobae centra su cobertura en la justificación empresarial de impedir el empleo de la red en drones armados, mientras que La Vanguardia subraya que la restricción debilitó las defensas aéreas de Ucrania ante los ataques rusos.",
+    "El episodio vuelve a situar en el centro de la seguridad europea la dependencia operativa de un ejército estatal respecto a infraestructura espacial controlada por una compañía privada estadounidense. Permanecen abiertas las posibles respuestas regulatorias o contractuales de Kiev y de sus socios occidentales para garantizar comunicaciones resilientes en el campo de batalla."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+      "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+      "url": "https://www.infobae.com/america/mundo/2026/12/24/spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-drones-de-combate/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "La Vanguardia Internacional",
+      "titular": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+      "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Infobae Mundo",
+      "titular": "SpaceX admitió que limitó Starlink en Ucrania para frenar su uso en drones de combate",
+      "url": "https://www.infobae.com/america/mundo/2026/12/24/spacex-admitio-que-limito-starlink-en-ucrania-para-frenar-su-uso-en-drones-de-combate/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre actores no estatales o derechos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a actores no estatales o derechos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

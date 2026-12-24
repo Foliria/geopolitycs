@@ -1,0 +1,153 @@
+{
+  "event_id": "a0e7e083-cecb-50ef-a277-8badb845cd76",
+  "slug": "2026-12-24-zh-03ea58183f",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Bangladés encarga veinte aviones de combate chinos y refuerza la presencia industrial militar de Pekín en Asia del Sur",
+  "event_summary": "Daca acordó la adquisición de 20 aeronaves de combate fabricadas en China, según informaron el 24 de diciembre DW Chinese y RFI Chinese, ampliando la cooperación militar bilateral.",
+  "informative_summary": "Daca acordó la adquisición de 20 aeronaves de combate fabricadas en China, según informaron el 24 de diciembre DW Chinese y RFI Chinese, ampliando la cooperación militar bilateral.",
+  "original_language": "zh",
+  "route_to_global": true,
+  "original_headline": "孟加拉国订购20架中国战机",
+  "original_summary": "孟加拉国军方周四宣布，已与中方签署采购20架歼-10CE战机的协议。自前总理哈西娜2024年下台以来，孟加拉国与印度关系趋紧，中国则不断扩大在该国的经济和军事影响力。",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T10:21:11Z",
+  "published_at": "2026-12-24T10:21:11Z",
+  "updated_at": "2026-12-24T20:13:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Chinese / RFI Chinese",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_49ba74c26c9e",
+      "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Chinese",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "孟加拉国订购20架中国战机",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:12:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7ea53b59f19f",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Chinese",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "孟加拉国购20架中国战机",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T10:21:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_49ba74c26c9e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7ea53b59f19f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "India"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_a0e7e083-cec",
+      "event_id": "a0e7e083-cecb-50ef-a277-8badb845cd76",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Bangladés realizó un pedido de 20 aviones de combate de fabricación china, de acuerdo con la cobertura publicada el 24 de diciembre por DW Chinese y RFI Chinese. La operación consolida a Pekín como proveedor central en la modernización aérea de las fuerzas armadas bangladesíes.",
+    "Tanto DW Chinese como RFI Chinese coinciden en la cifra de 20 aeronaves encargadas por Daca y reportan el hecho desde redacciones radicadas en Alemania y Francia respectivamente. Aunque ambas cabeceras confirman la transacción, los titulares publicados no precisan el calendario de entregas, el costo financiero ni los términos de mantenimiento incluidos en el contrato.",
+    "La compra de cazas chinos por parte de Bangladés tiene repercusiones directas en el equilibrio de defensa de Asia del Sur y la bahía de Bengala, donde India sigue con atención la proyección militar y comercial de China. Permanecen abiertas cuestiones sobre la interoperabilidad de la flota bangladesí, la respuesta diplomática de Nueva Delhi y el alcance futuro de las exportaciones aeronáuticas chinas en la región."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Chinese",
+      "titular": "孟加拉国订购20架中国战机",
+      "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "medio": "RFI Chinese",
+      "titular": "孟加拉国购20架中国战机",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,191 @@
+{
+  "event_id": "ef38077c-2426-528f-bb70-cce20ba6a55e",
+  "slug": "2026-12-24-ko-oegyobu-bandochebeopan-mijung-muyeokhapui-simgak-wibaesihaengmalaya",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "China condena el proyecto estadounidense de chips pese a prorrogar seis meses la tregua comercial con Washington",
+  "event_summary": "Pekín y Washington extendieron su tregua comercial hasta el 10 de julio del próximo año, pero el Ministerio de Exteriores chino denunció que la ley estadounidense de semiconductores viola el pacto bilateral, según BBC Korean y Yonhap.",
+  "informative_summary": "Pekín y Washington extendieron su tregua comercial hasta el 10 de julio del próximo año, pero el Ministerio de Exteriores chino denunció que la ley estadounidense de semiconductores viola el pacto bilateral, según BBC Korean y Yonhap.",
+  "original_language": "ko",
+  "route_to_global": true,
+  "original_headline": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
+  "original_summary": "(베이징=연합뉴스) 정성조 특파원 = 중국 외교부는 미국 의회의 반도체 수출 통제 강화 입법이 미중 양국의 무역 휴전 합의에 어긋나는 것이라며 ...",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-23T22:19:49Z",
+  "published_at": "2026-12-23T22:19:49Z",
+  "updated_at": "2026-12-24T20:13:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Korean / Yonhap World KO",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_93aeec33c0aa",
+      "url": "https://www.bbc.com/korean/articles/cm0jj8n4v7e5o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Korean",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "미국-중국, 무역 휴전 6개월 연장 합의",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T02:11:09Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_96d8f2f1b5ae",
+      "url": "https://www.yna.co.kr/view/AKR20261224144500083",
+      "publisher_id": "yonhap",
+      "publisher_name": "Yonhap World KO",
+      "author": null,
+      "source_country": "KR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:yonhap",
+      "original_title": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T07:59:50Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_93aeec33c0aa",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_96d8f2f1b5ae",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_ef38077c-242",
+      "event_id": "ef38077c-2426-528f-bb70-cce20ba6a55e",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Estados Unidos y China acordaron el 24 de diciembre prorrogar durante seis meses —hasta el 10 de julio del próximo año— su tregua comercial, aunque el Ministerio de Exteriores chino condenó el proyecto de ley estadounidense sobre semiconductores por considerarlo una violación grave del acuerdo bilateral y pidió no aplicarlo, según informaron BBC Korean y la agencia surcoreana Yonhap.",
+    "BBC Korean centra su despacho en el acuerdo de extensión semestral de la pausa comercial, mientras Yonhap ofrece una cobertura amplia desde Seúl que recoge la protesta diplomática de Pekín, la publicación de un informe chino sobre presuntos incumplimientos de Estados Unidos ante la OMC por alteración de cadenas de suministro, la persistencia de las disputas sobre semiconductores y tierras raras, y la declaración del presidente Donald Trump afirmando que la prórroga busca evitar una escalada adicional de tensiones.",
+    "El doble movimiento —alivio arancelario temporal acompañado de choque frontal en semiconductores, tierras raras y reglas de la OMC— muestra que la rivalidad tecnológica entre Washington y Pekín sigue intacta bajo la tregua comercial. Para economías altamente integradas en la industria de chips como Corea del Sur y otros socios asiáticos, la evolución legislativa en Estados Unidos y las eventuales represalias chinas en materias primas críticas siguen siendo variables de alto riesgo."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Korean",
+      "titular": "미국-중국, 무역 휴전 6개월 연장 합의",
+      "url": "https://www.bbc.com/korean/articles/cm0jj8n4v7e5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224144500083"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "中, '미국의 WTO 의무 위반' 보고서 공개…\"공급망 교란\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224107600009"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "美中, 무역휴전 6개월 연장…반도체·희토류 갈등은 여전(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261224007552071"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "中도 美와 무역휴전 6개월 연장 확인…\"안정적 무역관계 추진\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224094800083"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "트럼프 \"무역휴전 연장으로 미중 추가 긴장 고조 피할 것\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224016600071"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261224007551071"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Korean",
+      "titular": "미국-중국, 무역 휴전 6개월 연장 합의",
+      "url": "https://www.bbc.com/korean/articles/cm0jj8n4v7e5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Yonhap World KO",
+      "titular": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224144500083"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

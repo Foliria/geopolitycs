@@ -1,0 +1,153 @@
+{
+  "event_id": "72ccdb6a-a4ab-5dd8-bc5e-b6b5770669ed",
+  "slug": "2026-12-24-ar-tmdyd-alhdna-altjarya-byn-alwlayat-almthda-walsyn-lsta-ashhr",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Estados Unidos y China acuerdan prorrogar por seis meses su tregua comercial",
+  "event_summary": "Washington y Pekín pactaron extender durante seis meses la pausa en su disputa comercial, según informaron el 24 de diciembre BBC Arabic y France 24 Arabic.",
+  "informative_summary": "Washington y Pekín pactaron extender durante seis meses la pausa en su disputa comercial, según informaron el 24 de diciembre BBC Arabic y France 24 Arabic.",
+  "original_language": "ar",
+  "route_to_global": true,
+  "original_headline": "تمديد الهدنة التجارية بين الولايات المتحدة والصين لستة أشهر",
+  "original_summary": "اتفقت الولايات المتحدة الأمريكية والصين على تمديد الهدنة التجارية بينهما ستة أشهر، لكن يظل احتمال حدوث مزيد من التوتر قائما مع دراسة بكين اتخاذ إجراءات ردا ‌على تشريع أمريكي جديد يحد من وصول الصين إلى رقائق الذكاء الاصطناعي المتطورة. وقال وزير الخزانة الأميركي سكوت بيسنت على منصة إكس أن تمديد \"اتفاق بوسان\" لمدة ستة أشهر يعكس \"احتراما متبادلا\" بين الرئيسين الأمريكي دونالد ترامب والصيني شي جينبينغ",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T08:52:41Z",
+  "published_at": "2026-12-24T08:52:41Z",
+  "updated_at": "2026-12-24T20:13:37Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Arabic / France 24 Arabic",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_d977b132e12f",
+      "url": "https://www.bbc.com/arabic/articles/cwe88d32mddeo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Arabic",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية لمدة ستة أشهر",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T08:52:41Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_411b51d021d0",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B3%D8%AA%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%84%D8%B1%D8%AF-%D8%A8%D9%83%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Arabic",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "تمديد الهدنة التجارية بين الولايات المتحدة والصين لستة أشهر",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T14:02:30Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_d977b132e12f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_411b51d021d0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_72ccdb6a-a4a",
+      "event_id": "72ccdb6a-a4ab-5dd8-bc5e-b6b5770669ed",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Estados Unidos y China acordaron el 24 de diciembre prorrogar por seis meses su tregua comercial, según informaron BBC Arabic y France 24 Arabic. El anuncio contiene temporalmente una nueva escalada arancelaria entre las dos mayores economías del mundo y ofrece un compás de espera a los mercados internacionales.",
+    "BBC Arabic, con sede en Reino Unido, y France 24 Arabic, con sede en Francia, coinciden en confirmar el acuerdo bilateral y el plazo de seis meses para la prórroga. Al tratarse de despachos breves centrados en el anuncio principal, los titulares no precisan aún eventuales concesiones sectoriales ni mecanismos de revisión durante el semestre.",
+    "La continuidad de la tregua comercial entre Washington y Pekín tiene efectos directos sobre los precios de materias primas, el comercio marítimo y las economías emergentes de Oriente Medio y el Norte de África vinculadas a ambos socios. Permanecen abiertas las negociaciones de fondo sobre aranceles industriales y restricciones tecnológicas una vez concluya este nuevo plazo."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Arabic",
+      "titular": "الولايات المتحدة والصين تتفقان على تمديد الهدنة التجارية لمدة ستة أشهر",
+      "url": "https://www.bbc.com/arabic/articles/cwe88d32mddeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "France 24 Arabic",
+      "titular": "تمديد الهدنة التجارية بين الولايات المتحدة والصين لستة أشهر",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261224-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B3%D8%AA%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D9%84%D8%B1%D8%AF-%D8%A8%D9%83%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

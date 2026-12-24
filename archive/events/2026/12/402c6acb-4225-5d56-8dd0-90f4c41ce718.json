@@ -1,0 +1,289 @@
+{
+  "event_id": "402c6acb-4225-5d56-8dd0-90f4c41ce718",
+  "slug": "2026-12-24-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "SpaceX confirma que redujo la velocidad de Starlink en Ucrania por uso no autorizado en drones de combate",
+  "event_summary": "La compañía espacial de Elon Musk defendió las restricciones de velocidad impuestas al servicio satelital Starlink en Ucrania alegando su empleo no autorizado en drones militares, según seis medios internacionales.",
+  "informative_summary": "La compañía espacial de Elon Musk defendió las restricciones de velocidad impuestas al servicio satelital Starlink en Ucrania alegando su empleo no autorizado en drones militares, según seis medios internacionales.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+  "original_summary": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more.",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-23T18:32:43Z",
+  "published_at": "2026-12-23T18:32:43Z",
+  "updated_at": "2026-12-24T20:13:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / BBC World / France 24 English / Kyiv Independent / The Hindu International / Al Jazeera",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_30160d34b172",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T23:16:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d4103f1083f6",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:52:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e11e4d04f102",
+      "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 English",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T11:08:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_de3c434ae57f",
+      "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+      "publisher_id": "kyiv-independent",
+      "publisher_name": "Kyiv Independent",
+      "author": null,
+      "source_country": "UA",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:kyiv-independent",
+      "original_title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T18:32:43Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_9ea674a6eeda",
+      "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T12:35:53Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_126a216e9c27",
+      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "publisher_id": "aljazeera",
+      "publisher_name": "Al Jazeera",
+      "author": null,
+      "source_country": "QA",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:aljazeera",
+      "original_title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T14:36:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_30160d34b172",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d4103f1083f6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e11e4d04f102",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_de3c434ae57f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_9ea674a6eeda",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_126a216e9c27",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Elon Musk",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-01_402c6acb-422",
+      "event_id": "402c6acb-4225-5d56-8dd0-90f4c41ce718",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "SpaceX confirmó entre el 23 y el 24 de diciembre que redujo la velocidad del servicio satelital Starlink en Ucrania tras señalar un uso no autorizado de la red en operaciones con drones de combate, según informan Associated Press, BBC World, France 24, Kyiv Independent, The Hindu y Al Jazeera. La medida reavivó la controversia sobre el papel de proveedores privados en infraestructuras críticas de defensa.",
+    "La cobertura de seis cabeceras radicadas en Estados Unidos, Reino Unido, Francia, Ucrania, India y Catar ofrece matices relevantes: Associated Press y The Hindu vinculan la limitación técnica directamente con la guerra de drones, BBC World destaca el liderazgo de Elon Musk al frente de SpaceX, Kyiv Independent enfatiza que la empresa defiende las restricciones alegando uso no autorizado, y Al Jazeera plantea si Kiev habría incumplido los términos contractuales con la firma.",
+    "La intervención directa de una corporación privada sobre las comunicaciones satelitales de un Estado en guerra expone la vulnerabilidad que genera depender de constelaciones comerciales no sujetas a mando militar público. El episodio reabre el debate entre gobiernos occidentales y aliados de Kiev sobre soberanía espacial, marcos contractuales de uso dual y alternativas satelitales estatales para operaciones de defensa."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5"
+    },
+    {
+      "medio": "BBC World",
+      "titular": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "France 24 English",
+      "titular": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+    },
+    {
+      "medio": "Kyiv Independent",
+      "titular": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+      "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+      "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece"
+    },
+    {
+      "medio": "Al Jazeera",
+      "titular": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

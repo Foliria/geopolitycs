@@ -1,0 +1,200 @@
+{
+  "event_id": "ea18cc42-09e2-53c8-8fad-8a3ec4edbfb5",
+  "slug": "2026-12-24-rescatan-a-al-menos-25-trabajadores-de-una-mina-inundada-en-bolivia",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "Rescatan a al menos 25 trabajadores de una mina inundada en Bolivia",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Rescatan a al menos 25 trabajadores de una mina inundada en Bolivia",
+  "original_summary": "Militares rescataron el miércoles a al menos 25 trabajadores de una mina de oro en Bolivia que habían quedado atrapados por una inundación repentina causada por fuertes lluvias, informó el gobierno.",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-24T00:34:23Z",
+  "published_at": "2026-12-24T00:34:23Z",
+  "updated_at": "2026-12-24T20:13:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Mundo Internacional / La Nación Mundo / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_a350678fa89c",
+      "url": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T00:34:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4cbc2e67fe91",
+      "url": "https://www.lanacion.com.ar/el-mundo/video-el-rescate-con-vida-de-26-operarios-atrapados-durante-dos-dias-en-una-mina-inundada-en-bolivia-nid24122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada en Bolivia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T14:53:56Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_19e9beead4d5",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/bolivia-rescatan-a-al-menos-25-trabajadores-de-una-mina-inundada-en-san-lorenzo-de-luriacani-sorata-la-paz-fenomeno-el-nino-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Rescatan a al menos 25 trabajadores de una mina inundada en Bolivia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T03:30:02Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_a350678fa89c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4cbc2e67fe91",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_19e9beead4d5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Bolivia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_ea18cc42-09e",
+      "event_id": "ea18cc42-09e2-53c8-8fad-8a3ec4edbfb5",
+      "date_utc": "2026-12-24T20:13:00Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Accidente minero y operativo local de rescate tras lluvias en Bolivia sin dimensión diplomática, de seguridad transfronteriza ni impacto geoeconómico demostrable en las fuentes.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Mundo Internacional, La Nación Mundo, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
+      "url": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html"
+    },
+    {
+      "medio": "La Nación Mundo",
+      "titular": "Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada en Bolivia",
+      "url": "https://www.lanacion.com.ar/el-mundo/video-el-rescate-con-vida-de-26-operarios-atrapados-durante-dos-dias-en-una-mina-inundada-en-bolivia-nid24122026/"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Rescatan a al menos 25 trabajadores de una mina inundada en Bolivia",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/bolivia-rescatan-a-al-menos-25-trabajadores-de-una-mina-inundada-en-san-lorenzo-de-luriacani-sorata-la-paz-fenomeno-el-nino-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Mundo Internacional",
+      "titular": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
+      "url": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Nación Mundo",
+      "titular": "Video: El rescate con vida de 26 operarios atrapados durante dos días en una mina inundada en Bolivia",
+      "url": "https://www.lanacion.com.ar/el-mundo/video-el-rescate-con-vida-de-26-operarios-atrapados-durante-dos-dias-en-una-mina-inundada-en-bolivia-nid24122026/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

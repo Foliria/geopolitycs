@@ -1,0 +1,170 @@
+{
+  "event_id": "918e008d-782c-53a6-bf4b-8c6e0132501b",
+  "slug": "2026-12-24-finland-shoots-down-unidentified-aerial-object-that-entered-airspace-fro",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Finlandia derriba un objeto aéreo no tripulado que cruzó su frontera oriental desde Rusia",
+  "event_summary": "Autoridades finlandesas confirmaron el derribo de un objeto aéreo no identificado tras ingresar en su espacio aéreo desde Rusia, según informaron BBC World y Kyiv Independent entre el 23 y el 24 de diciembre.",
+  "informative_summary": "Autoridades finlandesas confirmaron el derribo de un objeto aéreo no identificado tras ingresar en su espacio aéreo desde Rusia, según informaron BBC World y Kyiv Independent entre el 23 y el 24 de diciembre.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+  "original_summary": "\"Finland’s territorial surveillance is working, and Finns’ safety is being safeguarded at all times,\" Finnish Defense Minister Antti Hakkanen said.",
+  "event_date": "2026-12-24",
+  "captured_at": "2026-12-23T16:54:36Z",
+  "published_at": "2026-12-23T16:54:36Z",
+  "updated_at": "2026-12-24T20:13:37Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC World / Kyiv Independent",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_9498ada475d6",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T16:54:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a9b5e2d75378",
+      "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+      "publisher_id": "kyiv-independent",
+      "publisher_name": "Kyiv Independent",
+      "author": null,
+      "source_country": "UA",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:kyiv-independent",
+      "original_title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-23T20:48:48Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_9498ada475d6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a9b5e2d75378",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Finlandia",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-24-lote-02_918e008d-782",
+      "event_id": "918e008d-782c-53a6-bf4b-8c6e0132501b",
+      "date_utc": "2026-12-24T20:13:37Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-24-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Finlandia derribó un objeto aéreo no identificado y no tripulado después de que cruzara su frontera oriental procedente de Rusia, según informaron entre el 23 y el 24 de diciembre BBC World y Kyiv Independent. El incidente activó la respuesta de defensa aérea en el país nórdico, que comparte una extensa frontera terrestre con territorio ruso.",
+    "BBC World, desde Reino Unido, recoge el comunicado oficial finlandés precisando que se trató de un objeto no tripulado interceptado tras cruzar la frontera oriental con Rusia. Kyiv Independent, desde Ucrania, subraya el ingreso no autorizado en el espacio aéreo de Finlandia desde dirección rusa. Ambos medios coinciden en el derribo y el origen geográfico del vector, aunque no precisan todavía su modelo ni su intencionalidad.",
+    "La incursión pone nuevamente a prueba los protocolos de vigilancia e interceptación aérea en el flanco oriental de la OTAN y refleja la exposición de los países vecinos de Rusia a derrames operativos de la guerra en Ucrania. Queda pendiente la identificación técnica de los restos por parte de Helsinki y la respuesta diplomática o militar de Finlandia y sus aliados atlánticos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC World",
+      "titular": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "Kyiv Independent",
+      "titular": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+      "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC World",
+      "titular": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Kyiv Independent",
+      "titular": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+      "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
