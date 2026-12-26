@@ -1,0 +1,1106 @@
+{
+  "lote": 1,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-26T16:29:09Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "1895e7d3-275d-5bab-aeaf-c1807fcc24ca",
+      "slug": "2026-12-26-zh-fe28d0651e",
+      "date": "2026-12-26",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "经济学家呼吁欧盟对中国采取更强硬立场",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/德国国有投资银行首席经济师：必须疏远中国-脱钩阵痛有利于欧洲正视依赖问题/a-80295125?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T10:44:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T21:20:12Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "德国国有投资银行首席经济师：必须疏远中国 脱钩阵痛有利于欧洲正视依赖问题",
+          "url": "https://www.dw.com/zh/德国国有投资银行首席经济师：必须疏远中国-脱钩阵痛有利于欧洲正视依赖问题/a-80295125?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "经济学家呼吁欧盟对中国采取更强硬立场",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA"
+        }
+      ]
+    },
+    {
+      "event_id": "dc410f09-8c27-5c62-8f45-d4d9a5ddd097",
+      "slug": "2026-12-26-zh-6606b76b5a",
+      "date": "2026-12-26",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "特朗普改口称将签芯片法案 中国回应“必将坚决反制”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/特朗普改口称将签芯片法案-中国回应-必将坚决反制/a-80295500?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T11:29:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E9%A2%84%E8%A8%80-%E6%B7%B7%E4%B9%B1-%E6%89%BF%E8%AF%BA-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T15:34:42Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "特朗普改口称将签芯片法案 中国回应“必将坚决反制”",
+          "url": "https://www.dw.com/zh/特朗普改口称将签芯片法案-中国回应-必将坚决反制/a-80295500?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制”",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E9%A2%84%E8%A8%80-%E6%B7%B7%E4%B9%B1-%E6%89%BF%E8%AF%BA-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6"
+        }
+      ]
+    },
+    {
+      "event_id": "1081772c-5aae-5d48-a50f-2d0f38f5da95",
+      "slug": "2026-12-26-zh-5e4d91bf6d",
+      "date": "2026-12-26",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "圣诞停火刚结束 俄罗斯导弹轰炸了基辅和文尼察等地 已知11人受伤",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/圣诞两日停火结束，基辅遭导弹袭击致11人受伤/a-80297644?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T10:24:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%9C%A3%E8%AF%9E%E5%81%9C%E7%81%AB%E5%88%9A%E7%BB%93%E6%9D%9F-%E4%BF%84%E7%BD%97%E6%96%AF%E5%AF%BC%E5%BC%B9%E8%BD%B0%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BE%85%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E4%BC%A4",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T11:38:16Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "圣诞两日停火结束，基辅遭导弹袭击致11人受伤",
+          "url": "https://www.dw.com/zh/圣诞两日停火结束，基辅遭导弹袭击致11人受伤/a-80297644?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "圣诞停火刚结束 俄罗斯导弹轰炸了基辅和文尼察等地 已知11人受伤",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%9C%A3%E8%AF%9E%E5%81%9C%E7%81%AB%E5%88%9A%E7%BB%93%E6%9D%9F-%E4%BF%84%E7%BD%97%E6%96%AF%E5%AF%BC%E5%BC%B9%E8%BD%B0%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BE%85%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E4%BC%A4"
+        }
+      ]
+    },
+    {
+      "event_id": "202f169e-22e2-5fdf-ac2f-55213686cb02",
+      "slug": "2026-12-26-un-estudio-estima-que-los-terremotos-de-venezuela-pudieron-causar-casi-3",
+      "date": "2026-12-26",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Espectador Mundo, Euronews Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/venezuela/34-800-muertos-en-la-guaira/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T20:30:00Z"
+        },
+        {
+          "publisher_name": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T21:00:16Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "Terremoto en Venezuela: estudio estima 34.800 muertos, cinco veces la última cifra oficial",
+          "url": "https://www.elespectador.com/mundo/venezuela/34-800-muertos-en-la-guaira/"
+        },
+        {
+          "medio": "Euronews Español",
+          "titular": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
+          "url": "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos"
+        }
+      ]
+    },
+    {
+      "event_id": "3665ab5e-2f27-5d13-a525-1c8a2855b879",
+      "slug": "2026-12-26-un-buque-militar-de-transporte-de-helicopteros-de-eeuu-se-desplaza-cerca",
+      "date": "2026-12-26",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Español, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/26/eeuu-aumenta-la-presion-sobre-cuba-situando-un-buque-de-guerra-a-pocos-kilometros",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T08:04:57Z"
+        },
+        {
+          "publisher_name": "Europa Press Internacional",
+          "url": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T15:15:11Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews Español",
+          "titular": "EE.UU. aumenta la presión sobre Cuba situando un buque de guerra a pocos kilómetros",
+          "url": "https://es.euronews.com/2026/12/26/eeuu-aumenta-la-presion-sobre-cuba-situando-un-buque-de-guerra-a-pocos-kilometros"
+        },
+        {
+          "medio": "Europa Press Internacional",
+          "titular": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
+          "url": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html"
+        }
+      ]
+    },
+    {
+      "event_id": "d14b2ad4-dda6-59b1-af9b-3c967cf908bb",
+      "slug": "2026-12-26-two-tankers-hit-naval-mines-in-western-part-of-hormuz-irgc-says",
+      "date": "2026-12-26",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Two tankers hit naval mines in western part of Hormuz, IRGC says",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews, Middle East Eye, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-24T09:28:07Z"
+        },
+        {
+          "publisher_name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T05:19:08Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T10:42:39Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews",
+          "titular": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+          "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+        },
+        {
+          "medio": "Middle East Eye",
+          "titular": "Two tankers hit naval mines in western part of Hormuz, IRGC says",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+          "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/"
+        }
+      ]
+    },
+    {
+      "event_id": "bb75d043-fa4f-5335-a2e5-2cbb0fd97432",
+      "slug": "2026-12-26-tout-est-detruit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apres",
+      "date": "2026-12-26",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T01:09:24Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T10:56:45Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+          "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "561eb11b-94cb-5fb8-a7f2-e46abfbfcfad",
+      "slug": "2026-12-26-three-dead-as-syria-security-source-reports-damascus-car-bomb",
+      "date": "2026-12-26",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Three dead as Syria security source reports Damascus car bomb",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3R0bzlKWTRxM2F1eW52NjVKNEFIZkJ2V1d5ODUwX2gyMmNuUTVURG1fZEpPR3VudEdlam5aWmxJUWJGMUc1aUNCYm01NzR1NGYzODNDYmhuYkNYaWNOZ1czOTdqdTZBSGc4cE0yN0tDUnUwbnFVTEVGWFNnaXF1dVhVSzNLR0JWMklDQTB2VzRDendNSTBBZnJUbHNzc21NdWlyQVdBUllyS0FIay1RNUZ1c2lNclFIU2U1VkNxcm_SAcYBQVVfeXFMUGhEN19XcEwxT0M3QXFmbkRMOGdkdU9LVjltRU9oSW94SW9SVVVRUDRCc2pSNjZWSFJ6R1JQSWlQMnRGc0thTkFvV29GWDRUWEY5VFJkM0xXUFdodUExVWQ5ZURTODdCQjY5dnMtYXBFNVdzUzd3Ujg5aVRLemZROXJoX2hSaFEtNk80cHI2eEM1c3ZaRmN5dGpqajcxTEpZUnJXRWI3RFp0cnNhM19ObEl1SDJRSTR3Q1dKM2RSQkNVc1l1ZlRB?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-25T00:58:11Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T02:05:53Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "3 killed, 7 injured in car bomb explosion near security checkpoint in Damascus - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3R0bzlKWTRxM2F1eW52NjVKNEFIZkJ2V1d5ODUwX2gyMmNuUTVURG1fZEpPR3VudEdlam5aWmxJUWJGMUc1aUNCYm01NzR1NGYzODNDYmhuYkNYaWNOZ1czOTdqdTZBSGc4cE0yN0tDUnUwbnFVTEVGWFNnaXF1dVhVSzNLR0JWMklDQTB2VzRDendNSTBBZnJUbHNzc21NdWlyQVdBUllyS0FIay1RNUZ1c2lNclFIU2U1VkNxcm_SAcYBQVVfeXFMUGhEN19XcEwxT0M3QXFmbkRMOGdkdU9LVjltRU9oSW94SW9SVVVRUDRCc2pSNjZWSFJ6R1JQSWlQMnRGc0thTkFvV29GWDRUWEY5VFJkM0xXUFdodUExVWQ5ZURTODdCQjY5dnMtYXBFNVdzUzd3Ujg5aVRLemZROXJoX2hSaFEtNk80cHI2eEM1c3ZaRmN5dGpqajcxTEpZUnJXRWI3RFp0cnNhM19ObEl1SDJRSTR3Q1dKM2RSQkNVc1l1ZlRB?oc=5"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Three dead as Syria security source reports Damascus car bomb",
+          "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "29d4d931-3b5c-5639-b922-4e9ea840a662",
+      "slug": "2026-12-26-tchad-56-militaires-tues-lors-dune-attaque-de-boko-haram-emmanuel-macron",
+      "date": "2026-12-26",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T15:54:50Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T00:01:26Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Tchad : 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-dans-des-combats-avec-boko-haram-selon-l-arm%C3%A9e"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+        }
+      ]
+    },
+    {
+      "event_id": "887e60ea-cfd7-5aa0-9e50-6672be192140",
+      "slug": "2026-12-26-stampede-at-christmas-charity-event-in-nigeria-leaves-at-least-19-dead",
+      "date": "2026-12-26",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T23:26:01Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T02:29:53Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "SCMP Asia",
+          "titular": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "027bc68f-6ecb-54db-95ed-031a1337de19",
+      "slug": "2026-12-26-south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us",
+      "date": "2026-12-26",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T04:43:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T15:32:40Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Japan Times",
+          "titular": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+          "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "f83a6c59-ec36-5255-92fa-f6f0f8263635",
+      "slug": "2026-12-26-ru-rossiya-vozobnovila-udary-po-ukraine-posle-peremiriya",
+      "date": "2026-12-26",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Россия возобновила удары по Украине после перемирия",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cwy88y383n8lo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T21:02:13Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/россия-возобновила-удары-по-украине-после-перемирия/a-80296546?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T00:17:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Russian",
+          "titular": "«Рождественское перемирие» между Россией и Украиной завершилось. Как прошел второй день",
+          "url": "https://www.bbc.com/russian/articles/cwy88y383n8lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Россия возобновила удары по Украине после перемирия",
+          "url": "https://www.dw.com/ru/россия-возобновила-удары-по-украине-после-перемирия/a-80296546?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "d1dc027c-4f10-598e-8cb7-79c5e54c2458",
+      "slug": "2026-12-26-ru-glavu-khersonskogo-okkupatsionnogo-pravitelstva-otpravili-rukovodit",
+      "date": "2026-12-26",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Главу Херсонского оккупационного правительства отправили руководить Мурманской областью. Кремль больше месяца искал кандидата на смену арестованному губернатору Чибису",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/26/glavu-hersonskogo-okkupatsionnogo-pravitelstva-otpravili-rukovodit-murmanskoy-oblastyu-kreml-bolshe-mesyatsa-iskal-kandidata-na-smenu-arestovannomu-gubernatoru-chibisu",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T11:20:46Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/путин-назначил-врио-главы-мурманской-области-вместо-андрея-чибиса/a-80298121?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T15:07:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Главу Херсонского оккупационного правительства отправили руководить Мурманской областью. Кремль больше месяца искал кандидата на смену арестованному губернатору Чибису",
+          "url": "https://meduza.io/news/2026/12/26/glavu-hersonskogo-okkupatsionnogo-pravitelstva-otpravili-rukovodit-murmanskoy-oblastyu-kreml-bolshe-mesyatsa-iskal-kandidata-na-smenu-arestovannomu-gubernatoru-chibisu"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Путин назначил врио главы Мурманской области вместо Андрея Чибиса",
+          "url": "https://www.dw.com/ru/путин-назначил-врио-главы-мурманской-области-вместо-андрея-чибиса/a-80298121?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "02e53fbf-6f63-5a51-a4b9-5bdcf06e4b97",
+      "slug": "2026-12-26-ru-finlyandiya-sbila-rossiyskuyu-krylatuyu-raketu-neuzheli-vs-rf-reshil",
+      "date": "2026-12-26",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Финляндия сбила российскую крылатую ракету. Неужели ВС РФ решили ударить по территории страны НАТО? Отдел «Разбор» рассказывает, что известно об инциденте",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/26/finlyandiya-zapodozrila-rossiyskiy-voennyy-samolet-v-narushenii-svoego-vozdushnogo-prostranstva-ranee-nad-territoriey-strany-sbili-rossiyskuyu-krylatuyu-raketu",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T07:20:57Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/финляндия-вновь-заявила-о-нарушении-воздушного-пространства/a-80297648?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T10:46:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Финляндия заподозрила российский военный самолет в нарушении своего воздушного пространства. Ранее над территорией страны сбили российскую крылатую ракету",
+          "url": "https://meduza.io/news/2026/12/26/finlyandiya-zapodozrila-rossiyskiy-voennyy-samolet-v-narushenii-svoego-vozdushnogo-prostranstva-ranee-nad-territoriey-strany-sbili-rossiyskuyu-krylatuyu-raketu"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Финляндия сбила российскую крылатую ракету. Неужели ВС РФ решили ударить по территории страны НАТО? Отдел «Разбор» рассказывает, что известно об инциденте",
+          "url": "https://meduza.io/cards/finlyandiya-sbila-rossiyskuyu-krylatuyu-raketu-neuzheli-vs-rf-reshili-udarit-po-territorii-strany-nato"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Финляндия вновь заявила о нарушении воздушного пространства",
+          "url": "https://www.dw.com/ru/финляндия-вновь-заявила-о-нарушении-воздушного-пространства/a-80297648?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "34d5d43c-3956-5c84-b204-a9985c4892b5",
+      "slug": "2026-12-26-pope-seeks-end-to-humanitys-darkness",
+      "date": "2026-12-26",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Pope seeks end to humanity's darkness",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, France 24 English se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T16:09:00Z"
+        },
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-25T12:18:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC World",
+          "titular": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "Pope seeks end to humanity's darkness",
+          "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness"
+        }
+      ]
+    },
+    {
+      "event_id": "cbef5f30-68a3-5aad-938b-7d9248f83e4a",
+      "slug": "2026-12-26-pakistan-bans-al-jazeera-from-operating-in-country-in-move-that-undermin",
+      "date": "2026-12-26",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T10:54:18Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T13:45:26Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "New York Times World",
+          "titular": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+        }
+      ]
+    },
+    {
+      "event_id": "77daa68a-cc33-536a-a4a6-b87d27cb40c7",
+      "slug": "2026-12-26-ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos",
+      "date": "2026-12-26",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Ofensiva de Boko Haram en Chad deja al menos 56 soldados muertos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, Infobae América, El Mundo Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Español",
+          "url": "https://www.dw.com/es/ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos/a-80297890?maca=spa-rss-sp-all-1122-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T11:56:00Z"
+        },
+        {
+          "publisher_name": "Infobae América",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/los-terroristas-de-boko-haram-lanzaron-un-nuevo-ataque-en-chad-cerca-de-la-frontera-con-nigeria-al-menos-56-militares-muertos/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T13:27:11Z"
+        },
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f78dbe85ecedd0c8b456d.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T08:20:45Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/los-terroristas-de-boko-haram-lanzaron-un-nuevo-ataque-en-chad-cerca-de-la-frontera-con-nigeria-al-menos-56-militares-muertos/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T13:27:11Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Español",
+          "titular": "Ofensiva de Boko Haram en Chad deja al menos 56 soldados muertos",
+          "url": "https://www.dw.com/es/ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos/a-80297890?maca=spa-rss-sp-all-1122-xml-mrss"
+        },
+        {
+          "medio": "Infobae América",
+          "titular": "Los terroristas de Boko Haram lanzaron un nuevo ataque en Chad, cerca de la frontera con Nigeria: al menos 56 militares muertos",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/los-terroristas-de-boko-haram-lanzaron-un-nuevo-ataque-en-chad-cerca-de-la-frontera-con-nigeria-al-menos-56-militares-muertos/"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Un ataque de Boko Haram en Chad mata a 56 soldados y hiere a 145",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f78dbe85ecedd0c8b456d.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Los terroristas de Boko Haram lanzaron un nuevo ataque en Chad, cerca de la frontera con Nigeria: al menos 56 militares muertos",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/los-terroristas-de-boko-haram-lanzaron-un-nuevo-ataque-en-chad-cerca-de-la-frontera-con-nigeria-al-menos-56-militares-muertos/"
+        }
+      ]
+    },
+    {
+      "event_id": "f472b1b5-51c9-5ee0-a1ad-7ecdd707a36a",
+      "slug": "2026-12-26-menace-dintervention-militaire-a-cuba-un-navire-de-guerre-americain-repe",
+      "date": "2026-12-26",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T11:07:21Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T13:29:38Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html"
+        }
+      ]
+    },
+    {
+      "event_id": "91f49f02-5b1f-5c82-bdcc-60bbb053b6cb",
+      "slug": "2026-12-26-le-liban-est-dans-le-scenario-du-pourrissement-selon-le-politicologue-jo",
+      "date": "2026-12-26",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Le Liban est «dans le scénario du pourrissement», selon le politicologue Joseph Bahout",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T15:36:22Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T13:50:14Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Le Liban est «dans le scénario du pourrissement», selon le politicologue Joseph Bahout",
+          "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261226-le-liban-est-dans-le-sc%C3%A9nario-du-pourrissement-selon-le-politicologue-joseph-bahout"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "f32758e5-3267-5ab6-a7fb-6e1675a519f6",
+      "slug": "2026-12-26-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-aerien-par-un",
+      "date": "2026-12-26",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T09:03:00Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T04:01:29Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe"
+        }
+      ]
+    }
+  ]
+}

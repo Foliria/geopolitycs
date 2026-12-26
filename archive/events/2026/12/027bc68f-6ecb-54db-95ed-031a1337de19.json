@@ -1,0 +1,141 @@
+{
+  "event_id": "027bc68f-6ecb-54db-95ed-031a1337de19",
+  "slug": "2026-12-26-south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+  "original_summary": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
+  "event_date": "2026-12-26",
+  "captured_at": "2026-12-26T04:43:00Z",
+  "published_at": "2026-12-26T04:43:00Z",
+  "updated_at": "2026-12-26T04:43:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · The Japan Times / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_850ccc25ea4a",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+      "publisher_id": "japan-times",
+      "publisher_name": "The Japan Times",
+      "author": null,
+      "source_country": "JP",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:japan-times",
+      "original_title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T04:43:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d81d6dea764c",
+      "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T15:32:40Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_850ccc25ea4a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d81d6dea764c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Corea del Sur",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "The Japan Times",
+      "titular": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
+      "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+      "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

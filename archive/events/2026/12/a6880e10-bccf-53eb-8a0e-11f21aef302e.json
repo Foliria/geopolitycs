@@ -1,0 +1,138 @@
+{
+  "event_id": "a6880e10-bccf-53eb-8a0e-11f21aef302e",
+  "slug": "2026-12-26-finnland-hochstwahrscheinlich-rakete-aus-russland-abgeschossen",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+  "original_summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+  "event_date": "2026-12-26",
+  "captured_at": "2026-12-25T14:07:00Z",
+  "published_at": "2026-12-25T14:07:00Z",
+  "updated_at": "2026-12-25T14:07:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Deutsch / Tagesschau Ausland",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_4fc501c96fa7",
+      "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Deutsch",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-25T14:07:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_143c498cad2d",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-25T14:09:48Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_4fc501c96fa7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_143c498cad2d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Deutsch",
+      "titular": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
+      "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,154 @@
+{
+  "event_id": "2b66cb47-1ca5-518f-bf96-cafdc11a5a7e",
+  "slug": "2026-12-26-ko-reo-seongtanjeol-48sigan-hyujeon-kkeutnajamaja-kiiu-misail-gonggyeok",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ko",
+  "route_to_global": true,
+  "original_headline": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
+  "original_summary": "(서울=연합뉴스) 임화섭 기자 = 러시아와 우크라이나의 48시간 성탄절 휴전이 종료된 지 약 1시간 만에 우크라이나 수도 키이우에 미사일 공격이...",
+  "event_date": "2026-12-26",
+  "captured_at": "2026-12-25T22:53:32Z",
+  "published_at": "2026-12-25T22:53:32Z",
+  "updated_at": "2026-12-25T22:53:32Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Korean / Yonhap World KO",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_160a24821a79",
+      "url": "https://www.bbc.com/korean/articles/c9333d6gl3zeo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Korean",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T03:37:47Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c389ed0385fb",
+      "url": "https://www.yna.co.kr/view/AKR20261226009600009",
+      "publisher_id": "yonhap",
+      "publisher_name": "Yonhap World KO",
+      "author": null,
+      "source_country": "KR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:yonhap",
+      "original_title": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-25T22:53:32Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_160a24821a79",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c389ed0385fb",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Korean",
+      "titular": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+      "url": "https://www.bbc.com/korean/articles/c9333d6gl3zeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "Yonhap World KO",
+      "titular": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
+      "url": "https://www.yna.co.kr/view/AKR20261226009600009"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Korean",
+      "titular": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+      "url": "https://www.bbc.com/korean/articles/c9333d6gl3zeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Yonhap World KO",
+      "titular": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
+      "url": "https://www.yna.co.kr/view/AKR20261226009600009"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

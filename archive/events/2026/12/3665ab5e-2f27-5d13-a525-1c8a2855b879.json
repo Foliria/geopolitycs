@@ -1,0 +1,158 @@
+{
+  "event_id": "3665ab5e-2f27-5d13-a525-1c8a2855b879",
+  "slug": "2026-12-26-un-buque-militar-de-transporte-de-helicopteros-de-eeuu-se-desplaza-cerca",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
+  "original_summary": "Un buque de guerra de Estados Unidos, concretamente una base de transporte de helicópteros, fue avistado el pasado jueves cerca del extremo oriental de la isla de Cuba, donde se encuentra la base militar estadounidense de Guantánamo, según han confirmado fuentes militares norteamericanas.",
+  "event_date": "2026-12-26",
+  "captured_at": "2026-12-26T08:04:57Z",
+  "published_at": "2026-12-26T08:04:57Z",
+  "updated_at": "2026-12-26T08:04:57Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews Español / Europa Press Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_bb92363b5c26",
+      "url": "https://es.euronews.com/2026/12/26/eeuu-aumenta-la-presion-sobre-cuba-situando-un-buque-de-guerra-a-pocos-kilometros",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "EE.UU. aumenta la presión sobre Cuba situando un buque de guerra a pocos kilómetros",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T08:04:57Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3fdcd0c1b360",
+      "url": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:europapress",
+      "original_title": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T15:15:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_bb92363b5c26",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3fdcd0c1b360",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Euronews Español, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews Español",
+      "titular": "EE.UU. aumenta la presión sobre Cuba situando un buque de guerra a pocos kilómetros",
+      "url": "https://es.euronews.com/2026/12/26/eeuu-aumenta-la-presion-sobre-cuba-situando-un-buque-de-guerra-a-pocos-kilometros"
+    },
+    {
+      "medio": "Europa Press Internacional",
+      "titular": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
+      "url": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Euronews Español",
+      "titular": "EE.UU. aumenta la presión sobre Cuba situando un buque de guerra a pocos kilómetros",
+      "url": "https://es.euronews.com/2026/12/26/eeuu-aumenta-la-presion-sobre-cuba-situando-un-buque-de-guerra-a-pocos-kilometros"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Europa Press Internacional",
+      "titular": "Un buque militar de transporte de helicópteros de EEUU se desplaza cerca de Guantánamo",
+      "url": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
