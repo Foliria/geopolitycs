@@ -1,0 +1,160 @@
+{
+  "event_id": "0dc6c3c8-f3ae-5012-9f80-38d1ecf88455",
+  "slug": "2026-12-26-egipto-pidio-al-consejo-de-seguridad-de-la-onu-frenar-la-expansion-regio",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en Sudán",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en Sudán",
+  "original_summary": "La solicitud siguió a una incursión de las Fuerzas de Apoyo Rápido desde territorio etíope contra posiciones gubernamentales en Gedaref, tras la cual las autoridades sudanesas atribuyeron responsabilidad a Adís Abeba",
+  "event_date": "2026-12-26",
+  "captured_at": "2026-12-26T00:17:59Z",
+  "published_at": "2026-12-26T00:17:59Z",
+  "updated_at": "2026-12-26T00:17:59Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Español / Infobae Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_6bd2a990a884",
+      "url": "https://www.dw.com/es/ejército-de-sudán-denuncia-ataque-de-fuerzas-rebeldes-desde-etiopía/a-80297684?maca=spa-rss-sp-all-1122-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Español",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Ejército de Sudán denuncia ataque de fuerzas rebeldes desde Etiopía",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T10:23:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3b1881748bcb",
+      "url": "https://www.infobae.com/america/mundo/2026/12/26/egipto-pidio-al-consejo-de-seguridad-de-la-onu-frenar-la-expansion-regional-de-la-guerra-en-sudan/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en Sudán",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T00:17:59Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_6bd2a990a884",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3b1881748bcb",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Egipto",
+    "Etiopía",
+    "ONU",
+    "Sudán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Español",
+      "titular": "Ejército de Sudán denuncia ataque de fuerzas rebeldes desde Etiopía",
+      "url": "https://www.dw.com/es/ejército-de-sudán-denuncia-ataque-de-fuerzas-rebeldes-desde-etiopía/a-80297684?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en Sudán",
+      "url": "https://www.infobae.com/america/mundo/2026/12/26/egipto-pidio-al-consejo-de-seguridad-de-la-onu-frenar-la-expansion-regional-de-la-guerra-en-sudan/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Español",
+      "titular": "Ejército de Sudán denuncia ataque de fuerzas rebeldes desde Etiopía",
+      "url": "https://www.dw.com/es/ejército-de-sudán-denuncia-ataque-de-fuerzas-rebeldes-desde-etiopía/a-80297684?maca=spa-rss-sp-all-1122-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Infobae Mundo",
+      "titular": "Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en Sudán",
+      "url": "https://www.infobae.com/america/mundo/2026/12/26/egipto-pidio-al-consejo-de-seguridad-de-la-onu-frenar-la-expansion-regional-de-la-guerra-en-sudan/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

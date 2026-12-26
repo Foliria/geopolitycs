@@ -1,0 +1,132 @@
+{
+  "lote": 3,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-26T16:29:09Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 2,
+  "articulos": [
+    {
+      "event_id": "ba020807-65cd-5710-952b-89819e5f143d",
+      "slug": "2026-12-26-ar-mbashr-mqtl-amratyn-jra-sqwt-shzaya-sarwkh-atlqh-alhwthywn-wtm-aatra",
+      "date": "2026-12-26",
+      "original_language": "ar",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "مباشر: مقتل امرأتين جراء سقوط شظايا صاروخ أطلقه الحوثيون وتم اعتراضه في منطقة الرياض",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Al Jazeera Arabic, BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Al Jazeera Arabic",
+          "url": "https://www.aljazeera.net/news/2026/12/26/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d8%af%d9%86%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d9%88%d9%81%d8%a7%d8%a9?traffic_source=rss",
+          "country": "QA",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T11:27:30Z"
+        },
+        {
+          "publisher_name": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/cm200w28pj07o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T16:06:05Z"
+        },
+        {
+          "publisher_name": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D9%86%D9%91%D9%89-%D9%87%D8%AC%D9%88%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D9%81%D9%8A-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%8A%D9%85%D9%86%D9%8A",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T06:26:07Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Al Jazeera Arabic",
+          "titular": "مقتل امرأتين وإصابة 24 جراء سقوط شظايا صاروخ أطلقه الحوثيون على الرياض",
+          "url": "https://www.aljazeera.net/news/2026/12/26/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d8%af%d9%86%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a-%d9%88%d9%81%d8%a7%d8%a9?traffic_source=rss"
+        },
+        {
+          "medio": "BBC Arabic",
+          "titular": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض",
+          "url": "https://www.bbc.com/arabic/articles/cm200w28pj07o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "مباشر: مقتل امرأتين جراء سقوط شظايا صاروخ أطلقه الحوثيون وتم اعتراضه في منطقة الرياض",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A8%D9%86%D9%91%D9%89-%D9%87%D8%AC%D9%88%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D9%81%D9%8A-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%8A%D9%85%D9%86%D9%8A"
+        }
+      ]
+    },
+    {
+      "event_id": "60a3c59e-df16-5b9c-a9f5-22a67bd8b906",
+      "slug": "2026-12-26-ar-awkranya-tjdd-alqsf-alrwsy-bad-antha-hdna-ayd-almylad",
+      "date": "2026-12-26",
+      "original_language": "ar",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "أوكرانيا: تجدد القصف الروسي بعد انتهاء هدنة عيد الميلاد",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/cq3990rljxr2o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T04:39:45Z"
+        },
+        {
+          "publisher_name": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T10:40:15Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Arabic",
+          "titular": "روسيا تشن هجمات على كييف بعد ساعة من انتهاء هدنة عيد الميلاد",
+          "url": "https://www.bbc.com/arabic/articles/cq3990rljxr2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "أوكرانيا: تجدد القصف الروسي بعد انتهاء هدنة عيد الميلاد",
+          "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261226-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "الحرب في أوكرانيا: صواريخ روسية تضرب كييف بعد انتهاء هدنة عيد الميلاد",
+          "url": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261226-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D8%B6%D8%B1%D8%A8-%D9%83%D9%8A%D9%8A%D9%81-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF"
+        }
+      ]
+    }
+  ]
+}
