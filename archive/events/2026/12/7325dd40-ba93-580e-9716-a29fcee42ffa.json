@@ -1,0 +1,191 @@
+{
+  "event_id": "7325dd40-ba93-580e-9716-a29fcee42ffa",
+  "slug": "2026-12-27-nueva-jornada-de-violentos-disturbios-en-tel-aviv-y-netanyahu-alienta-a",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Nueva jornada de violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes a seguir: \"Hasta que caiga el Gobierno\"",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Nueva jornada de violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes a seguir: \"Hasta que caiga el Gobierno\"",
+  "original_summary": "Centenares de partidarios de anterior primer ministro israelí rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-26T20:44:31Z",
+  "published_at": "2026-12-26T20:44:31Z",
+  "updated_at": "2026-12-26T20:44:31Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · EL PAÍS Internacional / 20minutos Internacional / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_de9fef520008",
+      "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T20:44:31Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_378922e0bacd",
+      "url": "https://www.20minutos.es/internacional/nueva-jornada-violentos-disturbios-tel-aviv-netanyahu-alienta-los-manifestantes-seguir-hasta-que-caiga-gobierno_7077974_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "Nueva jornada de violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes a seguir: \"Hasta que caiga el Gobierno\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T21:34:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f00982a18d0f",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/seguidores-de-netanyahu-se-enfrentan-a-la-policia-y-cortan-una-autopista-en-tel-aviv-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Seguidores de Netanyahu se enfrentan a la policía y cortan una autopista en Tel Aviv",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T21:49:54Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_de9fef520008",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_378922e0bacd",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f00982a18d0f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de EL PAÍS Internacional, 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+      "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html"
+    },
+    {
+      "medio": "20minutos Internacional",
+      "titular": "Nueva jornada de violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes a seguir: \"Hasta que caiga el Gobierno\"",
+      "url": "https://www.20minutos.es/internacional/nueva-jornada-violentos-disturbios-tel-aviv-netanyahu-alienta-los-manifestantes-seguir-hasta-que-caiga-gobierno_7077974_0.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Seguidores de Netanyahu se enfrentan a la policía y cortan una autopista en Tel Aviv",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/seguidores-de-netanyahu-se-enfrentan-a-la-policia-y-cortan-una-autopista-en-tel-aviv-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "EL PAÍS Internacional",
+      "titular": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+      "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "20minutos Internacional",
+      "titular": "Nueva jornada de violentos disturbios en Tel Aviv y Netanyahu alienta a los manifestantes a seguir: \"Hasta que caiga el Gobierno\"",
+      "url": "https://www.20minutos.es/internacional/nueva-jornada-violentos-disturbios-tel-aviv-netanyahu-alienta-los-manifestantes-seguir-hasta-que-caiga-gobierno_7077974_0.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

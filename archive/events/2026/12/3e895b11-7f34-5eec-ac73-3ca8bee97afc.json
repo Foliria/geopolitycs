@@ -1,0 +1,153 @@
+{
+  "event_id": "3e895b11-7f34-5eec-ac73-3ca8bee97afc",
+  "slug": "2026-12-27-zh-50ai-0c61d63b",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "zh",
+  "route_to_global": true,
+  "original_headline": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
+  "original_summary": "路透社报道，中国财经媒体《财新》周六（12月26日）援引业内消息称，黑客利用人工智能技术，入侵中国50多家第三方支付机构的结算账户，个别企业账户资金被盗划数百万元人民币。",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-27T09:08:04Z",
+  "published_at": "2026-12-27T09:08:04Z",
+  "updated_at": "2026-12-27T09:08:04Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Chinese / RFI Chinese",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_dfd6a548cec6",
+      "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Chinese",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "AI黑客袭击中国逾50家支付机构",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T09:36:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b528570b19b3",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E4%B8%AD%E5%9B%BD50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E4%B8%9A%E6%8D%9F%E5%A4%B1%E6%95%B0%E7%99%BE%E4%B8%87%E5%85%83",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Chinese",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T09:08:04Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_dfd6a548cec6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b528570b19b3",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Chinese",
+      "titular": "AI黑客袭击中国逾50家支付机构",
+      "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "medio": "RFI Chinese",
+      "titular": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E4%B8%AD%E5%9B%BD50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E4%B8%9A%E6%8D%9F%E5%A4%B1%E6%95%B0%E7%99%BE%E4%B8%87%E5%85%83"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Chinese",
+      "titular": "AI黑客袭击中国逾50家支付机构",
+      "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Chinese",
+      "titular": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E4%B8%AD%E5%9B%BD50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E4%B8%9A%E6%8D%9F%E5%A4%B1%E6%95%B0%E7%99%BE%E4%B8%87%E5%85%83"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

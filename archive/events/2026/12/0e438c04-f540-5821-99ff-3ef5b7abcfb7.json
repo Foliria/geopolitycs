@@ -1,0 +1,159 @@
+{
+  "event_id": "0e438c04-f540-5821-99ff-3ef5b7abcfb7",
+  "slug": "2026-12-27-israele-disarmo-di-hamas-entro-il-15-aprile",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Israele: disarmo di Hamas entro il 15 aprile",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Israele: disarmo di Hamas entro il 15 aprile",
+  "original_summary": "La data è stata stabilita da Eisenkot e Lieberman. In caso contrario, dopo quella data, l’Idf potrebbe tornare all’offensiva",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-25T19:35:27Z",
+  "published_at": "2026-12-25T19:35:27Z",
+  "updated_at": "2026-12-25T19:35:27Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_6610dd4f6680",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T08:42:43Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2b069a170b4e",
+      "url": "https://www.repubblica.it/esteri/2026/12/25/news/israele_disarmo_di_hamas_entro_il_15_aprile-425826106/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Israele: disarmo di Hamas entro il 15 aprile",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-25T19:35:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_6610dd4f6680",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2b069a170b4e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Arabia Saudita",
+    "Gaza",
+    "Israel",
+    "Líbano",
+    "Palestina",
+    "Yemen"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_ef419d7a-72cb-4c9a-a18a-c61aae5562c9.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_f02aeab0-b933-4150-bccd-cca6abccb6fd.html"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Israele: disarmo di Hamas entro il 15 aprile",
+      "url": "https://www.repubblica.it/esteri/2026/12/25/news/israele_disarmo_di_hamas_entro_il_15_aprile-425826106/?rss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

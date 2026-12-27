@@ -1,0 +1,140 @@
+{
+  "event_id": "494b614c-4ed6-50da-9cf9-4df164748d11",
+  "slug": "2026-12-27-un-ataque-de-boko-haram-en-el-lago-chad-mata-a-56-soldados-chadianos-y-d",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+  "original_summary": "Más de 200 combatientes de Boko Haram murieron en el enfrentamiento, entre ellos cuatro altos mandos, y decenas resultaron heridos.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-26T08:20:45Z",
+  "published_at": "2026-12-26T08:20:45Z",
+  "updated_at": "2026-12-26T08:20:45Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews Español / El Mundo Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_0c0463d54784",
+      "url": "https://es.euronews.com/2026/12/26/un-ataque-de-boko-haram-en-el-lago-chad-mata-a-56-soldados-chadianos-y-deja-145-heridos",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T16:27:22Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1dfdc241a1a1",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f78dbe85ecedd0c8b456d.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "Un ataque de Boko Haram en Chad mata a 56 soldados y hiere a 145",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T08:20:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_0c0463d54784",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1dfdc241a1a1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Chad"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Euronews Español, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews Español",
+      "titular": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+      "url": "https://es.euronews.com/2026/12/26/un-ataque-de-boko-haram-en-el-lago-chad-mata-a-56-soldados-chadianos-y-deja-145-heridos"
+    },
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "Un ataque de Boko Haram en Chad mata a 56 soldados y hiere a 145",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f78dbe85ecedd0c8b456d.html"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,160 @@
+{
+  "event_id": "dc691b20-e7fc-5341-b780-15078484be63",
+  "slug": "2026-12-27-zelensky-acuso-a-putin-de-sabotear-la-diplomacia-con-un-nuevo-ataque-mas",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al terminar la tregua navideña",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al terminar la tregua navideña",
+  "original_summary": "El presidente ucraniano denunció que Rusia lanzó misiles y drones contra infraestructura energética e hídrica menos de una hora después del fin del cese del fuego, dejando 3.000 edificios sin calefacción",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-26T06:45:51Z",
+  "published_at": "2026-12-26T06:45:51Z",
+  "updated_at": "2026-12-26T06:45:51Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Diplomacia y estrategia"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · La Vanguardia Internacional / Infobae Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_9866a8140353",
+      "url": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T06:45:51Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b8c7871c57a9",
+      "url": "https://www.infobae.com/america/mundo/2026/12/26/zelensky-acuso-a-putin-de-sabotear-la-diplomacia-con-un-nuevo-ataque-masivo-sobre-kiev-al-terminar-la-tregua-navidena/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al terminar la tregua navideña",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T14:08:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_9866a8140353",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b8c7871c57a9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "La Vanguardia Internacional",
+      "titular": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
+      "url": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html"
+    },
+    {
+      "medio": "Infobae Mundo",
+      "titular": "Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al terminar la tregua navideña",
+      "url": "https://www.infobae.com/america/mundo/2026/12/26/zelensky-acuso-a-putin-de-sabotear-la-diplomacia-con-un-nuevo-ataque-masivo-sobre-kiev-al-terminar-la-tregua-navidena/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "La Vanguardia Internacional",
+      "titular": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
+      "url": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Infobae Mundo",
+      "titular": "Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al terminar la tregua navideña",
+      "url": "https://www.infobae.com/america/mundo/2026/12/26/zelensky-acuso-a-putin-de-sabotear-la-diplomacia-con-un-nuevo-ataque-masivo-sobre-kiev-al-terminar-la-tregua-navidena/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,153 @@
+{
+  "event_id": "8b65ee30-ab35-5773-b41b-31971c443ae2",
+  "slug": "2026-12-27-israel-la-manifestacion-contra-el-gobierno-en-tel-aviv-degenera-en-viole",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Israel: la manifestación contra el Gobierno en Tel Aviv degenera en violentos enfrentamientos",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Israel: la manifestación contra el Gobierno en Tel Aviv degenera en violentos enfrentamientos",
+  "original_summary": "Miles de personas se manifestaron para protestar contra el nuevo Gobierno la tarde del sábado 26 de diciembre. Tel Aviv fue escenario de violentos enfrentamientos entre las fuerzas del orden y los manifestantes: 31 policías resultaron heridos y unas 100 personas fueron detenidas, todo ello en un contexto de consignas racistas.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-27T13:26:18Z",
+  "published_at": "2026-12-27T13:26:18Z",
+  "updated_at": "2026-12-27T13:26:18Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · RFI Español / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_aa461bf17939",
+      "url": "https://www.rfi.fr/es/oriente-medio/20261227-israel-la-manifestaci%C3%B3n-contra-el-gobierno-en-tel-aviv-degenera-en-violentos-enfrentamientos",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Israel: la manifestación contra el Gobierno en Tel Aviv degenera en violentos enfrentamientos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T13:34:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_6dc40ba1bd40",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/israel-disturbios-tras-protesta-en-tel-aviv-contra-el-gobierno-dejan-100-detenidos-y-31-policias-heridos-gadi-eisenkot-benjamin-netanyahu-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Israel: disturbios tras protesta en Tel Aviv contra el gobierno dejan 100 detenidos y 31 policías heridos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T13:26:18Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_aa461bf17939",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_6dc40ba1bd40",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de RFI Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "RFI Español",
+      "titular": "Israel: la manifestación contra el Gobierno en Tel Aviv degenera en violentos enfrentamientos",
+      "url": "https://www.rfi.fr/es/oriente-medio/20261227-israel-la-manifestaci%C3%B3n-contra-el-gobierno-en-tel-aviv-degenera-en-violentos-enfrentamientos"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Israel: disturbios tras protesta en Tel Aviv contra el gobierno dejan 100 detenidos y 31 policías heridos",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/israel-disturbios-tras-protesta-en-tel-aviv-contra-el-gobierno-dejan-100-detenidos-y-31-policias-heridos-gadi-eisenkot-benjamin-netanyahu-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "RFI Español",
+      "titular": "Israel: la manifestación contra el Gobierno en Tel Aviv degenera en violentos enfrentamientos",
+      "url": "https://www.rfi.fr/es/oriente-medio/20261227-israel-la-manifestaci%C3%B3n-contra-el-gobierno-en-tel-aviv-degenera-en-violentos-enfrentamientos"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Israel: disturbios tras protesta en Tel Aviv contra el gobierno dejan 100 detenidos y 31 policías heridos",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/israel-disturbios-tras-protesta-en-tel-aviv-contra-el-gobierno-dejan-100-detenidos-y-31-policias-heridos-gadi-eisenkot-benjamin-netanyahu-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
