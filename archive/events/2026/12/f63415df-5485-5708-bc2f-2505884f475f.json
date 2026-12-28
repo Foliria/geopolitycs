@@ -3,9 +3,9 @@
   "slug": "2026-12-28-singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Singapur imputa penalmente a Megaspeed por presuntas transferencias ilegales de chips de IA de Nvidia",
+  "event_summary": "La fiscalía de Singapur presentó cargos penales el 28 de diciembre contra Megaspeed por presunta conspiración para transferir ilegalmente semiconductores de inteligencia artificial de Nvidia, convirtiéndose en el primer país en procesar el caso.",
+  "informative_summary": "La fiscalía de Singapur presentó cargos penales el 28 de diciembre contra Megaspeed por presunta conspiración para transferir ilegalmente semiconductores de inteligencia artificial de Nvidia, convirtiéndose en el primer país en procesar el caso.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T03:37:58Z",
   "published_at": "2026-12-28T03:37:58Z",
-  "updated_at": "2026-12-28T03:37:58Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -227,13 +227,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_f63415df-548",
+      "event_id": "f63415df-5485-5708-bc2f-2505884f475f",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, CNN World, BBC World, NPR World, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Fiscales de Singapur presentaron el 28 de diciembre cargos penales contra la empresa Megaspeed por presunta conspiración para realizar transferencias ilegales de chips de inteligencia artificial de Nvidia, según informaron Associated Press, CNN, BBC World, NPR, The Japan Times y The Hindu International.",
+    "La cobertura de seis cabeceras radicadas en Estados Unidos, Reino Unido, Japón e India coincide en la relevancia judicial del expediente: Associated Press, NPR y CNN destacan la imputación penal por conspiración para el desvío ilícito de chips de Nvidia, The Japan Times y The Hindu confirman la acusación fiscal en Singapur, y BBC World subraya que el país asiático se convierte en el primero en imputar formalmente a Megaspeed dentro del escándalo de semiconductores.",
+    "La actuación judicial de Singapur marca un precedente relevante en la aplicación extraterritorial de controles sobre tecnologías críticas y refuerza la presión sobre los centros logísticos y financieros de Asia para impedir la triangulación de chips avanzados. Resta observar el desarrollo del proceso penal y si otros países abren investigaciones paralelas sobre redes de intermediación tecnológica."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

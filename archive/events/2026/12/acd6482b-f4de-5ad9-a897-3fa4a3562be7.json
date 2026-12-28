@@ -3,9 +3,9 @@
   "slug": "2026-12-28-la-ex-primera-ministra-de-bangladesh-sheikh-hasina-desafia-la-condena-a",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La ex primera ministra de Bangladesh Sheikh Hasina desafía la condena a muerte y prepara su regreso al país tras el exilio en India",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La fiscalía de Bangladés advierte que ejecutará a Sheikh Hasina si regresa desde su exilio en India",
+  "event_summary": "Mientras la ex primera ministra Sheikh Hasina desafía su condena a muerte y prepara el retorno desde India, la fiscalía bangladesí advirtió el 28 de diciembre que aplicará la pena capital si pisa el país, según Infobae y La Vanguardia.",
+  "informative_summary": "Mientras la ex primera ministra Sheikh Hasina desafía su condena a muerte y prepara el retorno desde India, la fiscalía bangladesí advirtió el 28 de diciembre que aplicará la pena capital si pisa el país, según Infobae y La Vanguardia.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La ex primera ministra de Bangladesh Sheikh Hasina desafía la condena a muerte y prepara su regreso al país tras el exilio en India",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T04:57:11Z",
   "published_at": "2026-12-28T04:57:11Z",
-  "updated_at": "2026-12-28T04:57:11Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -139,13 +139,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_acd6482b-f4d",
+      "event_id": "acd6482b-f4de-5ad9-a897-3fa4a3562be7",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae América, La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La fiscalía de Bangladés advirtió el 28 de diciembre que ejecutará a la ex primera ministra Sheikh Hasina si regresa al país, en respuesta a los preparativos de la exmandataria para desafiar la condena a muerte desde su exilio en India, según informaron Infobae y La Vanguardia Internacional.",
+    "Infobae, desde Argentina, pone el foco en el desafío político de Hasina al planear su retorno desde territorio indio pese a la sentencia capital vigente, mientras La Vanguardia, desde España, destaca la advertencia directa de la fiscalía bangladesí confirmando su intención de ejecutar la condena si concreta el ingreso.",
+    "El pulso judicial y político en torno al eventual regreso de Hasina pone bajo fuerte presión las relaciones bilaterales entre Daca y Nueva Delhi, dado que la exdirigente permanece en India y su figura sigue polarizando a la sociedad bangladesí. Resta observar si el intento de retorno deriva en incidentes fronterizos o nuevas fricciones diplomáticas en Asia del Sur."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-28-saicic-gewinnt-laut-teilergebnis-serbiens-prasidentenwahl",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Datos preliminares otorgan a Radomir Saičić una clara victoria en las elecciones presidenciales de Serbia",
+  "event_summary": "Los primeros resultados parciales difundidos el 27 de diciembre confirman el triunfo holgado de Radomir Saičić en los comicios presidenciales serbios, según Tagesschau Ausland y SRF International.",
+  "informative_summary": "Los primeros resultados parciales difundidos el 27 de diciembre confirman el triunfo holgado de Radomir Saičić en los comicios presidenciales serbios, según Tagesschau Ausland y SRF International.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-27T22:09:59Z",
   "published_at": "2026-12-27T22:09:59Z",
-  "updated_at": "2026-12-27T22:09:59Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
   "regions": [
-    "global"
+    "europa-eurasia"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -107,13 +107,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_a3d79eb1-59d",
+      "event_id": "a3d79eb1-59de-5e76-a620-3f6a404a6391",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Radomir Saičić se impuso con claridad en las elecciones presidenciales de Serbia de acuerdo con los resultados preliminares difundidos el 27 de diciembre, según informaron la cadena pública alemana Tagesschau Ausland y la emisora suiza SRF International.",
+    "Tagesschau Ausland informa sobre la victoria de Saičić a partir de los resultados parciales del recuento, mientras SRF International subraya que los datos provisionales apuntan a un triunfo amplio en la votación serbia. Ambas cabeceras en lengua alemana reflejan el seguimiento inmediato desde Europa Central al relevo político en Belgrado.",
+    "El giro político en Serbia repercute directamente en la agenda de ampliación de la Unión Europea en los Balcanes Occidentales y en los equilibrios diplomáticos del sudeste europeo. Queda por ver cómo se consolidará la certificación definitiva del escrutinio y qué prioridades exteriores fijará el nuevo jefe de Estado."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

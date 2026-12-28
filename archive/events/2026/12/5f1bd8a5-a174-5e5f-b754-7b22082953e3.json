@@ -3,9 +3,9 @@
   "slug": "2026-12-28-angriffe-der-usa-was-trump-von-kuba-verlangt",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Angriffe der USA: Was Trump von Kuba verlangt",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Qué exige Donald Trump a Cuba tras el ataque militar y quiénes son los actores clave de la crisis",
+  "event_summary": "Tras los bombardeos estadounidenses contra Cuba del 28 de diciembre, Tagesschau Ausland y SRF International analizan las exigencias políticas de Donald Trump hacia La Habana y el papel de los principales actores implicados en el conflicto.",
+  "informative_summary": "Tras los bombardeos estadounidenses contra Cuba del 28 de diciembre, Tagesschau Ausland y SRF International analizan las exigencias políticas de Donald Trump hacia La Habana y el papel de los principales actores implicados en el conflicto.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Angriffe der USA: Was Trump von Kuba verlangt",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T11:53:56Z",
   "published_at": "2026-12-28T11:53:56Z",
-  "updated_at": "2026-12-28T11:53:56Z",
+  "updated_at": "2026-12-28T17:10:24Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "oriente-medio",
-  "region_label": "Oriente Medio",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
   "regions": [
-    "oriente-medio"
+    "america-latina"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-03_5f1bd8a5-a17",
+      "event_id": "5f1bd8a5-a174-5e5f-b754-7b22082953e3",
+      "date_utc": "2026-12-28T17:10:24Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Los ataques militares lanzados por Estados Unidos contra Cuba el 28 de diciembre abrieron interrogantes inmediatos sobre las exigencias concretas del presidente Donald Trump hacia La Habana y el alineamiento de los actores políticos y militares involucrados, según analizaron Tagesschau Ausland y la cadena suiza SRF International.",
+    "Tagesschau Ausland, desde Alemania, centra su cobertura en las demandas de Trump frente a Cuba e incluye la evaluación del experto en seguridad Lange sobre los planes de la Casa Blanca, mientras SRF International, desde Suiza, mapea a los actores decisivos en la escalada entre Washington y La Habana.",
+    "La definición de las exigencias estadounidenses —y si apuntan a concesiones de seguridad limitadas o a un cambio de régimen en La Habana— determinará la duración y profundidad de la crisis en el Caribe. Queda por observar cómo responden los países vecinos de América Latina y las potencias con intereses diplomáticos en la isla frente a las condiciones que plantee Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

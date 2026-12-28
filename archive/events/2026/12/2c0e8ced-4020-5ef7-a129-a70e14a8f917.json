@@ -3,9 +3,9 @@
   "slug": "2026-12-28-ar-aljysh-allbnany-yazw-anfjarat-dahya-byrwt-aljnwbya-ila-hryq-bahd-ala",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El ejército libanés atribuye las explosiones en el sur de Beirut a un incendio sin esclarecer todavía su origen",
+  "event_summary": "Las Fuerzas Armadas del Líbano informaron el 28 de diciembre que las explosiones registradas en los suburbios del sur de Beirut se debieron a un incendio en un edificio, sin precisar aún sus causas, según BBC Arabic y France 24 Arabic.",
+  "informative_summary": "Las Fuerzas Armadas del Líbano informaron el 28 de diciembre que las explosiones registradas en los suburbios del sur de Beirut se debieron a un incendio en un edificio, sin precisar aún sus causas, según BBC Arabic y France 24 Arabic.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T13:53:37Z",
   "published_at": "2026-12-28T13:53:37Z",
-  "updated_at": "2026-12-28T13:53:37Z",
+  "updated_at": "2026-12-28T17:10:24Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-03_2c0e8ced-402",
+      "event_id": "2c0e8ced-4020-5ef7-a129-a70e14a8f917",
+      "date_utc": "2026-12-28T17:10:24Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-03) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El ejército del Líbano atribuyó el 28 de diciembre las explosiones ocurridas en los suburbios del sur de Beirut a un incendio declarado en un edificio, aunque no aclaró las causas del siniestro, según informaron BBC Arabic y France 24 Arabic. El episodio generó alarma inmediata en una zona clave de la capital libanesa en medio de fuertes tensiones militares con Israel.",
+    "BBC Arabic, desde Reino Unido, resume el comunicado militar libanés vinculando las detonaciones en el suburbio meridional con un incendio, mientras France 24 Arabic, desde Francia, precisa que el fuego se produjo en un edificio y subraya que las fuerzas armadas no explicaron todavía qué lo originó. Ambas cabeceras en árabe coinciden en el carácter preliminar de la versión oficial.",
+    "Cualquier explosión en los suburbios meridionales de Beirut —zona de fuerte presencia de Hezbolá y alta sensibilidad estratégica— despierta temores inmediatos de ataques israelíes o incidentes ligados a depósitos de material bélico, especialmente tras los bombardeos recientes en el valle de la Becá. Queda pendiente si las autoridades libanesas presentan resultados técnicos de la investigación que despejen dudas sobre el origen del fuego."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

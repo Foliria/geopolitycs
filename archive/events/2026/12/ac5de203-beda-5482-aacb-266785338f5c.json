@@ -2,7 +2,7 @@
   "event_id": "ac5de203-beda-5482-aacb-266785338f5c",
   "slug": "2026-12-28-trump-says-us-strike-on-cuba-targeted-large-accumulation-of-weapons",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T10:27:35Z",
   "published_at": "2026-12-28T10:27:35Z",
-  "updated_at": "2026-12-28T10:27:35Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -138,7 +138,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_ac5de203-bed",
+      "event_id": "ac5de203-beda-5482-aacb-266785338f5c",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado en el mismo idioma (inglés) del ataque militar estadounidense a Cuba con las mismas fuentes (New York Times y France 24) ya cubierto con mayor amplitud en 2026-12-28-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de New York Times World, New York Times Americas, France 24 English se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

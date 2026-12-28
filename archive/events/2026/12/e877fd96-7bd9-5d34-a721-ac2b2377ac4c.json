@@ -3,9 +3,9 @@
   "slug": "2026-12-28-saicic-el-profesor-de-quimica-apoyado-por-los-estudiantes-que-gano-la-pr",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Radomir Saičić, el profesor de Química apoyado por los estudiantes, gana la presidencia de Serbia y cierra 14 años de era Vučić",
+  "event_summary": "El académico respaldado por el movimiento estudiantil se impuso en las presidenciales serbias según datos preliminares, poniendo fin a 14 años de predominio político de Aleksandar Vučić, según El Espectador y El Mundo.",
+  "informative_summary": "El académico respaldado por el movimiento estudiantil se impuso en las presidenciales serbias según datos preliminares, poniendo fin a 14 años de predominio político de Aleksandar Vučić, según El Espectador y El Mundo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-27T20:18:52Z",
   "published_at": "2026-12-27T20:18:52Z",
-  "updated_at": "2026-12-27T20:18:52Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_e877fd96-7bd",
+      "event_id": "e877fd96-7bd9-5d34-a721-ac2b2377ac4c",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Espectador Mundo, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Radomir Saičić, profesor de Química respaldado por el movimiento estudiantil, ganó las elecciones presidenciales de Serbia según los datos preliminares difundidos entre el 27 y el 28 de diciembre, cerrando catorce años de hegemonía política de Aleksandar Vučić, informaron El Espectador y El Mundo Internacional.",
+    "El Espectador, desde Colombia, resalta el perfil académico de Saičić y el respaldo del movimiento estudiantil que lo impulsó hasta la presidencia, mientras El Mundo, desde España, subraya la dimensión histórica del relevo al señalar que el resultado entierra catorce años de dominio político de Vučić.",
+    "El cambio de ciclo en Belgrado tiene repercusiones relevantes para la política de vecindad de la Unión Europea, el diálogo en los Balcanes y la presencia diplomática de Rusia en la región. Queda por observar cómo articulará el nuevo presidente la relación entre las demandas democráticas internas y los compromisos internacionales de Serbia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

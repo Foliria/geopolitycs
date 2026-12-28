@@ -3,9 +3,9 @@
   "slug": "2026-12-28-israele-proteste-contro-il-governo-eisenkot-convocate-da-netanyahu-decin",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israele, proteste contro il governo Eisenkot convocate da Netanyahu: decine di agenti feriti e di arresti",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Tres semanas de protestas contra el Gobierno de Eisenkot en Israel acumulan 255 detenidos y decenas de policías heridos",
+  "event_summary": "Las manifestaciones convocadas por Benjamín Netanyahu contra el Ejecutivo de Gadi Eisenkot han dejado 255 detenidos en tres semanas y decenas de agentes heridos, según informaron ANSA Mondo y Euronews Italiano.",
+  "informative_summary": "Las manifestaciones convocadas por Benjamín Netanyahu contra el Ejecutivo de Gadi Eisenkot han dejado 255 detenidos en tres semanas y decenas de agentes heridos, según informaron ANSA Mondo y Euronews Italiano.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Israele, proteste contro il governo Eisenkot convocate da Netanyahu: decine di agenti feriti e di arresti",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-27T10:13:20Z",
   "published_at": "2026-12-27T10:13:20Z",
-  "updated_at": "2026-12-27T10:13:20Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_c1d8e1df-0dd",
+      "event_id": "c1d8e1df-0dd3-5195-8919-138760b8312b",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las protestas convocadas por el ex primer ministro Benjamín Netanyahu contra el Gobierno de Gadi Eisenkot acumulan 255 detenidos en tres semanas, además de decenas de policías heridos y nuevos arrestos en los últimos disturbios, según informaron entre el 27 y el 28 de diciembre ANSA Mondo y Euronews Italiano.",
+    "ANSA Mondo, desde Italia, ofrece el balance acumulado de 255 personas detenidas a lo largo de tres semanas de movilizaciones contra el gabinete de Eisenkot, mientras Euronews Italiano, desde Francia, subraya la convocatoria de Netanyahu y las decenas de agentes lesionados y manifestantes arrestados.",
+    "La persistencia de las movilizaciones opositoras somete a fuerte desgaste institucional al Ejecutivo israelí en un momento de frentes militares abiertos en Líbano y plazos delicados respecto a Gaza. Permanece abierto cómo influirá esta inestabilidad interna en la capacidad de decisión estratégica del Gobierno de Jerusalén y en su coordinación con Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

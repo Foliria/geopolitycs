@@ -3,9 +3,9 @@
   "slug": "2026-12-28-finlande-poutine-admet-une-defaillance-technique-apres-quun-missile-russ",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Finlande : Poutine admet une \"défaillance technique\" après qu'un missile russe a été abattu",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La presidencia de Finlandia asegura que Putin reconoció una «falla técnica» tras el derribo del misil ruso",
+  "event_summary": "Helsinki afirmó el 28 de diciembre que Vladímir Putin admitió un fallo técnico en el incidente del misil ruso abatido en espacio aéreo finlandés, según informaron France 24 Français y Le Monde International.",
+  "informative_summary": "Helsinki afirmó el 28 de diciembre que Vladímir Putin admitió un fallo técnico en el incidente del misil ruso abatido en espacio aéreo finlandés, según informaron France 24 Français y Le Monde International.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Finlande : Poutine admet une \"défaillance technique\" après qu'un missile russe a été abattu",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T16:21:01Z",
   "published_at": "2026-12-28T16:21:01Z",
-  "updated_at": "2026-12-28T16:21:01Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_726a0ca3-ec0",
+      "event_id": "726a0ca3-ec05-57c0-bcca-9efec503afa5",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Vladímir Putin reconoció una «falla técnica» detrás de la incursión del misil ruso abatido en Finlandia, según afirmó la presidencia finlandesa el 28 de diciembre, de acuerdo con France 24 Français y Le Monde International. La gestión busca rebajar la fricción generada tras las condenas de la Unión Europea y la OTAN.",
+    "Le Monde International precisa de forma expresa que la atribución sobre el reconocimiento de Putin proviene de la presidencia de Finlandia, mientras France 24 Français resume la admisión del fallo técnico tras el derribo del proyectil. Dado que ambas cabeceras son francesas, la cobertura coincide desde París y queda sujeta a una eventual confirmación pública del Kremlin.",
+    "Aunque la explicación técnica apunta a desactivar una confrontación inmediata entre Moscú y Helsinki, el episodio subraya la vulnerabilidad de los países limítrofes de la OTAN frente a los bombardeos rusos de largo alcance. Queda pendiente saber si Finlandia y sus socios europeos refuerzan protocolos de alerta aérea en la frontera oriental."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-28-iran-claims-us-defeat-on-iran-behind-attack-on-cuba",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Iran claims 'US defeat on Iran' behind attack on Cuba",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Irán atribuye el ataque de Estados Unidos a Cuba a una «derrota estadounidense» en el frente iraní mientras Trump habla de «liberar» la isla",
+  "event_summary": "Teherán vinculó el bombardeo estadounidense en Cuba con presuntos reveses de Washington respecto a Irán, mientras Donald Trump afirmó tener la oportunidad de «liberar Cuba» y Díaz-Canel prometió defender la isla, según Middle East Eye, MercoPress y AFP.",
+  "informative_summary": "Teherán vinculó el bombardeo estadounidense en Cuba con presuntos reveses de Washington respecto a Irán, mientras Donald Trump afirmó tener la oportunidad de «liberar Cuba» y Díaz-Canel prometió defender la isla, según Middle East Eye, MercoPress y AFP.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Iran claims 'US defeat on Iran' behind attack on Cuba",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-27T13:24:50Z",
   "published_at": "2026-12-27T13:24:50Z",
-  "updated_at": "2026-12-27T13:24:50Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -145,13 +145,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_f77b62c1-758",
+      "event_id": "f77b62c1-758a-55ed-a32b-23d7e7577c30",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, MercoPress, Middle East Eye se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Irán afirmó el 28 de diciembre que el ataque militar estadounidense contra Cuba responde a una presunta «derrota» de Estados Unidos frente a Teherán, mientras el presidente Donald Trump sostuvo que Washington tiene la «oportunidad de liberar Cuba» y el mandatario cubano Miguel Díaz-Canel reiteró que defenderá la isla, según informaron Middle East Eye, MercoPress y AFP Internacional.",
+    "Los tres medios —con sedes en Reino Unido, Uruguay y Francia— reflejan la dimensión interregional de la crisis: Middle East Eye recoge la lectura geopolítica emitida desde Irán; MercoPress contrasta la declaración de Trump sobre «liberar Cuba» con la promesa defensiva de Díaz-Canel; y AFP Internacional analiza las motivaciones estratégicas de la política de la Casa Blanca hacia la isla.",
+    "El pronunciamiento de Teherán evidencia cómo las crisis en Oriente Medio y el Caribe se entrelazan en la narrativa estratégica de rivales de Estados Unidos, que buscan aprovechar el desgaste diplomático de Washington en múltiples teatros. Resta observar si la reacción iraní se traduce en pronunciamientos coordinados en Naciones Unidas o gestos de solidaridad política hacia La Habana."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

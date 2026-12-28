@@ -3,9 +3,9 @@
   "slug": "2026-12-28-trump-nennt-angriff-auf-kuba-vollen-erfolg",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump califica de «éxito total» el ataque militar de Estados Unidos en Cuba mientras persisten dudas sobre sus objetivos",
+  "event_summary": "Donald Trump anunció el 28 de diciembre el bombardeo estadounidense contra blancos en Cuba y lo describió como un «éxito total», aunque medios germanoparlantes señalan la incertidumbre sobre los fines estratégicos de Washington.",
+  "informative_summary": "Donald Trump anunció el 28 de diciembre el bombardeo estadounidense contra blancos en Cuba y lo describió como un «éxito total», aunque medios germanoparlantes señalan la incertidumbre sobre los fines estratégicos de Washington.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T08:00:00Z",
   "published_at": "2026-12-28T08:00:00Z",
-  "updated_at": "2026-12-28T08:00:00Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
   "regions": [
-    "global"
+    "america-latina"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -136,13 +136,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_6fc25fa2-c11",
+      "event_id": "6fc25fa2-c11c-5993-9add-e58d1c9814a5",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente estadounidense, Donald Trump, anunció el 28 de diciembre un ataque militar de Estados Unidos contra objetivos en Cuba y calificó la operación de «éxito total», según informaron DW Deutsch, Tagesschau Ausland y la cadena suiza SRF International.",
+    "DW Deutsch y Tagesschau Ausland —dos cadenas públicas alemanas— recogen el anuncio oficial de la Casa Blanca y la valoración triunfalista de Trump, mientras SRF International, desde Suiza, añade un enfoque más escéptico al advertir que por ahora solo cabe especular sobre los verdaderos objetivos políticos y militares perseguidos por el mandatario estadounidense.",
+    "El contraste entre la retórica oficial de éxito inmediato y la incertidumbre sobre la estrategia de fondo refleja la preocupación europea ante una escalada militar unilateral en el Caribe. Queda por ver si Washington presenta pruebas verificables de los objetivos destruidos o anuncia pasos adicionales de presión sobre el Gobierno cubano."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

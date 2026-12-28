@@ -3,9 +3,9 @@
   "slug": "2026-12-28-usa-cina-stretta-sui-chip-dal-1-gennaio-trump-non-firma-la-legge-ma-non",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Usa-Cina, stretta sui chip dal 1° gennaio: Trump non firma la legge ma non pone il veto",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Endurecimiento de controles a chips hacia China entra en vigor el 1 de enero: Trump no firma la ley pero evita vetarla",
+  "event_summary": "Donald Trump decidió no estampar su firma en la ley que endurece las restricciones a los semiconductores por dañar la relación con China, pero optó por no vetarla, permitiendo su entrada en vigor el 1 de enero, según ANSA y Euronews Italiano.",
+  "informative_summary": "Donald Trump decidió no estampar su firma en la ley que endurece las restricciones a los semiconductores por dañar la relación con China, pero optó por no vetarla, permitiendo su entrada en vigor el 1 de enero, según ANSA y Euronews Italiano.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Usa-Cina, stretta sui chip dal 1° gennaio: Trump non firma la legge ma non pone il veto",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-27T21:48:25Z",
   "published_at": "2026-12-27T21:48:25Z",
-  "updated_at": "2026-12-27T21:48:25Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_6aefaa35-82d",
+      "event_id": "6aefaa35-82d9-5f5b-be03-ce66ce515ad3",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las nuevas restricciones de Estados Unidos a la exportación de semiconductores hacia China entrarán en vigor el 1 de enero después de que el presidente Donald Trump anunciara que no firmará la ley por considerar que perjudica la relación bilateral, aunque tampoco ejercerá el veto, según informaron entre el 27 y el 28 de diciembre ANSA Mondo y Euronews Italiano.",
+    "ANSA Mondo recoge la declaración directa de Trump rechazando firmar la norma al señalar que daña los vínculos con Pekín, mientras Euronews Italiano precisa el desenlace institucional de esa maniobra: sin veto presidencial, el endurecimiento sobre los chips cobrará vigencia el 1 de enero. Ambas cabeceras europeas en italiano coinciden en el alcance político de la decisión.",
+    "La entrada en vigor automática de los controles tensiona la tregua comercial recién prorrogada entre Washington y Pekín y añade incertidumbre regulatoria a las cadenas globales de semiconductores e inteligencia artificial. Queda por observar si China activa represalias sobre tierras raras o medidas comerciales al hacerse efectivas las nuevas restricciones."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

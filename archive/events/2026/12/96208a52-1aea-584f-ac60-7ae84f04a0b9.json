@@ -2,7 +2,7 @@
   "event_id": "96208a52-1aea-584f-ac60-7ae84f04a0b9",
   "slug": "2026-12-28-cameroun-21-morts-et-plusieurs-blesses-dans-une-bousculade-lors-dun-conc",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T11:00:53Z",
   "published_at": "2026-12-28T11:00:53Z",
-  "updated_at": "2026-12-28T11:00:53Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "africa",
@@ -109,7 +109,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_96208a52-1ae",
+      "event_id": "96208a52-1aea-584f-ac60-7ae84f04a0b9",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Estampida mortal en un concierto musical en Camerún y arresto de organizadores, suceso de seguridad de espectáculos sin vínculo demostrable con relaciones internacionales ni geopolítica.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de France 24 Français, BBC Afrique se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

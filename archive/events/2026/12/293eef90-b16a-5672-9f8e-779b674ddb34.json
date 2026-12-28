@@ -3,9 +3,9 @@
   "slug": "2026-12-28-ru-udar-ssha-po-kube-chego-dobivaetsya-tramp-i-padet-li-kubinskiy-rezhi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Удар США по Кубе. Чего добивается Трамп и падет ли кубинский режим? Главное",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cuba rompe relaciones diplomáticas con Estados Unidos tras el ataque militar ordenado por Trump",
+  "event_summary": "La Habana anunció el 28 de diciembre la ruptura de relaciones diplomáticas con Washington tras los bombardeos estadounidenses en la isla, mientras Meduza y DW Russian analizan los objetivos de Trump y el futuro del régimen cubano.",
+  "informative_summary": "La Habana anunció el 28 de diciembre la ruptura de relaciones diplomáticas con Washington tras los bombardeos estadounidenses en la isla, mientras Meduza y DW Russian analizan los objetivos de Trump y el futuro del régimen cubano.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Удар США по Кубе. Чего добивается Трамп и падет ли кубинский режим? Главное",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T11:20:57Z",
   "published_at": "2026-12-28T11:20:57Z",
-  "updated_at": "2026-12-28T11:20:57Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_293eef90-b16",
+      "event_id": "293eef90-b16a-5672-9f8e-779b674ddb34",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Cuba rompió relaciones diplomáticas con Estados Unidos el 28 de diciembre en respuesta al ataque militar lanzado por Washington sobre territorio cubano, según informaron Meduza Russian y DW Russian. La decisión congela los vínculos formales entre ambos países y marca el punto más grave de tensión bilateral en décadas.",
+    "DW Russian, desde Alemania, informa de manera directa sobre la ruptura diplomática decidida por La Habana, mientras Meduza Russian, desde Letonia, confirma el corte de relaciones y acompaña la noticia con un análisis sobre las metas políticas perseguidas por Donald Trump y la incertidumbre acerca de la supervivencia del régimen cubano.",
+    "La ruptura diplomática elimina los canales institucionales mínimos para gestionar incidentes militares, migración y comercio bilateral entre Washington y La Habana, elevando el riesgo de errores de cálculo en el Caribe. Resta observar qué países o bloques regionales asumen funciones de intermediación diplomática y consular en esta nueva fase."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

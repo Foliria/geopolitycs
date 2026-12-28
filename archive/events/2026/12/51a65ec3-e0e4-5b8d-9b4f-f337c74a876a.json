@@ -3,9 +3,9 @@
   "slug": "2026-12-28-en-imagenes-muerte-y-devastacion-por-las-lluvias-en-esmeraldas-norte-de",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "En imágenes: muerte y devastación por las lluvias en Esmeraldas, norte de Ecuador",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un deslizamiento por El Niño provoca un derrame de petróleo de la mayor refinería de Ecuador entre lluvias mortales en Esmeraldas",
+  "event_summary": "Las intensas lluvias asociadas a El Niño dejaron víctimas y devastación en Esmeraldas, en el norte de Ecuador, donde un deslizamiento causó un derrame petrolero desde la mayor refinería del país, según Infobae y France 24.",
+  "informative_summary": "Las intensas lluvias asociadas a El Niño dejaron víctimas y devastación en Esmeraldas, en el norte de Ecuador, donde un deslizamiento causó un derrame petrolero desde la mayor refinería del país, según Infobae y France 24.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "En imágenes: muerte y devastación por las lluvias en Esmeraldas, norte de Ecuador",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-27T01:06:39Z",
   "published_at": "2026-12-27T01:06:39Z",
-  "updated_at": "2026-12-27T01:06:39Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_51a65ec3-e0e",
+      "event_id": "51a65ec3-e0e4-5b8d-9b4f-f337c74a876a",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae América, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las fuertes lluvias ligadas al fenómeno de El Niño provocaron muerte y devastación el 27 de diciembre en la provincia de Esmeraldas, en el norte de Ecuador, donde un deslizamiento de tierra causó además un derrame de petróleo procedente de la mayor refinería ecuatoriana hacia un río local, según informaron Infobae América y France 24 América Latina.",
+    "Las dos cabeceras —con redacciones en Argentina y Francia— documentan dimensiones complementarias de la emergencia: Infobae América destaca la afectación sobre infraestructura energética crítica al reportar el derrame petrolero vinculado a la principal refinería del país, mientras France 24 América Latina documenta en imágenes las víctimas y el alcance de la devastación por las precipitaciones en Esmeraldas.",
+    "La vulnerabilidad de la principal refinería de Ecuador y de una provincia fronteriza con Colombia sobre el Pacífico expone los riesgos que los eventos climáticos extremos de El Niño representan para la seguridad energética, las exportaciones de hidrocarburos y las cuencas costeras andinas. Resta evaluar el alcance ambiental del derrame y su impacto sobre la operación refinadora y el abastecimiento de combustibles en Ecuador."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-28-ru-smozhet-li-armiya-kuby-voevat-protiv-ssha",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Сможет ли армия Кубы воевать против США?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia condena categóricamente el ataque de Estados Unidos a Cuba mientras La Habana denuncia un «pretexto calumnioso»",
+  "event_summary": "El Ministerio de Exteriores ruso condenó de forma categórica el bombardeo estadounidense en Cuba el 28 de diciembre y el presidente cubano denunció una «agresión injustificada», mientras BBC Russian evalúa la capacidad militar de la isla.",
+  "informative_summary": "El Ministerio de Exteriores ruso condenó de forma categórica el bombardeo estadounidense en Cuba el 28 de diciembre y el presidente cubano denunció una «agresión injustificada», mientras BBC Russian evalúa la capacidad militar de la isla.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Сможет ли армия Кубы воевать против США?",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T10:23:25Z",
   "published_at": "2026-12-28T10:23:25Z",
-  "updated_at": "2026-12-28T10:23:25Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_5d20bc68-5f8",
+      "event_id": "5d20bc68-5f8b-517b-9b60-e5ec5fb1b2cb",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Ministerio de Asuntos Exteriores de Rusia condenó «categóricamente» el 28 de diciembre el ataque militar estadounidense contra Cuba, mientras el presidente cubano acusó a Washington de perpetrar una «agresión injustificada» bajo un «pretexto calumnioso», según informaron Meduza Russian y BBC Russian. En paralelo, BBC Russian examinó la capacidad real del ejército cubano frente a las fuerzas armadas de Estados Unidos.",
+    "Meduza Russian, desde Letonia, concentra su reporte en el plano diplomático al recoger tanto la protesta formal de la cancillería rusa como la réplica del presidente cubano, mientras BBC Russian, desde Reino Unido, aborda la asimetría militar entre ambos países al analizar si las fuerzas armadas de Cuba podrían sostener un enfrentamiento convencional contra Estados Unidos.",
+    "La rápida condena de Moscú refleja la dimensión global que adquiere la crisis caribeña como punto de fricción adicional entre grandes potencias. Queda por determinar si el respaldo político ruso hacia La Habana se mantendrá en el plano diplomático o derivará en cooperación técnica, energética o de seguridad más estrecha."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-28-ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Las muertes por ébola superan las 7.000 en la República Democrática del Congo mientras la violencia frena la respuesta sanitaria",
+  "event_summary": "Los fallecimientos por ébola sobrepasaron los 7.000 y los casos confirmados superaron los 14.000 en la República Democrática del Congo, según informaron Associated Press, NPR y Africanews, en medio de obstáculos por la violencia armada.",
+  "informative_summary": "Los fallecimientos por ébola sobrepasaron los 7.000 y los casos confirmados superaron los 14.000 en la República Democrática del Congo, según informaron Associated Press, NPR y Africanews, en medio de obstáculos por la violencia armada.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-26T14:23:20Z",
   "published_at": "2026-12-26T14:23:20Z",
-  "updated_at": "2026-12-26T14:23:20Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "africa",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_6aa89fa4-13c",
+      "event_id": "6aa89fa4-13c1-5580-8550-5692dbefdee2",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, NPR World, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las muertes por ébola superaron las 7.000 en la República Democrática del Congo y el número de casos confirmados rebasó los 14.000 según datos del Gobierno congoleño, en una crisis agravada por la violencia armada que obstaculiza el despliegue sanitario, informaron entre el 26 y el 27 de diciembre Associated Press, NPR y Africanews.",
+    "Associated Press y NPR —ambas desde Estados Unidos, con cable de AP como origen compartido en la cifra oficial— resaltan que los contagios confirmados ya superan los 14.000 de acuerdo con las autoridades de Kinshasa, mientras Africanews, desde la República del Congo, destaca que la cifra de fallecidos rebasa los 7.000 debido a las trabas que impone la violencia a los equipos de contención.",
+    "Una epidemia de ébola de esta magnitud en una región con conflictos armados activos y fronteras porosas representa un desafío directo de seguridad sanitaria transfronteriza para África Central y Oriental y para agencias multilaterales como la OMS. La contención del brote dependerá del financiamiento internacional, el acceso seguro de personal médico y la vigilancia epidemiológica en los países vecinos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

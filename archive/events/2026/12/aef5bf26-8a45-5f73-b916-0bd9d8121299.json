@@ -3,9 +3,9 @@
   "slug": "2026-12-28-hi-sala-1981-men-shekha-hasina-ki-vatana-vapasi-kaise-hui-thi-taba-kais",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "साल 1981 में शेख़ हसीना की वतन वापसी कैसे हुई थी, तब कैसा था बांग्लादेश का माहौल?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Tensión entre Daca y Nueva Delhi ante el anunciado retorno de Sheikh Hasina desde Calcuta y amenazas contra India",
+  "event_summary": "El anuncio de la Liga Awami sobre el regreso de Sheikh Hasina a Bangladés vía Calcuta puso en alerta al Gobierno bangladesí y provocó desafíos políticos de Nahid Islam con advertencias hacia India, según BBC Hindi y NDTV.",
+  "informative_summary": "El anuncio de la Liga Awami sobre el regreso de Sheikh Hasina a Bangladés vía Calcuta puso en alerta al Gobierno bangladesí y provocó desafíos políticos de Nahid Islam con advertencias hacia India, según BBC Hindi y NDTV.",
   "original_language": "hi",
   "route_to_global": true,
   "original_headline": "साल 1981 में शेख़ हसीना की वतन वापसी कैसे हुई थी, तब कैसा था बांग्लादेश का माहौल?",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-26T04:40:52Z",
   "published_at": "2026-12-26T04:40:52Z",
-  "updated_at": "2026-12-26T04:40:52Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "global",
-  "region_label": "Agenda global",
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
   "regions": [
-    "global"
+    "indo-pacifico"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_aef5bf26-8a4",
+      "event_id": "aef5bf26-8a45-5f73-b916-0bd9d8121299",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Hindi, NDTV Hindi World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El anuncio de la Liga Awami fijando fecha y ruta para el regreso de la ex primera ministra Sheikh Hasina a Bangladés tras dos años y medio —con paso previsto por Calcuta— colocó en estado de alerta al Gobierno de Daca y desató un desafío directo del dirigente Nahid Islam, acompañado de advertencias dirigidas a India, según informaron el 27 de diciembre BBC Hindi y NDTV Hindi World.",
+    "NDTV Hindi World, desde India, cubre los preparativos del viaje de Hasina hacia Calcuta, las declaraciones de su hija apelando a la protección popular y la alerta oficial del Gobierno bangladesí, mientras BBC Hindi, desde Reino Unido, destaca el desafío de Nahid Islam retando a Hasina a regresar junto con sus amenazas hacia Nueva Delhi y aporta contexto histórico comparando la coyuntura con el retorno de 1981.",
+    "El cruce de advertencias hacia India desde figuras políticas en Daca ilustra el deterioro de la confianza bilateral entre ambos vecinos desde la caída de Hasina y añade presión sobre la frontera común en Bengala. Queda por observar cómo gestionará Nueva Delhi su postura diplomática y de seguridad fronteriza ante el fallido o aplazado ingreso de la exmandataria."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

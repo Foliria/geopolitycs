@@ -3,9 +3,9 @@
   "slug": "2026-12-28-ar-alwlayat-almthda-tqsf-mnshat-askrya-wbrnamj-almsyrat-walswarykh-fy-k",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "الولايات المتحدة تقصف منشآت عسكرية وبرنامج المسيّرات والصواريخ في كوبا",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos bombardea instalaciones militares en Cuba y Trump acusa a La Habana de espionaje y armas ofensivas",
+  "event_summary": "Donald Trump declaró el éxito de los ataques estadounidenses contra el supuesto programa cubano de drones y misiles el 28 de diciembre, acusando al Gobierno de La Habana de espionaje contra Estados Unidos, según BBC Arabic y France 24 Arabic.",
+  "informative_summary": "Donald Trump declaró el éxito de los ataques estadounidenses contra el supuesto programa cubano de drones y misiles el 28 de diciembre, acusando al Gobierno de La Habana de espionaje contra Estados Unidos, según BBC Arabic y France 24 Arabic.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "الولايات المتحدة تقصف منشآت عسكرية وبرنامج المسيّرات والصواريخ في كوبا",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T12:01:04Z",
   "published_at": "2026-12-28T12:01:04Z",
-  "updated_at": "2026-12-28T12:01:04Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_b7912dcd-95f",
+      "event_id": "b7912dcd-95f2-5ee1-8084-5a8303e99bfb",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos bombardeó el 28 de diciembre instalaciones militares y presuntas infraestructuras de drones y misiles en Cuba, tras lo cual el presidente Donald Trump declaró el éxito de la operación, afirmó que fueron destruidas todas las armas ofensivas en La Habana y acusó al régimen cubano de espionaje contra Estados Unidos, según informaron BBC Arabic y France 24 Arabic.",
+    "France 24 Arabic, desde Francia, destaca los bombardeos contra instalaciones militares y el supuesto programa de drones y misiles junto a la afirmación de Trump sobre la destrucción de armas ofensivas, mientras BBC Arabic, desde Reino Unido, añade la acusación presidencial de espionaje contra Washington. Ambas cabeceras en árabe subrayan la versión difundida por la Casa Blanca sin confirmación independiente sobre el alcance de los daños.",
+    "Las acusaciones de espionaje y despliegue de armas ofensivas buscan legitimar ante la audiencia internacional una intervención militar directa en el Caribe, con repercusiones inmediatas sobre la credibilidad de las reglas de no intervención. Queda por verificar la magnitud real de la destrucción en La Habana y la respuesta diplomática de los aliados de Cuba fuera del continente americano."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

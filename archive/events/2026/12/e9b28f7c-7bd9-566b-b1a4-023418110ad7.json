@@ -3,9 +3,9 @@
   "slug": "2026-12-28-cazas-polacos-interceptaron-un-avion-militar-ruso-en-aguas-internacional",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del mar Báltico",
+  "event_summary": "Aeronaves de combate de Polonia interceptaron el 26 de diciembre un avión militar ruso en aguas internacionales del Báltico, según informaron El Mundo, La Vanguardia e Infobae, en medio de la alerta aérea en el flanco oriental de la OTAN.",
+  "informative_summary": "Aeronaves de combate de Polonia interceptaron el 26 de diciembre un avión militar ruso en aguas internacionales del Báltico, según informaron El Mundo, La Vanguardia e Infobae, en medio de la alerta aérea en el flanco oriental de la OTAN.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-26T16:59:46Z",
   "published_at": "2026-12-26T16:59:46Z",
-  "updated_at": "2026-12-26T16:59:46Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -140,13 +140,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_e9b28f7c-7bd",
+      "event_id": "e9b28f7c-7bd9-566b-b1a4-023418110ad7",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Mundo Internacional, La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Cazas de la fuerza aérea de Polonia interceptaron el 26 de diciembre un avión militar ruso sobre aguas internacionales del mar Báltico, según informaron El Mundo Internacional, La Vanguardia Internacional e Infobae Mundo. El episodio se suma a las recientes alertas aéreas registradas en Finlandia y en el sureste polaco.",
+    "Las tres cabeceras en español —dos españolas y una argentina— coinciden de forma idéntica en la confirmación de la interceptación polaca sobre el Báltico, sin detallar en sus titulares el modelo de aeronave rusa ni eventuales maniobras hostiles durante el encuentro. Al compartir país dos de las tres fuentes, el reporte refleja la difusión europea y latinoamericana del comunicado militar polaco.",
+    "Las interceptaciones frecuentes sobre el mar Báltico evidencian la fricción cotidiana entre la aviación militar rusa y la policía aérea de la OTAN en un corredor marítimo y energético estratégico. Queda por observar si la acumulación de incidentes lleva a Polonia y a los países bálticos a reforzar aún más sus despliegues de vigilancia aérea."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

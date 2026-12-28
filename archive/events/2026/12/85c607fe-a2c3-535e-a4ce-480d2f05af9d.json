@@ -3,9 +3,9 @@
   "slug": "2026-12-28-ru-v-serbii-prezidentskie-vybory-vyigral-radomir-saichich-predstavitel",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "В Сербии президентские выборы выиграл Радомир Саичич — представитель «Студенческого списка». Он выступает против санкций в отношении России",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Radomir Saičić gana las presidenciales de Serbia como candidato estudiantil y mantiene su rechazo a sancionar a Rusia",
+  "event_summary": "El representante de la «Lista Estudiantil», Radomir Saičić, venció el 28 de diciembre en las elecciones presidenciales serbias con una postura declarada contraria a imponer sanciones contra Rusia, según Meduza y BBC Russian.",
+  "informative_summary": "El representante de la «Lista Estudiantil», Radomir Saičić, venció el 28 de diciembre en las elecciones presidenciales serbias con una postura declarada contraria a imponer sanciones contra Rusia, según Meduza y BBC Russian.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "В Сербии президентские выборы выиграл Радомир Саичич — представитель «Студенческого списка». Он выступает против санкций в отношении России",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T04:47:44Z",
   "published_at": "2026-12-28T04:47:44Z",
-  "updated_at": "2026-12-28T04:47:44Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_85c607fe-a2c",
+      "event_id": "85c607fe-a2c3-535e-a4ce-480d2f05af9d",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El candidato de la «Lista Estudiantil», Radomir Saičić, ganó las elecciones presidenciales en Serbia el 28 de diciembre, según informaron Meduza Russian y BBC Russian. Pese a representar un cambio profundo frente al liderazgo anterior, Saičić se ha pronunciado en contra de imponer sanciones contra Rusia.",
+    "BBC Russian, desde Reino Unido, reporta de forma directa la victoria de Saičić como abanderado de la «Lista Estudiantil», mientras Meduza Russian, desde Letonia, coloca el foco geopolítico en su posición contraria a las sanciones occidentales contra Moscú, elemento clave para leer la futura política exterior de Belgrado.",
+    "La combinación de renovación democrática interna con rechazo a las sanciones contra Rusia sugiere que Serbia buscará preservar márgenes de autonomía diplomática entre Bruselas y Moscú. Queda por observar cómo gestionará la Unión Europea esa postura en el marco de las negociaciones de adhesión y la alineación en política exterior."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

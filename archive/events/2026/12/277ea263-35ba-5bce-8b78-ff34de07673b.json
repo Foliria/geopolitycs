@@ -3,9 +3,9 @@
   "slug": "2026-12-28-direct-lex-premiere-ministre-sheikh-hasina-echoue-a-rentrer-au-banglades",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "DIRECT - L'ex-Première ministre Sheikh Hasina échoue à rentrer au Bangladesh, le siège de son parti vandalisé",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Sheikh Hasina fracasa en su intento de regresar a Bangladés y vándalos atacan la sede de su partido",
+  "event_summary": "La ex primera ministra bangladesí exiliada en India afirmó el 28 de diciembre que se le impidió entrar al país tras fracasar su retorno previsto, mientras la sede de su partido fue vandalizada, según RFI y Le Monde.",
+  "informative_summary": "La ex primera ministra bangladesí exiliada en India afirmó el 28 de diciembre que se le impidió entrar al país tras fracasar su retorno previsto, mientras la sede de su partido fue vandalizada, según RFI y Le Monde.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "DIRECT - L'ex-Première ministre Sheikh Hasina échoue à rentrer au Bangladesh, le siège de son parti vandalisé",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T03:27:58Z",
   "published_at": "2026-12-28T03:27:58Z",
-  "updated_at": "2026-12-28T03:27:58Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_277ea263-35b",
+      "event_id": "277ea263-35ba-5bce-8b78-ff34de07673b",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La ex primera ministra de Bangladés Sheikh Hasina, exiliada en India, fracasó el 28 de diciembre en su intento de retornar al país y aseguró que se le prohibió el ingreso, en una jornada marcada además por el ataque vandálico contra la sede de su partido, según informaron RFI Français y Le Monde International.",
+    "RFI Français destaca el fracaso del retorno previsto, el vandalismo contra la sede partidaria y el peso simbólico del episodio en el debate político bangladesí, mientras Le Monde International recoge la afirmación de Hasina denunciando que las autoridades le impidieron entrar a Bangladés. Al tratarse de dos cabeceras francesas, la cobertura converge desde París sin precisar aún detalles logísticos del bloqueo fronterizo o aeroportuario.",
+    "El frustrado retorno de Hasina prolonga la incertidumbre política en Daca y mantiene a India en una posición diplomática delicada como país anfitrión de la exmandataria condenada en Bangladés. Queda por ver si la Liga Awami intenta nuevas movilizaciones internas y cómo evolucionará la estabilidad en las zonas fronterizas entre ambos países."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

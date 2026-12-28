@@ -3,9 +3,9 @@
   "slug": "2026-12-28-cubas-president-accuses-us-of-unjustified-attack-as-world-leaders-condem",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El presidente de Cuba acusa a Estados Unidos de un ataque «injustificado» mientras líderes mundiales condenan el bombardeo",
+  "event_summary": "El mandatario cubano denunció el 28 de diciembre una agresión estadounidense «injustificada» en medio de condenas de dirigentes internacionales, mientras BBC World y The Guardian analizan el trasfondo de la escalada.",
+  "informative_summary": "El mandatario cubano denunció el 28 de diciembre una agresión estadounidense «injustificada» en medio de condenas de dirigentes internacionales, mientras BBC World y The Guardian analizan el trasfondo de la escalada.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T09:35:35Z",
   "published_at": "2026-12-28T09:35:35Z",
-  "updated_at": "2026-12-28T09:35:35Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_a65c00ea-602",
+      "event_id": "a65c00ea-6023-5aeb-a176-7878261553ff",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Cuba acusó el 28 de diciembre a Estados Unidos de perpetrar un ataque «injustificado» contra la isla, al tiempo que diversos líderes mundiales condenaron la operación militar estadounidense, según informaron The Guardian y BBC World.",
+    "The Guardian centra su cobertura en la denuncia del mandatario cubano y la ola de condenas internacionales contra el bombardeo, mientras BBC World aporta contexto analítico preguntándose por las causas de la intervención y citando al corresponsal Frank Gardner al señalar que el ataque «no surgió de la nada». Ambas cabeceras son británicas, por lo que convergen desde Londres con un enfoque de reacción diplomática y análisis de antecedentes.",
+    "La condena extendida de gobiernos extranjeros refleja el costo diplomático que asume Washington al recurrir a ataques directos en el hemisferio occidental sin respaldo multilateral. Permanece abierto si estas reacciones se traducen en resoluciones en foros como la ONU o la CELAC y cómo afectarán las relaciones de Estados Unidos con América Latina."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

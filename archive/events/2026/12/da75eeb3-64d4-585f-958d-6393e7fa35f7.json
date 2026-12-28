@@ -3,9 +3,9 @@
   "slug": "2026-12-28-la-ue-pide-maxima-contencion-a-trump-tras-la-intervencion-militar-de-eeu",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La UE pide \"máxima contención\" a Trump tras la intervención militar de EE.UU. en Cuba",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La Unión Europea pide «máxima contención» y desescalada a Trump tras el ataque militar de Estados Unidos en Cuba",
+  "event_summary": "Bruselas reclamó el 28 de diciembre contención y desescalada a Washington luego de la intervención armada estadounidense en Cuba, mientras una multitud celebró los bombardeos en la Pequeña Habana de Miami, según Euronews y Europa Press.",
+  "informative_summary": "Bruselas reclamó el 28 de diciembre contención y desescalada a Washington luego de la intervención armada estadounidense en Cuba, mientras una multitud celebró los bombardeos en la Pequeña Habana de Miami, según Euronews y Europa Press.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La UE pide \"máxima contención\" a Trump tras la intervención militar de EE.UU. en Cuba",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T14:55:07Z",
   "published_at": "2026-12-28T14:55:07Z",
-  "updated_at": "2026-12-28T14:55:07Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -115,13 +115,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_da75eeb3-64d",
+      "event_id": "da75eeb3-64d4-585f-958d-6393e7fa35f7",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews Español, Europa Press Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Unión Europea pidió el 28 de diciembre «máxima contención» y una rápida desescalada al Gobierno de Donald Trump tras la intervención militar de Estados Unidos en Cuba, según informaron Euronews Español y Europa Press Internacional. En paralelo, Euronews documentó celebraciones entre miembros de la diáspora cubana en la Pequeña Habana de Miami.",
+    "Europa Press Internacional, desde España, centra su despacho en el pronunciamiento diplomático europeo exigiendo contención y rebaja de tensiones tras el ataque estadounidense, mientras Euronews Español, desde Francia, coincide en el llamado de la UE y añade el contraste social registrado en las calles de Miami.",
+    "El pedido de contención de Bruselas evidencia la distancia diplomática entre la Unión Europea y la Casa Blanca respecto al uso unilateral de la fuerza en el Caribe y el respeto a los marcos multilaterales. Queda por ver si los países europeos articulan una postura común más firme junto a socios latinoamericanos o iniciativas de mediación regional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

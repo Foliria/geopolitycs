@@ -2,7 +2,7 @@
   "event_id": "a1993a8b-d24e-5337-ae33-6c61d46c35df",
   "slug": "2026-12-28-finnland-meldet-luftraumverletzung-durch-russland",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Finnland meldet Luftraumverletzung durch Russland",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-26T02:51:00Z",
   "published_at": "2026-12-26T02:51:00Z",
-  "updated_at": "2026-12-26T02:51:00Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,7 +109,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_a1993a8b-d24",
+      "event_id": "a1993a8b-d24e-5337-ae33-6c61d46c35df",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado exacto en alemán (mismas fuentes Tagesschau y SRF y mismos titulares del 26 de diciembre) de la ficha ya publicada 2026-12-27-finnland-meldet-luftraumverletzung-durch-russland.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

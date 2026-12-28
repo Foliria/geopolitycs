@@ -3,9 +3,9 @@
   "slug": "2026-12-28-trump-duyurdu-abd-ordusu-kubadaki-hedeflere-saldiri-duzenledi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos ataca objetivos en Cuba en una operación sin precedentes desde 1961",
+  "event_summary": "Donald Trump anunció el 28 de diciembre que las fuerzas armadas estadounidenses atacaron objetivos en Cuba, un episodio que BBC Türkçe define como sin precedentes desde 1961, según su cobertura y la de DW Türkçe.",
+  "informative_summary": "Donald Trump anunció el 28 de diciembre que las fuerzas armadas estadounidenses atacaron objetivos en Cuba, un episodio que BBC Türkçe define como sin precedentes desde 1961, según su cobertura y la de DW Türkçe.",
   "original_language": "tr",
   "route_to_global": true,
   "original_headline": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T09:19:00Z",
   "published_at": "2026-12-28T09:19:00Z",
-  "updated_at": "2026-12-28T09:19:00Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_410051ca-426",
+      "event_id": "410051ca-4263-5e02-acd8-686ca1d70cbe",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente Donald Trump anunció el 28 de diciembre que el ejército de Estados Unidos llevó a cabo ataques contra objetivos en Cuba, una intervención que marca el mayor episodio militar bilateral desde 1961, según informaron BBC Türkçe y DW Türkçe.",
+    "DW Türkçe, con sede en Alemania, relata el anuncio oficial realizado por Trump sobre las operaciones militares estadounidenses en la isla, mientras BBC Türkçe, desde Reino Unido, aporta el marco histórico al señalar que se trata de un ataque sin precedentes desde la crisis de 1961. Ambas ediciones en lengua turca coinciden en la magnitud extraordinaria del suceso.",
+    "El retorno a operaciones militares directas de Estados Unidos contra Cuba altera las normas de contención que rigieron durante décadas en el hemisferio occidental y abre una fase de alta incertidumbre diplomática en el continente americano. Permanecen abiertas la reacción de los organismos regionales y la evolución de la postura militar en el Caribe."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

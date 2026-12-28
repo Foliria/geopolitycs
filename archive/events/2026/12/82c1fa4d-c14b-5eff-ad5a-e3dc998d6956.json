@@ -3,9 +3,9 @@
   "slug": "2026-12-28-uk-udar-ssha-po-kubi-chi-planuye-tramp-nazemne-vtorgnennya",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Удар США по Кубі: чи планує Трамп наземне вторгнення",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ataque estadounidense contra instalaciones militares en Cuba: surgen interrogantes sobre la respuesta de La Habana y un posible despliegue terrestre",
+  "event_summary": "Tras la serie de explosiones en La Habana y la confirmación de Donald Trump sobre el ataque a objetivos militares cubanos el 28 de diciembre, BBC Ukrainian y DW Ukrainian analizan las causas de la ofensiva y el riesgo de una invasión terrestre.",
+  "informative_summary": "Tras la serie de explosiones en La Habana y la confirmación de Donald Trump sobre el ataque a objetivos militares cubanos el 28 de diciembre, BBC Ukrainian y DW Ukrainian analizan las causas de la ofensiva y el riesgo de una invasión terrestre.",
   "original_language": "uk",
   "route_to_global": true,
   "original_headline": "Удар США по Кубі: чи планує Трамп наземне вторгнення",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T00:00:00Z",
   "published_at": "2026-12-28T00:00:00Z",
-  "updated_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_82c1fa4d-c14",
+      "event_id": "82c1fa4d-c14b-5eff-ad5a-e3dc998d6956",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos bombardeó instalaciones militares en Cuba el 28 de diciembre, en una operación anunciada por el presidente Donald Trump que coincidió con una serie de explosiones en La Habana, según informaron BBC Ukrainian y DW Ukrainian. La ofensiva abrió de inmediato el debate sobre la respuesta del Gobierno cubano y el alcance real de la intervención estadounidense.",
+    "DW Ukrainian confirma de forma directa el ataque estadounidense sobre territorio cubano, mientras BBC Ukrainian despliega una cobertura más extensa que documenta las explosiones en la capital, repasa las motivaciones de Washington y formula dos interrogantes centrales: cómo podría responder La Habana y si Trump contempla una invasión terrestre.",
+    "La intervención militar en el Caribe redefine las prioridades estratégicas de Washington y despierta atención especial en Europa del Este por su posible efecto sobre el foco diplomático y los recursos militares estadounidenses. Queda por verificar si la Casa Blanca limita la operación a bombardeos puntuales o amplía su presión armada sobre la isla."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

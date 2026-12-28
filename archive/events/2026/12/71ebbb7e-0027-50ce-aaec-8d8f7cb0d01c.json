@@ -3,9 +3,9 @@
   "slug": "2026-12-28-cuba-libre-el-exilio-cubano-celebra-en-miami-el-ataque-de-trump-a-la-isl",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "“¡Cuba libre!”: el exilio cubano celebra en Miami el ataque de Trump a la isla",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El exilio cubano celebra en Miami el ataque estadounidense a Cuba tras el avistamiento de un buque de guerra frente a la isla",
+  "event_summary": "Miembros de la diáspora cubana celebraron en Miami el 28 de diciembre el bombardeo ordenado por Donald Trump contra Cuba, en una jornada precedida por el avistamiento de un buque de guerra estadounidense cerca de las costas cubanas.",
+  "informative_summary": "Miembros de la diáspora cubana celebraron en Miami el 28 de diciembre el bombardeo ordenado por Donald Trump contra Cuba, en una jornada precedida por el avistamiento de un buque de guerra estadounidense cerca de las costas cubanas.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "“¡Cuba libre!”: el exilio cubano celebra en Miami el ataque de Trump a la isla",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-26T06:12:19Z",
   "published_at": "2026-12-26T06:12:19Z",
-  "updated_at": "2026-12-26T06:12:19Z",
+  "updated_at": "2026-12-28T17:09:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -115,13 +115,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_71ebbb7e-002",
+      "event_id": "71ebbb7e-0027-50ce-aaec-8d8f7cb0d01c",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Miembros del exilio cubano salieron a celebrar en Miami el 28 de diciembre al grito de «¡Cuba libre!» tras conocerse el ataque militar ordenado por el presidente estadounidense, Donald Trump, contra objetivos en la isla, según informaron La Vanguardia Internacional y El Comercio Mundo. La Vanguardia recogió además el avistamiento de un buque de guerra estadounidense frente a la costa cubana.",
+    "Tanto La Vanguardia, desde España, como El Comercio, desde Perú, coinciden en documentar la celebración de la comunidad exiliada en Miami ante la acción armada de Washington, mientras la cabecera española agrega el componente naval previo frente al litoral de Cuba.",
+    "La reacción del exilio cubano en Florida subraya el peso de la política doméstica estadounidense —y en particular de ese electorado clave— en las decisiones de Washington hacia La Habana. Al mismo tiempo, la polarización entre la celebración en Miami y las condenas internacionales anticipa un fuerte debate político interno en Estados Unidos sobre el alcance y la legalidad de la operación militar."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump will not sign China AI chip bill but will let it become law",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump anuncia que no firmará la ley sobre exportación de chips de inteligencia artificial a China pero permitirá su aprobación",
+  "event_summary": "Donald Trump confirmó el 28 de diciembre que no estampará su firma en el proyecto legislativo que impone estrictos límites a la exportación de chips de IA hacia China, aunque dejará que se convierta en ley, según BBC World y The Japan Times.",
+  "informative_summary": "Donald Trump confirmó el 28 de diciembre que no estampará su firma en el proyecto legislativo que impone estrictos límites a la exportación de chips de IA hacia China, aunque dejará que se convierta en ley, según BBC World y The Japan Times.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Trump will not sign China AI chip bill but will let it become law",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T08:29:23Z",
   "published_at": "2026-12-28T08:29:23Z",
-  "updated_at": "2026-12-28T08:29:23Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_f446f598-e44",
+      "event_id": "f446f598-e44c-50a3-a831-796ba1f2705d",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Estados Unidos, Donald Trump, declaró el 28 de diciembre que no firmará el proyecto de ley que impone severas restricciones a las exportaciones de chips de inteligencia artificial hacia China, aunque permitirá que entre en vigor sin veto, según informaron BBC World y The Japan Times.",
+    "BBC World, desde Reino Unido, se centra en la decisión del mandatario de abstenerse de firmar la norma que endurece los controles sobre semiconductores avanzados, mientras The Japan Times, desde Japón, subraya que pese a esa negativa Trump dejará que el texto se convierta en ley. Las dos cabeceras coinciden en el equilibrio político de la Casa Blanca frente al Congreso.",
+    "La entrada en vigor del nuevo régimen de exportación impacta directamente a fabricantes y socios tecnológicos en Asia-Pacífico y Europa integrados en las cadenas de semiconductores de inteligencia artificial. Resta observar cómo calibrará Pekín su respuesta comercial y si la medida erosiona la tregua arancelaria recientemente extendida con Washington."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

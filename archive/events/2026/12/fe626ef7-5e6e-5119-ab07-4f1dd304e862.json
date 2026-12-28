@@ -3,9 +3,9 @@
   "slug": "2026-12-28-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Estados Unidos bombardea objetivos militares en Cuba y desata una ruptura diplomática y condena internacional",
+  "event_summary": "Un ataque estadounidense contra un astillero naval en Cuba escaló la crisis bilateral hasta la ruptura diplomática el 28 de diciembre, mientras crecen las críticas internacionales y el escepticismo sobre el argumento de drones cubanos.",
+  "informative_summary": "Un ataque estadounidense contra un astillero naval en Cuba escaló la crisis bilateral hasta la ruptura diplomática el 28 de diciembre, mientras crecen las críticas internacionales y el escepticismo sobre el argumento de drones cubanos.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T12:54:00Z",
   "published_at": "2026-12-28T12:54:00Z",
-  "updated_at": "2026-12-28T12:54:00Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -258,13 +258,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_fe626ef7-5e6",
+      "event_id": "fe626ef7-5e6e-5119-ab07-4f1dd304e862",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, New York Times World, New York Times Americas, France 24 English, NPR World, The Guardian World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Estados Unidos lanzó el 28 de diciembre un ataque militar contra Cuba que tuvo entre sus blancos un astillero naval y derivó en una ruptura diplomática, tras lo cual Washington advirtió contra eventuales represalias de La Habana, según informaron Associated Press, The New York Times, France 24 English, NPR, The Guardian y South China Morning Post.",
+    "La cobertura de seis medios internacionales radicados en Estados Unidos, Francia, Reino Unido y Hong Kong destaca aristas complementarias de la ofensiva: Associated Press describe el silencio en La Habana tras el impacto sobre el astillero naval y The New York Times recoge testimonios presenciales del ataque; France 24 remarca la ruptura diplomática y la advertencia estadounidense; The Guardian señala el escepticismo frente a la afirmación de Donald Trump de que drones cubanos amenazaban a Estados Unidos; y South China Morning Post resalta el rechazo global que suscitó la operación.",
+    "La acción armada directa de Estados Unidos contra territorio cubano constituye una escalada sin precedentes recientes en el hemisferio occidental, con impacto inmediato sobre la seguridad del Caribe, el derecho internacional y las relaciones de Washington con América Latina y Europa. Permanece abierto si el conflicto se contiene tras esta incursión o si deriva en represalias, bloqueo ampliado o mayor alineamiento de La Habana con potencias extrarregionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

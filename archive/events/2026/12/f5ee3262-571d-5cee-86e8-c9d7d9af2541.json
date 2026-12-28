@@ -3,9 +3,9 @@
   "slug": "2026-12-28-ru-smi-soobshchayut-chto-v-obmen-na-brazilskuyu-futbolistku-v-rossiyu-e",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "СМИ сообщают, что в обмен на бразильскую футболистку в Россию экстрадирован шпион-нелегал Сергей Черкасов. Он пытался устроиться в МУС",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Reportan la extradición a Rusia del agente del GRU Serguéi Cherkásov a cambio de una futbolista brasileña",
+  "event_summary": "Medios internacionales informaron el 27 de diciembre que Rusia recibió en extradición al presunto espía ilegal del GRU Serguéi Cherkásov —quien intentó infiltrarse en la Corte Penal Internacional— a cambio de una futbolista brasileña.",
+  "informative_summary": "Medios internacionales informaron el 27 de diciembre que Rusia recibió en extradición al presunto espía ilegal del GRU Serguéi Cherkásov —quien intentó infiltrarse en la Corte Penal Internacional— a cambio de una futbolista brasileña.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "СМИ сообщают, что в обмен на бразильскую футболистку в Россию экстрадирован шпион-нелегал Сергей Черкасов. Он пытался устроиться в МУС",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-27T19:28:02Z",
   "published_at": "2026-12-27T19:28:02Z",
-  "updated_at": "2026-12-27T19:28:02Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "norteamerica",
-  "region_label": "Norteamérica",
+  "primary_region": "global",
+  "region_label": "Agenda global",
   "regions": [
-    "norteamerica"
+    "global"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_f5ee3262-571",
+      "event_id": "f5ee3262-571d-5cee-86e8-c9d7d9af2541",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia habría obtenido la extradición del oficial de inteligencia militar ruso (GRU) Serguéi Cherkásov, conocido por haber intentado infiltrarse en la Corte Penal Internacional (CPI), a cambio de una futbolista brasileña, según reportes periodísticos citados el 27 de diciembre por BBC Russian y DW Russian.",
+    "DW Russian, desde Alemania, presenta directamente la operación como un intercambio entre Moscú y Brasil por un oficial del GRU, mientras BBC Russian, desde Reino Unido, precisa la identidad de Cherkásov como espía ilegal que trató de ingresar en la Corte Penal Internacional y atribuye la información a reportes de prensa aún sin confirmación pública exhaustiva de todos sus términos.",
+    "Los intercambios de agentes de inteligencia por ciudadanos retenidos en el extranjero se consolidan como un instrumento recurrente de la diplomacia de seguridad rusa y repercuten en la cooperación judicial internacional y la protección de tribunales multilaterales como la CPI. Resta observar si Washington o autoridades europeas emiten reacciones formales ante la entrega de Cherkásov a Moscú."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

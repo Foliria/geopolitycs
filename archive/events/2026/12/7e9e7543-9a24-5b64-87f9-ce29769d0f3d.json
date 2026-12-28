@@ -2,7 +2,7 @@
   "event_id": "7e9e7543-9a24-5b64-87f9-ce29769d0f3d",
   "slug": "2026-12-28-us-angriffe-auf-kuba-was-bislang-bekannt-ist",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "US-Angriffe auf Kuba: Was bislang bekannt ist",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-28",
   "captured_at": "2026-12-28T12:54:00Z",
   "published_at": "2026-12-28T12:54:00Z",
-  "updated_at": "2026-12-28T12:54:00Z",
+  "updated_at": "2026-12-28T17:09:01Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -107,7 +107,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_7e9e7543-9a2",
+      "event_id": "7e9e7543-9a24-5b64-87f9-ce29769d0f3d",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado en el mismo idioma (alemán) del ataque militar estadounidense contra Cuba, ya cubierto con mayor amplitud de fuentes (DW, Tagesschau y SRF) en la ficha 2026-12-28-trump-nennt-angriff-auf-kuba-vollen-erfolg.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de DW Deutsch, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
