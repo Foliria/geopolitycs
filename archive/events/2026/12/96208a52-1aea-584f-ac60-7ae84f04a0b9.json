@@ -1,0 +1,166 @@
+{
+  "event_id": "96208a52-1aea-584f-ac60-7ae84f04a0b9",
+  "slug": "2026-12-28-cameroun-21-morts-et-plusieurs-blesses-dans-une-bousculade-lors-dun-conc",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+  "original_summary": "🇨🇲 À Yaoundé, une bousculade avant le concert de Tiakola a fait 21 morts et 31 blessés samedi soir. Des défaillances d’organisation sont dénoncées après le drame. Sous le choc, le rappeur annule le reste de sa tournée en Afrique.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T11:00:53Z",
+  "published_at": "2026-12-28T11:00:53Z",
+  "updated_at": "2026-12-28T17:09:43Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / BBC Afrique",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_47dea91e8ae5",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:16:18Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4d32738635f0",
+      "url": "https://www.bbc.com/afrique/articles/ck877d2r4y0jo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Afrique",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Les organisateurs ont été arrêtés après la mort de 21 personnes lors d'une bousculade survenue au concert de Tiakola au Cameroun",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T11:00:53Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_47dea91e8ae5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4d32738635f0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Camerún"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_96208a52-1ae",
+      "event_id": "96208a52-1aea-584f-ac60-7ae84f04a0b9",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Estampida mortal en un concierto musical en Camerún y arresto de organizadores, suceso de seguridad de espectáculos sin vínculo demostrable con relaciones internacionales ni geopolítica.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de France 24 Français, BBC Afrique se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert"
+    },
+    {
+      "medio": "BBC Afrique",
+      "titular": "Les organisateurs ont été arrêtés après la mort de 21 personnes lors d'une bousculade survenue au concert de Tiakola au Cameroun",
+      "url": "https://www.bbc.com/afrique/articles/ck877d2r4y0jo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC Afrique",
+      "titular": "Les organisateurs ont été arrêtés après la mort de 21 personnes lors d'une bousculade survenue au concert de Tiakola au Cameroun",
+      "url": "https://www.bbc.com/afrique/articles/ck877d2r4y0jo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

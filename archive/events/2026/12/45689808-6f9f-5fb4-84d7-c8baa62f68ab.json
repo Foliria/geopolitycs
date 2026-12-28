@@ -1,0 +1,166 @@
+{
+  "event_id": "45689808-6f9f-5fb4-84d7-c8baa62f68ab",
+  "slug": "2026-12-28-kuba-devlet-baskani-diaz-canel-abdnin-olasi-saldirisina-teslim-olmayacag",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El presidente cubano Miguel Díaz-Canel advierte que Cuba no se rendirá y defenderá su territorio ante ataques de Estados Unidos",
+  "event_summary": "Miguel Díaz-Canel aseguró entre el 27 y el 28 de diciembre que Cuba no capitulará ante una agresión estadounidense y afirmó que la isla se defenderá tras la ofensiva militar de Washington, según DW Türkçe y Euronews Türkçe.",
+  "informative_summary": "Miguel Díaz-Canel aseguró entre el 27 y el 28 de diciembre que Cuba no capitulará ante una agresión estadounidense y afirmó que la isla se defenderá tras la ofensiva militar de Washington, según DW Türkçe y Euronews Türkçe.",
+  "original_language": "tr",
+  "route_to_global": true,
+  "original_headline": "Küba Devlet Başkanı Diaz-Canel: ABD'nin olası saldırısına teslim olmayacağız",
+  "original_summary": "Küba lideri, Washington'ın artan baskısı ve olası askeri müdahale planlarına ilişkin haberler karşısında ülkesinin saldırıya hazır olduğunu açıkladı. Florida'ya gönderilen en az 22 yakıt ikmal uçağı ve ABD'nin bölgedeki askeri tatbikatları, iki ülke arasındaki gerilimi tırmandırıyor.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-27T15:46:44Z",
+  "published_at": "2026-12-27T15:46:44Z",
+  "updated_at": "2026-12-28T17:09:43Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Türkçe / Euronews Türkçe",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_70facf52dabb",
+      "url": "https://www.dw.com/tr/küba-dan-abd-nin-saldırısına-tepki-kendimizi-savunacağız/a-80305357?maca=tur-rss-tur-all-1495-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Türkçe",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Küba'dan ABD'nin saldırısına tepki: Kendimizi savunacağız",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T14:44:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c6e7c7ce36b1",
+      "url": "https://tr.euronews.com/2026/12/27/kuba-devlet-baskani-diaz-canel-abdnin-olasi-saldirisina-teslim-olmayacagiz",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Türkçe",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Küba Devlet Başkanı Diaz-Canel: ABD'nin olası saldırısına teslim olmayacağız",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T15:46:44Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_70facf52dabb",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c6e7c7ce36b1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_45689808-6f9",
+      "event_id": "45689808-6f9f-5fb4-84d7-c8baa62f68ab",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El presidente de Cuba, Miguel Díaz-Canel, declaró entre el 27 y el 28 de diciembre que el país no se rendirá ante ataques de Estados Unidos y reiteró la determinación de La Habana de defender su territorio, según informaron DW Türkçe y Euronews Türkçe.",
+    "Euronews Türkçe, desde Francia, recoge la advertencia previa de Díaz-Canel rechazando cualquier rendición frente a un eventual ataque estadounidense, mientras DW Türkçe, desde Alemania, actualiza la reacción de La Habana ya producido el bombardeo reafirmando el mensaje de autodefensa. Ambas ediciones en lengua turca coinciden en el tono firme del liderazgo cubano.",
+    "La retórica de resistencia de La Habana busca cohesionar el frente interno y proyectar disuasión política frente a las presiones de Washington, aunque el margen militar real de Cuba ante la superioridad estadounidense es limitado. Queda por observar si el Gobierno cubano combina su discurso defensivo con gestiones diplomáticas urgentes ante organismos internacionales y gobiernos aliados."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Türkçe",
+      "titular": "Küba'dan ABD'nin saldırısına tepki: Kendimizi savunacağız",
+      "url": "https://www.dw.com/tr/küba-dan-abd-nin-saldırısına-tepki-kendimizi-savunacağız/a-80305357?maca=tur-rss-tur-all-1495-xml-mrss"
+    },
+    {
+      "medio": "Euronews Türkçe",
+      "titular": "Küba Devlet Başkanı Diaz-Canel: ABD'nin olası saldırısına teslim olmayacağız",
+      "url": "https://tr.euronews.com/2026/12/27/kuba-devlet-baskani-diaz-canel-abdnin-olasi-saldirisina-teslim-olmayacagiz"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Türkçe",
+      "titular": "Küba'dan ABD'nin saldırısına tepki: Kendimizi savunacağız",
+      "url": "https://www.dw.com/tr/küba-dan-abd-nin-saldırısına-tepki-kendimizi-savunacağız/a-80305357?maca=tur-rss-tur-all-1495-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Türkçe",
+      "titular": "Küba Devlet Başkanı Diaz-Canel: ABD'nin olası saldırısına teslim olmayacağız",
+      "url": "https://tr.euronews.com/2026/12/27/kuba-devlet-baskani-diaz-canel-abdnin-olasi-saldirisina-teslim-olmayacagiz"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

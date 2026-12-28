@@ -1,0 +1,165 @@
+{
+  "event_id": "f446f598-e44c-50a3-a831-796ba1f2705d",
+  "slug": "2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Trump anuncia que no firmará la ley sobre exportación de chips de inteligencia artificial a China pero permitirá su aprobación",
+  "event_summary": "Donald Trump confirmó el 28 de diciembre que no estampará su firma en el proyecto legislativo que impone estrictos límites a la exportación de chips de IA hacia China, aunque dejará que se convierta en ley, según BBC World y The Japan Times.",
+  "informative_summary": "Donald Trump confirmó el 28 de diciembre que no estampará su firma en el proyecto legislativo que impone estrictos límites a la exportación de chips de IA hacia China, aunque dejará que se convierta en ley, según BBC World y The Japan Times.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Trump will not sign China AI chip bill but will let it become law",
+  "original_summary": "The bill will require companies to track chips to prevent smuggling and tighten restrictions on chipmaking equipment ⁠exports to China by U.S. allies.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T08:29:23Z",
+  "published_at": "2026-12-28T08:29:23Z",
+  "updated_at": "2026-12-28T17:09:01Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC World / The Japan Times",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_6263e927d1d2",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T08:29:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_6bc1dc915de1",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+      "publisher_id": "japan-times",
+      "publisher_name": "The Japan Times",
+      "author": null,
+      "source_country": "JP",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:japan-times",
+      "original_title": "Trump will not sign China AI chip bill but will let it become law",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T08:32:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_6263e927d1d2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_6bc1dc915de1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_f446f598-e44",
+      "event_id": "f446f598-e44c-50a3-a831-796ba1f2705d",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El presidente de Estados Unidos, Donald Trump, declaró el 28 de diciembre que no firmará el proyecto de ley que impone severas restricciones a las exportaciones de chips de inteligencia artificial hacia China, aunque permitirá que entre en vigor sin veto, según informaron BBC World y The Japan Times.",
+    "BBC World, desde Reino Unido, se centra en la decisión del mandatario de abstenerse de firmar la norma que endurece los controles sobre semiconductores avanzados, mientras The Japan Times, desde Japón, subraya que pese a esa negativa Trump dejará que el texto se convierta en ley. Las dos cabeceras coinciden en el equilibrio político de la Casa Blanca frente al Congreso.",
+    "La entrada en vigor del nuevo régimen de exportación impacta directamente a fabricantes y socios tecnológicos en Asia-Pacífico y Europa integrados en las cadenas de semiconductores de inteligencia artificial. Resta observar cómo calibrará Pekín su respuesta comercial y si la medida erosiona la tregua arancelaria recientemente extendida con Washington."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC World",
+      "titular": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "The Japan Times",
+      "titular": "Trump will not sign China AI chip bill but will let it become law",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC World",
+      "titular": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Japan Times",
+      "titular": "Trump will not sign China AI chip bill but will let it become law",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre recursos o dependencias estratégicas. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a recursos o dependencias estratégicas. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

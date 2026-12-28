@@ -1,0 +1,170 @@
+{
+  "event_id": "b7912dcd-95f2-5ee1-8084-5a8303e99bfb",
+  "slug": "2026-12-28-ar-alwlayat-almthda-tqsf-mnshat-askrya-wbrnamj-almsyrat-walswarykh-fy-k",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Estados Unidos bombardea instalaciones militares en Cuba y Trump acusa a La Habana de espionaje y armas ofensivas",
+  "event_summary": "Donald Trump declaró el éxito de los ataques estadounidenses contra el supuesto programa cubano de drones y misiles el 28 de diciembre, acusando al Gobierno de La Habana de espionaje contra Estados Unidos, según BBC Arabic y France 24 Arabic.",
+  "informative_summary": "Donald Trump declaró el éxito de los ataques estadounidenses contra el supuesto programa cubano de drones y misiles el 28 de diciembre, acusando al Gobierno de La Habana de espionaje contra Estados Unidos, según BBC Arabic y France 24 Arabic.",
+  "original_language": "ar",
+  "route_to_global": true,
+  "original_headline": "الولايات المتحدة تقصف منشآت عسكرية وبرنامج المسيّرات والصواريخ في كوبا",
+  "original_summary": "قال الرئيس الأمريكي دونالد ترامب اليوم الاثنين إن ​الولايات المتحدة قصفت منشآت عسكرية في العاصمة الكوبية هافانا، وذلك بعد تهديدات استمرت لفترة طويلة وجهها إلى ​القيادة ‌الشيوعية في الجزيرة. وذكر ترامب في منشور على منصته (تروث سوشال) \"كانت ضربتنا على كوبا ناجحة تماما، وتم ‌القضاء على جميع الأسلحة الهجومية، التي كان عددها كبيرا، وتدميرها\"، مشيرا إلى أن الضربات استهدفت منشأة عسكرية وحوضا لبناء السفن ​الحربية.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T12:01:04Z",
+  "published_at": "2026-12-28T12:01:04Z",
+  "updated_at": "2026-12-28T17:09:43Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Arabic / France 24 Arabic",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_dce5c726dfca",
+      "url": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Arabic",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "ترامب يعلن نجاح الضربات على كوبا ويتهم نظامها بالتجسس على الولايات المتحدة",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:19:41Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4427144863c6",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Arabic",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "الولايات المتحدة تقصف منشآت عسكرية وبرنامج المسيّرات والصواريخ في كوبا",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:23:23Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_dce5c726dfca",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4427144863c6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_b7912dcd-95f",
+      "event_id": "b7912dcd-95f2-5ee1-8084-5a8303e99bfb",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Estados Unidos bombardeó el 28 de diciembre instalaciones militares y presuntas infraestructuras de drones y misiles en Cuba, tras lo cual el presidente Donald Trump declaró el éxito de la operación, afirmó que fueron destruidas todas las armas ofensivas en La Habana y acusó al régimen cubano de espionaje contra Estados Unidos, según informaron BBC Arabic y France 24 Arabic.",
+    "France 24 Arabic, desde Francia, destaca los bombardeos contra instalaciones militares y el supuesto programa de drones y misiles junto a la afirmación de Trump sobre la destrucción de armas ofensivas, mientras BBC Arabic, desde Reino Unido, añade la acusación presidencial de espionaje contra Washington. Ambas cabeceras en árabe subrayan la versión difundida por la Casa Blanca sin confirmación independiente sobre el alcance de los daños.",
+    "Las acusaciones de espionaje y despliegue de armas ofensivas buscan legitimar ante la audiencia internacional una intervención militar directa en el Caribe, con repercusiones inmediatas sobre la credibilidad de las reglas de no intervención. Queda por verificar la magnitud real de la destrucción en La Habana y la respuesta diplomática de los aliados de Cuba fuera del continente americano."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Arabic",
+      "titular": "ترامب يعلن نجاح الضربات على كوبا ويتهم نظامها بالتجسس على الولايات المتحدة",
+      "url": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "France 24 Arabic",
+      "titular": "الولايات المتحدة تقصف منشآت عسكرية وبرنامج المسيّرات والصواريخ في كوبا",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7"
+    },
+    {
+      "medio": "France 24 Arabic",
+      "titular": "الجيش الأمريكي يوجه ضربة إلى كوبا وترامب يؤكد تدمير جميع الأسلحة الهجومية في هافانا",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%8A%D9%88%D8%AC%D9%87-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A5%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%A4%D9%83%D8%AF-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Arabic",
+      "titular": "ترامب يعلن نجاح الضربات على كوبا ويتهم نظامها بالتجسس على الولايات المتحدة",
+      "url": "https://www.bbc.com/arabic/articles/c9p882d3d7rko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "France 24 Arabic",
+      "titular": "الولايات المتحدة تقصف منشآت عسكرية وبرنامج المسيّرات والصواريخ في كوبا",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261228-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

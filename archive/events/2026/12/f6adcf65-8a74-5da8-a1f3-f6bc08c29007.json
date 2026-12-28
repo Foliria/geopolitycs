@@ -1,0 +1,210 @@
+{
+  "event_id": "f6adcf65-8a74-5da8-a1f3-f6bc08c29007",
+  "slug": "2026-12-28-frappes-americaines-sur-cuba-ce-que-lon-sait-du-suppose-programme-de-dro",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Estados Unidos bombardea el puerto de La Habana y Trump dice estar dispuesto a negociar «por un corto periodo» sin descartar nuevos ataques",
+  "event_summary": "Washington ejecutó un bombardeo de precisión sobre el puerto e instalaciones militares de La Habana —el primero desde 1961— y Donald Trump advirtió que podría «no detenerse ahí» pese a abrir una breve ventana de negociación, según Le Monde, RFI y BBC Afrique.",
+  "informative_summary": "Washington ejecutó un bombardeo de precisión sobre el puerto e instalaciones militares de La Habana —el primero desde 1961— y Donald Trump advirtió que podría «no detenerse ahí» pese a abrir una breve ventana de negociación, según Le Monde, RFI y BBC Afrique.",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "Frappes américaines sur Cuba: ce que l'on sait du supposé «programme de drones» visé par les États-Unis",
+  "original_summary": "Les États-Unis disent avoir ciblé ce lundi 28 décembre 2026 le programme de drones de Cuba. Selon Donald Trump, les frappes ont visé des installations militaires où le régime cubain « construisait, assemblait et testait divers drones d'attaque ». Mais dans les faits, très peu d'informations publiques existent au sujet d'un éventuel « programme de drones » à Cuba, malgré des informations faisant état d'achats de drones auprès de l'Iran et la Russie. Alors que sait-on vraiment de la présence de drones à Cuba ? RFI fait le point.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T07:27:36Z",
+  "published_at": "2026-12-28T07:27:36Z",
+  "updated_at": "2026-12-28T17:09:43Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · RFI Français / Le Monde International / BBC Afrique",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_798d9ba6e8ac",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "DIRECT - Frappes américaines sur Cuba: Donald Trump se dit prêt à négocier avec La Havane «pendant une courte période»",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T07:27:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c01505fbf136",
+      "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-affirme-donald-trump-apres-les-bombardements-americains-a-la-havane_6826037_3210.html",
+      "publisher_id": "lemonde",
+      "publisher_name": "Le Monde International",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lemonde",
+      "original_title": "EN DIRECT, Cuba : Donald Trump justifie les bombardements américains à La Havane et envisage de « ne pas en rester là »",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:14:18Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_852267853259",
+      "url": "https://www.bbc.com/afrique/articles/cq4ggz82e4j2o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Afrique",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "África",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Trump affirme que les États-Unis ont mené une « frappe de précision » contre Cuba, « détruisant » une installation militaire à La Havane",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T08:31:17Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_798d9ba6e8ac",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c01505fbf136",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_852267853259",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba",
+    "Irán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_f6adcf65-8a7",
+      "event_id": "f6adcf65-8a74-5da8-a1f3-f6bc08c29007",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Estados Unidos bombardeó el 28 de diciembre el puerto y una instalación militar en La Habana en su primera ofensiva directa contra Cuba desde 1961, tras lo cual el presidente Donald Trump justificó los ataques por un supuesto programa de drones, advirtió que contempla «no quedarse ahí» y se dijo dispuesto a negociar con La Habana solo «durante un corto periodo», según informaron Le Monde, RFI Français y BBC Afrique.",
+    "Las tres cabeceras en lengua francesa —dos radicadas en Francia y una en Reino Unido— complementan la radiografía del ataque: Le Monde destaca el bombardeo sobre el puerto habanero y el precedente de 1961 junto a la advertencia de Trump de nuevas acciones; BBC Afrique recoge la versión estadounidense de un «ataque de precisión» que habría destruido una instalación militar; y RFI examina lo que se sabe del presunto programa de drones y la breve ventana de negociación planteada por la Casa Blanca.",
+    "La combinación de fuerza aérea directa contra infraestructura portuaria en la capital cubana y un ultimátum negociador breve coloca a La Habana bajo máxima presión coercitiva y genera alarma en las cancillerías europeas y latinoamericanas. Permanece abierto si existe espacio real para una salida diplomática en ese corto plazo o si Washington ordena una segunda fase de bombardeos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "RFI Français",
+      "titular": "DIRECT - Frappes américaines sur Cuba: Donald Trump se dit prêt à négocier avec La Havane «pendant une courte période»",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "Frappes américaines sur Cuba: ce que l'on sait du supposé «programme de drones» visé par les États-Unis",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-uba-ce-lundi-28-dcembre-un"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "EN DIRECT, Cuba : Donald Trump justifie les bombardements américains à La Havane et envisage de « ne pas en rester là »",
+      "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-affirme-donald-trump-apres-les-bombardements-americains-a-la-havane_6826037_3210.html"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "Cuba : les Etats-Unis bombardent le port de La Havane, la première offensive américaine contre l’île depuis 1961",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-les-etats-unis-bombardent-le-port-de-la-havane-la-premiere-offensive-americaine-depuis-1961_6826044_3210.html"
+    },
+    {
+      "medio": "BBC Afrique",
+      "titular": "Trump affirme que les États-Unis ont mené une « frappe de précision » contre Cuba, « détruisant » une installation militaire à La Havane",
+      "url": "https://www.bbc.com/afrique/articles/cq4ggz82e4j2o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "RFI Français",
+      "titular": "DIRECT - Frappes américaines sur Cuba: Donald Trump se dit prêt à négocier avec La Havane «pendant une courte période»",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Le Monde International",
+      "titular": "EN DIRECT, Cuba : Donald Trump justifie les bombardements américains à La Havane et envisage de « ne pas en rester là »",
+      "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-affirme-donald-trump-apres-les-bombardements-americains-a-la-havane_6826037_3210.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

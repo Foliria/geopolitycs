@@ -1,0 +1,163 @@
+{
+  "event_id": "a3d79eb1-59de-5e76-a620-3f6a404a6391",
+  "slug": "2026-12-28-saicic-gewinnt-laut-teilergebnis-serbiens-prasidentenwahl",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Datos preliminares otorgan a Radomir Saičić una clara victoria en las elecciones presidenciales de Serbia",
+  "event_summary": "Los primeros resultados parciales difundidos el 27 de diciembre confirman el triunfo holgado de Radomir Saičić en los comicios presidenciales serbios, según Tagesschau Ausland y SRF International.",
+  "informative_summary": "Los primeros resultados parciales difundidos el 27 de diciembre confirman el triunfo holgado de Radomir Saičić en los comicios presidenciales serbios, según Tagesschau Ausland y SRF International.",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+  "original_summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-27T22:09:59Z",
+  "published_at": "2026-12-27T22:09:59Z",
+  "updated_at": "2026-12-28T17:09:01Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Tagesschau Ausland / SRF International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_46de922ff802",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T23:36:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_da0b513c7e29",
+      "url": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar",
+      "publisher_id": "srf",
+      "publisher_name": "SRF International",
+      "author": null,
+      "source_country": "CH",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:srf",
+      "original_title": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T22:09:59Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_46de922ff802",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_da0b513c7e29",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_a3d79eb1-59d",
+      "event_id": "a3d79eb1-59de-5e76-a620-3f6a404a6391",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Radomir Saičić se impuso con claridad en las elecciones presidenciales de Serbia de acuerdo con los resultados preliminares difundidos el 27 de diciembre, según informaron la cadena pública alemana Tagesschau Ausland y la emisora suiza SRF International.",
+    "Tagesschau Ausland informa sobre la victoria de Saičić a partir de los resultados parciales del recuento, mientras SRF International subraya que los datos provisionales apuntan a un triunfo amplio en la votación serbia. Ambas cabeceras en lengua alemana reflejan el seguimiento inmediato desde Europa Central al relevo político en Belgrado.",
+    "El giro político en Serbia repercute directamente en la agenda de ampliación de la Unión Europea en los Balcanes Occidentales y en los equilibrios diplomáticos del sudeste europeo. Queda por ver cómo se consolidará la certificación definitiva del escrutinio y qué prioridades exteriores fijará el nuevo jefe de Estado."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
+      "url": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Tagesschau Ausland",
+      "titular": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SRF International",
+      "titular": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
+      "url": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

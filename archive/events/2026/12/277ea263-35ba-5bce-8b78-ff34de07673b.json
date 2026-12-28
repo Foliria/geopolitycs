@@ -1,0 +1,170 @@
+{
+  "event_id": "277ea263-35ba-5bce-8b78-ff34de07673b",
+  "slug": "2026-12-28-direct-lex-premiere-ministre-sheikh-hasina-echoue-a-rentrer-au-banglades",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Sheikh Hasina fracasa en su intento de regresar a Bangladés y vándalos atacan la sede de su partido",
+  "event_summary": "La ex primera ministra bangladesí exiliada en India afirmó el 28 de diciembre que se le impidió entrar al país tras fracasar su retorno previsto, mientras la sede de su partido fue vandalizada, según RFI y Le Monde.",
+  "informative_summary": "La ex primera ministra bangladesí exiliada en India afirmó el 28 de diciembre que se le impidió entrar al país tras fracasar su retorno previsto, mientras la sede de su partido fue vandalizada, según RFI y Le Monde.",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "DIRECT - L'ex-Première ministre Sheikh Hasina échoue à rentrer au Bangladesh, le siège de son parti vandalisé",
+  "original_summary": "L'ex-Première ministre du Bangladesh dit s'être vu refuser l'entrée sur le territoire ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'exposait à une arrestation immédiate à son arrivée. Sheikh Hasina a affirmé vouloir retenter de traverser la frontière « le mois prochain ». La perspective de son retour a ravivé les tensions entre factions politiques rivales, et des heurts ont éclaté entre manifestants et forces de l'ordre, faisant au moins neuf morts, dont deux manifestants par balle et un policier.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T03:27:58Z",
+  "published_at": "2026-12-28T03:27:58Z",
+  "updated_at": "2026-12-28T17:09:43Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · RFI Français / Le Monde International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_a876d6d85043",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "DIRECT - L'ex-Première ministre Sheikh Hasina échoue à rentrer au Bangladesh, le siège de son parti vandalisé",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T03:27:58Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e38e90e097b6",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+      "publisher_id": "lemonde",
+      "publisher_name": "Le Monde International",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lemonde",
+      "original_title": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T07:39:37Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_a876d6d85043",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e38e90e097b6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Bangladés"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-02_277ea263-35b",
+      "event_id": "277ea263-35ba-5bce-8b78-ff34de07673b",
+      "date_utc": "2026-12-28T17:09:43Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "La ex primera ministra de Bangladés Sheikh Hasina, exiliada en India, fracasó el 28 de diciembre en su intento de retornar al país y aseguró que se le prohibió el ingreso, en una jornada marcada además por el ataque vandálico contra la sede de su partido, según informaron RFI Français y Le Monde International.",
+    "RFI Français destaca el fracaso del retorno previsto, el vandalismo contra la sede partidaria y el peso simbólico del episodio en el debate político bangladesí, mientras Le Monde International recoge la afirmación de Hasina denunciando que las autoridades le impidieron entrar a Bangladés. Al tratarse de dos cabeceras francesas, la cobertura converge desde París sin precisar aún detalles logísticos del bloqueo fronterizo o aeroportuario.",
+    "El frustrado retorno de Hasina prolonga la incertidumbre política en Daca y mantiene a India en una posición diplomática delicada como país anfitrión de la exmandataria condenada en Bangladés. Queda por ver si la Liga Awami intenta nuevas movilizaciones internas y cómo evolucionará la estabilidad en las zonas fronterizas entre ambos países."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "RFI Français",
+      "titular": "DIRECT - L'ex-Première ministre Sheikh Hasina échoue à rentrer au Bangladesh, le siège de son parti vandalisé",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle"
+    },
+    {
+      "medio": "Le Monde International",
+      "titular": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "RFI Français",
+      "titular": "DIRECT - L'ex-Première ministre Sheikh Hasina échoue à rentrer au Bangladesh, le siège de son parti vandalisé",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Le Monde International",
+      "titular": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

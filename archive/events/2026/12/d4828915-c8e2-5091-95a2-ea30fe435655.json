@@ -1,0 +1,153 @@
+{
+  "event_id": "d4828915-c8e2-5091-95a2-ea30fe435655",
+  "slug": "2026-12-28-sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fightin",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Sudán declara a Etiopía «Estado agresor» mientras miles de personas huyen de combates fronterizos",
+  "event_summary": "El Gobierno sudanés calificó formalmente a Etiopía de «Estado agresor» por presuntos ataques transfronterizos, en medio de combates que obligaron a miles de civiles a huir de la frontera entre el 27 y el 28 de diciembre, según Euronews y The Hindu.",
+  "informative_summary": "El Gobierno sudanés calificó formalmente a Etiopía de «Estado agresor» por presuntos ataques transfronterizos, en medio de combates que obligaron a miles de civiles a huir de la frontera entre el 27 y el 28 de diciembre, según Euronews y The Hindu.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+  "original_summary": "Defence Minister Hassan Daoud Kabroun said Sudan would take \"all necessary measures to protect its interests, safeguard its sovereignty and preserve its territory and people\", according to a statement by the military-led Transitional Sovereignty Council",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-27T20:38:54Z",
+  "published_at": "2026-12-27T20:38:54Z",
+  "updated_at": "2026-12-28T17:09:01Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_c12fe24472cd",
+      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T20:38:54Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_5e0f5098ba4c",
+      "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:43:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_c12fe24472cd",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_5e0f5098ba4c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Etiopía",
+    "Sudán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-28-lote-01_d4828915-c8e",
+      "event_id": "d4828915-c8e2-5091-95a2-ea30fe435655",
+      "date_utc": "2026-12-28T17:09:01Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-28-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Sudán declaró a Etiopía «Estado agresor» entre el 27 y el 28 de diciembre tras acusar a Adís Abeba de presuntos ataques transfronterizos, en medio de enfrentamientos en la zona limítrofe que forzaron el desplazamiento de miles de personas, según informaron Euronews y The Hindu International.",
+    "Euronews, desde Francia, destaca la declaración formal de Jartum señalando a Etiopía como «Estado agresor» a raíz de presuntas incursiones desde el otro lado de la frontera, mientras The Hindu International, desde India, añade la dimensión humanitaria inmediata al reportar la huida de miles de civiles ante los combates fronterizos.",
+    "La formalización de esta acusación eleva drásticamente el riesgo de una confrontación interestatal abierta en el Cuerno de África, conectando la guerra civil sudanesa con tensiones históricas sobre seguridad fronteriza y recursos entre ambos países. Permanece abierto si la Unión Africana o la IGAD logran activar canales de mediación de urgencia para evitar una escalada militar mayor."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews",
+      "titular": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+      "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
