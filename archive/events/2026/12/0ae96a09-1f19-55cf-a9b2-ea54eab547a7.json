@@ -3,9 +3,9 @@
   "slug": "2026-12-28-especial-ataque-eeuu-cuba-ruptura-diplomatica-cobertura-rss",
   "schema_version": 3,
   "editorial_status": "published",
-  "headline": "Cubrimiento especial: Estados Unidos bombardea La Habana con cazas F-35, Cuba rompe relaciones y la ofensiva fractura a América Latina y Europa",
-  "event_summary": "Agregación especial de 21 medios internacionales en español sobre el ataque aéreo estadounidense del 28 de diciembre en La Habana, la ruptura diplomática anunciada por Cuba y la división entre condenas de la ONU, Europa, China, Rusia, Brasil y México frente al respaldo de Washington, Argentina y Colombia.",
-  "informative_summary": "Agregación especial de 21 medios internacionales en español sobre el ataque aéreo estadounidense del 28 de diciembre en La Habana, la ruptura diplomática anunciada por Cuba y la división entre condenas de la ONU, Europa, China, Rusia, Brasil y México frente al respaldo de Washington, Argentina y Colombia.",
+  "headline": "Especial: Estados Unidos bombardea La Habana con cazas F-35, Cuba rompe relaciones y la crisis divide a América Latina y Europa",
+  "event_summary": "Cuatro cazas F-35 estadounidenses atacaron instalaciones portuarias y militares en La Habana el 28 de diciembre; Cuba confirmó un herido y rompió relaciones diplomáticas, mientras la ONU, Europa, China, Rusia, Brasil y México condenaron la ofensiva frente al respaldo de Washington, Argentina y Colombia.",
+  "informative_summary": "El bombardeo estadounidense del 28 de diciembre sobre el puerto de La Habana marcó la primera acción militar directa de Washington contra Cuba desde 1961 y desencadenó la ruptura diplomática anunciada por La Habana, una condena de la ONU por violación del derecho internacional y una fractura abierta entre gobiernos de América Latina y Europa.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": null,
@@ -54,7 +54,7 @@
   ],
   "relevance_level": "1_alta",
   "relevance_justification": "Primera ofensiva aérea directa de Estados Unidos contra Cuba desde 1961, con ruptura diplomática bilateral, condena de la ONU y potencias europeas, fractura diplomática en América Latina y reacciones de Rusia y China que inciden en la seguridad hemisférica y el orden internacional.",
-  "source_name": "EJE GLOBAL · Agregación RSS en español (21 medios · 7 países)",
+  "source_name": "Redacción EJE GLOBAL · Cobertura agregada en español (21 medios · 7 países)",
   "corroboration_level": "alta_independiente",
   "triangulation_level": "Alto",
   "sources": [
@@ -1146,7 +1146,7 @@
     },
     {
       "claim_id": "clm_11",
-      "text": "El Tiempo Mundo reportó que Estados Unidos habría empleado inteligencia procedente de Venezuela con coordenadas del presunto programa cubano de drones, versión atribuida a una sola cabecera en el muestreo en español y no corroborada de forma independiente.",
+      "text": "El Tiempo Mundo reportó que Estados Unidos habría empleado inteligencia procedente de Venezuela con coordenadas del presunto programa cubano de drones, versión publicada por un solo medio en la cobertura internacional en español y pendiente de corroboración independiente.",
       "epistemic_status": "fuente_unica",
       "supporting_source_ids": [
         "src_eltiempo_intel"
@@ -1156,7 +1156,7 @@
     },
     {
       "claim_id": "clm_12",
-      "text": "El Colombiano Internacional reportó la prohibición de vuelos sobre Cuba por parte de Estados Unidos y la Unión Europea, y El Comercio Mundo recogió el llamado del primer ministro canadiense Mark Carney a respetar la soberanía cubana; ambos datos provienen de despachos individuales en el muestreo en español y requieren verificación en avisos primarios.",
+      "text": "El Colombiano Internacional reportó la prohibición de vuelos sobre Cuba por parte de Estados Unidos y la Unión Europea, y El Comercio Mundo recogió el llamado del primer ministro canadiense Mark Carney a respetar la soberanía cubana; ambos datos provienen de reportes individuales en la cobertura en español y requieren confirmación mediante comunicados oficiales primarios.",
       "epistemic_status": "fuente_unica",
       "supporting_source_ids": [
         "src_colombiano_vuelos",
@@ -1677,15 +1677,15 @@
         "vacios_informacion": [
           "No existe aún verificación independiente sobre el terreno acerca de la naturaleza exacta del armamento o de los supuestos drones destruidos en el puerto de La Habana.",
           "Persiste incertidumbre sobre el alcance total de los daños materiales y sobre la existencia de más víctimas más allá del herido confirmado oficialmente por La Habana.",
-          "Los reportes individuales sobre el presunto uso de inteligencia venezolana y el alcance normativo exacto de las restricciones aéreas requieren confirmación en documentos primarios.",
-          "Uno de los 28 feeds RSS en español configurados (RPP Perú Mundo) arrojó error HTTP 404 durante la captura del 28 de diciembre."
+          "Los reportes individuales sobre el presunto uso de inteligencia venezolana y el alcance normativo exacto de las restricciones aéreas requieren confirmación mediante comunicados oficiales primarios.",
+          "Uno de los 28 canales internacionales en español monitoreados (RPP Perú Mundo) no estuvo disponible durante la consulta del 28 de diciembre."
         ],
         "riesgos_sesgo": [
           "Alta concentración de declaraciones oficiales de Washington y La Habana en las primeras horas posteriores al ataque, con riesgo de asimetría informativa.",
-          "Sobrerrepresentación de titulares de prensa española y latinoamericana frente a reportes directos de medios locales independientes dentro de Cuba.",
-          "Varios medios en español comparten agencias (EFE, Europa Press) o reproducen reacciones de la diáspora; esta ficha evita contar cables repetidos como corroboración independiente."
+          "Mayor peso de prensa española y latinoamericana frente a reportes directos de medios independientes dentro de Cuba.",
+          "Varios medios en español comparten agencias (EFE, Europa Press) o recogen reacciones de la diáspora; esta cobertura evita contar cables repetidos como corroboración independiente."
         ],
-        "nota_metodologica": "Cubrimiento especial de agregación elaborado el 28 de diciembre de 2026 tras auditar 27 de 28 feeds RSS en español activos (25 con cobertura directa sobre Cuba, 399 registros y 366 enlaces únicos en los últimos cinco días). Se seleccionaron 33 reportes representativos que cubren la totalidad de las 21 cabeceras activas en siete países (Reino Unido, España, Francia, Estados Unidos, Colombia, Argentina y Perú), separando estrictamente hechos corroborados de afirmaciones en disputa y de fuente única."
+        "nota_metodologica": "Especial de agregación elaborado el 28 de diciembre de 2026 a partir de la consulta de 27 de los 28 canales internacionales en español monitoreados por EJE GLOBAL (25 con cobertura directa sobre Cuba y 366 notas únicas publicadas en los últimos cinco días). Se seleccionaron 33 reportes representativos que abarcan las 21 cabeceras activas en siete países (Reino Unido, España, Francia, Estados Unidos, Colombia, Argentina y Perú), separando hechos corroborados de versiones en disputa o de fuente única."
       },
       "validation_report": {
         "status": "ready_for_review",
@@ -1713,18 +1713,18 @@
       "date_utc": "2026-12-28T17:25:00Z",
       "correction_type": "editorial",
       "field_changed": "analysis_versions",
-      "before_summary": "Cobertura RSS fragmentada en 25 feeds en español (21 cabeceras, 366 enlaces únicos sobre Cuba).",
-      "after_summary": "Ficha especial de agregación v3 (4 capas epistémicas, 33 fuentes verificadas de las 21 cabeceras activas).",
-      "reason": "Cubrimiento especial en español según la Guía Editorial de EJE GLOBAL y firewall Etapa 9.",
+      "before_summary": "Cobertura dispersa sobre Cuba en 21 cabeceras internacionales en español (366 notas únicas en cinco días).",
+      "after_summary": "Especial de agregación periodística y análisis geopolítico con 33 reportes verificados de las 21 cabeceras activas.",
+      "reason": "Revisión de estilo periodístico y síntesis editorial en español conforme a la Guía Editorial de EJE GLOBAL.",
       "issue_url": null,
       "author": "@editorial-especial"
     }
   ],
   "is_dossier": false,
   "body": [
-    "Estados Unidos ejecutó el 28 de diciembre un bombardeo aéreo sobre instalaciones portuarias y militares en La Habana mediante cuatro cazas F-35 y 32 bombas guiadas de pequeño diámetro, en la primera ofensiva estadounidense directa contra Cuba desde 1961, según reportan EL PAÍS América, ABC Internacional, Europa Press Internacional, France 24 América Latina y BBC Mundo. El presidente cubano Miguel Díaz-Canel confirmó al menos un herido y daños materiales tras lo que describió como un «golpe limitado» y «totalmente injustificado», mientras La Habana exigió respeto a la soberanía y el canciller Bruno Rodríguez anunció la ruptura formal de relaciones diplomáticas con Washington, de acuerdo con El Mundo Internacional, BBC Mundo, France 24 Español, RFI Español y Agencia EFE.",
-    "El contraste de la cobertura en español recogida en 21 cabeceras internacionales de siete países muestra una divergencia aguda tanto en las justificaciones como en las reacciones políticas. Mientras Donald Trump y el secretario de Estado Marco Rubio defendieron la acción y advirtieron de un margen breve para negociar —con Trump amenazando con una respuesta «devastadora» si La Habana replica y reprochando las críticas de la presidenta mexicana Claudia Sheinbaum, según elDiario.es, Semana Mundo y EL PAÍS Internacional—, Infobae América y France 24 América Latina recogen las afirmaciones de Washington sobre un presunto complejo de drones y misiles que La Habana niega y que especialistas consultados por CNN en Español describen como capacidad militar limitada. En paralelo, El Espectador y La Nación confirman la alerta de la embajada estadounidense en La Habana pidiendo a sus ciudadanos permanecer a resguardo, mientras La Vanguardia, El Comercio y 20minutos contraponen las celebraciones del exilio cubano en Miami con la denuncia de la cúpula demócrata en el Senado por la ausencia de autorización del Congreso.",
-    "En el plano internacional, el secretario general de la ONU, António Guterres, condenó el bombardeo como una violación del derecho internacional, posición compartida por Alemania, Francia y el Reino Unido y acompañada por el llamado de la Unión Europea a la «máxima contención» en medio de cautelas diplomáticas en el bloque, según informan El Comercio, Semana, ABC, Clarín Mundo y Euronews Español. Rusia y China denunciaron la ofensiva por amenazar la estabilidad regional, mientras América Latina quedó fracturada entre el rechazo de Brasil y México y la defensa de Argentina y Colombia, de acuerdo con France 24 Español y EL PAÍS América. Permanecen abiertos el margen real de negociación planteado por la Casa Blanca, la verificación independiente de los blancos alcanzados y la posibilidad de restricciones aéreas sostenidas o nuevas incursiones en el Caribe."
+    "Estados Unidos ejecutó el 28 de diciembre un bombardeo aéreo sobre instalaciones portuarias y militares de La Habana con cuatro cazas F-35 y 32 bombas guiadas de pequeño diámetro, en la primera ofensiva estadounidense directa contra Cuba desde 1961, según reportan EL PAÍS América, ABC Internacional, Europa Press Internacional, France 24 América Latina y BBC Mundo. El presidente cubano Miguel Díaz-Canel confirmó al menos un herido y daños materiales tras lo que calificó de «golpe limitado» y «totalmente injustificado», mientras La Habana exigió respeto a la soberanía y el canciller Bruno Rodríguez anunció la ruptura formal de relaciones diplomáticas con Washington, de acuerdo con El Mundo Internacional, BBC Mundo, France 24 Español, RFI Español y Agencia EFE.",
+    "El cruce de versiones entre Washington y La Habana abrió una brecha inmediata sobre los objetivos alcanzados y el curso de la crisis. Donald Trump y el secretario de Estado Marco Rubio defendieron la operación y advirtieron de un plazo breve para negociar —con Trump amenazando con una respuesta «devastadora» si Cuba replica y reprochando el rechazo de la presidenta mexicana Claudia Sheinbaum, según elDiario.es, Semana Mundo y EL PAÍS Internacional—. Mientras la Casa Blanca difundió imágenes de un presunto complejo cubano de drones y misiles, La Habana negó esa versión y especialistas consultados por CNN en Español describieron las capacidades militares de la isla como limitadas y de corto alcance. En paralelo, la embajada estadounidense en La Habana pidió a sus ciudadanos permanecer a resguardo, según El Espectador y La Nación, al tiempo que La Vanguardia, El Comercio y 20minutos contrapusieron las celebraciones del exilio cubano en Miami con las críticas demócratas en el Senado por la falta de autorización del Congreso.",
+    "En el plano internacional, el secretario general de la ONU, António Guterres, condenó el bombardeo por violar el derecho internacional, posición compartida por Alemania, Francia y el Reino Unido y acompañada por el llamado de la Unión Europea a la «máxima contención» entre cautelas diplomáticas del bloque, según informan El Comercio, Semana, ABC, Clarín Mundo y Euronews Español. Rusia y China denunciaron la ofensiva por amenazar la estabilidad regional, mientras América Latina quedó dividida entre el rechazo de Brasil y México y la defensa de Argentina y Colombia, de acuerdo con France 24 Español y EL PAÍS América. Permanecen abiertos el margen real de negociación planteado por Washington, la verificación independiente de los blancos bombardeados y el alcance de posibles restricciones aéreas o nuevas operaciones en el Caribe."
   ],
   "selection_reason": "",
   "coverage_reports": [],
