@@ -1,0 +1,165 @@
+{
+  "event_id": "421526fe-b6c1-5fb2-aaca-7fee5266b069",
+  "slug": "2026-12-27-serbia-al-voto-per-le-presidenziali-favoriti-gli-studenti-ma-la-vera-sfi",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Serbia acude a las urnas en unas presidenciales con los estudiantes como favoritos y la participación como reto central",
+  "event_summary": "Las urnas abrieron el 27 de diciembre en Serbia para las elecciones presidenciales, en las que el movimiento estudiantil parte como favorito pero enfrenta el desafío decisivo de la participación, según ANSA y La Repubblica.",
+  "informative_summary": "Las urnas abrieron el 27 de diciembre en Serbia para las elecciones presidenciales, en las que el movimiento estudiantil parte como favorito pero enfrenta el desafío decisivo de la participación, según ANSA y La Repubblica.",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Serbia al voto per le presidenziali. Favoriti gli Studenti, ma la vera sfida sarà l’affluenza",
+  "original_summary": "Radomir Saicic è dato tra il 67 e il 76 per cento. Il Sns dell’ex presidente Vucic boicotta le urne e si prepara ad approfittare del prevedibile calo dell’affluenza",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-27T09:54:21Z",
+  "published_at": "2026-12-27T09:54:21Z",
+  "updated_at": "2026-12-28T16:52:59Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_7ce97ca2cfd3",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Urne aperte per le elezioni presidenziali in Serbia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T09:54:21Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0e70b743b9fa",
+      "url": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_voto_presidenziali_studenti_affluenza_sfida_vucic_boicotta_urne-425828333/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Serbia al voto per le presidenziali. Favoriti gli Studenti, ma la vera sfida sarà l’affluenza",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T11:22:51Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_7ce97ca2cfd3",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0e70b743b9fa",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Serbia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_421526fe-b6c",
+      "event_id": "421526fe-b6c1-5fb2-aaca-7fee5266b069",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los colegios electorales abrieron el 27 de diciembre en Serbia para las elecciones presidenciales, una jornada en la que los candidatos respaldados por el movimiento estudiantil parten como favoritos aunque la participación aparece como el factor determinante, según informaron ANSA Mondo y La Repubblica Esteri.",
+    "ANSA Mondo ofrece una cobertura factual centrada en la apertura de las urnas en todo el país, mientras La Repubblica Esteri aporta el encuadre político al señalar el favoritismo del sector estudiantil y advertir que el nivel de asistencia a votar definirá el resultado. Dado que ambas cabeceras son italianas, su coincidencia refleja la atención de Roma hacia los comicios balcánicos pero requiere seguimiento posterior de los resultados oficiales.",
+    "La consolidación o el tropiezo de un relevo político en Belgrado tiene peso directo sobre la estabilidad de los Balcanes Occidentales, el proceso de adhesión de Serbia a la Unión Europea y el equilibrio diplomático frente a Moscú. El nivel real de participación y la legitimidad del escrutinio determinarán el margen de maniobra institucional del próximo jefe de Estado."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Urne aperte per le elezioni presidenziali in Serbia",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Serbia al voto per le presidenziali. Favoriti gli Studenti, ma la vera sfida sarà l’affluenza",
+      "url": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_voto_presidenziali_studenti_affluenza_sfida_vucic_boicotta_urne-425828333/?rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Urne aperte per le elezioni presidenziali in Serbia",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Repubblica Esteri",
+      "titular": "Serbia al voto per le presidenziali. Favoriti gli Studenti, ma la vera sfida sarà l’affluenza",
+      "url": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_voto_presidenziali_studenti_affluenza_sfida_vucic_boicotta_urne-425828333/?rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

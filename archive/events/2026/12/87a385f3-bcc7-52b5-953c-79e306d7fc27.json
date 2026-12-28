@@ -1,0 +1,157 @@
+{
+  "event_id": "87a385f3-bcc7-52b5-953c-79e306d7fc27",
+  "slug": "2026-12-27-israel-erneut-proteste-gegen-eisenkots-regierung-erwartet",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Nuevos disturbios en las protestas contra el Gobierno de Gadi Eisenkot en Israel",
+  "event_summary": "Las movilizaciones contra el Ejecutivo de Gadi Eisenkot volvieron a registrar incidentes violentos en Israel el 27 de diciembre, según informaron las cadenas públicas alemanas DW Deutsch y Tagesschau.",
+  "informative_summary": "Las movilizaciones contra el Ejecutivo de Gadi Eisenkot volvieron a registrar incidentes violentos en Israel el 27 de diciembre, según informaron las cadenas públicas alemanas DW Deutsch y Tagesschau.",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+  "original_summary": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-26T16:43:58Z",
+  "published_at": "2026-12-26T16:43:58Z",
+  "updated_at": "2026-12-28T16:53:44Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Deutsch / Tagesschau Ausland",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_948a105393ce",
+      "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Deutsch",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T10:59:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0957e835de45",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Erneut Proteste gegen Regierung in Israel",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T09:37:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_948a105393ce",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0957e835de45",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_87a385f3-bcc",
+      "event_id": "87a385f3-bcc7-52b5-953c-79e306d7fc27",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Las protestas contra el Gobierno del primer ministro israelí, Gadi Eisenkot, volvieron a derivar en disturbios el 27 de diciembre, tras jornadas previas de fuerte tensión política en Israel, según informaron DW Deutsch y Tagesschau Ausland.",
+    "Tagesschau Ausland reporta la expectativa y desarrollo de nuevas manifestaciones contra el gabinete de Eisenkot, mientras DW Deutsch subraya la reiteración de choques violentos durante las protestas. Dado que ambas cabeceras son medios públicos de Alemania, su coincidencia parte de un mismo país de origen y resume los hechos principales sin detallar cifras de detenidos o heridos en sus titulares.",
+    "La recurrencia de protestas violentas añade incertidumbre a la gobernabilidad israelí en una coyuntura de alta sensibilidad regional por la frontera con Líbano y los plazos planteados sobre Gaza. Queda por ver si las fuerzas políticas logran encauzar la disputa en el plano parlamentario o si la presión callejera altera la agenda exterior y de seguridad de Jerusalén."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Deutsch",
+      "titular": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
+      "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Erneut Proteste gegen Regierung in Israel",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

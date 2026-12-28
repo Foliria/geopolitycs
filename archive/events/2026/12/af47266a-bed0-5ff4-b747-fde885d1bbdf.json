@@ -1,0 +1,267 @@
+{
+  "event_id": "af47266a-bed0-5ff4-b747-fde885d1bbdf",
+  "slug": "2026-12-27-serbia-votes-for-new-president-in-wake-of-deadly-arms-factory-blast",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Serbia vota en elecciones presidenciales tras el fin de 14 años de hegemonía de Vučić y la explosión en una fábrica de armas",
+  "event_summary": "Los ciudadanos serbios acudieron a las urnas el 27 de diciembre para elegir presidente tras el avance del movimiento estudiantil y opositor y bajo el impacto de una mortal explosión en una planta armamentística.",
+  "informative_summary": "Los ciudadanos serbios acudieron a las urnas el 27 de diciembre para elegir presidente tras el avance del movimiento estudiantil y opositor y bajo el impacto de una mortal explosión en una planta armamentística.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Serbia votes for new president in wake of deadly arms factory blast",
+  "original_summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible campaigning since the December 12 blast in the town of Baric that killed at least 20, injured nearly 1,800 and left hundreds homeless.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-27T07:31:29Z",
+  "published_at": "2026-12-27T07:31:29Z",
+  "updated_at": "2026-12-28T16:52:59Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / France 24 English / NPR World / Kyiv Independent / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_e92500aa9c9c",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T15:20:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_82972970e449",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 English",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Serbia votes for new president in wake of deadly arms factory blast",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T07:54:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_470ead3d9014",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "publisher_id": "npr",
+      "publisher_name": "NPR World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:npr",
+      "original_title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T07:31:29Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c0d12aeb307b",
+      "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/",
+      "publisher_id": "kyiv-independent",
+      "publisher_name": "Kyiv Independent",
+      "author": null,
+      "source_country": "UA",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:kyiv-independent",
+      "original_title": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T16:23:40Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_87d91bf287f7",
+      "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T07:44:54Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_e92500aa9c9c",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_82972970e449",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_470ead3d9014",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c0d12aeb307b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_87d91bf287f7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Serbia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_af47266a-bed",
+      "event_id": "af47266a-bed0-5ff4-b747-fde885d1bbdf",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Serbia celebró el 27 de diciembre elecciones presidenciales en un clima marcado por la reciente explosión mortal en una fábrica de armamento y el retroceso de la estructura de poder que el expresidente Aleksandar Vučić consolidó durante 14 años, según informaron Associated Press, France 24 English, NPR, Kyiv Independent y The Hindu International.",
+    "La cobertura de cinco cabeceras radicadas en Estados Unidos, Francia, Ucrania e India ofrece dos ejes complementarios: France 24, NPR y The Hindu subrayan que la votación tiene lugar bajo la conmoción de las explosiones en plantas de armas, mientras Associated Press y Kyiv Independent resaltan la transformación política interna impulsada por el movimiento estudiantil y la oposición tras el cierre de la era Vučić.",
+    "El desenlace electoral en Belgrado es seguido con atención en Bruselas y Moscú debido al papel bisagra de Serbia en los Balcanes Occidentales, sus negociaciones con la Unión Europea y su industria de defensa. Permanece abierto qué orientación adoptará el nuevo liderazgo presidencial en materia de política exterior, seguridad regional y relación con Rusia."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "Serbia votes in presidential election as students remove parts of Vucic’s power structure - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
+    },
+    {
+      "medio": "France 24 English",
+      "titular": "Serbia votes for new president in wake of deadly arms factory blast",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    },
+    {
+      "medio": "NPR World",
+      "titular": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+    },
+    {
+      "medio": "Kyiv Independent",
+      "titular": "Serbia votes in presidential election after opposition ends Vucic's 14-year political dominance",
+      "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Associated Press World",
+      "titular": "Serbia votes in presidential election as students remove parts of Vucic’s power structure - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "France 24 English",
+      "titular": "Serbia votes for new president in wake of deadly arms factory blast",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

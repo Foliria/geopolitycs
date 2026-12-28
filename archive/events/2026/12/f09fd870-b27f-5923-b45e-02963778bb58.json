@@ -1,0 +1,166 @@
+{
+  "event_id": "f09fd870-b27f-5923-b45e-02963778bb58",
+  "slug": "2026-12-27-direct-liban-larmee-libanaise-affirme-que-les-frappes-israeliennes-dans",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "El ejército libanés afirma que los bombardeos israelíes en el este del Líbano alcanzaron viviendas civiles",
+  "event_summary": "Israel bombardeó una localidad del este del Líbano el 27 de diciembre tras emitir una orden de evacuación, pero el ejército libanés denunció que los ataques impactaron en viviendas civiles, según France 24 y RFI.",
+  "informative_summary": "Israel bombardeó una localidad del este del Líbano el 27 de diciembre tras emitir una orden de evacuación, pero el ejército libanés denunció que los ataques impactaron en viviendas civiles, según France 24 y RFI.",
+  "original_language": "fr",
+  "route_to_global": true,
+  "original_headline": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
+  "original_summary": "L'armée israélienne a procédé dimanche 27 décembre à des frappes dans l'est du Liban, après avoir ordonné aux habitants d'un secteur du village de Nabi Chit, près de la frontière syrienne, d'évacuer leurs logements. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du mouvement pro-iranien. Le Hezbollah assure que cette attaque aura de « dangereuses conséquences ».",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-27T08:20:34Z",
+  "published_at": "2026-12-27T08:20:34Z",
+  "updated_at": "2026-12-28T16:53:44Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · France 24 Français / RFI Français",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_329e1820308d",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T10:11:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_5604f0aafa82",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Français",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T08:20:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_329e1820308d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_5604f0aafa82",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel",
+    "Líbano"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_f09fd870-b27",
+      "event_id": "f09fd870-b27f-5923-b45e-02963778bb58",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Israel bombardeó el 27 de diciembre una localidad en el este del Líbano tras emitir una orden de evacuación, mientras las Fuerzas Armadas libanesas afirmaron que los ataques israelíes alcanzaron «viviendas civiles», según informaron France 24 Français y RFI Français. El cruce de versiones refleja el agravamiento de las hostilidades en territorio libanés.",
+    "France 24 Français subraya la secuencia operativa al señalar que el bombardeo israelí se produjo después de un aviso previo de evacuación sobre una aldea del este libanés, mientras RFI Français coloca en primer plano la denuncia oficial del ejército del Líbano sobre impactos en residencias civiles. Al ser ambos medios franceses, la cobertura recoge con rapidez el choque de relatos desde París pero sin verificación independiente sobre los daños exactos.",
+    "La intervención pública del ejército regular libanés denunciando daños sobre zonas civiles subraya la presión que afronta Beirut para sostener su autoridad estatal y evitar una escalada mayor entre Israel y Hezbolá. Permanecen abiertas las posibles gestiones diplomáticas de países mediadores como Francia y Estados Unidos para contener los bombardeos en el valle de la Becá."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "France 24 Français",
+      "titular": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation"
+    },
+    {
+      "medio": "RFI Français",
+      "titular": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "France 24 Français",
+      "titular": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Français",
+      "titular": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

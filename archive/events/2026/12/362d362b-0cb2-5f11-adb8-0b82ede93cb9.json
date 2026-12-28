@@ -1,0 +1,171 @@
+{
+  "event_id": "362d362b-0cb2-5f11-adb8-0b82ede93cb9",
+  "slug": "2026-12-27-former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Eisenkot promete «mano firme» tras los disturbios violentos en Israel luego de nuevas convocatorias de protesta de Netanyahu",
+  "event_summary": "El primer ministro israelí Gadi Eisenkot prometió «mano firme» tras los enfrentamientos callejeros ocurridos después de que el exmandatario Benjamín Netanyahu convocara nuevas protestas contra el Gobierno, según AP y The Hindu.",
+  "informative_summary": "El primer ministro israelí Gadi Eisenkot prometió «mano firme» tras los enfrentamientos callejeros ocurridos después de que el exmandatario Benjamín Netanyahu convocara nuevas protestas contra el Gobierno, según AP y The Hindu.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+  "original_summary": "Netanyahu has condemned violence at previous anti-government protests, while continuing to allege that the new government is \"controlled by supporters of terrorism who want to bring an end to the Jewish state\"",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-26T11:52:26Z",
+  "published_at": "2026-12-26T11:52:26Z",
+  "updated_at": "2026-12-28T16:53:44Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Conflicto y seguridad",
+    "Salud y medicamentos"
+  ],
+  "event_type": "",
+  "tags": [
+    "Conflicto y seguridad",
+    "Salud y medicamentos"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_89c6cdd469a0",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T15:30:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_bf0b4d12bea5",
+      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T11:52:26Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_89c6cdd469a0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_bf0b4d12bea5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Israel"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_362d362b-0cb",
+      "event_id": "362d362b-0cb2-5f11-adb8-0b82ede93cb9",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El primer ministro de Israel, Gadi Eisenkot, prometió el 27 de diciembre aplicar «mano firme» tras los violentos enfrentamientos registrados durante las manifestaciones antigubernamentales convocadas por el ex primer ministro Benjamín Netanyahu, según informaron Associated Press y The Hindu International. Las protestas tuvieron lugar una semana después de otros choques violentos en el país.",
+    "The Hindu International, desde India, pone el acento en la iniciativa política de Netanyahu al convocar nuevas protestas antigubernamentales a una semana de los disturbios previos, mientras Associated Press, desde Estados Unidos, destaca la respuesta de autoridad del primer ministro Eisenkot prometiendo firmeza ante la violencia callejera. Las dos fuentes ofrecen así la secuencia completa entre convocatoria opositora y réplica gubernamental.",
+    "La confrontación directa entre Eisenkot y Netanyahu eleva la tensión institucional en Israel en un momento en que la estabilidad del Ejecutivo resulta decisiva para conducir la seguridad en la frontera libanesa, el expediente de Gaza y la coordinación estratégica con Estados Unidos. Resta observar si el endurecimiento del discurso oficial frena los disturbios o intensifica la movilización opositora."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Associated Press World",
+      "titular": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Hindu International",
+      "titular": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+      "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

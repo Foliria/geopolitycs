@@ -1,0 +1,167 @@
+{
+  "event_id": "15277c65-3e7e-5229-9109-112f8d0db1fe",
+  "slug": "2026-12-27-israele-bombarda-a-nabi-sheet-in-libano-dopo-uccisione-di-comandante-di",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Israel bombardea Nabi Sheet en Líbano tras la muerte del comandante militar de Hezbolá Abu Issa",
+  "event_summary": "Fuerzas israelíes bombardearon la localidad libanesa de Nabi Sheet el 27 de diciembre tras abatir al jefe militar de Hezbolá Abu Issa, una operación celebrada por Gadi Eisenkot y Avigdor Lieberman, según ANSA y Euronews Italiano.",
+  "informative_summary": "Fuerzas israelíes bombardearon la localidad libanesa de Nabi Sheet el 27 de diciembre tras abatir al jefe militar de Hezbolá Abu Issa, una operación celebrada por Gadi Eisenkot y Avigdor Lieberman, según ANSA y Euronews Italiano.",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Israele bombarda a Nabi Sheet in Libano dopo uccisione di comandante di Hezbollah Abu Issa",
+  "original_summary": "Il gruppo filoiraniano ha confermato che Abu Issa è stato ucciso in un attacco nella zona di Doha al-Hoss, a sud di Beirut, e che il funerale si terrà domenica. Si tratta dell'omicidio mirato di maggiore livello in Libano da quando si è insediato il governo Eisenkot in Israele",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-27T07:18:52Z",
+  "published_at": "2026-12-27T07:18:52Z",
+  "updated_at": "2026-12-28T16:53:44Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / Euronews Italiano",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_5aaf494b072d",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Eisenkot e Lieberman plaudono all'uccisione del capo militare di Hezbollah",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T09:46:04Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_bbbd9e638368",
+      "url": "https://it.euronews.com/2026/12/27/hezbollah-ucciso-in-libano-il-capo-militare-abu-issa-in-un-raid-israeliano",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Israele bombarda a Nabi Sheet in Libano dopo uccisione di comandante di Hezbollah Abu Issa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T07:18:52Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_5aaf494b072d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_bbbd9e638368",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Catar",
+    "Israel",
+    "Líbano"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_15277c65-3e7",
+      "event_id": "15277c65-3e7e-5229-9109-112f8d0db1fe",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Israel bombardeó el 27 de diciembre la localidad de Nabi Sheet, en Líbano, tras la muerte del comandante militar de Hezbolá identificado como Abu Issa, mientras los líderes israelíes Gadi Eisenkot y Avigdor Lieberman celebraron públicamente la eliminación del mando de la milicia, según informaron ANSA Mondo y Euronews Italiano.",
+    "Euronews Italiano, con sede en Francia, destaca el bombardeo sobre Nabi Sheet y vincula la incursión con el abatimiento de Abu Issa, mientras ANSA Mondo, desde Italia, recoge el respaldo político de Eisenkot y Lieberman tras la muerte del jefe militar de Hezbolá. Ambas cabeceras en italiano confirman la secuencia militar y política del episodio.",
+    "La eliminación de un alto mando militar de Hezbolá seguida de bombardeos en el este libanés incrementa el riesgo de represalias transfronterizas y tensiona aún más los frágiles equilibrios de seguridad en la frontera norte de Israel. Queda por observar el alcance de la respuesta de Hezbolá y su repercusión sobre la estabilidad interna del Líbano y la disuasión regional con Irán."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Eisenkot e Lieberman plaudono all'uccisione del capo militare di Hezbollah",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Israele bombarda a Nabi Sheet in Libano dopo uccisione di comandante di Hezbollah Abu Issa",
+      "url": "https://it.euronews.com/2026/12/27/hezbollah-ucciso-in-libano-il-capo-militare-abu-issa-in-un-raid-israeliano"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Eisenkot e Lieberman plaudono all'uccisione del capo militare di Hezbollah",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Italiano",
+      "titular": "Israele bombarda a Nabi Sheet in Libano dopo uccisione di comandante di Hezbollah Abu Issa",
+      "url": "https://it.euronews.com/2026/12/27/hezbollah-ucciso-in-libano-il-capo-militare-abu-issa-in-un-raid-israeliano"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

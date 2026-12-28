@@ -1,0 +1,152 @@
+{
+  "event_id": "494b614c-4ed6-50da-9cf9-4df164748d11",
+  "slug": "2026-12-27-un-ataque-de-boko-haram-en-el-lago-chad-mata-a-56-soldados-chadianos-y-d",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Un ataque de Boko Haram en la cuenca del lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+  "event_summary": "Combatientes de Boko Haram perpetraron un ataque contra fuerzas militares de Chad en la región del lago Chad que causó la muerte de 56 soldados y dejó 145 heridos, según informaron el 26 de diciembre El Mundo y Euronews Español.",
+  "informative_summary": "Combatientes de Boko Haram perpetraron un ataque contra fuerzas militares de Chad en la región del lago Chad que causó la muerte de 56 soldados y dejó 145 heridos, según informaron el 26 de diciembre El Mundo y Euronews Español.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+  "original_summary": "Más de 200 combatientes de Boko Haram murieron en el enfrentamiento, entre ellos cuatro altos mandos, y decenas resultaron heridos.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-26T08:20:45Z",
+  "published_at": "2026-12-26T08:20:45Z",
+  "updated_at": "2026-12-28T16:52:59Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "africa",
+  "region_label": "África",
+  "regions": [
+    "africa"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews Español / El Mundo Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_0c0463d54784",
+      "url": "https://es.euronews.com/2026/12/26/un-ataque-de-boko-haram-en-el-lago-chad-mata-a-56-soldados-chadianos-y-deja-145-heridos",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T16:27:22Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1dfdc241a1a1",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f78dbe85ecedd0c8b456d.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "Un ataque de Boko Haram en Chad mata a 56 soldados y hiere a 145",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T08:20:45Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_0c0463d54784",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1dfdc241a1a1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Chad"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_494b614c-4ed",
+      "event_id": "494b614c-4ed6-50da-9cf9-4df164748d11",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Un ataque perpetrado por Boko Haram en la región del lago Chad dejó 56 soldados chadianos muertos y 145 heridos, según informaron el 26 de diciembre El Mundo Internacional y Euronews Español. La emboscada representa uno de los golpes más severos recientes contra el ejército de Chad, pilar clave de la seguridad regional en África Central y el Sahel.",
+    "Tanto El Mundo, desde España, como Euronews Español, desde Francia, coinciden exactamente en el saldo de 56 militares fallecidos y 145 heridos, con Euronews precisando el escenario estratégico del lago Chad. Aunque ambas cabeceras europeas corroboran las cifras del ataque, los titulares disponibles no amplían detalles sobre la respuesta militar posterior ni sobre eventuales bajas entre los insurgentes.",
+    "La capacidad operativa demostrada por Boko Haram en la cuenca fronteriza del lago Chad —punto de convergencia entre Chad, Nigeria, Níger y Camerún— presiona los esquemas de cooperación antiterrorista regionales y agrava la vulnerabilidad de las fronteras en un corredor estratégico del Sahel central. Permanece abierto cómo responderá Yamena y si el ataque acelera reajustes en las alianzas militares de Chad con socios regionales y externos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews Español",
+      "titular": "Un ataque de Boko Haram en el lago Chad mata a 56 soldados chadianos y deja 145 heridos",
+      "url": "https://es.euronews.com/2026/12/26/un-ataque-de-boko-haram-en-el-lago-chad-mata-a-56-soldados-chadianos-y-deja-145-heridos"
+    },
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "Un ataque de Boko Haram en Chad mata a 56 soldados y hiere a 145",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f78dbe85ecedd0c8b456d.html"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

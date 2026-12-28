@@ -1,0 +1,176 @@
+{
+  "event_id": "e0399ef4-b260-5d86-9825-6d0804602bea",
+  "slug": "2026-12-27-uk-zelenskiy-vpershe-urazheno-tsil-u-rosiyi-vlasnimi-balistichnimi-rake",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Zelenski anuncia el primer impacto en Rusia con misiles balísticos propios de Ucrania",
+  "event_summary": "El presidente Volodímir Zelenski aseguró el 27 de diciembre que Ucrania alcanzó por primera vez un objetivo en territorio ruso con misiles balísticos de fabricación nacional, presuntamente contra una planta ligada a misiles Iskander.",
+  "informative_summary": "El presidente Volodímir Zelenski aseguró el 27 de diciembre que Ucrania alcanzó por primera vez un objetivo en territorio ruso con misiles balísticos de fabricación nacional, presuntamente contra una planta ligada a misiles Iskander.",
+  "original_language": "uk",
+  "route_to_global": true,
+  "original_headline": "Зеленський: Вперше уражено ціль у Росії власними балістичними ракетами",
+  "original_summary": "Україна вперше уразила ціль у РФ виключно власними ракетами й балістикою - завод \"Електродеталь\" на Брянщині, повідомив Володимир Зеленський. У комбінованій атаці застосували ракети \"Фламінго\", \"Нептун\", \"Сапсан\" і FP-7.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-23T00:00:00Z",
+  "published_at": "2026-12-23T00:00:00Z",
+  "updated_at": "2026-12-28T16:52:59Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Ukrainian / DW Ukrainian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_df837539a8bf",
+      "url": "https://www.bbc.com/ukrainian/articles/cm98831rk6n7o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Ukrainian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Українська балістика вперше вдарила по Росії - Зеленський",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T13:22:59Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7ac28aa3dd33",
+      "url": "https://www.dw.com/uk/зеленський-вперше-уражено-ціль-у-росії-власними-балістичними-ракетами/a-80301061?maca=ukr-rss-ukr-all-1496-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Ukrainian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Зеленський: Вперше уражено ціль у Росії власними балістичними ракетами",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T14:14:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_df837539a8bf",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7ac28aa3dd33",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Rusia",
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_e0399ef4-b26",
+      "event_id": "e0399ef4-b260-5d86-9825-6d0804602bea",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El presidente de Ucrania, Volodímir Zelenski, afirmó el 27 de diciembre que las fuerzas ucranianas alcanzaron por primera vez un objetivo dentro de Rusia utilizando misiles balísticos de fabricación propia, según informaron BBC Ukrainian y DW Ukrainian. Versiones de prensa citadas por DW Ukrainian señalan que el nuevo sistema balístico FP-7 habría atacado una fábrica de componentes para misiles Iskander.",
+    "BBC Ukrainian, desde Reino Unido, centra su reporte en el anuncio de Zelenski sobre el estreno operativo de la balística ucraniana contra territorio ruso, al tiempo que contextualiza la ofensiva rusa previa a la tregua navideña. DW Ukrainian, desde Alemania, confirma la declaración del mandatario y añade los reportes periodísticos sobre el presunto uso del misil FP-7 contra una planta industrial vinculada al complejo de misiles Iskander, dato que aún carece de verificación independiente.",
+    "La entrada en combate de misiles balísticos producidos localmente otorgaría a Kiev mayor autonomía para golpear objetivos militares en profundidad sin depender de autorizaciones extranjeras sobre armamento occidental. Queda por confirmar el alcance técnico real del programa balístico ucraniano, su ritmo de producción y la respuesta militar y de defensa aérea de Moscú."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Українська балістика вперше вдарила по Росії - Зеленський",
+      "url": "https://www.bbc.com/ukrainian/articles/cm98831rk6n7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Росія жорстоко обстріляла Україну перед різдвяним перемир'ям",
+      "url": "https://www.youtube.com/watch?v=2bOg81guv0A&at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Ukrainian",
+      "titular": "Зеленський: Вперше уражено ціль у Росії власними балістичними ракетами",
+      "url": "https://www.dw.com/uk/зеленський-вперше-уражено-ціль-у-росії-власними-балістичними-ракетами/a-80301061?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    },
+    {
+      "medio": "DW Ukrainian",
+      "titular": "ЗМІ: нова балістика FP-7 атакувала завод комплектуючих до \"Іскандерів\"",
+      "url": "https://www.dw.com/uk/змі-нова-балістика-fp-7-атакувала-завод-комплектуючих-до-іскандерів/a-80299577?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Ukrainian",
+      "titular": "Українська балістика вперше вдарила по Росії - Зеленський",
+      "url": "https://www.bbc.com/ukrainian/articles/cm98831rk6n7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Ukrainian",
+      "titular": "Зеленський: Вперше уражено ціль у Росії власними балістичними ракетами",
+      "url": "https://www.dw.com/uk/зеленський-вперше-уражено-ціль-у-росії-власними-балістичними-ракетами/a-80301061?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

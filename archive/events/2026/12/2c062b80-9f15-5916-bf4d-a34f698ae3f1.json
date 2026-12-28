@@ -1,0 +1,165 @@
+{
+  "event_id": "2c062b80-9f15-5916-bf4d-a34f698ae3f1",
+  "slug": "2026-12-27-finnland-meldet-luftraumverletzung-durch-russland",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Finlandia denuncia una nueva violación de su espacio aéreo por parte de Rusia",
+  "event_summary": "Las autoridades finlandesas notificaron el 26 de diciembre una nueva incursión rusa en el espacio aéreo de este país miembro de la OTAN, según informaron Tagesschau Ausland y la cadena suiza SRF International.",
+  "informative_summary": "Las autoridades finlandesas notificaron el 26 de diciembre una nueva incursión rusa en el espacio aéreo de este país miembro de la OTAN, según informaron Tagesschau Ausland y la cadena suiza SRF International.",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Finnland meldet Luftraumverletzung durch Russland",
+  "original_summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-26T02:51:00Z",
+  "published_at": "2026-12-26T02:51:00Z",
+  "updated_at": "2026-12-28T16:53:44Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Tagesschau Ausland / SRF International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_46c50fccae79",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Finnland meldet Luftraumverletzung durch Russland",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T02:51:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_d760d0152937",
+      "url": "https://www.srf.ch/news/international/vorfaelle-in-nato-staat-irrtum-oder-angriff-russland-verletzt-erneut-finnischen-luftraum",
+      "publisher_id": "srf",
+      "publisher_name": "SRF International",
+      "author": null,
+      "source_country": "CH",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:srf",
+      "original_title": "Vorfälle in Nato-Staat – Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T15:30:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_46c50fccae79",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_d760d0152937",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "OTAN"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_2c062b80-9f1",
+      "event_id": "2c062b80-9f15-5916-bf4d-a34f698ae3f1",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Finlandia denunció el 26 de diciembre una nueva violación de su espacio aéreo atribuida a Rusia, un incidente que reaviva la alarma sobre la seguridad aérea en el flanco norte de la OTAN, según informaron Tagesschau Ausland y SRF International.",
+    "Tagesschau Ausland, desde Alemania, reporta de manera escueta la notificación oficial finlandesa sobre la infracción aérea rusa, mientras SRF International, desde Suiza, destaca el carácter reiterado de las incursiones en un Estado miembro de la OTAN y plantea el interrogante estratégico de si se trata de un error operativo o de un acto deliberado. Ambas cabeceras en lengua alemana coinciden en el señalamiento de Helsinki hacia Moscú.",
+    "La repetición de incidentes aéreos sobre territorio finlandés incrementa la fricción directa entre Rusia y la Alianza Atlántica y pone a prueba los mecanismos de respuesta rápida en el mar Báltico y el norte de Europa. Queda pendiente esclarecer el origen técnico exacto de la incursión y las medidas diplomáticas o de patrullaje que adopten Helsinki y sus aliados."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Finnland meldet Luftraumverletzung durch Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "Vorfälle in Nato-Staat – Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
+      "url": "https://www.srf.ch/news/international/vorfaelle-in-nato-staat-irrtum-oder-angriff-russland-verletzt-erneut-finnischen-luftraum"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Tagesschau Ausland",
+      "titular": "Finnland meldet Luftraumverletzung durch Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SRF International",
+      "titular": "Vorfälle in Nato-Staat – Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
+      "url": "https://www.srf.ch/news/international/vorfaelle-in-nato-staat-irrtum-oder-angriff-russland-verletzt-erneut-finnischen-luftraum"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

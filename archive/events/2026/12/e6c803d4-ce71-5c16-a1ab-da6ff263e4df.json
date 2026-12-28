@@ -1,0 +1,165 @@
+{
+  "event_id": "e6c803d4-ce71-5c16-a1ab-da6ff263e4df",
+  "slug": "2026-12-27-un-estudio-estima-que-los-terremotos-de-venezuela-pudieron-causar-casi-3",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Un estudio estima cerca de 35.000 muertos por los terremotos en Venezuela, cinco veces la cifra oficial",
+  "event_summary": "Una investigación divulgada el 24 de diciembre calcula que los sismos registrados en Venezuela habrían provocado alrededor de 34.800 muertes, una cifra cinco veces superior al último balance oficial, según El Espectador y Euronews.",
+  "informative_summary": "Una investigación divulgada el 24 de diciembre calcula que los sismos registrados en Venezuela habrían provocado alrededor de 34.800 muertes, una cifra cinco veces superior al último balance oficial, según El Espectador y Euronews.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
+  "original_summary": "La consultora Anova calcula que los dos terremotos registrados en junio pudieron causar cinco veces más víctimas que las reconocidas oficialmente por el Gobierno venezolano.",
+  "event_date": "2026-12-27",
+  "captured_at": "2026-12-24T20:30:00Z",
+  "published_at": "2026-12-24T20:30:00Z",
+  "updated_at": "2026-12-28T16:52:59Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Espectador Mundo / Euronews Español",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_4375bd7d32e6",
+      "url": "https://www.elespectador.com/mundo/venezuela/34-800-muertos-en-la-guaira/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "Terremoto en Venezuela: estudio estima 34.800 muertos, cinco veces la última cifra oficial",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T20:30:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_1cdcedc8855e",
+      "url": "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-24T21:00:16Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_4375bd7d32e6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_1cdcedc8855e",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Venezuela"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_e6c803d4-ce7",
+      "event_id": "e6c803d4-ce71-5c16-a1ab-da6ff263e4df",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Un estudio difundido el 24 de diciembre estima que los terremotos ocurridos en Venezuela pudieron causar alrededor de 34.800 muertes —cerca de 35.000 fallecidos—, lo que multiplica por cinco el último balance oficial, según reportaron El Espectador y Euronews Español. La discrepancia reaviva los cuestionamientos sobre la transparencia estadística y la magnitud real de la emergencia humanitaria en el país sudamericano.",
+    "El Espectador, desde Colombia, precisa la estimación de 34.800 fallecidos y subraya explícitamente que quintuplica el dato oficial más reciente, mientras Euronews Español, desde Francia, recoge el cálculo redondeado de casi 35.000 víctimas mortales. Ambos medios coinciden en la dimensión extraordinaria de la brecha sin que las fuentes enlazadas detallen todavía la metodología completa del estudio ni una réplica oficial de Caracas.",
+    "Una subestimación de esta escala incide directamente en la evaluación internacional de la crisis humanitaria venezolana, la canalización de ayuda externa y la presión migratoria sobre países vecinos como Colombia y el resto de la región andina. Queda por verificar si organismos multilaterales o equipos técnicos independientes revisan el balance y qué respuesta ofrece el Gobierno venezolano."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Espectador Mundo",
+      "titular": "Terremoto en Venezuela: estudio estima 34.800 muertos, cinco veces la última cifra oficial",
+      "url": "https://www.elespectador.com/mundo/venezuela/34-800-muertos-en-la-guaira/"
+    },
+    {
+      "medio": "Euronews Español",
+      "titular": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
+      "url": "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Espectador Mundo",
+      "titular": "Terremoto en Venezuela: estudio estima 34.800 muertos, cinco veces la última cifra oficial",
+      "url": "https://www.elespectador.com/mundo/venezuela/34-800-muertos-en-la-guaira/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Español",
+      "titular": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
+      "url": "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
