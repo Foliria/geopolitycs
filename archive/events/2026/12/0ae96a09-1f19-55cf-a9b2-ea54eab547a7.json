@@ -1,0 +1,1734 @@
+{
+  "event_id": "0ae96a09-1f19-55cf-a9b2-ea54eab547a7",
+  "slug": "2026-12-28-especial-ataque-eeuu-cuba-ruptura-diplomatica-cobertura-rss",
+  "schema_version": 3,
+  "editorial_status": "published",
+  "headline": "Especial: Estados Unidos bombardea La Habana con cazas F-35, Cuba rompe relaciones y la crisis divide a América Latina y Europa",
+  "event_summary": "Cuatro cazas F-35 estadounidenses atacaron instalaciones portuarias y militares en La Habana el 28 de diciembre; Cuba confirmó un herido y rompió relaciones diplomáticas, mientras la ONU, Europa, China, Rusia, Brasil y México condenaron la ofensiva frente al respaldo de Washington, Argentina y Colombia.",
+  "informative_summary": "El bombardeo estadounidense del 28 de diciembre sobre el puerto de La Habana marcó la primera acción militar directa de Washington contra Cuba desde 1961 y desencadenó la ruptura diplomática anunciada por La Habana, una condena de la ONU por violación del derecho internacional y una fractura abierta entre gobiernos de América Latina y Europa.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": null,
+  "original_summary": null,
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T17:22:06Z",
+  "published_at": "2026-12-28T17:25:00Z",
+  "updated_at": "2026-12-28T17:25:00Z",
+  "read_time": "9 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina",
+    "norteamerica",
+    "global"
+  ],
+  "countries": [
+    "CU",
+    "US",
+    "MX",
+    "BR",
+    "CO",
+    "AR",
+    "RU",
+    "CN",
+    "CA"
+  ],
+  "strategic_sectors": [
+    "Poder político y militar",
+    "Soberanía y seguridad internacional",
+    "Conflictos y cooperación internacional",
+    "Hegemonía y transformaciones del orden mundial",
+    "Infraestructuras estratégicas"
+  ],
+  "event_type": "cubrimiento_especial_agregacion",
+  "tags": [
+    "cuba",
+    "estados-unidos",
+    "la-habana",
+    "f-35",
+    "ruptura-diplomatica",
+    "caribe",
+    "derecho-internacional",
+    "especial-rss"
+  ],
+  "relevance_level": "1_alta",
+  "relevance_justification": "Primera ofensiva aérea directa de Estados Unidos contra Cuba desde 1961, con ruptura diplomática bilateral, condena de la ONU y potencias europeas, fractura diplomática en América Latina y reacciones de Rusia y China que inciden en la seguridad hemisférica y el orden internacional.",
+  "source_name": "Redacción EJE GLOBAL · Cobertura agregada en español (21 medios · 7 países)",
+  "corroboration_level": "alta_independiente",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_bbc_ruptura",
+      "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Mundo",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T14:04:28Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_bbc_analisis",
+      "url": "https://www.bbc.com/mundo/articles/cqvggez55kj3o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Mundo",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T09:18:12Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_bbc_reacciones",
+      "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Mundo",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:52:53Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_elpais_f35",
+      "url": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS América",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:38:06Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_elpais_latam",
+      "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS América",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T12:36:05Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_elpais_china",
+      "url": "https://elpais.com/internacional/2026-12-28/china-insta-a-ee-uu-a-detener-un-ataque-a-cuba-que-amenaza-la-paz-y-seguridad-en-america-latina.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS América",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "China insta a EE UU a detener un ataque a Cuba que “amenaza la paz y seguridad en América Latina”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:15:34Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_elpais_sheinbaum",
+      "url": "https://elpais.com/mexico/2026-12-28/trump-reprocha-la-respuesta-de-sheinbaum-al-ataque-a-cuba-que-se-fije-en-sus-propios-problemas.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Trump reprocha la respuesta de Sheinbaum al ataque a Cuba: “Que se fije en sus propios problemas”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:45:38Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_elmundo_soberania",
+      "url": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "Primera reacción oficial del Gobierno cubano tras el ataque: \"Exigimos respeto a la soberanía. Esta agresión viola el derecho internacional\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T10:27:32Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_abc_f35",
+      "url": "https://www.abc.es/internacional/ataque-eeuu-sobre-cuba-cazas-f35-bombas-20261228111617-nt.html",
+      "publisher_id": "abc",
+      "publisher_name": "ABC Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:abc",
+      "original_title": "Así ha sido el ataque de EE.UU. sobre Cuba: cazas F-35, 32 bombas guiadas y cuatro almacenes destruidos sin resistencia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T10:16:17Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_abc_e3",
+      "url": "https://www.abc.es/internacional/alemania-francia-reino-unido-condenan-violacion-derecho-20261228143319-nt.html",
+      "publisher_id": "abc",
+      "publisher_name": "ABC Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:abc",
+      "original_title": "Alemania, Francia y el Reino Unido condenan «la violación al derecho internacional» del ataque de EE.UU. a Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:33:47Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_ep_f35",
+      "url": "https://www.europapress.es/internacional/noticia-eeuu-ataco-habana-cuatro-aviones-combate-35-bombas-pequeno-diametro-20261228170206.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "EUROPAPRESS",
+      "origin_key": "publisher:europapress",
+      "original_title": "EEUU atacó La Habana con cuatro aviones de combate F-35 y bombas \"de pequeño diámetro\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:02:06Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ep_diazcanel",
+      "url": "https://www.europapress.es/internacional/noticia-diaz-canel-confirma-herido-danos-ataque-eeuu-contra-cuba-habla-golpe-limitado-20261228123830.html",
+      "publisher_id": "europapress",
+      "publisher_name": "Europa Press Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "EUROPAPRESS",
+      "origin_key": "publisher:europapress",
+      "original_title": "Díaz-Canel confirma un herido y \"daños\" por el ataque de EEUU contra Cuba y habla de \"golpe limitado\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T11:38:30Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_efe_ruptura",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUdDbEp3akpMTDU5R2RUVFJ1bXhYSTJKaE5MSFNIQi1idEJzUUFoWU9EcWFzaXY2MFp2bzc4ZUFHUjQ1LVpldWFHMnY2WGtGV3VfWUI3cHF1OEJDVTdoRzdXUzAtLV91S2ZvVFRySEtjWmJXY01wOU5qYlZqVjd4WllTY1hwbm51R1lVUzZCaWRIZVk?oc=5",
+      "publisher_id": "efe",
+      "publisher_name": "Agencia EFE",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "EFE",
+      "origin_key": "publisher:efe",
+      "original_title": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque militar en La Habana - EFE - Agencia de noticias",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T14:20:24Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f24_bruno",
+      "url": "https://www.france24.com/es/video/20261228-el-canciller-cubano-bruno-rodr%C3%ADguez-anuncia-la-ruptura-de-relaciones-diplom%C3%A1ticas-con-ee-uu",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "El canciller cubano Bruno Rodríguez anuncia la ruptura de relaciones diplomáticas con EE. UU.",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:06:28Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_f24_reacciones",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-ataque-de-ee-uu-contra-cuba-rusia-y-china-condenan-la-ofensiva-y-dividen-posturas-en-am%C3%A9rica-latina-y-europa",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Ataque de EE. UU. contra Cuba: Rusia y China condenan la ofensiva y dividen posturas en América Latina y Europa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:55:33Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_f24latam_precision",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-trump-asegura-que-ee-uu-lanz%C3%B3-un-ataque-de-precisi%C3%B3n-contra-la-habana-cuba",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 América Latina",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "Trump asegura que EE. UU. lanzó un \"ataque de precisión\" contra La Habana, Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T08:12:31Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_euronews_ue",
+      "url": "https://es.euronews.com/2026/12/28/la-ue-pide-maxima-contencion-a-trump-tras-la-intervencion-militar-de-eeuu-en-cuba",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "La UE pide \"máxima contención\" a Trump tras la intervención militar de EE.UU. en Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:59:43Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_rfi_diazcanel",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261228-el-presidente-cubano-califica-de-totalmente-injustificado-el-ataque-de-eeuu",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "El presidente cubano califica de “totalmente injustificado” el ataque de EEUU",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:11:56Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_comercio_onu",
+      "url": "https://elcomercio.pe/mundo/eeuu/secretario-general-de-la-onu-dice-que-ataque-de-estados-unidos-contra-cuba-viola-el-derecho-internacional-antonio-guterres-donald-trump-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Secretario general de la ONU dice que ataque de EE.UU. contra Cuba viola el derecho internacional",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:58:35Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_comercio_carney",
+      "url": "https://elcomercio.pe/mundo/norteamerica/mark-carney-insta-a-estados-unidos-a-respetar-la-soberania-de-cuba-tras-el-ataque-contra-la-habana-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Mark Carney insta a Estados Unidos a respetar la soberanía de Cuba tras el ataque contra La Habana",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:10:43Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_comercio_miami",
+      "url": "https://elcomercio.pe/mundo/eeuu/gracias-trump-los-cubanos-de-miami-celebran-el-ataque-de-estados-unidos-contra-cuba-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "“Gracias Trump”: los cubanos de Miami celebran el ataque de Estados Unidos contra Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:02:52Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_semana_guterres",
+      "url": "https://www.semana.com/mundo/articulo/guterres-condena-ataque-de-ee-uu-a-cuba-y-pide-evitar-una-guerra-lo-ultimo-que-necesita-el-mundo/202625/",
+      "publisher_id": "semana",
+      "publisher_name": "Semana Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:semana",
+      "original_title": "Guterres condena ataque de EE. UU. a Cuba y pide evitar una guerra: “Lo último que necesita el mundo”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T16:01:25Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_semana_rubio",
+      "url": "https://www.semana.com/mundo/articulo/marco-rubio-anuncio-un-proceso-de-transformacion-en-cuba-el-cambio-va-a-tomar-tiempo-y-paciencia/202623/",
+      "publisher_id": "semana",
+      "publisher_name": "Semana Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:semana",
+      "original_title": "Marco Rubio anunció un proceso de transformación en Cuba: “El cambio va a tomar tiempo y paciencia”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:20:23Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_colombiano_vuelos",
+      "url": "https://www.elcolombiano.com/internacional/vuelos-cuba-restringidos-ataque-eeuu-KK45296914",
+      "publisher_id": "elcolombiano",
+      "publisher_name": "El Colombiano Internacional",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcolombiano",
+      "original_title": "Estados Unidos y la Unión Europea prohíben vuelos sobre Cuba tras ataques militares",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T12:48:34Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_espectador_embajada",
+      "url": "https://www.elespectador.com/mundo/america/ataque-ee-uu-cuba-embajada-pide-refugiarse/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "Ataque de EE. UU. a Cuba: embajada en La Habana pide a estadounidenses refugiarse",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:13:11Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_eltiempo_intel",
+      "url": "https://www.eltiempo.com/mundo/venezuela/estados-unidos-habria-usado-inteligencia-de-venezuela-para-ejecutar-el-ataque-en-cuba-caracas-conocia-las-coordenadas-de-la-fabrica-de-drones-3612251",
+      "publisher_id": "eltiempo",
+      "publisher_name": "El Tiempo Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:eltiempo",
+      "original_title": "Estados Unidos habría usado inteligencia de Venezuela para ejecutar el ataque en Cuba: Caracas conocía las coordenadas del programa de drones",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:38:30Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_nacion_embajada",
+      "url": "https://www.lanacion.com.ar/estados-unidos/la-embajada-de-eeuu-en-la-habana-pidio-a-sus-ciudadanos-en-cuba-que-permanezcan-a-resguardo-tras-el-nid28122026/",
+      "publisher_id": "lanacion",
+      "publisher_name": "La Nación Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lanacion",
+      "original_title": "La embajada de EE.UU. en La Habana pidió a sus ciudadanos en Cuba que permanezcan “a resguardo” tras el ataque de Trump",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:32:28Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_clarin_europa",
+      "url": "https://www.clarin.com/mundo/reacciones-europa-ataque-cuba-rechazo-macron-aplausos-abascal-cobalto-fondo_0_fQJlWMTpwi.html",
+      "publisher_id": "clarin",
+      "publisher_name": "Clarín Mundo",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:clarin",
+      "original_title": "Reacciones en Europa por el ataque a Cuba: del rechazo de Macron a los aplausos de Abascal, con el cobalto de fondo",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:10:57Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_infobae_complejo",
+      "url": "https://www.infobae.com/cuba/2026/12/28/destruido-asi-quedo-el-complejo-donde-cuba-resguardaba-armamento-y-drones-tras-la-primera-accion-militar-de-estados-unidos/",
+      "publisher_id": "infobae",
+      "publisher_name": "Infobae América",
+      "author": null,
+      "source_country": "AR",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:infobae",
+      "original_title": "Destruido: Así quedó el complejo donde Cuba almacenaba armamento y drones tras la primera acción militar de Estados Unidos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:41:48Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_20min_congreso",
+      "url": "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "El líder demócrata en el Senado acusa a Trump de \"hacer la guerra por capricho\" y atacar Cuba sin informar al Congreso",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:52:47Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_cnn_capacidad",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWtEOTF2QjI2cXpOVklvTlppSG12OWdHX3M3c1ZIblRCTlQ1RE1tck5Jd29fMjllM3o3c2pGRl9iU1hJdzJ4cmU3TlRhVm9vNTdSRHpRbVJCTmtCVUZwTlJhbHlUVGd2d3FiR1lBcGhUN0VhQjBZYVYxbnJrc2dkY0JLRm9pR1hKUW1RWXJSMzhuZHdyUDVR?oc=5",
+      "publisher_id": "cnn-es",
+      "publisher_name": "CNN en Español",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:cnn-es",
+      "original_title": "Misiles de la era soviética y drones de corto alcance: los expertos describen el poderío militar de Cuba como \"limitado\" - CNN en Español",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:46:00Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_eldiario_amenaza",
+      "url": "https://www.eldiario.es/internacional/trump-amenaza-gobierno-cubano-ataque-fuerza-han-visto-si-responden-bombardeos-eeuu_1_13762425.html",
+      "publisher_id": "eldiario",
+      "publisher_name": "elDiario.es Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:eldiario",
+      "original_title": "Trump amenaza con una ofensiva \"devastadora\" si Cuba responde al bombardeo ilegal y abre la puerta a más ataques \"si no cambia\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:00:43Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    },
+    {
+      "source_id": "src_vanguardia_miami",
+      "url": "https://www.lavanguardia.com/internacional/20261228/11718161/cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla.html",
+      "publisher_id": "lavanguardia",
+      "publisher_name": "La Vanguardia Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:lavanguardia",
+      "original_title": "“¡Cuba libre!”: el exilio cubano celebra en Miami el ataque de Trump a la isla",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T11:59:24Z",
+      "captured_at": "2026-12-28T17:22:06Z",
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": true,
+      "independence_verified": true
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_bbc_ruptura",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (BBC Mundo, GB)."
+    },
+    {
+      "source_id": "src_bbc_analisis",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (BBC Mundo, GB)."
+    },
+    {
+      "source_id": "src_bbc_reacciones",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (BBC Mundo, GB)."
+    },
+    {
+      "source_id": "src_elpais_f35",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (EL PAÍS América, ES)."
+    },
+    {
+      "source_id": "src_elpais_latam",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (EL PAÍS América, ES)."
+    },
+    {
+      "source_id": "src_elpais_china",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (EL PAÍS América, ES)."
+    },
+    {
+      "source_id": "src_elpais_sheinbaum",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (EL PAÍS Internacional, ES)."
+    },
+    {
+      "source_id": "src_elmundo_soberania",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (El Mundo Internacional, ES)."
+    },
+    {
+      "source_id": "src_abc_f35",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (ABC Internacional, ES)."
+    },
+    {
+      "source_id": "src_abc_e3",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (ABC Internacional, ES)."
+    },
+    {
+      "source_id": "src_ep_f35",
+      "role": "origen_compartido",
+      "independent_verified_by_human": false,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Europa Press Internacional, ES)."
+    },
+    {
+      "source_id": "src_ep_diazcanel",
+      "role": "origen_compartido",
+      "independent_verified_by_human": false,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Europa Press Internacional, ES)."
+    },
+    {
+      "source_id": "src_efe_ruptura",
+      "role": "origen_compartido",
+      "independent_verified_by_human": false,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Agencia EFE, ES)."
+    },
+    {
+      "source_id": "src_f24_bruno",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (France 24 Español, FR)."
+    },
+    {
+      "source_id": "src_f24_reacciones",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (France 24 Español, FR)."
+    },
+    {
+      "source_id": "src_f24latam_precision",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (France 24 América Latina, FR)."
+    },
+    {
+      "source_id": "src_euronews_ue",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Euronews Español, FR)."
+    },
+    {
+      "source_id": "src_rfi_diazcanel",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (RFI Español, FR)."
+    },
+    {
+      "source_id": "src_comercio_onu",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (El Comercio Mundo, PE)."
+    },
+    {
+      "source_id": "src_comercio_carney",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (El Comercio Mundo, PE)."
+    },
+    {
+      "source_id": "src_comercio_miami",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (El Comercio Mundo, PE)."
+    },
+    {
+      "source_id": "src_semana_guterres",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Semana Mundo, CO)."
+    },
+    {
+      "source_id": "src_semana_rubio",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Semana Mundo, CO)."
+    },
+    {
+      "source_id": "src_colombiano_vuelos",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (El Colombiano Internacional, CO)."
+    },
+    {
+      "source_id": "src_espectador_embajada",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (El Espectador Mundo, CO)."
+    },
+    {
+      "source_id": "src_eltiempo_intel",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (El Tiempo Mundo, CO)."
+    },
+    {
+      "source_id": "src_nacion_embajada",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (La Nación Mundo, AR)."
+    },
+    {
+      "source_id": "src_clarin_europa",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Clarín Mundo, AR)."
+    },
+    {
+      "source_id": "src_infobae_complejo",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (Infobae América, AR)."
+    },
+    {
+      "source_id": "src_20min_congreso",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (20minutos Internacional, ES)."
+    },
+    {
+      "source_id": "src_cnn_capacidad",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (CNN en Español, US)."
+    },
+    {
+      "source_id": "src_eldiario_amenaza",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (elDiario.es Internacional, ES)."
+    },
+    {
+      "source_id": "src_vanguardia_miami",
+      "role": "corroboracion",
+      "independent_verified_by_human": true,
+      "corroboration_notes": "Titular verificado en cobertura internacional en español (La Vanguardia Internacional, ES)."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "clm_01",
+      "text": "Estados Unidos lanzó el 28 de diciembre un ataque aéreo sobre instalaciones portuarias y militares en La Habana empleando cuatro cazas F-35 y 32 bombas guiadas de pequeño diámetro.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_elpais_f35",
+        "src_abc_f35",
+        "src_ep_f35",
+        "src_bbc_analisis",
+        "src_f24latam_precision"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "EL PAÍS América, ABC Internacional, Europa Press Internacional, France 24 América Latina y BBC Mundo"
+    },
+    {
+      "claim_id": "clm_02",
+      "text": "El presidente cubano Miguel Díaz-Canel confirmó un herido y daños materiales, calificó la operación de «golpe limitado» y el Gobierno cubano denunció el ataque como «totalmente injustificado» y contrario a la soberanía.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_bbc_ruptura",
+        "src_ep_diazcanel",
+        "src_rfi_diazcanel",
+        "src_elmundo_soberania"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "BBC Mundo, Europa Press Internacional, RFI Español y El Mundo Internacional"
+    },
+    {
+      "claim_id": "clm_03",
+      "text": "El canciller cubano Bruno Rodríguez anunció la ruptura formal de relaciones diplomáticas de Cuba con Estados Unidos tras el bombardeo en La Habana.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_bbc_ruptura",
+        "src_f24_bruno",
+        "src_efe_ruptura"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "BBC Mundo, France 24 Español y Agencia EFE"
+    },
+    {
+      "claim_id": "clm_04",
+      "text": "La embajada de Estados Unidos en La Habana emitió una alerta pidiendo a los ciudadanos estadounidenses en Cuba permanecer refugiados y a resguardo.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_espectador_embajada",
+        "src_nacion_embajada"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "El Espectador Mundo y La Nación Mundo"
+    },
+    {
+      "claim_id": "clm_05",
+      "text": "El secretario general de la ONU, António Guterres, condenó el bombardeo estadounidense señalando que viola el derecho internacional e instó a evitar una guerra.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_comercio_onu",
+        "src_semana_guterres"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "El Comercio Mundo y Semana Mundo"
+    },
+    {
+      "claim_id": "clm_06",
+      "text": "La Unión Europea solicitó «máxima contención» y desescalada, mientras Alemania, Francia y el Reino Unido condenaron la violación del derecho internacional entre divisiones políticas internas en Europa.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_euronews_ue",
+        "src_abc_e3",
+        "src_clarin_europa"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "Euronews Español, ABC Internacional y Clarín Mundo"
+    },
+    {
+      "claim_id": "clm_07",
+      "text": "Rusia y China condenaron la ofensiva estadounidense sobre Cuba, mientras América Latina respondió dividida entre el rechazo de Brasil y México —que motivó un reproche directo de Trump a Claudia Sheinbaum— y la defensa de Argentina y Colombia.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_f24_reacciones",
+        "src_elpais_latam",
+        "src_elpais_china",
+        "src_elpais_sheinbaum",
+        "src_bbc_reacciones"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "France 24 Español, EL PAÍS América, EL PAÍS Internacional y BBC Mundo"
+    },
+    {
+      "claim_id": "clm_08",
+      "text": "Donald Trump amenazó con una ofensiva «devastadora» ante eventuales represalias y dejó abierta la puerta a nuevos ataques, mientras Marco Rubio defendió la operación como inicio de una transformación política en Cuba.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_eldiario_amenaza",
+        "src_semana_rubio"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "elDiario.es Internacional y Semana Mundo"
+    },
+    {
+      "claim_id": "clm_09",
+      "text": "Sectores del exilio cubano celebraron el bombardeo en Miami, mientras el liderazgo demócrata en el Senado estadounidense acusó a Trump de atacar Cuba sin informar ni contar con aval del Congreso.",
+      "epistemic_status": "hecho_corroborado",
+      "supporting_source_ids": [
+        "src_vanguardia_miami",
+        "src_comercio_miami",
+        "src_20min_congreso"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "La Vanguardia Internacional, El Comercio Mundo y 20minutos Internacional"
+    },
+    {
+      "claim_id": "clm_10",
+      "text": "Washington justifica el ataque alegando la destrucción de un complejo ofensivo cubano de drones y misiles, mientras La Habana rechaza esa versión y especialistas consultados por CNN en Español describen las capacidades militares cubanas como limitadas y de corto alcance.",
+      "epistemic_status": "en_disputa",
+      "supporting_source_ids": [
+        "src_infobae_complejo",
+        "src_eldiario_amenaza",
+        "src_f24latam_precision"
+      ],
+      "contradicting_source_ids": [
+        "src_rfi_diazcanel",
+        "src_cnn_capacidad"
+      ],
+      "attribution": "Contraste entre declaraciones de Washington (Infobae, France 24, elDiario.es), rechazo cubano (RFI) y evaluación técnica (CNN en Español)"
+    },
+    {
+      "claim_id": "clm_11",
+      "text": "El Tiempo Mundo reportó que Estados Unidos habría empleado inteligencia procedente de Venezuela con coordenadas del presunto programa cubano de drones, versión publicada por un solo medio en la cobertura internacional en español y pendiente de corroboración independiente.",
+      "epistemic_status": "fuente_unica",
+      "supporting_source_ids": [
+        "src_eltiempo_intel"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "El Tiempo Mundo"
+    },
+    {
+      "claim_id": "clm_12",
+      "text": "El Colombiano Internacional reportó la prohibición de vuelos sobre Cuba por parte de Estados Unidos y la Unión Europea, y El Comercio Mundo recogió el llamado del primer ministro canadiense Mark Carney a respetar la soberanía cubana; ambos datos provienen de reportes individuales en la cobertura en español y requieren confirmación mediante comunicados oficiales primarios.",
+      "epistemic_status": "fuente_unica",
+      "supporting_source_ids": [
+        "src_colombiano_vuelos",
+        "src_comercio_carney"
+      ],
+      "contradicting_source_ids": [],
+      "attribution": "El Colombiano Internacional y El Comercio Mundo"
+    }
+  ],
+  "actor_names": [
+    "Estados Unidos",
+    "Cuba",
+    "Naciones Unidas",
+    "Unión Europea",
+    "Brasil",
+    "México",
+    "Colombia",
+    "Argentina",
+    "Rusia",
+    "China"
+  ],
+  "actor_ids": [],
+  "actor_relations": [
+    {
+      "relation_id": "rel_us_cu_conflicto",
+      "source_actor_id": "act_us",
+      "target_actor_id": "act_cu",
+      "relation_type": "conflicto",
+      "directed": true,
+      "epistemic_status": "documentada",
+      "event_id": "0ae96a09-1f19-55cf-a9b2-ea54eab547a7",
+      "evidence_source_ids": [
+        "src_elpais_f35",
+        "src_abc_f35",
+        "src_bbc_ruptura",
+        "src_f24_bruno"
+      ],
+      "rationale": "Bombardeo aéreo estadounidense en La Habana y ruptura formal de relaciones diplomáticas por Cuba.",
+      "valid_from": "2026-12-28",
+      "valid_to": null
+    },
+    {
+      "relation_id": "rel_un_us_normativo",
+      "source_actor_id": "act_un",
+      "target_actor_id": "act_us",
+      "relation_type": "conflicto",
+      "directed": true,
+      "epistemic_status": "documentada",
+      "event_id": "0ae96a09-1f19-55cf-a9b2-ea54eab547a7",
+      "evidence_source_ids": [
+        "src_comercio_onu",
+        "src_semana_guterres"
+      ],
+      "rationale": "El secretario general de la ONU condenó el ataque como violación del derecho internacional.",
+      "valid_from": "2026-12-28",
+      "valid_to": null
+    },
+    {
+      "relation_id": "rel_eu_us_tension",
+      "source_actor_id": "act_eu",
+      "target_actor_id": "act_us",
+      "relation_type": "competencia",
+      "directed": true,
+      "epistemic_status": "documentada",
+      "event_id": "0ae96a09-1f19-55cf-a9b2-ea54eab547a7",
+      "evidence_source_ids": [
+        "src_euronews_ue",
+        "src_abc_e3"
+      ],
+      "rationale": "La UE pidió máxima contención y Alemania, Francia y Reino Unido condenaron la violación legal.",
+      "valid_from": "2026-12-28",
+      "valid_to": null
+    },
+    {
+      "relation_id": "rel_cn_ru_cu_respaldo",
+      "source_actor_id": "act_cn_ru",
+      "target_actor_id": "act_cu",
+      "relation_type": "cooperacion",
+      "directed": true,
+      "epistemic_status": "documentada",
+      "event_id": "0ae96a09-1f19-55cf-a9b2-ea54eab547a7",
+      "evidence_source_ids": [
+        "src_f24_reacciones",
+        "src_elpais_china"
+      ],
+      "rationale": "Rusia y China condenaron la ofensiva estadounidense y alertaron sobre la seguridad regional.",
+      "valid_from": "2026-12-28",
+      "valid_to": null
+    },
+    {
+      "relation_id": "rel_latam_fractura",
+      "source_actor_id": "act_latam",
+      "target_actor_id": "act_us",
+      "relation_type": "competencia",
+      "directed": false,
+      "epistemic_status": "documentada",
+      "event_id": "0ae96a09-1f19-55cf-a9b2-ea54eab547a7",
+      "evidence_source_ids": [
+        "src_elpais_latam",
+        "src_bbc_reacciones"
+      ],
+      "rationale": "Polarización diplomática regional: Brasil y México condenan el ataque; Argentina y Colombia lo defienden.",
+      "valid_from": "2026-12-28",
+      "valid_to": null
+    }
+  ],
+  "strategic_geography": {
+    "ubicaciones": [
+      "Puerto de La Habana (Cuba)",
+      "Estrecho de Florida",
+      "Caribe Occidental",
+      "Miami y bases aéreas en Florida (Estados Unidos)"
+    ],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [
+      "Corredor marítimo del estrecho de Florida",
+      "Instalaciones portuarias y navales de La Habana",
+      "Rutas aéreas comerciales sobre el espacio aéreo cubano"
+    ],
+    "descripcion": "El estrecho de Florida y el puerto de La Habana constituyen un eje geográfico crítico a menos de 150 kilómetros de Estados Unidos, clave para el tráfico marítimo entre el golfo de México, el Atlántico y el Caribe, así como para la seguridad aérea y migratoria regional."
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [
+    {
+      "target_event_id": "5eb9fd68-d847-5aab-9e9f-903879273f2f",
+      "relation_type": "relacionado",
+      "rationale": "Cobertura en español sobre las imágenes difundidas por Trump del supuesto programa cubano de drones y misiles."
+    },
+    {
+      "target_event_id": "da75eeb3-64d4-585f-958d-6393e7fa35f7",
+      "relation_type": "respuesta",
+      "rationale": "Llamado de la Unión Europea a la máxima contención y desescalada tras el ataque estadounidense."
+    },
+    {
+      "target_event_id": "fe626ef7-5e6e-5119-ab07-4f1dd304e862",
+      "relation_type": "relacionado",
+      "rationale": "Contraste multilingüe en inglés (AP, NYT, France 24, NPR, Guardian, SCMP) sobre el bombardeo y la ruptura diplomática."
+    },
+    {
+      "target_event_id": "9f483634-4fb3-5266-805f-66be2f9cfa8d",
+      "relation_type": "antecedente",
+      "rationale": "Ofrecimiento de mediación de CARICOM y avistamiento de buque de guerra estadounidense el 27 de diciembre."
+    },
+    {
+      "target_event_id": "5e4c7a80-81f0-5923-9f81-92383b409bfe",
+      "relation_type": "antecedente",
+      "rationale": "Reposicionamiento de aviones cisterna estadounidenses en Florida y rechazo cubano previo al bombardeo."
+    },
+    {
+      "target_event_id": "c644d9e5-578a-5b63-a0d4-40da2c9a0286",
+      "relation_type": "antecedente",
+      "rationale": "Rechazo previo de la presidenta mexicana Claudia Sheinbaum a una intervención militar en Cuba."
+    }
+  ],
+  "current_analysis_version": 1,
+  "analysis_versions": [
+    {
+      "analysis_version_id": "anv_0ae96a09-1f1_v1",
+      "version_number": 1,
+      "created_at": "2026-12-28T17:25:00Z",
+      "created_by": "@editorial-especial",
+      "supersedes_version_id": null,
+      "historical_context": {
+        "antecedentes": [
+          "El archivo de EJE GLOBAL documenta una escalada sostenida durante diciembre de 2026 que incluyó incursiones aéreas civiles sobre La Habana, presiones diplomáticas y sanciones contra redes vinculadas al Gobierno cubano.",
+          "Las relaciones diplomáticas bilaterales ya habían sufrido rupturas y descongelamientos parciales desde 1961, convirtiendo la operación aérea del 28 de diciembre en la primera ofensiva militar directa de Estados Unidos contra la isla en más de seis décadas.",
+          "La crisis se inserta en un deterioro energético y económico prolongado en Cuba y en la reorganización política reciente de América Latina, que dificultó una respuesta hemisférica unificada."
+        ],
+        "cronologia": [
+          {
+            "date": "2026-12-05",
+            "milestone": "Una avioneta viola el espacio aéreo de La Habana y lanza panfletos contra el Gobierno cubano; La Habana exige a Washington impedir incursiones.",
+            "source_ref": null
+          },
+          {
+            "date": "2026-12-15",
+            "milestone": "Colombia anuncia la ruptura de relaciones diplomáticas con Cuba y Nicaragua; La Habana rechaza la medida.",
+            "source_ref": null
+          },
+          {
+            "date": "2026-12-17",
+            "milestone": "En medio de la presión estadounidense, Cuba anuncia el indulto de 709 presos por Navidad.",
+            "source_ref": null
+          },
+          {
+            "date": "2026-12-22",
+            "milestone": "Fuerzas estadounidenses realizan maniobras militares en el mar Caribe; México rechaza una intervención militar y legisladores estadounidenses cuestionan una invasión.",
+            "source_ref": null
+          },
+          {
+            "date": "2026-12-27",
+            "milestone": "CARICOM se ofrece como mediador diplomático tras el avistamiento de un buque de guerra estadounidense cerca de Cuba y el reposicionamiento de aviones cisterna en Florida.",
+            "source_ref": null
+          },
+          {
+            "date": "2026-12-28",
+            "milestone": "Cuatro cazas F-35 estadounidenses bombardean instalaciones portuarias y militares en La Habana; Díaz-Canel confirma un herido y Cuba rompe relaciones diplomáticas con Estados Unidos.",
+            "source_ref": null
+          }
+        ],
+        "conflictos_previos": [
+          "Crisis de Bahía de Cochinos (1961) y Crisis de los Misiles (1962) como precedentes históricos del enfrentamiento militar directo y la disuasión en el Caribe.",
+          "Disputa diplomática y sancionatoria acumulada desde el embargo comercial estadounidense iniciado en la década de 1960."
+        ],
+        "acuerdos_existentes": [
+          "Carta de las Naciones Unidas (prohibición del uso unilateral de la fuerza salvo legítima defensa o mandato del Consejo de Seguridad), invocada por la ONU, Cuba y capitales europeas.",
+          "Mecanismos de consulta y concertación regional en América Latina y el Caribe (CARICOM, CELAC y OEA), actualmente divididos frente a la intervención."
+        ],
+        "relaciones_institucionales": [
+          "Ruptura formal de relaciones diplomáticas bilaterales anunciada por la Cancillería cubana el 28 de diciembre.",
+          "Tensión interna en Estados Unidos entre la Casa Blanca y el Congreso por el control constitucional de los poderes de guerra."
+        ],
+        "recursos_infraestructuras": [
+          "Puerto e instalaciones navales y militares de La Habana como nodos críticos de abastecimiento marítimo y defensa costera.",
+          "Rutas aéreas comerciales sobre Cuba y corredor marítimo del estrecho de Florida y el Canal de Yucatán."
+        ]
+      },
+      "strategic_interests": [
+        {
+          "actor_id": "act_us",
+          "actor_name": "Estados Unidos",
+          "interes": "Ejercer coerción militar directa para forzar concesiones políticas o un cambio de régimen en La Habana, proyectar primacía hemisférica en el Caribe y consolidar apoyo político interno antes de eventuales frenos legislativos en el Congreso.",
+          "evidencia_claim_ids": [
+            "clm_01",
+            "clm_08",
+            "clm_09"
+          ]
+        },
+        {
+          "actor_id": "act_cu",
+          "actor_name": "Cuba",
+          "interes": "Garantizar la supervivencia institucional del Gobierno, contener daños internos tras el ataque y movilizar condenas diplomáticas en la ONU, América Latina, Europa, Rusia y China para elevar el costo político de una segunda oleada militar.",
+          "evidencia_claim_ids": [
+            "clm_02",
+            "clm_03",
+            "clm_05",
+            "clm_07"
+          ]
+        },
+        {
+          "actor_id": "act_eu",
+          "actor_name": "Unión Europea y potencias europeas",
+          "interes": "Defender la vigencia del derecho internacional y la estabilidad del Caribe sin precipitar una ruptura transatlántica irreversible con Washington, priorizando la desescalada diplomática.",
+          "evidencia_claim_ids": [
+            "clm_06"
+          ]
+        },
+        {
+          "actor_id": "act_latam",
+          "actor_name": "Gobiernos de América Latina",
+          "interes": "Responder según sus alineamientos ideológicos y cálculos de relación bilateral con Washington: Brasil y México defienden el principio de no intervención, mientras Argentina y Colombia respaldan la presión estadounidense contra La Habana.",
+          "evidencia_claim_ids": [
+            "clm_07"
+          ]
+        },
+        {
+          "actor_id": "act_cn_ru",
+          "actor_name": "Rusia y China",
+          "interes": "Cuestionar el unilateralismo militar estadounidense ante el Sur Global y proteger sus posiciones diplomáticas y comerciales en América Latina sin quedar arrastradas a una respuesta militar directa.",
+          "evidencia_claim_ids": [
+            "clm_07"
+          ]
+        }
+      ],
+      "theoretical_perspectives": {
+        "realismo_politico": {
+          "escuela": "realismo_politico",
+          "autores_referencia": [
+            "Tucídides",
+            "Maquiavelo",
+            "Hobbes",
+            "Hans Morgenthau"
+          ],
+          "evidencia_suficiente": true,
+          "conceptos_utilizados": [
+            "Asimetría de poder",
+            "Primacía hemisférica",
+            "Coerción militar limitada",
+            "Disuasión",
+            "Equilibrio de amenazas"
+          ],
+          "pregunta_analitica": "¿Qué revela el bombardeo estadounidense sobre La Habana acerca de la asimetría de poder en el Caribe y los límites de la disuasión de un Estado pequeño frente a una gran potencia?",
+          "evidencia_disponible": [
+            {
+              "claim_id": "clm_01",
+              "resumen": "Ataque aéreo estadounidense con cuatro F-35 y 32 bombas sobre instalaciones portuarias y militares en La Habana."
+            },
+            {
+              "claim_id": "clm_02",
+              "resumen": "Confirmación cubana de daños y un herido bajo la caracterización de golpe limitado."
+            },
+            {
+              "claim_id": "clm_08",
+              "resumen": "Amenaza de Donald Trump de una ofensiva devastadora si Cuba toma represalias."
+            }
+          ],
+          "interpretacion": "Desde el realismo político, el empleo de cuatro cazas F-35 sobre el puerto de La Habana ilustra el ejercicio clásico de la supremacía militar en la esfera de influencia inmediata de una gran potencia. Washington busca alterar el cálculo estratégico de La Habana mediante un golpe de precisión que demuestre superioridad operativa sin comprometer de inmediato fuerzas terrestres.\n\nLa respuesta medida de Cuba —reconocer un «golpe limitado», evitar represalias militares inmediatas y recurrir a la ruptura diplomática— responde a la asimetría material frente a la advertencia estadounidense de una réplica devastadora. Paralelamente, las condenas verbales de Rusia y China muestran solidaridad diplomática de bajo costo, sin compromisos de defensa colectiva.\n\nEl límite empírico inmediato de esta lectura es que los reportes disponibles aún no confirman si la coerción aérea producirá concesiones estratégicas del liderazgo cubano o reforzará su cohesión interna frente a una amenaza externa.",
+          "limitaciones": "El enfoque realista prioriza capacidades materiales y tiende a subestimar el peso de la política doméstica en Florida, la disputa constitucional con el Congreso estadounidense y el impacto de las normas jurídicas internacionales sobre la legitimidad de largo plazo.",
+          "explicaciones_alternativas": "Factores de política interna estadounidense —incluidas la presión del electorado del exilio en Miami y el calendario de recambio legislativo en el Congreso— pudieron pesar tanto como el cálculo estrictamente militar en el momento elegido para atacar."
+        },
+        "economia_politica_internacional": {
+          "escuela": "economia_politica_internacional",
+          "autores_referencia": [
+            "Karl Marx",
+            "Lenin",
+            "Susan Strange",
+            "Robert Cox"
+          ],
+          "evidencia_suficiente": true,
+          "conceptos_utilizados": [
+            "Poder estructural",
+            "Infraestructura portuaria estratégica",
+            "Vulnerabilidad externa",
+            "Coerción económica y militar",
+            "Conectividad comercial"
+          ],
+          "pregunta_analitica": "¿Cómo incide un ataque sobre infraestructura portuaria y el aislamiento diplomático en las dependencias económicas, energéticas y de conectividad externa de Cuba?",
+          "evidencia_disponible": [
+            {
+              "claim_id": "clm_01",
+              "resumen": "Impacto del bombardeo estadounidense sobre instalaciones portuarias y militares de La Habana."
+            },
+            {
+              "claim_id": "clm_03",
+              "resumen": "Ruptura de relaciones diplomáticas entre Cuba y Estados Unidos."
+            },
+            {
+              "claim_id": "clm_07",
+              "resumen": "División comercial y diplomática en América Latina y alerta de China sobre la estabilidad regional."
+            }
+          ],
+          "interpretacion": "La economía política internacional analiza el bombardeo en el puerto de La Habana como una extensión militar del poder estructural estadounidense sobre los flujos marítimos, financieros y logísticos del Caribe. Golpear nodos portuarios y cortar los vínculos diplomáticos formales eleva de inmediato las primas de riesgo para navieras, aseguradoras y socios comerciales externos de la isla.\n\nLa fractura de los gobiernos latinoamericanos —con Brasil y México condenando la operación frente al respaldo de Argentina y Colombia— junto con la inquietud expresada por China refleja que la crisis no afecta solo a La Habana, sino a la previsibilidad económica y energética de la cuenca del Caribe y a las inversiones extrarregionales en el hemisferio.\n\nComo restricción empírica, los despachos del 28 de diciembre todavía no ofrecen datos cuantificados sobre paralización comercial, daños a muelles civiles o cambios en los envíos energéticos hacia Cuba.",
+          "limitaciones": "Las fuentes agregadas del primer día se centran en la dimensión militar y diplomática, con escasos indicadores macroeconómicos inmediatos sobre comercio marítimo, remesas o seguros de transporte.",
+          "explicaciones_alternativas": "La elección de instalaciones portuarias y militares pudo obedecer a criterios tácticos de localización del objetivo denunciado por Washington más que a un plan deliberado de interdicción comercial integral."
+        },
+        "constructivismo": {
+          "escuela": "constructivismo",
+          "autores_referencia": [
+            "Alexander Wendt",
+            "Nicholas Onuf",
+            "Martha Finnemore"
+          ],
+          "evidencia_suficiente": true,
+          "conceptos_utilizados": [
+            "Securitización",
+            "Normas internacionales",
+            "Construcción de amenazas",
+            "Legitimidad diplomática",
+            "Identidades políticas"
+          ],
+          "pregunta_analitica": "¿Cómo disputan Estados Unidos, Cuba y la comunidad internacional el significado normativo del bombardeo entre la narrativa de «amenaza» y la norma de prohibición del uso de la fuerza?",
+          "evidencia_disponible": [
+            {
+              "claim_id": "clm_05",
+              "resumen": "Condena del secretario general de la ONU por violación del derecho internacional."
+            },
+            {
+              "claim_id": "clm_06",
+              "resumen": "Pronunciamiento de Alemania, Francia y Reino Unido contra la violación legal y llamado de la UE a la contención."
+            },
+            {
+              "claim_id": "clm_08",
+              "resumen": "Marco discursivo de Washington presentando la operación como inicio de transformación en Cuba."
+            },
+            {
+              "claim_id": "clm_09",
+              "resumen": "Celebración del exilio en Miami frente a críticas en el Senado estadounidense por falta de aval legislativo."
+            }
+          ],
+          "interpretacion": "Para el constructivismo, la batalla paralela al bombardeo es esencialmente normativa y discursiva. Washington intenta securitizar a Cuba como una amenaza directa y presentar la ofensiva como un paso hacia la transformación política de la isla, una narrativa que encuentra eco inmediato en la identidad histórica del exilio cubano en Miami.\n\nFrente a ese encuadre, la condena del secretario general de la ONU, el rechazo explícito de Alemania, Francia y el Reino Unido por violación del derecho internacional y las críticas dentro del propio Senado estadounidense muestran que las normas multilaterales sobre soberanía y uso de la fuerza siguen operando como referencia de legitimidad, incluso entre aliados estrechos de Estados Unidos.\n\nEl límite empírico de esta lectura radica en que el rechazo normativo no impidió la acción militar y todavía no existe evidencia de que altere las decisiones inmediatas de la Casa Blanca.",
+          "limitaciones": "El análisis de discursos y normas explica los costos de legitimidad internacional, pero no basta por sí solo para prever cómo evolucionará el equilibrio operativo en el terreno si Washington prioriza objetivos coercitivos unilaterales.",
+          "explicaciones_alternativas": "Las condenas europeas y latinoamericanas también pueden reflejar intereses estratégicos pragmáticos —como evitar inestabilidad migratoria o preservar reglas que protegen a Estados medianos— más allá de una adhesión puramente normativa."
+        },
+        "teoria_critica": {
+          "escuela": "teoria_critica",
+          "autores_referencia": [
+            "Robert Cox",
+            "Antonio Gramsci",
+            "Perspectivas críticas poscoloniales"
+          ],
+          "evidencia_suficiente": true,
+          "conceptos_utilizados": [
+            "Hegemonía regional",
+            "Asimetría centro-periferia",
+            "Soberanía condicionada",
+            "Doble rasero normativo",
+            "Intervencionismo hemisférico"
+          ],
+          "pregunta_analitica": "¿Qué evidencia la crisis sobre la persistencia de relaciones jerárquicas de hegemonía e intervención en América Latina y el Caribe?",
+          "evidencia_disponible": [
+            {
+              "claim_id": "clm_01",
+              "resumen": "Intervención aérea unilateral de Estados Unidos sobre La Habana sin mandato multilateral."
+            },
+            {
+              "claim_id": "clm_05",
+              "resumen": "Señalamiento de la ONU sobre la vulneración del derecho internacional."
+            },
+            {
+              "claim_id": "clm_07",
+              "resumen": "Alineamientos divergentes en América Latina frente a la acción militar estadounidense."
+            }
+          ],
+          "interpretacion": "Desde la teoría crítica y las lecturas poscoloniales, el bombardeo unilateral sobre La Habana reproduce un patrón histórico de hegemonía hemisférica en el que la soberanía de los Estados caribeños y latinoamericanos queda subordinada a definiciones unilaterales de seguridad formuladas desde Washington.\n\nLa división abierta entre gobiernos de América Latina frente a un acto que la propia Secretaría General de la ONU califica como contrario al derecho internacional evidencia la fragilidad de la autonomía regional y la dificultad de sostener consensos propios cuando imperan polarizaciones ideológicas y dependencias políticas hacia la potencia dominante.\n\nEsta perspectiva enfrenta el límite empírico de no poder explicar por sí misma las dinámicas internas de descontento social y demandas de apertura política presentes dentro y fuera de Cuba.",
+          "limitaciones": "El énfasis en las estructuras de dominación externa puede minimizar el papel de las decisiones políticas internas del propio Estado cubano y las demandas autónomas de sectores opositores.",
+          "explicaciones_alternativas": "Una lectura institucionalista atribuiría la fractura latinoamericana no solo a la hegemonía estadounidense, sino a profundas diferencias internas sobre democracia, derechos humanos y política exterior entre los gobiernos actuales de la región."
+        }
+      },
+      "prospective_scenarios": [
+        {
+          "tipo": "continuidad",
+          "titulo": "Presión coercitiva sostenida sin segunda oleada inmediata",
+          "supuestos": [
+            "Washington mantiene el despliegue aeronaval en torno a Florida y el Caribe mientras fija plazos breves de negociación",
+            "La Habana evita represalias militares directas y canaliza su respuesta por la vía diplomática en la ONU y bloques afines"
+          ],
+          "variables": [
+            "Duración de la ruptura diplomática bilateral",
+            "Restricciones aéreas y marítimas efectivas alrededor de Cuba",
+            "Debate interno en el Congreso estadounidense sobre los poderes de guerra"
+          ],
+          "indicadores_observables": [
+            "Ausencia de nuevos bombardeos en los próximos días junto con comunicados de ultimátum desde Washington",
+            "Mantenimiento de la alerta de resguardo de la embajada estadounidense en La Habana",
+            "Sesiones extraordinarias o proyectos de resolución en la ONU o foros latinoamericanos"
+          ],
+          "posibles_consecuencias": [
+            "Mayor aislamiento logístico, turístico y energético de Cuba",
+            "Persistencia de incertidumbre civil en la isla y tensión diplomática prolongada entre Estados Unidos y varios gobiernos europeos y latinoamericanos"
+          ],
+          "incertidumbres": [
+            "Cuánto tiempo sostendrá la Casa Blanca la presión sin resultados políticos visibles",
+            "Resistencia interna de la infraestructura energética y alimentaria cubana ante un aislamiento reforzado"
+          ]
+        },
+        {
+          "tipo": "escalada",
+          "titulo": "Nuevos bombardeos selectivos o interdicción aeronaval ampliada",
+          "supuestos": [
+            "La Habana rechaza el ultimátum de Washington o se registra un incidente militar o marítimo en el estrecho de Florida",
+            "La Casa Blanca ejecuta su advertencia de no detenerse en el primer ataque y autoriza nuevas oleadas aéreas"
+          ],
+          "variables": [
+            "Reacción militar o asimétrica cubana y eventuales incidentes contra naves estadounidenses",
+            "Respuesta del Congreso de Estados Unidos ante una ampliación de hostilidades sin autorización formal",
+            "Grado de involucramiento diplomático o logístico de Rusia, China y vecinos caribeños"
+          ],
+          "indicadores_observables": [
+            "Incremento de despliegues navales, aviones cisterna o cierres prolongados de espacio aéreo en el Caribe",
+            "Nuevas explosiones confirmadas en instalaciones militares o energéticas cubanas",
+            "Evacuación completa de misiones diplomáticas extranjeras en La Habana"
+          ],
+          "posibles_consecuencias": [
+            "Deterioro humanitario agudo en Cuba y aumento de flujos migratorios marítimos hacia Estados Unidos y países vecinos",
+            "Fractura diplomática más profunda en las relaciones transatlánticas e interamericanas"
+          ],
+          "incertidumbres": [
+            "Si el Congreso estadounidense lograría imponer límites presupuestarios o legales a tiempo",
+            "Impacto en el tráfico marítimo comercial del golfo de México y el Canal de Yucatán"
+          ]
+        },
+        {
+          "tipo": "desescalada",
+          "titulo": "Apertura de un canal de mediación regional y congelamiento operativo",
+          "supuestos": [
+            "Iniciativas de mediación de actores regionales como CARICOM, México, Brasil o contrapartes europeas logran establecer contactos indirectos",
+            "Washington da por cumplido su objetivo militar declarado y evita nuevas acciones armadas mientras se negocian garantías básicas"
+          ],
+          "variables": [
+            "Disposición de La Habana a abrir conversaciones indirectas tras la ruptura formal de relaciones",
+            "Flexibilidad de la Casa Blanca respecto al alcance de sus exigencias políticas y de seguridad",
+            "Capacidad de mediadores latinoamericanos o europeos para ofrecer verificaciones creíbles"
+          ],
+          "indicadores_observables": [
+            "Designación de un país tercero como potencia protectora para intereses consulares",
+            "Reanudación gradual de vuelos comerciales y levantamiento de alertas de emergencia en La Habana",
+            "Declaraciones públicas de Washington y La Habana reconociendo contactos indirectos"
+          ],
+          "posibles_consecuencias": [
+            "Reducción del riesgo inmediato de confrontación armada amplia en el Caribe",
+            "Preservación de canales humanitarios y consulares mínimos pese a la continuidad de la rivalidad política"
+          ],
+          "incertidumbres": [
+            "Qué concesiones concretas aceptaría La Habana sin comprometer la estabilidad de su Gobierno",
+            "Si sectores políticos en Estados Unidos rechazarían una desescalada percibida como insuficiente"
+          ]
+        },
+        {
+          "tipo": "transformacion_estructural",
+          "titulo": "Reconfiguración prolongada del orden hemisférico y de la gobernanza en Cuba",
+          "supuestos": [
+            "La crisis desencadena negociaciones de fondo sobre el sistema político y económico cubano o consolida un bloque hemisférico abiertamente escindido sobre el principio de no intervención",
+            "Gobiernos latinoamericanos y europeos redefinen sus marcos de seguridad y comercio frente al giro unilateral de Washington"
+          ],
+          "variables": [
+            "Cohesión interna del liderazgo político y militar en Cuba ante presiones externas y económicas",
+            "Evolución de las mayorías legislativas en Estados Unidos en 2027",
+            "Capacidad de actores extrarregionales y organismos multilaterales para sostener reglas comunes"
+          ],
+          "indicadores_observables": [
+            "Anuncios de reformas políticas o económicas de alcance estructural en La Habana o quiebres visibles en su cúpula",
+            "Acuerdos diplomáticos formales de realineamiento en la CELAC, la OEA o la Unión Europea",
+            "Cambios duraderos en cadenas energéticas y alianzas de seguridad en el Caribe"
+          ],
+          "posibles_consecuencias": [
+            "Alteración duradera del equilibrio diplomático interamericano y de la credibilidad de los mecanismos regionales de resolución de conflictos",
+            "Redefinición de la inserción económica y política de Cuba en el hemisferio occidental"
+          ],
+          "incertidumbres": [
+            "Imposibilidad actual de verificar la cohesión real dentro de las instituciones cubanas bajo presión",
+            "Incertidumbre sobre la continuidad de la doctrina exterior estadounidense más allá del ciclo legislativo inmediato"
+          ]
+        }
+      ],
+      "confidence_and_limits": {
+        "nivel_confianza": "medio",
+        "vacios_informacion": [
+          "No existe aún verificación independiente sobre el terreno acerca de la naturaleza exacta del armamento o de los supuestos drones destruidos en el puerto de La Habana.",
+          "Persiste incertidumbre sobre el alcance total de los daños materiales y sobre la existencia de más víctimas más allá del herido confirmado oficialmente por La Habana.",
+          "Los reportes individuales sobre el presunto uso de inteligencia venezolana y el alcance normativo exacto de las restricciones aéreas requieren confirmación mediante comunicados oficiales primarios.",
+          "Uno de los 28 canales internacionales en español monitoreados (RPP Perú Mundo) no estuvo disponible durante la consulta del 28 de diciembre."
+        ],
+        "riesgos_sesgo": [
+          "Alta concentración de declaraciones oficiales de Washington y La Habana en las primeras horas posteriores al ataque, con riesgo de asimetría informativa.",
+          "Mayor peso de prensa española y latinoamericana frente a reportes directos de medios independientes dentro de Cuba.",
+          "Varios medios en español comparten agencias (EFE, Europa Press) o recogen reacciones de la diáspora; esta cobertura evita contar cables repetidos como corroboración independiente."
+        ],
+        "nota_metodologica": "Especial de agregación elaborado el 28 de diciembre de 2026 a partir de la consulta de 27 de los 28 canales internacionales en español monitoreados por EJE GLOBAL (25 con cobertura directa sobre Cuba y 366 notas únicas publicadas en los últimos cinco días). Se seleccionaron 33 reportes representativos que abarcan las 21 cabeceras activas en siete países (Reino Unido, España, Francia, Estados Unidos, Colombia, Argentina y Perú), separando hechos corroborados de versiones en disputa o de fuente única."
+      },
+      "validation_report": {
+        "status": "ready_for_review",
+        "checks_passed": [
+          "closed_source_allowlist_ok",
+          "corroboration_origin_consistency_ok",
+          "claims_traceability_ok",
+          "epistemic_firewall_and_theories_ok",
+          "actor_relations_epistemic_check_ok",
+          "prospective_scenarios_non_predictive_ok",
+          "event_date_format_ok",
+          "no_internal_editorial_leaks_ok",
+          "editorial_style_anti_cliche_ok"
+        ],
+        "warnings": [],
+        "blocking_issues": [],
+        "requires_human_review": true
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "correction_id": "cor_esp_cuba_0ae96a09-1f1_v1",
+      "event_id": "0ae96a09-1f19-55cf-a9b2-ea54eab547a7",
+      "date_utc": "2026-12-28T17:25:00Z",
+      "correction_type": "editorial",
+      "field_changed": "analysis_versions",
+      "before_summary": "Cobertura dispersa sobre Cuba en 21 cabeceras internacionales en español (366 notas únicas en cinco días).",
+      "after_summary": "Especial de agregación periodística y análisis geopolítico con 33 reportes verificados de las 21 cabeceras activas.",
+      "reason": "Revisión de estilo periodístico y síntesis editorial en español conforme a la Guía Editorial de EJE GLOBAL.",
+      "issue_url": null,
+      "author": "@editorial-especial"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Estados Unidos ejecutó el 28 de diciembre un bombardeo aéreo sobre instalaciones portuarias y militares de La Habana con cuatro cazas F-35 y 32 bombas guiadas de pequeño diámetro, en la primera ofensiva estadounidense directa contra Cuba desde 1961, según reportan EL PAÍS América, ABC Internacional, Europa Press Internacional, France 24 América Latina y BBC Mundo. El presidente cubano Miguel Díaz-Canel confirmó al menos un herido y daños materiales tras lo que calificó de «golpe limitado» y «totalmente injustificado», mientras La Habana exigió respeto a la soberanía y el canciller Bruno Rodríguez anunció la ruptura formal de relaciones diplomáticas con Washington, de acuerdo con El Mundo Internacional, BBC Mundo, France 24 Español, RFI Español y Agencia EFE.",
+    "El cruce de versiones entre Washington y La Habana abrió una brecha inmediata sobre los objetivos alcanzados y el curso de la crisis. Donald Trump y el secretario de Estado Marco Rubio defendieron la operación y advirtieron de un plazo breve para negociar —con Trump amenazando con una respuesta «devastadora» si Cuba replica y reprochando el rechazo de la presidenta mexicana Claudia Sheinbaum, según elDiario.es, Semana Mundo y EL PAÍS Internacional—. Mientras la Casa Blanca difundió imágenes de un presunto complejo cubano de drones y misiles, La Habana negó esa versión y especialistas consultados por CNN en Español describieron las capacidades militares de la isla como limitadas y de corto alcance. En paralelo, la embajada estadounidense en La Habana pidió a sus ciudadanos permanecer a resguardo, según El Espectador y La Nación, al tiempo que La Vanguardia, El Comercio y 20minutos contrapusieron las celebraciones del exilio cubano en Miami con las críticas demócratas en el Senado por la falta de autorización del Congreso.",
+    "En el plano internacional, el secretario general de la ONU, António Guterres, condenó el bombardeo por violar el derecho internacional, posición compartida por Alemania, Francia y el Reino Unido y acompañada por el llamado de la Unión Europea a la «máxima contención» entre cautelas diplomáticas del bloque, según informan El Comercio, Semana, ABC, Clarín Mundo y Euronews Español. Rusia y China denunciaron la ofensiva por amenazar la estabilidad regional, mientras América Latina quedó dividida entre el rechazo de Brasil y México y la defensa de Argentina y Colombia, de acuerdo con France 24 Español y EL PAÍS América. Permanecen abiertos el margen real de negociación planteado por Washington, la verificación independiente de los blancos bombardeados y el alcance de posibles restricciones aéreas o nuevas operaciones en el Caribe."
+  ],
+  "selection_reason": "",
+  "coverage_reports": [],
+  "perspectives": [],
+  "legacy_analysis_lenses": null,
+  "editorial_review_required": true
+}

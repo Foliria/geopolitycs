@@ -14,7 +14,8 @@
             <span class="kicker">{{ event.region_label }}</span>
             <span>{{ event.event_date }} · {{ event.read_time }}</span>
             {%- if event.relevance_level %}
-            <span class="badge-meta">Relevancia: {{ event.relevance_level }}</span>
+            {%- set relevance_labels = {'1_alta': 'Alta', '2_media': 'Media', '3_baja': 'Baja'} %}
+            <span class="badge-meta">Relevancia: {{ relevance_labels.get(event.relevance_level, event.relevance_level) }}</span>
             {%- endif %}
             {%- if event.schema_version == 3 %}
             <span class="badge-meta">ID: {{ event.event_id }}</span>
@@ -51,7 +52,13 @@
           <section class="epistemic-band band-journalism" aria-labelledby="sec-hechos">
             <span class="band-tag">CAPA 1 · INFORMACIÓN PERIODÍSTICA</span>
             <h2 id="sec-hechos">Acontecimiento y resumen informativo</h2>
+            {%- if event.body %}
+            {%- for paragraph in event.body %}
+            <p>{{ paragraph }}</p>
+            {%- endfor %}
+            {%- else %}
             <p>{{ event.informative_summary or event.event_summary }}</p>
+            {%- endif %}
 
             <h3>Hechos corroborados</h3>
             {%- set corroborated = event.claims | selectattr('epistemic_status', 'equalto', 'hecho_corroborado') | list %}
@@ -67,10 +74,11 @@
 
             <h3>Información no corroborada o en disputa</h3>
             {%- set uncorroborated = event.claims | rejectattr('epistemic_status', 'equalto', 'hecho_corroborado') | list %}
+            {%- set claim_status_labels = {'en_disputa': 'En disputa', 'fuente_unica': 'Fuente única', 'no_corroborado': 'No corroborado'} %}
             {%- if uncorroborated %}
             <ul>
               {%- for c in uncorroborated %}
-              <li><strong>[{{ c.epistemic_status }}]</strong> {{ c.text }}{% if c.attribution %} <em>({{ c.attribution }})</em>{% endif %}</li>
+              <li><strong>{{ claim_status_labels.get(c.epistemic_status, c.epistemic_status) }}:</strong> {{ c.text }}{% if c.attribution %} <em>({{ c.attribution }})</em>{% endif %}</li>
               {%- endfor %}
             </ul>
             {%- else %}
@@ -133,7 +141,12 @@
                 {%- if persp and persp.evidencia_suficiente %}
                 <p><strong>Pregunta analítica:</strong> {{ persp.pregunta_analitica }}</p>
                 <p><strong>Conceptos:</strong> {{ persp.conceptos_utilizados | join(', ') }}</p>
-                <p><strong>Interpretación:</strong> {{ persp.interpretacion }}</p>
+                {%- set interp_paragraphs = persp.interpretacion.split('\n\n') %}
+                {%- for ip in interp_paragraphs %}
+                {%- if ip.strip() %}
+                <p>{% if loop.first %}<strong>Interpretación:</strong> {% endif %}{{ ip.strip() }}</p>
+                {%- endif %}
+                {%- endfor %}
                 <p><strong>Limitaciones:</strong> {{ persp.limitaciones }}</p>
                 <p><strong>Explicaciones alternativas:</strong> {{ persp.explicaciones_alternativas }}</p>
                 {%- else %}
