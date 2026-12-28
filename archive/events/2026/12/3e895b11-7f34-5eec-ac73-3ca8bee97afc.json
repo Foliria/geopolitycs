@@ -3,9 +3,9 @@
   "slug": "2026-12-27-zh-50ai-0c61d63b",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ciberatacantes asistidos por inteligencia artificial vulneran más de 50 entidades de pago en China",
+  "event_summary": "Más de 50 proveedores chinos de pagos de terceros sufrieron intrusiones informáticas con herramientas de inteligencia artificial, ocasionando pérdidas de varios millones de yuanes a empresas afectadas, según DW Chinese y RFI Chinese.",
+  "informative_summary": "Más de 50 proveedores chinos de pagos de terceros sufrieron intrusiones informáticas con herramientas de inteligencia artificial, ocasionando pérdidas de varios millones de yuanes a empresas afectadas, según DW Chinese y RFI Chinese.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T09:08:04Z",
   "published_at": "2026-12-27T09:08:04Z",
-  "updated_at": "2026-12-27T09:08:04Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_3e895b11-7f3",
+      "event_id": "3e895b11-7f34-5eec-ac73-3ca8bee97afc",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Más de 50 instituciones chinas de pago de terceros fueron blanco de intrusiones informáticas ejecutadas por atacantes que emplearon herramientas de inteligencia artificial, causando pérdidas de varios millones de yuanes en compañías afectadas, informaron el 27 de diciembre DW Chinese y RFI Chinese. El episodio expone vulnerabilidades crecientes en el ecosistema financiero digital de China frente a ciberoperaciones automatizadas.",
+    "DW Chinese destaca el volumen del ataque al subrayar que superó la cincuentena de entidades de pago atacadas mediante inteligencia artificial, mientras RFI Chinese precisa que se trata de proveedores de pagos de terceros y agrega la magnitud económica de las pérdidas sufridas por algunas firmas. Las dos redacciones europeas en lengua china coinciden en el alcance general sin atribuir todavía la autoría técnica del ataque.",
+    "La irrupción de ciberataques apoyados en inteligencia artificial contra infraestructuras de pago plantea desafíos regulatorios y de seguridad económica que trascienden las fronteras chinas, dada la interconexión del comercio electrónico y los estándares globales de ciberseguridad financiera. Resta conocer qué medidas de supervisión impondrán los reguladores de Pekín y si las técnicas empleadas se replican en otros sistemas financieros internacionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

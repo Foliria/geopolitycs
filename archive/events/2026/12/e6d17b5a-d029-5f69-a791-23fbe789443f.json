@@ -2,7 +2,7 @@
   "event_id": "e6d17b5a-d029-5f69-a791-23fbe789443f",
   "slug": "2026-12-27-luto-en-brasil-14-adultos-mayores-fallecidos-tras-un-incendio-en-una-cas",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Luto en Brasil: 14 adultos mayores fallecidos tras un incendio en una casa de retiro",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T14:27:33Z",
   "published_at": "2026-12-26T14:27:33Z",
-  "updated_at": "2026-12-26T14:27:33Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,7 +109,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_e6d17b5a-d02",
+      "event_id": "e6d17b5a-d029-5f69-a791-23fbe789443f",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Incendio trágico en una residencia de adultos mayores en Brasil sin vínculo demostrable con relaciones internacionales, diplomacia, seguridad transfronteriza ni geoeconomía.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de Euronews Español, France 24 América Latina se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

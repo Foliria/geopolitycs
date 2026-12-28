@@ -3,9 +3,9 @@
   "slug": "2026-12-27-un-estudio-estima-que-los-terremotos-de-venezuela-pudieron-causar-casi-3",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un estudio estima cerca de 35.000 muertos por los terremotos en Venezuela, cinco veces la cifra oficial",
+  "event_summary": "Una investigación divulgada el 24 de diciembre calcula que los sismos registrados en Venezuela habrían provocado alrededor de 34.800 muertes, una cifra cinco veces superior al último balance oficial, según El Espectador y Euronews.",
+  "informative_summary": "Una investigación divulgada el 24 de diciembre calcula que los sismos registrados en Venezuela habrían provocado alrededor de 34.800 muertes, una cifra cinco veces superior al último balance oficial, según El Espectador y Euronews.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-24T20:30:00Z",
   "published_at": "2026-12-24T20:30:00Z",
-  "updated_at": "2026-12-24T20:30:00Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_e6c803d4-ce7",
+      "event_id": "e6c803d4-ce71-5c16-a1ab-da6ff263e4df",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de El Espectador Mundo, Euronews Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un estudio difundido el 24 de diciembre estima que los terremotos ocurridos en Venezuela pudieron causar alrededor de 34.800 muertes —cerca de 35.000 fallecidos—, lo que multiplica por cinco el último balance oficial, según reportaron El Espectador y Euronews Español. La discrepancia reaviva los cuestionamientos sobre la transparencia estadística y la magnitud real de la emergencia humanitaria en el país sudamericano.",
+    "El Espectador, desde Colombia, precisa la estimación de 34.800 fallecidos y subraya explícitamente que quintuplica el dato oficial más reciente, mientras Euronews Español, desde Francia, recoge el cálculo redondeado de casi 35.000 víctimas mortales. Ambos medios coinciden en la dimensión extraordinaria de la brecha sin que las fuentes enlazadas detallen todavía la metodología completa del estudio ni una réplica oficial de Caracas.",
+    "Una subestimación de esta escala incide directamente en la evaluación internacional de la crisis humanitaria venezolana, la canalización de ayuda externa y la presión migratoria sobre países vecinos como Colombia y el resto de la región andina. Queda por verificar si organismos multilaterales o equipos técnicos independientes revisan el balance y qué respuesta ofrece el Gobierno venezolano."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

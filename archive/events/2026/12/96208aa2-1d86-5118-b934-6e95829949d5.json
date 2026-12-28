@@ -3,9 +3,9 @@
   "slug": "2026-12-27-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-prot",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Simpatizantes de Hezbolá mantienen bloqueados los accesos al aeropuerto de Beirut en nuevas protestas antigubernamentales",
+  "event_summary": "Seguidores de Hezbolá prolongaron el 26 de diciembre el bloqueo de las carreteras de acceso al aeropuerto de Beirut al reanudarse las protestas contra el Gobierno libanés, según France 24 English y The Hindu.",
+  "informative_summary": "Seguidores de Hezbolá prolongaron el 26 de diciembre el bloqueo de las carreteras de acceso al aeropuerto de Beirut al reanudarse las protestas contra el Gobierno libanés, según France 24 English y The Hindu.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T13:19:54Z",
   "published_at": "2026-12-26T13:19:54Z",
-  "updated_at": "2026-12-26T13:19:54Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_96208aa2-1d8",
+      "event_id": "96208aa2-1d86-5118-b934-6e95829949d5",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 English, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Simpatizantes de Hezbolá mantuvieron el 26 de diciembre el bloqueo de las vías de acceso al aeropuerto de Beirut en el marco de una nueva jornada de protestas contra el Gobierno del Líbano, según informaron France 24 English y The Hindu International. La interrupción afecta a uno de los nodos de conectividad internacional más sensibles del país.",
+    "France 24 English, desde Francia, destaca la continuidad del bloqueo sobre las carreteras que conducen al aeropuerto capitalino durante las nuevas movilizaciones, mientras The Hindu International, desde India, subraya la reanudación de las protestas antigubernamentales encabezadas por seguidores de la organización chií. Ambos medios coinciden en la paralización de la zona aeroportuaria sin detallar la duración prevista del corte.",
+    "El bloqueo reiterado del acceso al principal aeropuerto libanés evidencia la capacidad de presión callejera de Hezbolá sobre las instituciones estatales en Beirut, en paralelo a la escalada de bombardeos israelíes en el este del país. La evolución de estas protestas pondrá a prueba el control del Estado libanés sobre infraestructuras críticas y la estabilidad del tráfico aéreo y diplomático en el Levante."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

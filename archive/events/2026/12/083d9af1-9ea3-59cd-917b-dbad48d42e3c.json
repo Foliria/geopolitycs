@@ -3,9 +3,9 @@
   "slug": "2026-12-27-la-ue-y-la-otan-condenaron-la-incursion-del-misil-ruso-en-finlandia-y-lo",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "La UE y la OTAN condenaron la incursión del misil ruso en Finlandia y lo calificaron como una nueva “temeridad” de Moscú",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "La UE y la OTAN condenan la incursión de un misil ruso Kh-101 en Finlandia entre nuevas alertas aéreas en el flanco oriental",
+  "event_summary": "La policía finlandesa ratificó que el proyectil derribado era un misil de crucero ruso Kh-101, lo que desató condenas de la UE y la OTAN y coincidió con nuevas alertas por un avión ruso en Finlandia y un dron en Polonia.",
+  "informative_summary": "La policía finlandesa ratificó que el proyectil derribado era un misil de crucero ruso Kh-101, lo que desató condenas de la UE y la OTAN y coincidió con nuevas alertas por un avión ruso en Finlandia y un dron en Polonia.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "La UE y la OTAN condenaron la incursión del misil ruso en Finlandia y lo calificaron como una nueva “temeridad” de Moscú",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-25T13:53:55Z",
   "published_at": "2026-12-25T13:53:55Z",
-  "updated_at": "2026-12-25T13:53:55Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -263,13 +263,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_083d9af1-9ea",
+      "event_id": "083d9af1-9ea3-59cd-917b-dbad48d42e3c",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CNN en Español, DW Español, France 24 Español, El Mundo Internacional, La Vanguardia Internacional, 20minutos Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Unión Europea y la OTAN condenaron entre el 25 y el 27 de diciembre la incursión en espacio aéreo de Finlandia de un misil de crucero ruso Kh-101 derribado por fuerzas finlandesas, calificándola de nueva «temeridad» de Moscú, según informaron CNN en Español, DW Español, France 24 Español, El Mundo, La Vanguardia, 20minutos e Infobae. El episodio coincidió con denuncias de Helsinki sobre una nueva presunta violación aérea por un avión militar ruso y con la confirmación en Polonia de la caída de un dron ruso en el sureste del país.",
+    "Las siete cabeceras —radicadas en Estados Unidos, Alemania, Francia, España y Argentina— reflejan la dimensión múltiple del incidente: La Vanguardia detalla la confirmación policial finlandesa de que se trató de un misil Kh-101 y la sospecha de otra incursión aérea el viernes; CNN en Español y 20minutos recogen la advertencia de Finlandia de no descartar «ningún escenario»; Infobae resalta la condena conjunta de la UE y la OTAN junto a la solidaridad de Reino Unido y Francia; y DW Español y France 24 suman la confirmación fiscal polaca sobre el dron ruso caído en su territorio.",
+    "La acumulación de violaciones aéreas en Finlandia y Polonia somete a una prueba directa la disuasión colectiva y los protocolos de defensa antiaérea en el flanco oriental de la OTAN. Queda por verificar si los aliados atlánticos refuerzan sus despliegues de patrullaje aéreo en el Báltico y Europa del Este y cuál será la respuesta diplomática o militar ante nuevas incursiones rusas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

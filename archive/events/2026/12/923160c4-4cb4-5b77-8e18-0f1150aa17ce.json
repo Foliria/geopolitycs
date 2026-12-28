@@ -3,9 +3,9 @@
   "slug": "2026-12-27-zh-f0ce9519fb",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Ataques rusos con misiles dejan sin calefacción a miles de edificios en Kiev tras el fin de la tregua navideña",
+  "event_summary": "Inmediatamente después de concluir la pausa navideña de dos días, bombardeos rusos sobre Kiev y Vínnitsa dejaron 11 heridos y cortes de calefacción en miles de edificios residenciales, según DW Chinese y RFI Chinese.",
+  "informative_summary": "Inmediatamente después de concluir la pausa navideña de dos días, bombardeos rusos sobre Kiev y Vínnitsa dejaron 11 heridos y cortes de calefacción en miles de edificios residenciales, según DW Chinese y RFI Chinese.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T10:24:00Z",
   "published_at": "2026-12-26T10:24:00Z",
-  "updated_at": "2026-12-26T10:24:00Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_923160c4-4cb",
+      "event_id": "923160c4-4cb4-5b77-8e18-0f1150aa17ce",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia lanzó ataques con misiles contra Kiev y Vínnitsa inmediatamente después de expirar la tregua navideña de dos días, causando al menos 11 heridos y dejando sin calefacción a miles de edificios residenciales en la capital ucraniana, según informaron el 26 de diciembre DW Chinese y RFI Chinese. Ante la reanudación de los bombardeos, el presidente Volodímir Zelenski advirtió que las fuerzas rusas podrían ejecutar un nuevo ataque masivo antes de Año Nuevo.",
+    "DW Chinese, desde Alemania, centra su reporte en el fin del alto el fuego de dos días y el balance de 11 heridos en Kiev tras el ataque con misiles. RFI Chinese, desde Francia, amplía el alcance geográfico al incluir bombardeos sobre Vínnitsa, precisa la interrupción de la calefacción en miles de bloques de viviendas y recoge la advertencia pública de Zelenski ante posibles ofensivas previas al cambio de año.",
+    "El regreso inmediato a ataques contra infraestructura energética urbana evidencia que las pausas festivas no alteraron la campaña rusa de desgaste invernal sobre la retaguardia ucraniana. Queda por observar la capacidad de defensa antiaérea de Kiev y el respaldo energético de sus socios europeos frente a la amenaza de nuevas oleadas antes de fin de año."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

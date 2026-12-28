@@ -3,9 +3,9 @@
   "slug": "2026-12-27-bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Nuevos disturbios en Bangladés y en una ciudad fronteriza tras anunciar el partido de Sheikh Hasina su regreso para el 28 de diciembre",
+  "event_summary": "La violencia política volvió a estallar el 26 de diciembre en Bangladés, incluida una localidad fronteriza, luego de que el partido de la ex primera ministra Sheikh Hasina anunciara su retorno previsto para el 28 de diciembre.",
+  "informative_summary": "La violencia política volvió a estallar el 26 de diciembre en Bangladés, incluida una localidad fronteriza, luego de que el partido de la ex primera ministra Sheikh Hasina anunciara su retorno previsto para el 28 de diciembre.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T11:22:11Z",
   "published_at": "2026-12-26T11:22:11Z",
-  "updated_at": "2026-12-26T11:22:11Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_5d6a124f-5d2",
+      "event_id": "5d6a124f-5d23-5ecf-84f3-afd611eb080c",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Bangladés registró el 26 de diciembre una nueva ola de disturbios, con focos de tensión en una localidad fronteriza, después de que el partido de la ex primera ministra depuesta Sheikh Hasina anunciara su regreso al país para el 28 de diciembre, según informaron BBC World y The Hindu International.",
+    "The Hindu International, desde India, subraya el estallido de nuevos disturbios a escala nacional tras fijarse la fecha del 28 de diciembre por parte del partido de Hasina, mientras BBC World, desde Reino Unido, pone el foco en el aumento de la agitación en una ciudad fronteriza ante la inminencia del retorno planeado. Ambas cabeceras convergen en el rápido deterioro del clima de seguridad previo a la fecha anunciada.",
+    "La agitación en zonas limítrofes subraya la sensibilidad transfronteriza de la crisis bangladesí, especialmente para la vecina India, vinculada histórica y comercialmente con Daca y atenta a eventuales incidentes de seguridad y flujos de desplazados. Resta ver si el regreso de Hasina llega a concretarse el 28 de diciembre y cómo gestionan las autoridades interinas la contención del orden público."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

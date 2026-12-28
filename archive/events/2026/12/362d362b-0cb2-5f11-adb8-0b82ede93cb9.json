@@ -3,9 +3,9 @@
   "slug": "2026-12-27-former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Eisenkot promete «mano firme» tras los disturbios violentos en Israel luego de nuevas convocatorias de protesta de Netanyahu",
+  "event_summary": "El primer ministro israelí Gadi Eisenkot prometió «mano firme» tras los enfrentamientos callejeros ocurridos después de que el exmandatario Benjamín Netanyahu convocara nuevas protestas contra el Gobierno, según AP y The Hindu.",
+  "informative_summary": "El primer ministro israelí Gadi Eisenkot prometió «mano firme» tras los enfrentamientos callejeros ocurridos después de que el exmandatario Benjamín Netanyahu convocara nuevas protestas contra el Gobierno, según AP y The Hindu.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T11:52:26Z",
   "published_at": "2026-12-26T11:52:26Z",
-  "updated_at": "2026-12-26T11:52:26Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -115,13 +115,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_362d362b-0cb",
+      "event_id": "362d362b-0cb2-5f11-adb8-0b82ede93cb9",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El primer ministro de Israel, Gadi Eisenkot, prometió el 27 de diciembre aplicar «mano firme» tras los violentos enfrentamientos registrados durante las manifestaciones antigubernamentales convocadas por el ex primer ministro Benjamín Netanyahu, según informaron Associated Press y The Hindu International. Las protestas tuvieron lugar una semana después de otros choques violentos en el país.",
+    "The Hindu International, desde India, pone el acento en la iniciativa política de Netanyahu al convocar nuevas protestas antigubernamentales a una semana de los disturbios previos, mientras Associated Press, desde Estados Unidos, destaca la respuesta de autoridad del primer ministro Eisenkot prometiendo firmeza ante la violencia callejera. Las dos fuentes ofrecen así la secuencia completa entre convocatoria opositora y réplica gubernamental.",
+    "La confrontación directa entre Eisenkot y Netanyahu eleva la tensión institucional en Israel en un momento en que la estabilidad del Ejecutivo resulta decisiva para conducir la seguridad en la frontera libanesa, el expediente de Gaza y la coordinación estratégica con Estados Unidos. Resta observar si el endurecimiento del discurso oficial frena los disturbios o intensifica la movilización opositora."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

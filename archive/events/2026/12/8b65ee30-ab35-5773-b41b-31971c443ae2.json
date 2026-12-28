@@ -2,7 +2,7 @@
   "event_id": "8b65ee30-ab35-5773-b41b-31971c443ae2",
   "slug": "2026-12-27-israel-la-manifestacion-contra-el-gobierno-en-tel-aviv-degenera-en-viole",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Israel: la manifestación contra el Gobierno en Tel Aviv degenera en violentos enfrentamientos",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T13:26:18Z",
   "published_at": "2026-12-27T13:26:18Z",
-  "updated_at": "2026-12-27T13:26:18Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -109,7 +109,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_8b65ee30-ab3",
+      "event_id": "8b65ee30-ab35-5773-b41b-31971c443ae2",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado en el mismo idioma (español) de los disturbios en Tel Aviv contra el Gobierno israelí, ya cubierto con mayor contexto político en la ficha 2026-12-27-nueva-jornada-de-violentos-disturbios-en-tel-aviv-y-netanyahu-alienta-a.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de RFI Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

@@ -3,9 +3,9 @@
   "slug": "2026-12-27-ko-reo-seongtanjeol-48sigan-hyujeon-kkeutnajamaja-kiiu-misail-gonggyeok",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia bombardea Kiev con misiles nada más concluir la tregua navideña de 48 horas",
+  "event_summary": "Fuerzas rusas lanzaron un ataque con misiles contra Kiev inmediatamente después de expirar el alto el fuego navideño de 48 horas, según informaron entre el 25 y el 26 de diciembre BBC Korean y la agencia Yonhap.",
+  "informative_summary": "Fuerzas rusas lanzaron un ataque con misiles contra Kiev inmediatamente después de expirar el alto el fuego navideño de 48 horas, según informaron entre el 25 y el 26 de diciembre BBC Korean y la agencia Yonhap.",
   "original_language": "ko",
   "route_to_global": true,
   "original_headline": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-25T22:53:32Z",
   "published_at": "2026-12-25T22:53:32Z",
-  "updated_at": "2026-12-25T22:53:32Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_1283d0ee-86c",
+      "event_id": "1283d0ee-86ce-565a-804b-98b7b8a64e79",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia ejecutó un ataque con misiles sobre Kiev inmediatamente después de concluir la tregua navideña de 48 horas, según informaron entre el 25 y el 26 de diciembre BBC Korean y la agencia surcoreana Yonhap. La reanudación instantánea de los bombardeos frustró las expectativas de prolongar la pausa festiva más allá del plazo inicial.",
+    "Yonhap, desde Corea del Sur, subraya la inmediatez del ataque al señalar que se produjo apenas venció el plazo de 48 horas del cese navideño, mientras BBC Korean, desde Reino Unido, confirma el bombardeo ruso con misiles contra la capital ucraniana tras el fin de la tregua. Ambas cabeceras coinciden en la cronología básica sin precisar aún el balance final de daños en sus titulares.",
+    "El rápido retorno a las hostilidades refuerza la percepción entre gobiernos europeos y asiáticos de que las pausas temporales carecen de base política suficiente para detener la guerra en Ucrania. Permanecen abiertas las gestiones diplomáticas para evaluar si las próximas ventanas festivas previstas en el calendario podrán sostenerse en el terreno."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

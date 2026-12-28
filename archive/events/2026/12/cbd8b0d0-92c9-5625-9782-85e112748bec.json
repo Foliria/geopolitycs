@@ -3,9 +3,9 @@
   "slug": "2026-12-27-ar-lbnan-gharat-israyylya-ala-albqaa-bad-mqtl-qyady-askry-fy-hzb-allh",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "لبنان: غارات إسرائيلية على البقاع بعد مقتل قيادي عسكري في حزب الله",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Bombardeos israelíes en el valle de la Becá mientras Hezbolá despide a su comandante abatido y promete represalias",
+  "event_summary": "Israel bombardeó el este del Líbano el 27 de diciembre tras la muerte de un comandante militar de Hezbolá, cuyo funeral sirvió al movimiento para jurar represalias y afirmar que su sangre «no se derramará en vano».",
+  "informative_summary": "Israel bombardeó el este del Líbano el 27 de diciembre tras la muerte de un comandante militar de Hezbolá, cuyo funeral sirvió al movimiento para jurar represalias y afirmar que su sangre «no se derramará en vano».",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "لبنان: غارات إسرائيلية على البقاع بعد مقتل قيادي عسكري في حزب الله",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T06:25:14Z",
   "published_at": "2026-12-27T06:25:14Z",
-  "updated_at": "2026-12-27T06:25:14Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_cbd8b0d0-92c",
+      "event_id": "cbd8b0d0-92c9-5625-9782-85e112748bec",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Fuerzas israelíes lanzaron el 27 de diciembre bombardeos sobre el valle de la Becá, en el este del Líbano, tras la muerte de un comandante militar de Hezbolá, mientras la organización celebró sus exequias y prometió responder asegurando que su sangre «no se derramará en vano», según informaron BBC Arabic y France 24 Arabic.",
+    "France 24 Arabic, desde Francia, destaca los ataques aéreos israelíes sobre la Becá y el este libanés junto con el compromiso de represalia anunciado por Hezbolá tras perder a su jefe militar. BBC Arabic, desde Reino Unido, centra su reporte en el funeral del comandante y en la advertencia de la milicia chií, corroborando desde dos redacciones europeas en árabe la escalada retórica y operativa.",
+    "La combinación de bombardeos israelíes en profundidad dentro de la Becá y promesas explícitas de represalia por parte de Hezbolá mantiene abierta la posibilidad de una nueva fase de enfrentamientos a gran escala en la frontera israelí-libanesa. Queda por observar el alcance militar que adopte la respuesta de la organización y su impacto sobre la seguridad del Líbano y los equilibrios regionales con Irán."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

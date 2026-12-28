@@ -3,9 +3,9 @@
   "slug": "2026-12-27-direct-liban-larmee-libanaise-affirme-que-les-frappes-israeliennes-dans",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El ejército libanés afirma que los bombardeos israelíes en el este del Líbano alcanzaron viviendas civiles",
+  "event_summary": "Israel bombardeó una localidad del este del Líbano el 27 de diciembre tras emitir una orden de evacuación, pero el ejército libanés denunció que los ataques impactaron en viviendas civiles, según France 24 y RFI.",
+  "informative_summary": "Israel bombardeó una localidad del este del Líbano el 27 de diciembre tras emitir una orden de evacuación, pero el ejército libanés denunció que los ataques impactaron en viviendas civiles, según France 24 y RFI.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T08:20:34Z",
   "published_at": "2026-12-27T08:20:34Z",
-  "updated_at": "2026-12-27T08:20:34Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_f09fd870-b27",
+      "event_id": "f09fd870-b27f-5923-b45e-02963778bb58",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Israel bombardeó el 27 de diciembre una localidad en el este del Líbano tras emitir una orden de evacuación, mientras las Fuerzas Armadas libanesas afirmaron que los ataques israelíes alcanzaron «viviendas civiles», según informaron France 24 Français y RFI Français. El cruce de versiones refleja el agravamiento de las hostilidades en territorio libanés.",
+    "France 24 Français subraya la secuencia operativa al señalar que el bombardeo israelí se produjo después de un aviso previo de evacuación sobre una aldea del este libanés, mientras RFI Français coloca en primer plano la denuncia oficial del ejército del Líbano sobre impactos en residencias civiles. Al ser ambos medios franceses, la cobertura recoge con rapidez el choque de relatos desde París pero sin verificación independiente sobre los daños exactos.",
+    "La intervención pública del ejército regular libanés denunciando daños sobre zonas civiles subraya la presión que afronta Beirut para sostener su autoridad estatal y evitar una escalada mayor entre Israel y Hezbolá. Permanecen abiertas las posibles gestiones diplomáticas de países mediadores como Francia y Estados Unidos para contener los bombardeos en el valle de la Becá."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

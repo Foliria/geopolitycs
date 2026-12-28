@@ -2,7 +2,7 @@
   "event_id": "103da36e-2e51-5bab-800b-7f9e1ab7e971",
   "slug": "2026-12-27-at-least-14-die-in-retirement-home-fire-in-brazil",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "At least 14 die in retirement home fire in Brazil",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T05:27:33Z",
   "published_at": "2026-12-26T05:27:33Z",
-  "updated_at": "2026-12-26T05:27:33Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,7 +109,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_103da36e-2e5",
+      "event_id": "103da36e-2e51-5bab-800b-7f9e1ab7e971",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Incendio trágico en una residencia de adultos mayores en Brasil (edición en inglés) sin vínculo demostrable con relaciones internacionales, diplomacia, seguridad transfronteriza ni geoeconomía.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de The Guardian World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

@@ -2,7 +2,7 @@
   "event_id": "c3c29ae7-3af0-568e-8233-6497835cc36e",
   "slug": "2026-12-27-ru-avtor-shutki-pro-rasstrel-rossiyan-zakryl-dostup-k-svoey-stranitse-v",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Автор шутки про \"расстрел\" россиян закрыл доступ к своей странице в X",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T10:10:57Z",
   "published_at": "2026-12-27T10:10:57Z",
-  "updated_at": "2026-12-27T10:10:57Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,7 +109,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_c3c29ae7-3af",
+      "event_id": "c3c29ae7-3af0-568e-8233-6497835cc36e",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Polémica viral en redes sociales por un meme de un usuario particular que cerró su cuenta en X, sin acto estatal, relevancia diplomática ni impacto geopolítico demostrable.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

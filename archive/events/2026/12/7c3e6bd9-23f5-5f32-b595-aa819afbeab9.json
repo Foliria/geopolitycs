@@ -3,9 +3,9 @@
   "slug": "2026-12-27-japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Japan agrees in principle to raise US troop-hosting payments by 57%",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Japón acuerda en principio aumentar en un 57% sus aportes para alojar tropas de Estados Unidos",
+  "event_summary": "Tokio alcanzó un acuerdo de principio para incrementar en un 57% el gasto destinado al despliegue y alojamiento de fuerzas militares estadounidenses en territorio japonés, según informaron Euronews y The Japan Times.",
+  "informative_summary": "Tokio alcanzó un acuerdo de principio para incrementar en un 57% el gasto destinado al despliegue y alojamiento de fuerzas militares estadounidenses en territorio japonés, según informaron Euronews y The Japan Times.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Japan agrees in principle to raise US troop-hosting payments by 57%",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T13:34:44Z",
   "published_at": "2026-12-26T13:34:44Z",
-  "updated_at": "2026-12-26T13:34:44Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_7c3e6bd9-23f",
+      "event_id": "7c3e6bd9-23f5-5f32-b595-aa819afbeab9",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Euronews, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Japón acordó en principio incrementar en un 57% sus pagos destinados a costear el alojamiento de las tropas de Estados Unidos desplegadas en territorio japonés, según informaron entre el 26 y el 27 de diciembre Euronews y The Japan Times. El entendimiento redefine la contribución financiera de Tokio dentro de su alianza militar bilateral con Washington.",
+    "Euronews, desde Francia, precisa que se trata de un acuerdo de principio para elevar en un 57% las partidas de apoyo a las fuerzas estadounidenses, mientras The Japan Times, desde Japón, confirma el salto porcentual del 57% en el gasto comprometido por el Gobierno japonés. Las dos cabeceras coinciden en la magnitud del aumento, aunque los encabezados no detallan todavía el horizonte plurianual ni el desglose presupuestario definitivo.",
+    "El fuerte incremento del aporte japonés responde a las exigencias de Washington sobre reparto de cargas defensivas y consolida la presencia militar estadounidense como eje de disuasión en el Indo-Pacífico frente a China y Corea del Norte. Resta observar cómo tramitará el Parlamento japonés la aprobación fiscal del compromiso y qué reacción política generará tanto en Tokio como entre los vecinos regionales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

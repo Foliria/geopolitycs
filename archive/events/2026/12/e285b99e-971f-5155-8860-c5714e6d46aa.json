@@ -3,9 +3,9 @@
   "slug": "2026-12-27-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Three dead as Sudan army says RSF attacked from Ethiopia",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El ejército de Sudán acusa a Etiopía de respaldar ataques con drones de las RSF que dejaron tres muertos en Gedaref",
+  "event_summary": "Tres personas murieron en ataques con drones en el estado sudanés de Gedaref que el ejército de Sudán atribuyó a las Fuerzas de Apoyo Rápido operando desde Etiopía, una acusación rechazada por Adís Abeba.",
+  "informative_summary": "Tres personas murieron en ataques con drones en el estado sudanés de Gedaref que el ejército de Sudán atribuyó a las Fuerzas de Apoyo Rápido operando desde Etiopía, una acusación rechazada por Adís Abeba.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Three dead as Sudan army says RSF attacked from Ethiopia",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-25T20:24:41Z",
   "published_at": "2026-12-25T20:24:41Z",
-  "updated_at": "2026-12-25T20:24:41Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "africa",
@@ -139,13 +139,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_e285b99e-971",
+      "event_id": "e285b99e-971f-5155-8860-c5714e6d46aa",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de AFP Internacional, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Al menos tres personas murieron en ataques con drones en la región sudanesa de Gedaref, tras los cuales el ejército de Sudán acusó a Etiopía de respaldar a las paramilitares Fuerzas de Apoyo Rápido (RSF) para lanzar ofensivas desde territorio etíope, según informaron entre el 25 y el 26 de diciembre AFP Internacional, The Hindu International y Africanews. El Gobierno de Etiopía rechazó tajantemente las acusaciones.",
+    "Los tres medios —con sedes en Francia, India y la República del Congo— permiten contrastar ambas versiones del incidente: AFP Internacional y Africanews destacan la denuncia del ejército sudanés sobre la incursión de drones en Gedaref atribuida a las RSF desde Etiopía y el saldo de tres muertos, mientras The Hindu International recoge explícitamente la negativa oficial de Adís Abeba frente a los señalamientos de Jartum.",
+    "La acusación directa entre Sudán y Etiopía amenaza con regionalizar aún más la guerra civil sudanesa a lo largo de una frontera agrícola y comercial históricamente sensible en el Cuerno de África. Sin investigación independiente sobre el punto de lanzamiento de los drones, el riesgo de incidentes fronterizos y de deterioro diplomático entre ambos Estados permanece elevado."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

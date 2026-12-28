@@ -3,9 +3,9 @@
   "slug": "2026-12-27-israele-disarmo-di-hamas-entro-il-15-aprile",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israele: disarmo di Hamas entro il 15 aprile",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Israel fija el 15 de abril como plazo límite para el desarme de Hamás bajo advertencia de reanudar la guerra",
+  "event_summary": "El Gobierno israelí planteó un ultimátum exigiendo el desarme de Hamás antes del 15 de abril bajo amenaza de guerra, según informaron entre el 25 y el 27 de diciembre ANSA Mondo y La Repubblica.",
+  "informative_summary": "El Gobierno israelí planteó un ultimátum exigiendo el desarme de Hamás antes del 15 de abril bajo amenaza de guerra, según informaron entre el 25 y el 27 de diciembre ANSA Mondo y La Repubblica.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Israele: disarmo di Hamas entro il 15 aprile",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-25T19:35:27Z",
   "published_at": "2026-12-25T19:35:27Z",
-  "updated_at": "2026-12-25T19:35:27Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -118,13 +118,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_0e438c04-f54",
+      "event_id": "0e438c04-f540-5821-99ff-3ef5b7abcfb7",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Israel estableció el 15 de abril como fecha límite para el desarme de Hamás, advirtiendo que de no cumplirse esa condición reanudará las operaciones bélicas a gran escala, según informaron entre el 25 y el 27 de diciembre ANSA Mondo y La Repubblica Esteri. El ultimátum eleva la presión militar y diplomática en torno al futuro de la Franja de Gaza.",
+    "La Repubblica Esteri resume la exigencia central del plazo fijado para el 15 de abril, mientras ANSA Mondo subraya el carácter de ultimátum explícito con la advertencia de «desarme o guerra». Al tratarse de dos cabeceras italianas, la convergencia refleja el seguimiento en Roma de la coyuntura en Oriente Medio, aunque la respuesta formal de Hamás y de los mediadores regionales no figura aún en estos despachos.",
+    "La fijación de una fecha límite formal condiciona las negociaciones de mediadores árabes y occidentales sobre la gobernanza de posguerra en Gaza y el calendario de seguridad regional. Permanece abierto si el ultimátum busca forzar concesiones en la mesa diplomática o anticipa una nueva escalada militar en primavera."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

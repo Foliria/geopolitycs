@@ -3,9 +3,9 @@
   "slug": "2026-12-27-finnland-meldet-luftraumverletzung-durch-russland",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Finnland meldet Luftraumverletzung durch Russland",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Finlandia denuncia una nueva violación de su espacio aéreo por parte de Rusia",
+  "event_summary": "Las autoridades finlandesas notificaron el 26 de diciembre una nueva incursión rusa en el espacio aéreo de este país miembro de la OTAN, según informaron Tagesschau Ausland y la cadena suiza SRF International.",
+  "informative_summary": "Las autoridades finlandesas notificaron el 26 de diciembre una nueva incursión rusa en el espacio aéreo de este país miembro de la OTAN, según informaron Tagesschau Ausland y la cadena suiza SRF International.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Finnland meldet Luftraumverletzung durch Russland",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T02:51:00Z",
   "published_at": "2026-12-26T02:51:00Z",
-  "updated_at": "2026-12-26T02:51:00Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_2c062b80-9f1",
+      "event_id": "2c062b80-9f15-5916-bf4d-a34f698ae3f1",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Finlandia denunció el 26 de diciembre una nueva violación de su espacio aéreo atribuida a Rusia, un incidente que reaviva la alarma sobre la seguridad aérea en el flanco norte de la OTAN, según informaron Tagesschau Ausland y SRF International.",
+    "Tagesschau Ausland, desde Alemania, reporta de manera escueta la notificación oficial finlandesa sobre la infracción aérea rusa, mientras SRF International, desde Suiza, destaca el carácter reiterado de las incursiones en un Estado miembro de la OTAN y plantea el interrogante estratégico de si se trata de un error operativo o de un acto deliberado. Ambas cabeceras en lengua alemana coinciden en el señalamiento de Helsinki hacia Moscú.",
+    "La repetición de incidentes aéreos sobre territorio finlandés incrementa la fricción directa entre Rusia y la Alianza Atlántica y pone a prueba los mecanismos de respuesta rápida en el mar Báltico y el norte de Europa. Queda pendiente esclarecer el origen técnico exacto de la incursión y las medidas diplomáticas o de patrullaje que adopten Helsinki y sus aliados."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

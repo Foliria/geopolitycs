@@ -3,9 +3,9 @@
   "slug": "2026-12-27-israel-la-manifestation-antigouvernementale-a-tel-aviv-degenere-en-viole",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Disturbios y un centenar de detenidos en Tel Aviv durante una protesta contra el Gobierno de Gadi Eisenkot",
+  "event_summary": "Una nueva movilización en Tel Aviv contra el Ejecutivo de Gadi Eisenkot derivó entre el 26 y el 27 de diciembre en choques con la policía, cánticos racistas y alrededor de cien detenciones, según France 24, RFI y Le Monde.",
+  "informative_summary": "Una nueva movilización en Tel Aviv contra el Ejecutivo de Gadi Eisenkot derivó entre el 26 y el 27 de diciembre en choques con la policía, cánticos racistas y alrededor de cien detenciones, según France 24, RFI y Le Monde.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-26T21:12:54Z",
   "published_at": "2026-12-26T21:12:54Z",
-  "updated_at": "2026-12-26T21:12:54Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_b8132404-64c",
+      "event_id": "b8132404-64ce-5518-b59b-2294bba96e5f",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Una manifestación contra el Gobierno del primer ministro israelí, Gadi Eisenkot, derivó entre el 26 y el 27 de diciembre en violentos enfrentamientos con la policía en Tel Aviv y dejó alrededor de un centenar de personas detenidas, según informaron France 24 Français, RFI Français y Le Monde International. RFI reportó además la presencia de consignas racistas durante los incidentes.",
+    "Las tres cabeceras francesas coinciden en la escalada de violencia en la protesta, con Le Monde precisando la cifra aproximada de cien arrestos tras los disturbios contra el gabinete de Eisenkot y RFI subrayando el tono radicalizado de las consignas. Al tratarse de tres medios de Francia, la cobertura converge desde una misma perspectiva periodística europea y refleja el seguimiento estrecho de París sobre la crisis institucional israelí.",
+    "La polarización callejera debilita el frente interno de Israel justo cuando el Gobierno de Eisenkot afronta operaciones militares en Líbano y definiciones diplomáticas críticas sobre Gaza y la relación con Washington. Permanece abierto si la respuesta policial y judicial contendrá las protestas o profundizará la fractura política interna."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -2,7 +2,7 @@
   "event_id": "626720f7-c4b0-51bc-9bde-8e2bb0d518da",
   "slug": "2026-12-27-at-least-21-killed-in-cameroon-crowd-crush-before-french-rappers-show",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T10:08:35Z",
   "published_at": "2026-12-27T10:08:35Z",
-  "updated_at": "2026-12-27T10:08:35Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "africa",
@@ -142,7 +142,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_626720f7-c4b",
+      "event_id": "626720f7-c4b0-51bc-9bde-8e2bb0d518da",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Estampida mortal en un estadio de Camerún antes de un concierto musical, tragedia de seguridad en espectáculos sin vínculo demostrable con relaciones internacionales ni geopolítica.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de France 24 English, The Guardian World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

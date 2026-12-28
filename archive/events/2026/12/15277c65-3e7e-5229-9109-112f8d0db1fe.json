@@ -3,9 +3,9 @@
   "slug": "2026-12-27-israele-bombarda-a-nabi-sheet-in-libano-dopo-uccisione-di-comandante-di",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Israele bombarda a Nabi Sheet in Libano dopo uccisione di comandante di Hezbollah Abu Issa",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Israel bombardea Nabi Sheet en Líbano tras la muerte del comandante militar de Hezbolá Abu Issa",
+  "event_summary": "Fuerzas israelíes bombardearon la localidad libanesa de Nabi Sheet el 27 de diciembre tras abatir al jefe militar de Hezbolá Abu Issa, una operación celebrada por Gadi Eisenkot y Avigdor Lieberman, según ANSA y Euronews Italiano.",
+  "informative_summary": "Fuerzas israelíes bombardearon la localidad libanesa de Nabi Sheet el 27 de diciembre tras abatir al jefe militar de Hezbolá Abu Issa, una operación celebrada por Gadi Eisenkot y Avigdor Lieberman, según ANSA y Euronews Italiano.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Israele bombarda a Nabi Sheet in Libano dopo uccisione di comandante di Hezbollah Abu Issa",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T07:18:52Z",
   "published_at": "2026-12-27T07:18:52Z",
-  "updated_at": "2026-12-27T07:18:52Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_15277c65-3e7",
+      "event_id": "15277c65-3e7e-5229-9109-112f8d0db1fe",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Israel bombardeó el 27 de diciembre la localidad de Nabi Sheet, en Líbano, tras la muerte del comandante militar de Hezbolá identificado como Abu Issa, mientras los líderes israelíes Gadi Eisenkot y Avigdor Lieberman celebraron públicamente la eliminación del mando de la milicia, según informaron ANSA Mondo y Euronews Italiano.",
+    "Euronews Italiano, con sede en Francia, destaca el bombardeo sobre Nabi Sheet y vincula la incursión con el abatimiento de Abu Issa, mientras ANSA Mondo, desde Italia, recoge el respaldo político de Eisenkot y Lieberman tras la muerte del jefe militar de Hezbolá. Ambas cabeceras en italiano confirman la secuencia militar y política del episodio.",
+    "La eliminación de un alto mando militar de Hezbolá seguida de bombardeos en el este libanés incrementa el riesgo de represalias transfronterizas y tensiona aún más los frágiles equilibrios de seguridad en la frontera norte de Israel. Queda por observar el alcance de la respuesta de Hezbolá y su repercusión sobre la estabilidad interna del Líbano y la disuasión regional con Irán."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

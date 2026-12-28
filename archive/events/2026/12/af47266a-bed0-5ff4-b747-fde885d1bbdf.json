@@ -3,9 +3,9 @@
   "slug": "2026-12-27-serbia-votes-for-new-president-in-wake-of-deadly-arms-factory-blast",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Serbia votes for new president in wake of deadly arms factory blast",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Serbia vota en elecciones presidenciales tras el fin de 14 años de hegemonía de Vučić y la explosión en una fábrica de armas",
+  "event_summary": "Los ciudadanos serbios acudieron a las urnas el 27 de diciembre para elegir presidente tras el avance del movimiento estudiantil y opositor y bajo el impacto de una mortal explosión en una planta armamentística.",
+  "informative_summary": "Los ciudadanos serbios acudieron a las urnas el 27 de diciembre para elegir presidente tras el avance del movimiento estudiantil y opositor y bajo el impacto de una mortal explosión en una planta armamentística.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Serbia votes for new president in wake of deadly arms factory blast",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T07:31:29Z",
   "published_at": "2026-12-27T07:31:29Z",
-  "updated_at": "2026-12-27T07:31:29Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -196,13 +196,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-01_af47266a-bed",
+      "event_id": "af47266a-bed0-5ff4-b747-fde885d1bbdf",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, France 24 English, NPR World, Kyiv Independent, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Serbia celebró el 27 de diciembre elecciones presidenciales en un clima marcado por la reciente explosión mortal en una fábrica de armamento y el retroceso de la estructura de poder que el expresidente Aleksandar Vučić consolidó durante 14 años, según informaron Associated Press, France 24 English, NPR, Kyiv Independent y The Hindu International.",
+    "La cobertura de cinco cabeceras radicadas en Estados Unidos, Francia, Ucrania e India ofrece dos ejes complementarios: France 24, NPR y The Hindu subrayan que la votación tiene lugar bajo la conmoción de las explosiones en plantas de armas, mientras Associated Press y Kyiv Independent resaltan la transformación política interna impulsada por el movimiento estudiantil y la oposición tras el cierre de la era Vučić.",
+    "El desenlace electoral en Belgrado es seguido con atención en Bruselas y Moscú debido al papel bisagra de Serbia en los Balcanes Occidentales, sus negociaciones con la Unión Europea y su industria de defensa. Permanece abierto qué orientación adoptará el nuevo liderazgo presidencial en materia de política exterior, seguridad regional y relación con Rusia."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

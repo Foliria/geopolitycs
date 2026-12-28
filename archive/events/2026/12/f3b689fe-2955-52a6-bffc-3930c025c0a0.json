@@ -3,9 +3,9 @@
   "slug": "2026-12-27-gas-station-reportedly-damaged-authorities-claim-ukrainian-missile-downe",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Gas station reportedly damaged, authorities claim Ukrainian missile downed over Leningrad Oblast for first time",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Autoridades rusas afirman haber derribado por primera vez un misil ucraniano sobre la región de Leningrado",
+  "event_summary": "Rusia aseguró haber interceptado por primera vez desde el inicio de la guerra un misil ucraniano en la región de Leningrado, con reportes de daños en una estación de servicio, según Meduza y Kyiv Independent.",
+  "informative_summary": "Rusia aseguró haber interceptado por primera vez desde el inicio de la guerra un misil ucraniano en la región de Leningrado, con reportes de daños en una estación de servicio, según Meduza y Kyiv Independent.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Gas station reportedly damaged, authorities claim Ukrainian missile downed over Leningrad Oblast for first time",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-23T11:24:39Z",
   "published_at": "2026-12-23T11:24:39Z",
-  "updated_at": "2026-12-23T11:24:39Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_f3b689fe-295",
+      "event_id": "f3b689fe-2955-52a6-bffc-3930c025c0a0",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Autoridades rusas afirmaron el 23 de diciembre que sus defensas derribaron por primera vez desde el comienzo de la guerra un misil ucraniano sobre la región de Leningrado, en el noroeste de Rusia, incidente tras el cual se reportaron daños en una estación de servicio, según informaron Meduza y Kyiv Independent.",
+    "Meduza, desde Letonia, subraya el carácter inédito de la interceptación de un misil ucraniano sobre la región de Leningrado desde el inicio del conflicto. Por su parte, Kyiv Independent, desde Ucrania, atribuye la versión del derribo a las autoridades rusas y añade los reportes sobre daños en una gasolinera, reflejando la falta de verificación independiente sobre el terreno.",
+    "La llegada de vectores ucranianos hasta una región estratégica del noroeste ruso, próxima a San Petersburgo y al mar Báltico, amplía la geografía de vulnerabilidad en la retaguardia profunda de Moscú. Permanece abierto el impacto que este alcance sostenido tendrá en el redespliegue de defensas antiaéreas rusas y en la protección de infraestructura energética y portuaria en el Báltico."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

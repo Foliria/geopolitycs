@@ -3,9 +3,9 @@
   "slug": "2026-12-27-cuba-lalliance-caricom-se-propose-comme-mediateur-diplomatique-dans-la-c",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "CARICOM se ofrece como mediador diplomático entre Cuba y Estados Unidos tras el avistamiento de un buque de guerra estadounidense",
+  "event_summary": "La Comunidad del Caribe (CARICOM) se propuso el 27 de diciembre como mediador diplomático en la crisis entre Cuba y Estados Unidos, en una jornada en la que se reportó un buque de guerra estadounidense frente a la isla.",
+  "informative_summary": "La Comunidad del Caribe (CARICOM) se propuso el 27 de diciembre como mediador diplomático en la crisis entre Cuba y Estados Unidos, en una jornada en la que se reportó un buque de guerra estadounidense frente a la isla.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T10:53:44Z",
   "published_at": "2026-12-27T10:53:44Z",
-  "updated_at": "2026-12-27T10:53:44Z",
+  "updated_at": "2026-12-28T16:53:44Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-27-lote-02_9f483634-4fb",
+      "event_id": "9f483634-4fb3-5266-805f-66be2f9cfa8d",
+      "date_utc": "2026-12-28T16:53:44Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-27-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La Comunidad del Caribe (CARICOM) se ofreció el 27 de diciembre como mediador diplomático en la crisis entre Cuba y Estados Unidos, coincidiendo con el reporte del avistamiento de un buque de guerra estadounidense frente a las costas cubanas, según informaron RFI Français y France 24 Français. Ambos acontecimientos evidencian la inquietud regional ante el aumento de la tensión militar y política en el Caribe.",
+    "Las dos cabeceras francesas documentan vertientes distintas pero convergentes de la misma crisis bilateral: France 24 Français informa sobre el avistamiento de una nave militar estadounidense cerca de Cuba, mientras RFI Français recoge la iniciativa de CARICOM para actuar como facilitador diplomático entre La Habana y Washington. Dado que ambos reportes proceden de medios de Francia y cada uno aporta un elemento específico, la evolución de ambas noticias requiere contraste adicional con comunicados oficiales de Washington, La Habana y los gobiernos caribeños.",
+    "La oferta de mediación de CARICOM busca prevenir una escalada armada o un deterioro humanitario y energético con repercusiones directas sobre el tráfico marítimo y la estabilidad de toda la cuenca del Caribe. Queda por verificar si Estados Unidos y Cuba aceptan algún canal de interlocución multilateral o si continúan las demostraciones de fuerza naval en la región."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

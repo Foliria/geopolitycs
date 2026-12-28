@@ -2,7 +2,7 @@
   "event_id": "7fad5b32-6bcf-5ec7-84f6-873c98c80c4e",
   "slug": "2026-12-27-pro-netanyahu-supporters-clash-with-police-set-fires",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Pro-Netanyahu supporters clash with police, set fires",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-27",
   "captured_at": "2026-12-27T07:17:21Z",
   "published_at": "2026-12-27T07:17:21Z",
-  "updated_at": "2026-12-27T07:17:21Z",
+  "updated_at": "2026-12-28T16:52:59Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -113,7 +113,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_7fad5b32-6bc",
+      "event_id": "7fad5b32-6bcf-5ec7-84f6-873c98c80c4e",
+      "date_utc": "2026-12-28T16:52:59Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado en el mismo idioma (inglés) de las protestas violentas pro-Netanyahu contra el Gobierno de Israel, ya cubierto con la reacción oficial de Gadi Eisenkot en la ficha 2026-12-27-former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de New York Times World, France 24 English se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
