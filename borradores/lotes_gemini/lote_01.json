@@ -1,0 +1,1286 @@
+{
+  "lote": 1,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-28T17:04:46Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "6aefaa35-82d9-5f5b-be03-ce66ce515ad3",
+      "slug": "2026-12-28-usa-cina-stretta-sui-chip-dal-1-gennaio-trump-non-firma-la-legge-ma-non",
+      "date": "2026-12-28",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Usa-Cina, stretta sui chip dal 1° gennaio: Trump non firma la legge ma non pone il veto",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T21:48:25Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/28/usa-cina-stretta-sui-chip-dal-1-gennaio-trump-non-firma-la-legge-ma-non-pone-il-veto",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T07:33:06Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Usa-Cina, stretta sui chip dal 1° gennaio: Trump non firma la legge ma non pone il veto",
+          "url": "https://it.euronews.com/2026/12/28/usa-cina-stretta-sui-chip-dal-1-gennaio-trump-non-firma-la-legge-ma-non-pone-il-veto"
+        }
+      ]
+    },
+    {
+      "event_id": "fe626ef7-5e6e-5119-ab07-4f1dd304e862",
+      "slug": "2026-12-28-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "date": "2026-12-28",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, New York Times World, New York Times Americas, France 24 English, NPR World, The Guardian World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG9jR3hTYjA2U0c4S24zWFhrUjNfSWZybExqWUNfUkJWRTd6X3NXR1VWVjUwX3Uwa0d4LU5QZ09VTjRfcUFyS0VOT2lNSDN5UDZjTzItQkthNDUwTWxIbjM4MWkxY3JLNUlIR0JZUWZlbXBqYWVIR01fWFVmWDQ2VXRWWXg5R3JVMjdFdjR4c1VjczU4ZVotUXZDNjdtOEtzc0FuLS1RUV90czctdUhzbmZLU1l3VWJIZWZYSGRLazRHdw?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-28T12:54:00Z"
+        },
+        {
+          "publisher_name": "New York Times World",
+          "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:32:19Z"
+        },
+        {
+          "publisher_name": "New York Times Americas",
+          "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:32:19Z"
+        },
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:45:10Z"
+        },
+        {
+          "publisher_name": "NPR World",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:42:44Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T15:06:29Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:43:34Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Havana falls silent after US strikes target a Cuban naval shipyard - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG9jR3hTYjA2U0c4S24zWFhrUjNfSWZybExqWUNfUkJWRTd6X3NXR1VWVjUwX3Uwa0d4LU5QZ09VTjRfcUFyS0VOT2lNSDN5UDZjTzItQkthNDUwTWxIbjM4MWkxY3JLNUlIR0JZUWZlbXBqYWVIR01fWFVmWDQ2VXRWWXg5R3JVMjdFdjR4c1VjczU4ZVotUXZDNjdtOEtzc0FuLS1RUV90czctdUhzbmZLU1l3VWJIZWZYSGRLazRHdw?oc=5"
+        },
+        {
+          "medio": "New York Times World",
+          "titular": "Witness in Havana Recounts Moment U.S. Attacked",
+          "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html"
+        },
+        {
+          "medio": "New York Times Americas",
+          "titular": "Witness in Havana Recounts Moment U.S. Attacked",
+          "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "US strikes Cuba, warns against retaliation",
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation"
+        },
+        {
+          "medio": "NPR World",
+          "titular": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Trump’s Cuba strikes trigger global backlash",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash"
+        }
+      ]
+    },
+    {
+      "event_id": "7e9e7543-9a24-5b64-87f9-ce29769d0f3d",
+      "slug": "2026-12-28-us-angriffe-auf-kuba-was-bislang-bekannt-ist",
+      "date": "2026-12-28",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Deutsch, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Deutsch",
+          "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T12:54:00Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an-das-ist-bekannt",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T13:16:53Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Deutsch",
+          "titular": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+          "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Konflikt zwischen USA und Kuba – US-Militär greift Ziele in Kuba an: Das ist bekannt",
+          "url": "https://www.srf.ch/news/international/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an-das-ist-bekannt"
+        }
+      ]
+    },
+    {
+      "event_id": "82c1fa4d-c14b-5eff-ad5a-e3dc998d6956",
+      "slug": "2026-12-28-uk-udar-ssha-po-kubi-chi-planuye-tramp-nazemne-vtorgnennya",
+      "date": "2026-12-28",
+      "original_language": "uk",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Удар США по Кубі: чи планує Трамп наземне вторгнення",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Ukrainian",
+          "url": "https://www.bbc.com/ukrainian/articles/cq700ky5ykgro?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T13:10:48Z"
+        },
+        {
+          "publisher_name": "DW Ukrainian",
+          "url": "https://www.dw.com/uk/сша-атакували-кубу/a-80303052?maca=ukr-rss-ukr-all-1496-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T07:25:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Чому США вдарили по Кубі й що буде далі",
+          "url": "https://www.bbc.com/ukrainian/articles/cq700ky5ykgro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Удар США по Кубі: чи планує Трамп наземне вторгнення",
+          "url": "https://www.bbc.com/ukrainian/articles/cjdxxe53qnx0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Трамп заявив про удар США по військових об'єктах на Кубі, у Гавані була серія вибухів",
+          "url": "https://www.bbc.com/ukrainian/articles/cm933qerzpq6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Трамп ударив по Кубі. Як відповість Гавана?",
+          "url": "https://www.youtube.com/watch?v=CtlLRUsrbDQ&at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Ukrainian",
+          "titular": "США атакували Кубу",
+          "url": "https://www.dw.com/uk/сша-атакували-кубу/a-80303052?maca=ukr-rss-ukr-all-1496-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "f446f598-e44c-50a3-a831-796ba1f2705d",
+      "slug": "2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+      "date": "2026-12-28",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Trump will not sign China AI chip bill but will let it become law",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T08:29:23Z"
+        },
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T08:32:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC World",
+          "titular": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "The Japan Times",
+          "titular": "Trump will not sign China AI chip bill but will let it become law",
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
+        }
+      ]
+    },
+    {
+      "event_id": "ac5de203-beda-5482-aacb-266785338f5c",
+      "slug": "2026-12-28-trump-says-us-strike-on-cuba-targeted-large-accumulation-of-weapons",
+      "date": "2026-12-28",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, New York Times Americas, France 24 English se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "New York Times World",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T10:27:35Z"
+        },
+        {
+          "publisher_name": "New York Times Americas",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T10:27:35Z"
+        },
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T15:29:07Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "New York Times World",
+          "titular": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html"
+        },
+        {
+          "medio": "New York Times Americas",
+          "titular": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+        }
+      ]
+    },
+    {
+      "event_id": "6fc25fa2-c11c-5993-9add-e58d1c9814a5",
+      "slug": "2026-12-28-trump-nennt-angriff-auf-kuba-vollen-erfolg",
+      "date": "2026-12-28",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Deutsch",
+          "url": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688?maca=de-rss-de-all-1119-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T08:00:00Z"
+        },
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:41:17Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/usa/angriff-auf-kuba-ueber-trumps-ziele-laesst-sich-nur-spekulieren",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T13:15:32Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Deutsch",
+          "titular": "News kompakt: Trump meldet US-Angriff auf Ziele in Kuba",
+          "url": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688?maca=de-rss-de-all-1119-xml-mrss"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Angriff auf Kuba – Über Trumps Ziele lässt sich nur spekulieren",
+          "url": "https://www.srf.ch/news/international/usa/angriff-auf-kuba-ueber-trumps-ziele-laesst-sich-nur-spekulieren"
+        }
+      ]
+    },
+    {
+      "event_id": "410051ca-4263-5e02-acd8-686ca1d70cbe",
+      "slug": "2026-12-28-trump-duyurdu-abd-ordusu-kubadaki-hedeflere-saldiri-duzenledi",
+      "date": "2026-12-28",
+      "original_language": "tr",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/c35yyvzeqq92o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T11:14:06Z"
+        },
+        {
+          "publisher_name": "DW Türkçe",
+          "url": "https://www.dw.com/tr/trump-duyurdu-abd-ordusu-küba-daki-hedeflere-saldırı-düzenledi/a-80303677?maca=tur-rss-tur-all-1495-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T09:19:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Türkçe",
+          "titular": "BBC analizi: 'ABD'nin Küba saldırısı 1961'den bu yana benzeri görülmemiş nitelikte'",
+          "url": "https://www.bbc.com/turkce/articles/c35yyvzeqq92o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Türkçe",
+          "titular": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
+          "url": "https://www.dw.com/tr/trump-duyurdu-abd-ordusu-küba-daki-hedeflere-saldırı-düzenledi/a-80303677?maca=tur-rss-tur-all-1495-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "5eb9fd68-d847-5aab-9e9f-903879273f2f",
+      "slug": "2026-12-28-trump-asegura-que-cuba-ha-desarrollado-un-programa-de-armamento-con-dron",
+      "date": "2026-12-28",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Trump asegura que Cuba ha desarrollado un programa de armamento con drones y misiles",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "EL PAÍS Internacional",
+          "url": "https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T11:41:51Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/trump-asegura-que-cuba-ha-desarrollado-un-programa-de-armamento-con-drones-y-misiles-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T15:07:22Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "EL PAÍS Internacional",
+          "titular": "Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba",
+          "url": "https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Trump asegura que Cuba ha desarrollado un programa de armamento con drones y misiles",
+          "url": "https://elcomercio.pe/mundo/eeuu/trump-asegura-que-cuba-ha-desarrollado-un-programa-de-armamento-con-drones-y-misiles-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "d4828915-c8e2-5091-95a2-ea30fe435655",
+      "slug": "2026-12-28-sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fightin",
+      "date": "2026-12-28",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T20:38:54Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:43:36Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews",
+          "titular": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+          "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
+          "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "0d6ad540-e8e8-5a5a-ab5e-dfb3bf0ffc05",
+      "slug": "2026-12-28-slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow",
+      "date": "2026-12-28",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews, The Moscow Times, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T13:31:22Z"
+        },
+        {
+          "publisher_name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
+          "country": "NL",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T11:06:02Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T15:02:56Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews",
+          "titular": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+          "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+        },
+        {
+          "medio": "The Moscow Times",
+          "titular": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+          "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
+        },
+        {
+          "medio": "The Moscow Times",
+          "titular": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+          "url": "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Slovak PM Fico meets Putin in Moscow, criticizes EU plans to ban Russian gas",
+          "url": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/"
+        }
+      ]
+    },
+    {
+      "event_id": "f63415df-5485-5708-bc2f-2505884f475f",
+      "slug": "2026-12-28-singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai",
+      "date": "2026-12-28",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, CNN World, BBC World, NPR World, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-28T05:45:00Z"
+        },
+        {
+          "publisher_name": "CNN World",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFctTXFjdHdGNWNITVllU2N5M05YVzgzaGlKNE5meGlQZE1ZOHhGMEtHQU5JQjRBSzZiR1pIVHhmSE82Nnkwa05SRWhiZk5jdTF0cVRCZVVRRldsWFVFdk9PNjNVVmE2Z3pFLXRiWXpBOFZ2QzNra1FpTklvYVZra3IxdVkwbHNKZFVWaXhVaktWVGZzZ3NrNnlJVWgyaWgta1dUWg?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T05:59:28Z"
+        },
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T03:37:58Z"
+        },
+        {
+          "publisher_name": "NPR World",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T06:31:56Z"
+        },
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T07:54:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T06:47:17Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - AP News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5"
+        },
+        {
+          "medio": "CNN World",
+          "titular": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips - CNN",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFctTXFjdHdGNWNITVllU2N5M05YVzgzaGlKNE5meGlQZE1ZOHhGMEtHQU5JQjRBSzZiR1pIVHhmSE82Nnkwa05SRWhiZk5jdTF0cVRCZVVRRldsWFVFdk9PNjNVVmE2Z3pFLXRiWXpBOFZ2QzNra1FpTklvYVZra3IxdVkwbHNKZFVWaXhVaktWVGZzZ3NrNnlJVWgyaWgta1dUWg?oc=5"
+        },
+        {
+          "medio": "BBC World",
+          "titular": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "NPR World",
+          "titular": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+        },
+        {
+          "medio": "The Japan Times",
+          "titular": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+          "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "49b429c8-d0ba-59b9-895d-126dc71f7e97",
+      "slug": "2026-12-28-serbia-saicic-del-movimento-studentesco-vince-le-presidenziali-saro-pres",
+      "date": "2026-12-28",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Serbia, Saicic del movimento studentesco vince le presidenziali: \"Sarò presidente per tutti\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T20:39:45Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/28/serbia-saicic-del-movimento-studentesco-vince-le-presidenziali-saro-presidente-per-tutti",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T14:26:02Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Saičić eletto presidente della Serbia con l'83,7% dei voti",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_714fcd0e-ea76-450c-9b86-c0420e45e30c.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Serbia, Saicic del movimento studentesco vince le presidenziali: \"Sarò presidente per tutti\"",
+          "url": "https://it.euronews.com/2026/12/28/serbia-saicic-del-movimento-studentesco-vince-le-presidenziali-saro-presidente-per-tutti"
+        }
+      ]
+    },
+    {
+      "event_id": "a3d79eb1-59de-5e76-a620-3f6a404a6391",
+      "slug": "2026-12-28-saicic-gewinnt-laut-teilergebnis-serbiens-prasidentenwahl",
+      "date": "2026-12-28",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T23:36:34Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T22:09:59Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
+          "url": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar"
+        }
+      ]
+    },
+    {
+      "event_id": "e877fd96-7bd9-5d34-a721-ac2b2377ac4c",
+      "slug": "2026-12-28-saicic-el-profesor-de-quimica-apoyado-por-los-estudiantes-que-gano-la-pr",
+      "date": "2026-12-28",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Espectador Mundo, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/europa/radomir-saicic-estudiantes-presidencia-serbia/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T13:01:29Z"
+        },
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T20:18:52Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
+          "url": "https://www.elespectador.com/mundo/europa/radomir-saicic-estudiantes-presidencia-serbia/"
+        },
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html"
+        }
+      ]
+    },
+    {
+      "event_id": "85c607fe-a2c3-535e-a4ce-480d2f05af9d",
+      "slug": "2026-12-28-ru-v-serbii-prezidentskie-vybory-vyigral-radomir-saichich-predstavitel",
+      "date": "2026-12-28",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "В Сербии президентские выборы выиграл Радомир Саичич — представитель «Студенческого списка». Он выступает против санкций в отношении России",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/28/v-serbii-prezidentskie-vybory-vyigral-radomir-saichich-predstavitel-studencheskogo-spiska-on-vystupaet-protiv-sanktsiy-v-otnoshenii-rossii",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T05:37:12Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/c6wyy13d91w2o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T04:47:44Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "В Сербии президентские выборы выиграл Радомир Саичич — представитель «Студенческого списка». Он выступает против санкций в отношении России",
+          "url": "https://meduza.io/news/2026/12/28/v-serbii-prezidentskie-vybory-vyigral-radomir-saichich-predstavitel-studencheskogo-spiska-on-vystupaet-protiv-sanktsiy-v-otnoshenii-rossii"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "На выборах президента Сербии победил кандидат «Студенческого списка» Радомир Саичич",
+          "url": "https://www.bbc.com/russian/articles/c6wyy13d91w2o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "293eef90-b16a-5672-9f8e-779b674ddb34",
+      "slug": "2026-12-28-ru-udar-ssha-po-kube-chego-dobivaetsya-tramp-i-padet-li-kubinskiy-rezhi",
+      "date": "2026-12-28",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Удар США по Кубе. Чего добивается Трамп и падет ли кубинский режим? Главное",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/28/kuba-razorvala-diplomaticheskie-otnosheniya-s-ssha",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T14:24:21Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/куба-расторгла-дипломатические-отношения-с-сша/a-80308667?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T15:19:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Куба разорвала дипломатические отношения с США",
+          "url": "https://meduza.io/news/2026/12/28/kuba-razorvala-diplomaticheskie-otnosheniya-s-ssha"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "Удар США по Кубе. Чего добивается Трамп и падет ли кубинский режим? Главное",
+          "url": "https://meduza.io/feature/2026/12/28/ssha-nanesli-udar-po-kube-chego-dobivaetsya-tramp-i-padet-li-kubinskiy-rezhim-glavnoe"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Куба расторгла дипломатические отношения с США",
+          "url": "https://www.dw.com/ru/куба-расторгла-дипломатические-отношения-с-сша/a-80308667?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "5d20bc68-5f8b-517b-9b60-e5ec5fb1b2cb",
+      "slug": "2026-12-28-ru-smozhet-li-armiya-kuby-voevat-protiv-ssha",
+      "date": "2026-12-28",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Сможет ли армия Кубы воевать против США?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/28/prezident-kuby-obvinil-ssha-v-neopravdannoy-atake-pod-klevetnicheskim-predlogom",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T11:46:02Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/ck4gg3vjdlx4o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T15:17:50Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Президент Кубы обвинил США в «неоправданной атаке» под «клеветническим предлогом»",
+          "url": "https://meduza.io/news/2026/12/28/prezident-kuby-obvinil-ssha-v-neopravdannoy-atake-pod-klevetnicheskim-predlogom"
+        },
+        {
+          "medio": "Meduza Russian",
+          "titular": "МИД России «категорически осудил» удар США по Кубе",
+          "url": "https://meduza.io/news/2026/12/28/mid-rossii-kategoricheski-osudil-udar-ssha-po-kube"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Сможет ли армия Кубы воевать против США?",
+          "url": "https://www.bbc.com/russian/articles/ck4gg3vjdlx4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "f5ee3262-571d-5cee-86e8-c9d7d9af2541",
+      "slug": "2026-12-28-ru-smi-soobshchayut-chto-v-obmen-na-brazilskuyu-futbolistku-v-rossiyu-e",
+      "date": "2026-12-28",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "СМИ сообщают, что в обмен на бразильскую футболистку в Россию экстрадирован шпион-нелегал Сергей Черкасов. Он пытался устроиться в МУС",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cdjny03v97wo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T19:28:02Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/россия-обменяла-бразильскую-футболистку-на-офицера-гру/a-80301953?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T20:50:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Russian",
+          "titular": "СМИ сообщают, что в обмен на бразильскую футболистку в Россию экстрадирован шпион-нелегал Сергей Черкасов. Он пытался устроиться в МУС",
+          "url": "https://www.bbc.com/russian/articles/cdjny03v97wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Россия обменяла бразильскую футболистку на офицера ГРУ",
+          "url": "https://www.dw.com/ru/россия-обменяла-бразильскую-футболистку-на-офицера-гру/a-80301953?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "08dfa285-ba4d-53a8-8657-1f344c19ff34",
+      "slug": "2026-12-28-ru-chto-mozhet-voennaya-gruppirovka-kotoruyu-ssha-sobrali-vozle-kuby",
+      "date": "2026-12-28",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Что может военная группировка, которую США собрали возле Кубы",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/28/tramp-zayavil-chto-ssha-nanesli-udar-po-kube",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T07:14:28Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.co.uk/russian/live/c8044n23g39nt?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": null
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/дональд-трамп-сша-нанесли-удар-по-кубе/a-80303062?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T07:44:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Трамп заявил, что США нанесли удар по Кубе",
+          "url": "https://meduza.io/news/2026/12/28/tramp-zayavil-chto-ssha-nanesli-udar-po-kube"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Удар США по Кубе. Развитие событий, реакция, комментарии",
+          "url": "https://www.bbc.co.uk/russian/live/c8044n23g39nt?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Зачем США нанесли удар по Кубе? Текстовая версия подкаста «Что это было»",
+          "url": "https://www.bbc.com/russian/articles/cmkggn6dp99eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "Что может военная группировка, которую США собрали возле Кубы",
+          "url": "https://www.bbc.com/russian/articles/c6x22m7vmklxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "США нанесли удар по Кубе. Трамп объявил об этом в соцсети Truth Social",
+          "url": "https://www.bbc.com/russian/articles/cq2eeg2dj9vmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Дональд Трамп: США нанесли удар по Кубе",
+          "url": "https://www.dw.com/ru/дональд-трамп-сша-нанесли-удар-по-кубе/a-80303062?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    }
+  ]
+}

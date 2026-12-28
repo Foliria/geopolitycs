@@ -1,0 +1,151 @@
+{
+  "event_id": "7e9e7543-9a24-5b64-87f9-ce29769d0f3d",
+  "slug": "2026-12-28-us-angriffe-auf-kuba-was-bislang-bekannt-ist",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+  "original_summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T12:54:00Z",
+  "published_at": "2026-12-28T12:54:00Z",
+  "updated_at": "2026-12-28T12:54:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Deutsch / SRF International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_72b5d694fb56",
+      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Deutsch",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T12:54:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0ed9ba2ec0bd",
+      "url": "https://www.srf.ch/news/international/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an-das-ist-bekannt",
+      "publisher_id": "srf",
+      "publisher_name": "SRF International",
+      "author": null,
+      "source_country": "CH",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:srf",
+      "original_title": "Konflikt zwischen USA und Kuba – US-Militär greift Ziele in Kuba an: Das ist bekannt",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:16:53Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_72b5d694fb56",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0ed9ba2ec0bd",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Deutsch, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Deutsch",
+      "titular": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "medio": "SRF International",
+      "titular": "Konflikt zwischen USA und Kuba – US-Militär greift Ziele in Kuba an: Das ist bekannt",
+      "url": "https://www.srf.ch/news/international/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an-das-ist-bekannt"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Deutsch",
+      "titular": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "SRF International",
+      "titular": "Konflikt zwischen USA und Kuba – US-Militär greift Ziele in Kuba an: Das ist bekannt",
+      "url": "https://www.srf.ch/news/international/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an-das-ist-bekannt"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,153 @@
+{
+  "event_id": "e877fd96-7bd9-5d34-a721-ac2b2377ac4c",
+  "slug": "2026-12-28-saicic-el-profesor-de-quimica-apoyado-por-los-estudiantes-que-gano-la-pr",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
+  "original_summary": "La Lista Estudiantil, mayoritaria en el Parlamento, afirmó que los resultados preliminares indican que Saicic obtuvo el 86,6% de los votos, con lo que una segunda vuelta no sería necesaria.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-27T20:18:52Z",
+  "published_at": "2026-12-27T20:18:52Z",
+  "updated_at": "2026-12-27T20:18:52Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Espectador Mundo / El Mundo Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_56dce361b803",
+      "url": "https://www.elespectador.com/mundo/europa/radomir-saicic-estudiantes-presidencia-serbia/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:01:29Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_0db2c164c1d9",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T20:18:52Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_56dce361b803",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_0db2c164c1d9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Serbia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Espectador Mundo, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Espectador Mundo",
+      "titular": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
+      "url": "https://www.elespectador.com/mundo/europa/radomir-saicic-estudiantes-presidencia-serbia/"
+    },
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Espectador Mundo",
+      "titular": "Saicic, el profesor de Química apoyado por los estudiantes que ganó la presidencia de Serbia",
+      "url": "https://www.elespectador.com/mundo/europa/radomir-saicic-estudiantes-presidencia-serbia/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Mundo Internacional",
+      "titular": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

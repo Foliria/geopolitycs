@@ -1,0 +1,153 @@
+{
+  "event_id": "410051ca-4263-5e02-acd8-686ca1d70cbe",
+  "slug": "2026-12-28-trump-duyurdu-abd-ordusu-kubadaki-hedeflere-saldiri-duzenledi",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "tr",
+  "route_to_global": true,
+  "original_headline": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
+  "original_summary": "ABD Başkanı Donald Trump, Küba'ya yönelik saldırıda Havana'daki bir askerî tesis ile tersanenin imha edildiğini açıkladı. Olası bir müdahaleye ABD Kongresinden itirazlar gelmişti.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T09:19:00Z",
+  "published_at": "2026-12-28T09:19:00Z",
+  "updated_at": "2026-12-28T09:19:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Türkçe / DW Türkçe",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_01320e3f6f15",
+      "url": "https://www.bbc.com/turkce/articles/c35yyvzeqq92o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Türkçe",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "BBC analizi: 'ABD'nin Küba saldırısı 1961'den bu yana benzeri görülmemiş nitelikte'",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T11:14:06Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_30c281a9f336",
+      "url": "https://www.dw.com/tr/trump-duyurdu-abd-ordusu-küba-daki-hedeflere-saldırı-düzenledi/a-80303677?maca=tur-rss-tur-all-1495-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Türkçe",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T09:19:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_01320e3f6f15",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_30c281a9f336",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Türkçe",
+      "titular": "BBC analizi: 'ABD'nin Küba saldırısı 1961'den bu yana benzeri görülmemiş nitelikte'",
+      "url": "https://www.bbc.com/turkce/articles/c35yyvzeqq92o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Türkçe",
+      "titular": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
+      "url": "https://www.dw.com/tr/trump-duyurdu-abd-ordusu-küba-daki-hedeflere-saldırı-düzenledi/a-80303677?maca=tur-rss-tur-all-1495-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Türkçe",
+      "titular": "BBC analizi: 'ABD'nin Küba saldırısı 1961'den bu yana benzeri görülmemiş nitelikte'",
+      "url": "https://www.bbc.com/turkce/articles/c35yyvzeqq92o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Türkçe",
+      "titular": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
+      "url": "https://www.dw.com/tr/trump-duyurdu-abd-ordusu-küba-daki-hedeflere-saldırı-düzenledi/a-80303677?maca=tur-rss-tur-all-1495-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

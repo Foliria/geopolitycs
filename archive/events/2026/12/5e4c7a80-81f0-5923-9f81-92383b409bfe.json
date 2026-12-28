@@ -1,0 +1,155 @@
+{
+  "event_id": "5e4c7a80-81f0-5923-9f81-92383b409bfe",
+  "slug": "2026-12-28-ee-uu-advierte-que-el-regimen-de-cuba-tambalea-y-reposiciona-aviones-cis",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "EE. UU. advierte que el régimen de Cuba tambalea y reposiciona aviones cisterna en Florida",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "EE. UU. advierte que el régimen de Cuba tambalea y reposiciona aviones cisterna en Florida",
+  "original_summary": "Mike Waltz, embajador de Estados Unidos ante las Naciones Unidas, aseguró que el Gobierno de la isla está \"más aislado diplomáticamente que nunca\". A la par, se registró el movimiento de aeronaves desde diversas bases del país hacia el estado de Florida, muy cerca de la isla.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-26T22:01:29Z",
+  "published_at": "2026-12-26T22:01:29Z",
+  "updated_at": "2026-12-26T22:01:29Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Espectador Mundo / El Mundo Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_d90f90bb6c11",
+      "url": "https://www.elespectador.com/mundo/america/ee-uu-advierte-que-el-regimen-de-cuba-tambalea-y-reposiciona-aviones-cisterna-en-florida/",
+      "publisher_id": "elespectador",
+      "publisher_name": "El Espectador Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elespectador",
+      "original_title": "EE. UU. advierte que el régimen de Cuba tambalea y reposiciona aviones cisterna en Florida",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-26T22:01:29Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_ebe340c3dbd9",
+      "url": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T23:06:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_d90f90bb6c11",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_ebe340c3dbd9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba",
+    "Estados Unidos",
+    "ONU"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Espectador Mundo, El Mundo Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Espectador Mundo",
+      "titular": "EE. UU. advierte que el régimen de Cuba tambalea y reposiciona aviones cisterna en Florida",
+      "url": "https://www.elespectador.com/mundo/america/ee-uu-advierte-que-el-regimen-de-cuba-tambalea-y-reposiciona-aviones-cisterna-en-florida/"
+    },
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
+      "url": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Espectador Mundo",
+      "titular": "EE. UU. advierte que el régimen de Cuba tambalea y reposiciona aviones cisterna en Florida",
+      "url": "https://www.elespectador.com/mundo/america/ee-uu-advierte-que-el-regimen-de-cuba-tambalea-y-reposiciona-aviones-cisterna-en-florida/"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Mundo Internacional",
+      "titular": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
+      "url": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,153 @@
+{
+  "event_id": "2c0e8ced-4020-5ef7-a129-a70e14a8f917",
+  "slug": "2026-12-28-ar-aljysh-allbnany-yazw-anfjarat-dahya-byrwt-aljnwbya-ila-hryq-bahd-ala",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ar",
+  "route_to_global": true,
+  "original_headline": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
+  "original_summary": "أفاد الجيش اللبناني، الإثنين، بأن الانفجارات التي هزّت ضاحية بيروت الجنوبية ليلا نجمت، وفق معطيات أولية، عن اندلاع حريق في أحد الأبنية، من دون توضيح أسبابه. في المقابل، عزا حزب الله الانفجارات إلى احتراق مواد كيميائية في معمل للأحذية. وثارت الحادثة تساؤلات بشأن ملابساتها، نظرا إلى قوة الانفجارات وحجم الأضرار، وسط طوق أمني فرضه الحزب ومنع الصحافيين من التصوير.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T13:53:37Z",
+  "published_at": "2026-12-28T13:53:37Z",
+  "updated_at": "2026-12-28T13:53:37Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
+  "regions": [
+    "oriente-medio"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Arabic / France 24 Arabic",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_bf0c2a583b24",
+      "url": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Arabic",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "الجيش اللبناني يقول إنّ انفجارات الضاحية الجنوبية ناجمة عن حريق",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:53:37Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_f86c2708ca62",
+      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8",
+      "publisher_id": "france24",
+      "publisher_name": "France 24 Arabic",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Oriente Medio",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:france24",
+      "original_title": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T14:34:26Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_bf0c2a583b24",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_f86c2708ca62",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Líbano"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Arabic",
+      "titular": "الجيش اللبناني يقول إنّ انفجارات الضاحية الجنوبية ناجمة عن حريق",
+      "url": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "France 24 Arabic",
+      "titular": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
+      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Arabic",
+      "titular": "الجيش اللبناني يقول إنّ انفجارات الضاحية الجنوبية ناجمة عن حريق",
+      "url": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "France 24 Arabic",
+      "titular": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
+      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

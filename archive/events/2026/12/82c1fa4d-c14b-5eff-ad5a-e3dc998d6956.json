@@ -1,0 +1,168 @@
+{
+  "event_id": "82c1fa4d-c14b-5eff-ad5a-e3dc998d6956",
+  "slug": "2026-12-28-uk-udar-ssha-po-kubi-chi-planuye-tramp-nazemne-vtorgnennya",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Удар США по Кубі: чи планує Трамп наземне вторгнення",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "uk",
+  "route_to_global": true,
+  "original_headline": "Удар США по Кубі: чи планує Трамп наземне вторгнення",
+  "original_summary": "Американська авіація в ніч на понеділок завдала удару по об'єктах на території Куби. Дональд Трамп заявив, що метою цього високоточного удару було знищення кубинської програми створення безпілотників і ракет. Але угруповання, яке США зібрали поблизу Куби, здатне на масштабніші дії – зокрема, на наземну операцію силами спецпризначенців.",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T00:00:00Z",
+  "published_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T00:00:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Ukrainian / DW Ukrainian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_060a747a84a5",
+      "url": "https://www.bbc.com/ukrainian/articles/cq700ky5ykgro?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Ukrainian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Чому США вдарили по Кубі й що буде далі",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T13:10:48Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_178ce7b60231",
+      "url": "https://www.dw.com/uk/сша-атакували-кубу/a-80303052?maca=ukr-rss-ukr-all-1496-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Ukrainian",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "США атакували Кубу",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T07:25:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_060a747a84a5",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_178ce7b60231",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Чому США вдарили по Кубі й що буде далі",
+      "url": "https://www.bbc.com/ukrainian/articles/cq700ky5ykgro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Удар США по Кубі: чи планує Трамп наземне вторгнення",
+      "url": "https://www.bbc.com/ukrainian/articles/cjdxxe53qnx0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Трамп заявив про удар США по військових об'єктах на Кубі, у Гавані була серія вибухів",
+      "url": "https://www.bbc.com/ukrainian/articles/cm933qerzpq6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "BBC Ukrainian",
+      "titular": "Трамп ударив по Кубі. Як відповість Гавана?",
+      "url": "https://www.youtube.com/watch?v=CtlLRUsrbDQ&at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Ukrainian",
+      "titular": "США атакували Кубу",
+      "url": "https://www.dw.com/uk/сша-атакували-кубу/a-80303052?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "BBC Ukrainian",
+      "titular": "Чому США вдарили по Кубі й що буде далі",
+      "url": "https://www.bbc.com/ukrainian/articles/cq700ky5ykgro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "DW Ukrainian",
+      "titular": "США атакували Кубу",
+      "url": "https://www.dw.com/uk/сша-атакували-кубу/a-80303052?maca=ukr-rss-ukr-all-1496-xml-mrss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

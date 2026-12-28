@@ -1,0 +1,118 @@
+{
+  "lote": 3,
+  "total_lotes": 3,
+  "generado_utc": "2026-12-28T17:04:46Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 2,
+  "articulos": [
+    {
+      "event_id": "2c0e8ced-4020-5ef7-a129-a70e14a8f917",
+      "slug": "2026-12-28-ar-aljysh-allbnany-yazw-anfjarat-dahya-byrwt-aljnwbya-ila-hryq-bahd-ala",
+      "date": "2026-12-28",
+      "original_language": "ar",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T13:53:37Z"
+        },
+        {
+          "publisher_name": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T14:34:26Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Arabic",
+          "titular": "الجيش اللبناني يقول إنّ انفجارات الضاحية الجنوبية ناجمة عن حريق",
+          "url": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "الجيش اللبناني يعزو انفجارات ضاحية بيروت الجنوبية إلى حريق بأحد الأبنية دون توضيح أسبابه",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8"
+        }
+      ]
+    },
+    {
+      "event_id": "5f1bd8a5-a174-5e5f-b754-7b22082953e3",
+      "slug": "2026-12-28-angriffe-der-usa-was-trump-von-kuba-verlangt",
+      "date": "2026-12-28",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Angriffe der USA: Was Trump von Kuba verlangt",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Tagesschau Ausland, SRF International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T12:20:38Z"
+        },
+        {
+          "publisher_name": "SRF International",
+          "url": "https://www.srf.ch/news/international/usa/usa-greifen-kuba-an-die-wichtigsten-akteure-im-konflikt-zwischen-den-usa-und-kuba",
+          "country": "CH",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T16:25:18Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Angriffe der USA: Was Trump von Kuba verlangt",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html"
+        },
+        {
+          "medio": "SRF International",
+          "titular": "USA greifen Kuba an – Die wichtigsten Akteure im Konflikt zwischen den USA und Kuba",
+          "url": "https://www.srf.ch/news/international/usa/usa-greifen-kuba-an-die-wichtigsten-akteure-im-konflikt-zwischen-den-usa-und-kuba"
+        }
+      ]
+    }
+  ]
+}

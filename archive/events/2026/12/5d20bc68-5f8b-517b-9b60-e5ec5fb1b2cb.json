@@ -1,0 +1,159 @@
+{
+  "event_id": "5d20bc68-5f8b-517b-9b60-e5ec5fb1b2cb",
+  "slug": "2026-12-28-ru-smozhet-li-armiya-kuby-voevat-protiv-ssha",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Сможет ли армия Кубы воевать против США?",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "ru",
+  "route_to_global": true,
+  "original_headline": "Сможет ли армия Кубы воевать против США?",
+  "original_summary": "Нападение со стороны США может привести к «кровавой бане с непредсказуемыми последствиями», заявлял в мае этого года президент Кубы Мигель Диас-Канель. Насколько обоснованны такие утверждения, что собой представляет кубинская армия и способна ли она противостоять американской?",
+  "event_date": "2026-12-28",
+  "captured_at": "2026-12-28T10:23:25Z",
+  "published_at": "2026-12-28T10:23:25Z",
+  "updated_at": "2026-12-28T10:23:25Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Meduza Russian / BBC Russian",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_d8acf6772923",
+      "url": "https://meduza.io/news/2026/12/28/prezident-kuby-obvinil-ssha-v-neopravdannoy-atake-pod-klevetnicheskim-predlogom",
+      "publisher_id": "meduza",
+      "publisher_name": "Meduza Russian",
+      "author": null,
+      "source_country": "LV",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:meduza",
+      "original_title": "Президент Кубы обвинил США в «неоправданной атаке» под «клеветническим предлогом»",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T11:46:02Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e5646b82f24f",
+      "url": "https://www.bbc.com/russian/articles/ck4gg3vjdlx4o?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Russian",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Сможет ли армия Кубы воевать против США?",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:17:50Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_d8acf6772923",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e5646b82f24f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Estados Unidos",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Meduza Russian",
+      "titular": "Президент Кубы обвинил США в «неоправданной атаке» под «клеветническим предлогом»",
+      "url": "https://meduza.io/news/2026/12/28/prezident-kuby-obvinil-ssha-v-neopravdannoy-atake-pod-klevetnicheskim-predlogom"
+    },
+    {
+      "medio": "Meduza Russian",
+      "titular": "МИД России «категорически осудил» удар США по Кубе",
+      "url": "https://meduza.io/news/2026/12/28/mid-rossii-kategoricheski-osudil-udar-ssha-po-kube"
+    },
+    {
+      "medio": "BBC Russian",
+      "titular": "Сможет ли армия Кубы воевать против США?",
+      "url": "https://www.bbc.com/russian/articles/ck4gg3vjdlx4o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Meduza Russian",
+      "titular": "Президент Кубы обвинил США в «неоправданной атаке» под «клеветническим предлогом»",
+      "url": "https://meduza.io/news/2026/12/28/prezident-kuby-obvinil-ssha-v-neopravdannoy-atake-pod-klevetnicheskim-predlogom"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC Russian",
+      "titular": "Сможет ли армия Кубы воевать против США?",
+      "url": "https://www.bbc.com/russian/articles/ck4gg3vjdlx4o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
