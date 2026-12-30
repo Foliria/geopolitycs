@@ -1,0 +1,158 @@
+{
+  "event_id": "ecd8bef7-f273-51e7-b046-56d034446f5c",
+  "slug": "2026-12-30-selenskyj-warnt-vor-neuen-russischen-angriffen",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Selenskyj warnt vor neuen russischen Angriffen",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Selenskyj warnt vor neuen russischen Angriffen",
+  "original_summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-26T19:15:12Z",
+  "published_at": "2026-12-26T19:15:12Z",
+  "updated_at": "2026-12-26T19:15:12Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Deutsch / Tagesschau Ausland",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_66e2876c475a",
+      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Deutsch",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T11:31:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2fe7a19d2542",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T15:37:06Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_66e2876c475a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2fe7a19d2542",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Deutsch",
+      "titular": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Selenskyj warnt vor neuen russischen Angriffen",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Deutsch",
+      "titular": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Tagesschau Ausland",
+      "titular": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,155 @@
+{
+  "event_id": "f5a41d64-68aa-566d-a1ee-33f463a85206",
+  "slug": "2026-12-30-zh-aa2a838689",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "德国政界和媒体看美国袭击古巴",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "zh",
+  "route_to_global": true,
+  "original_headline": "德国政界和媒体看美国袭击古巴",
+  "original_summary": "就美国军事袭击古巴，德国政界和媒体都做出了反应。据德国电视一台报道，德国政府质疑美国袭击古巴是否符合国际法，并呼吁避免军事激化。政府发言人科内留斯（Stefan Kornelius）表示，联邦政府的标尺是联合国宪章，其中写明禁止使用武力、尊重一个国家的主权和领土完整。“迄今为止，德国政府尚未掌握充分证据，能够证明军事进攻符合国际法”，科内留斯说道。",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-28T15:28:00Z",
+  "published_at": "2026-12-28T15:28:00Z",
+  "updated_at": "2026-12-28T15:28:00Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Chinese / RFI Chinese",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_3c7efd43a791",
+      "url": "https://www.dw.com/zh/古巴宣布与美国断交-德国政府对美军事打击合法性提出疑问/a-80308875?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Chinese",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "古巴宣布与美国断交 德国政府对美军事打击合法性提出疑问",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T15:28:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_c69a4d479cad",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E5%BE%B7%E5%9B%BD%E6%94%BF%E7%95%8C%E5%92%8C%E5%AA%92%E4%BD%93%E7%9C%8B%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Chinese",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "德国政界和媒体看美国袭击古巴",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-29T21:37:15Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_3c7efd43a791",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_c69a4d479cad",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Alemania",
+    "Estados Unidos",
+    "ONU"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Chinese",
+      "titular": "古巴宣布与美国断交 德国政府对美军事打击合法性提出疑问",
+      "url": "https://www.dw.com/zh/古巴宣布与美国断交-德国政府对美军事打击合法性提出疑问/a-80308875?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "medio": "RFI Chinese",
+      "titular": "德国政界和媒体看美国袭击古巴",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E5%BE%B7%E5%9B%BD%E6%94%BF%E7%95%8C%E5%92%8C%E5%AA%92%E4%BD%93%E7%9C%8B%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Chinese",
+      "titular": "古巴宣布与美国断交 德国政府对美军事打击合法性提出疑问",
+      "url": "https://www.dw.com/zh/古巴宣布与美国断交-德国政府对美军事打击合法性提出疑问/a-80308875?maca=chi-rss-chi-all-1127-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "RFI Chinese",
+      "titular": "德国政界和媒体看美国袭击古巴",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E5%BE%B7%E5%9B%BD%E6%94%BF%E7%95%8C%E5%92%8C%E5%AA%92%E4%BD%93%E7%9C%8B%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

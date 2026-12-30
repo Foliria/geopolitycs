@@ -1,0 +1,163 @@
+{
+  "event_id": "89c2e424-06c0-52d9-97a3-e8779b6f9c99",
+  "slug": "2026-12-30-democrats-push-war-powers-measure-after-trumps-strikes-on-cuba",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Democrats push war powers measure after Trump's strikes on Cuba",
+  "original_summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-28T19:53:36Z",
+  "published_at": "2026-12-28T19:53:36Z",
+  "updated_at": "2026-12-28T19:53:36Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · CNN World / BBC World",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_21b8fb1fbbd9",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5",
+      "publisher_id": "cnn",
+      "publisher_name": "CNN World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:cnn",
+      "original_title": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power | CNN Politics - CNN",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T19:53:36Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a247bfb63603",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-29T01:41:10Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_21b8fb1fbbd9",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a247bfb63603",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de CNN World, BBC World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "CNN World",
+      "titular": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power | CNN Politics - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5"
+    },
+    {
+      "medio": "CNN World",
+      "titular": "CNN gets close-up look at Cuban military facility targeted by US strikes - CNN",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2lWNjg1M2pyUlJVZFIxdDluSjN4NHhJVERJZDlVS29wM1NITjQydjRLZGxjVHdKMUZ5dEM1a3VQQTlSRlhaZ0p6VHV6RlhZSnBOazlOQmZTMW9adnVyREJRQm9XQnNTRks3TEFOWGpfUjB2YkRlUTdWcF80cUtnYXJxOFBGUVhFSndicDVFcmdoWDF2Z0locnBlSGZUSnZQSTI0bkVYZkZ1UU1aUEhPUGpJbmhvcHN5UzI0S01XSHFGOUhJ?oc=5"
+    },
+    {
+      "medio": "CNN World",
+      "titular": "House committee weighs war powers resolution over Cuba strikes - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTRJSERtd1lXMkFrOFdES3lPRHhfdk5yaURqMVRnUDI1d0ZmdmVaMGE1Y3RTaWhCVGJBOF8waDlJZmN2VE1GdlBUUDcxdFVEemxWXzJaYXVzcjIxRVFUUWpIYTNKYlFSM1lCV0xwczJZQkZBRHFjVEdkUXdxcDJUaU1lUFFXMXVScTA0c21hM3Q3WVNrWl92aW5KSFIyQS1oaElr?oc=5"
+    },
+    {
+      "medio": "BBC World",
+      "titular": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "CNN World",
+      "titular": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power | CNN Politics - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "BBC World",
+      "titular": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

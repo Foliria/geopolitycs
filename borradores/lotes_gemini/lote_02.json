@@ -1,0 +1,640 @@
+{
+  "lote": 2,
+  "total_lotes": 2,
+  "generado_utc": "2026-12-30T17:45:01Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 11,
+  "articulos": [
+    {
+      "event_id": "3224fcf1-a41e-555d-94e8-a972380e5005",
+      "slug": "2026-12-30-explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses",
+      "date": "2026-12-30",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Explosion near nuclear safety agency office in Kyiv partially collapses building, injures four",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/30/explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses-building-injures-four",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T15:20:47Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/daytime-explosion-with-no-air-raid-alert-near-kyiv-office-of-nuclear-safety-center-injures-4/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T17:09:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza",
+          "titular": "Explosion near nuclear safety agency office in Kyiv partially collapses building, injures four",
+          "url": "https://meduza.io/en/news/2026/12/30/explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses-building-injures-four"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "Daytime explosion with no air raid alert near Kyiv office of nuclear safety center injures 4",
+          "url": "https://kyivindependent.com/daytime-explosion-with-no-air-raid-alert-near-kyiv-office-of-nuclear-safety-center-injures-4/"
+        }
+      ]
+    },
+    {
+      "event_id": "169a1767-8925-56ee-90a3-a5981798f2df",
+      "slug": "2026-12-30-el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del",
+      "date": "2026-12-30",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista Hezbollah cerca de Beirut",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-27T06:27:23Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del-grupo-terrorista-hezbollah-cerca-de-beirut/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-26T21:42:08Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
+          "url": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista Hezbollah cerca de Beirut",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del-grupo-terrorista-hezbollah-cerca-de-beirut/"
+        }
+      ]
+    },
+    {
+      "event_id": "89c2e424-06c0-52d9-97a3-e8779b6f9c99",
+      "slug": "2026-12-30-democrats-push-war-powers-measure-after-trumps-strikes-on-cuba",
+      "date": "2026-12-30",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CNN World, BBC World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CNN World",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T19:53:36Z"
+        },
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T01:41:10Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CNN World",
+          "titular": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power | CNN Politics - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5"
+        },
+        {
+          "medio": "CNN World",
+          "titular": "CNN gets close-up look at Cuban military facility targeted by US strikes - CNN",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2lWNjg1M2pyUlJVZFIxdDluSjN4NHhJVERJZDlVS29wM1NITjQydjRLZGxjVHdKMUZ5dEM1a3VQQTlSRlhaZ0p6VHV6RlhZSnBOazlOQmZTMW9adnVyREJRQm9XQnNTRks3TEFOWGpfUjB2YkRlUTdWcF80cUtnYXJxOFBGUVhFSndicDVFcmdoWDF2Z0locnBlSGZUSnZQSTI0bkVYZkZ1UU1aUEhPUGpJbmhvcHN5UzI0S01XSHFGOUhJ?oc=5"
+        },
+        {
+          "medio": "CNN World",
+          "titular": "House committee weighs war powers resolution over Cuba strikes - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTRJSERtd1lXMkFrOFdES3lPRHhfdk5yaURqMVRnUDI1d0ZmdmVaMGE1Y3RTaWhCVGJBOF8waDlJZmN2VE1GdlBUUDcxdFVEemxWXzJaYXVzcjIxRVFUUWpIYTNKYlFSM1lCV0xwczJZQkZBRHFjVEdkUXdxcDJUaU1lUFFXMXVScTA0c21hM3Q3WVNrWl92aW5KSFIyQS1oaElr?oc=5"
+        },
+        {
+          "medio": "BBC World",
+          "titular": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "0b058d66-86c2-5c62-8661-24c20c86d877",
+      "slug": "2026-12-30-cuba-migliaia-in-piazza-contro-gli-usa-qui-non-succedera-quello-che-e-su",
+      "date": "2026-12-30",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_ffe8f972-c170-4883-9705-936ac4e753f6.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T15:43:12Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T17:20:15Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_protesta_piazza_contro_attacco_usa_famiglia_castro_diaz_canel-425832503/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T10:22:18Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_ffe8f972-c170-4883-9705-936ac4e753f6.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_ebc992f6-b515-4859-af7e-8d41985e0dcc.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_dd6749d0-e1e2-45a9-8470-a7e5aa2d0ad0.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Delegazione del partito di Lula in viaggio a Cuba il 10 gennaio",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/delegazione-del-partito-di-lula-in-viaggio-a-cuba-il-10-gennaio_ecfebaad-8c95-4c53-8455-8eef228435cf.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_fe9e8f55-64b1-4c77-bca4-71d3451e49fe.html"
+        },
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Putin esprime la sua \"ferma solidarietà\" a Cuba dopo l'attacco degli Usa",
+          "url": "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+          "url": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_protesta_piazza_contro_attacco_usa_famiglia_castro_diaz_canel-425832503/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "b81a170e-ecc4-503b-986a-9d15263bba11",
+      "slug": "2026-12-30-cuba-la-crainte-de-nouvelles-frappes-americaines-assombrit-le-nouvel-an",
+      "date": "2026-12-30",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, BBC Afrique se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T14:32:28Z"
+        },
+        {
+          "publisher_name": "BBC Afrique",
+          "url": "https://www.bbc.com/afrique/articles/c62003y2w8r5o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T08:44:39Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an"
+        },
+        {
+          "medio": "BBC Afrique",
+          "titular": "Pourquoi les États-Unis ont-ils frappé Cuba et que savons-nous jusqu'à présent ?",
+          "url": "https://www.bbc.com/afrique/articles/c62003y2w8r5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "119d3023-99f7-5dfb-9a13-813a5952b874",
+      "slug": "2026-12-30-cuba-espera-que-siga-con-espana-una-relacion-de-amistad-respeto-y-benefi",
+      "date": "2026-12-30",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/cuba-espera-que-siga-con-espana-una-relacion-amistad-respeto-beneficio-mutuo_7078845_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T17:08:50Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/europa/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero-espana-cuba-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T14:20:50Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
+          "url": "https://www.20minutos.es/internacional/cuba-espera-que-siga-con-espana-una-relacion-amistad-respeto-beneficio-mutuo_7078845_0.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
+          "url": "https://elcomercio.pe/mundo/europa/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero-espana-cuba-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "72082892-9e95-57aa-b757-15ca71a625c2",
+      "slug": "2026-12-30-cuatro-cazas-bombas-pequenas-y-mal-tiempo-asi-fue-el-meticuloso-ataque-d",
+      "date": "2026-12-30",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el “meticuloso” ataque de EE.UU. a Cuba",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261228/11718396/asi-sido-ataque-ee-uu-cuba-cuatro-cazas-nocturnidad-bombas-pequenas.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-28T18:17:28Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/eeuu/cuatro-cazas-bombas-pequenas-y-mal-tiempo-asi-fue-el-meticuloso-ataque-de-estados-unidos-a-cuba-donald-trump-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T00:42:49Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Así ha sido el ataque de EE.UU. a Cuba: cuatro cazas, nocturnidad y “bombas pequeñas”",
+          "url": "https://www.lavanguardia.com/internacional/20261228/11718396/asi-sido-ataque-ee-uu-cuba-cuatro-cazas-nocturnidad-bombas-pequenas.html"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el “meticuloso” ataque de EE.UU. a Cuba",
+          "url": "https://elcomercio.pe/mundo/eeuu/cuatro-cazas-bombas-pequenas-y-mal-tiempo-asi-fue-el-meticuloso-ataque-de-estados-unidos-a-cuba-donald-trump-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "9060a590-b8e5-5fb8-9cb1-2d3bb161e587",
+      "slug": "2026-12-30-as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war",
+      "date": "2026-12-30",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Foreign Affairs, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Foreign Affairs",
+          "url": "https://www.foreignaffairs.com/cuba/how-lose-latin-america",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T19:08:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T15:24:24Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Foreign Affairs",
+          "titular": "How to Lose Latin America",
+          "url": "https://www.foreignaffairs.com/cuba/how-lose-latin-america"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
+          "url": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "a108e24f-7cb5-56a3-b227-5cd98c9ec452",
+      "slug": "2026-12-30-ar-ktayb-hzb-allh-alaraqya-tjdd-altzamha-batfaq-tnzym-alslah-ma-alhkwma",
+      "date": "2026-12-30",
+      "original_language": "ar",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "كتائب حزب الله العراقية تجدد التزامها باتفاق تنظيم السلاح مع الحكومة.. ما التفاصيل؟",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/cxvggejyml1ro?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T06:25:47Z"
+        },
+        {
+          "publisher_name": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261230-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T11:56:52Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Arabic",
+          "titular": "كتائب حزب الله العراقية تقول إن لقاء الزيدي \"أحبط محاولات إثارة الفتنة\"",
+          "url": "https://www.bbc.com/arabic/articles/cxvggejyml1ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "كتائب حزب الله العراقية تجدد التزامها باتفاق تنظيم السلاح مع الحكومة.. ما التفاصيل؟",
+          "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261230-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
+        }
+      ]
+    },
+    {
+      "event_id": "953be848-7774-585f-a759-50d19be1fc7b",
+      "slug": "2026-12-30-antonio-barrios-vicepresidente-de-paraguay-eeuu-se-sintio-amenazado-por",
+      "date": "2026-12-30",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Antonio Barrios, vicepresidente de Paraguay: “EE.UU se sintió amenazado por la fuerza que estaba creciendo en Cuba”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Infobae América, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Infobae América",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/30/antonio-barrios-vicepresidente-de-paraguay-eeuu-se-sintio-amenazado-por-la-fuerza-que-estaba-creciendo-en-cuba/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T16:07:35Z"
+        },
+        {
+          "publisher_name": "Semana Mundo",
+          "url": "https://www.semana.com/mundo/articulo/revelan-lo-que-la-cia-hizo-con-el-regimen-de-cuba-antes-del-ataque-se-conocen-las-opciones-que-le-dieron-a-donald-trump/202608/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T11:35:08Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Infobae América",
+          "titular": "Antonio Barrios, vicepresidente de Paraguay: “EE.UU se sintió amenazado por la fuerza que estaba creciendo en Cuba”",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/30/antonio-barrios-vicepresidente-de-paraguay-eeuu-se-sintio-amenazado-por-la-fuerza-que-estaba-creciendo-en-cuba/"
+        },
+        {
+          "medio": "Infobae América",
+          "titular": "Rodrigo Paz afirma en el Escudo de las Américas que apoya todo lo que “avance hacia la libertad en Cuba”",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/30/rodrigo-paz-afirma-en-el-escudo-de-las-americas-que-apoya-todo-lo-que-avance-hacia-la-libertad-en-cuba/"
+        },
+        {
+          "medio": "Semana Mundo",
+          "titular": "Revelan lo que la CIA hizo con el régimen de Cuba antes del ataque: se conocen las opciones que le dieron a Donald Trump",
+          "url": "https://www.semana.com/mundo/articulo/revelan-lo-que-la-cia-hizo-con-el-regimen-de-cuba-antes-del-ataque-se-conocen-las-opciones-que-le-dieron-a-donald-trump/202608/"
+        }
+      ]
+    },
+    {
+      "event_id": "106305cb-12e5-5347-b945-38806b3f09ed",
+      "slug": "2026-12-30-ademas-de-milei-que-presidentes-acompanaron-a-trump-en-la-cumbre-del-esc",
+      "date": "2026-12-30",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Además de Milei, qué presidentes acompañaron a Trump en la cumbre del Escudo de las Américas y qué países mandaron ministros o embajadores",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Vanguardia Internacional, Clarín Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261230/11719483/milei-bukele-arropan-trump-cumbre-presidentes-chile-peru-colombia.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T11:46:24Z"
+        },
+        {
+          "publisher_name": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/ademas-milei-presidentes-acompanaron-trump-cumbre-escudo-americas-paises-mandaron-ministros-embajadores_0_HjeXb5tACH.html",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T02:11:24Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Milei y Bukele arropan a Trump en una cumbre sin los presidentes de Chile, Perú y Colombia",
+          "url": "https://www.lavanguardia.com/internacional/20261230/11719483/milei-bukele-arropan-trump-cumbre-presidentes-chile-peru-colombia.html"
+        },
+        {
+          "medio": "Clarín Mundo",
+          "titular": "Además de Milei, qué presidentes acompañaron a Trump en la cumbre del Escudo de las Américas y qué países mandaron ministros o embajadores",
+          "url": "https://www.clarin.com/mundo/ademas-milei-presidentes-acompanaron-trump-cumbre-escudo-americas-paises-mandaron-ministros-embajadores_0_HjeXb5tACH.html"
+        }
+      ]
+    }
+  ]
+}

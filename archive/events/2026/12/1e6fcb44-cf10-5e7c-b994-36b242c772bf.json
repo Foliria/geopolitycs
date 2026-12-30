@@ -1,0 +1,155 @@
+{
+  "event_id": "1e6fcb44-cf10-5e7c-b994-36b242c772bf",
+  "slug": "2026-12-30-vladimir-putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-miguel",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Vladimir Putin expresa apoyo solidario a Cuba en conversación con Miguel Díaz-Canel",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Vladimir Putin expresa apoyo solidario a Cuba en conversación con Miguel Díaz-Canel",
+  "original_summary": "El Kremlin señaló que ambos mandatarios “debatieron sobre el posible fortalecimiento en la relación mutua” y manifestó su “firme solidaridad” con el gobierno cubano.",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-29T15:49:56Z",
+  "published_at": "2026-12-29T15:49:56Z",
+  "updated_at": "2026-12-29T15:49:56Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · 20minutos Internacional / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_abbb35656158",
+      "url": "https://www.20minutos.es/internacional/putin-expresa-su-firme-solidaridad-con-pueblo-amigo-cuba-despues-mantener-una-conversacion-telefonica-con-diaz-canel_7078801_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "Putin y Díaz-Canel hablan por teléfono tras el ataque de EEUU sobre Cuba y coinciden en \"el carácter ilegal e injustificado de la agresión\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-29T15:49:56Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4dc59301c0a4",
+      "url": "https://elcomercio.pe/mundo/centroamerica/vladimir-putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-diaz-canel-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Vladimir Putin expresa apoyo solidario a Cuba en conversación con Miguel Díaz-Canel",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-29T16:25:42Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_abbb35656158",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4dc59301c0a4",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba",
+    "Estados Unidos",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "20minutos Internacional",
+      "titular": "Putin y Díaz-Canel hablan por teléfono tras el ataque de EEUU sobre Cuba y coinciden en \"el carácter ilegal e injustificado de la agresión\"",
+      "url": "https://www.20minutos.es/internacional/putin-expresa-su-firme-solidaridad-con-pueblo-amigo-cuba-despues-mantener-una-conversacion-telefonica-con-diaz-canel_7078801_0.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Vladimir Putin expresa apoyo solidario a Cuba en conversación con Miguel Díaz-Canel",
+      "url": "https://elcomercio.pe/mundo/centroamerica/vladimir-putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-diaz-canel-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "20minutos Internacional",
+      "titular": "Putin y Díaz-Canel hablan por teléfono tras el ataque de EEUU sobre Cuba y coinciden en \"el carácter ilegal e injustificado de la agresión\"",
+      "url": "https://www.20minutos.es/internacional/putin-expresa-su-firme-solidaridad-con-pueblo-amigo-cuba-despues-mantener-una-conversacion-telefonica-con-diaz-canel_7078801_0.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Vladimir Putin expresa apoyo solidario a Cuba en conversación con Miguel Díaz-Canel",
+      "url": "https://elcomercio.pe/mundo/centroamerica/vladimir-putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-diaz-canel-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Los metadatos RSS contienen señales sobre cooperación o diplomacia. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a cooperación o diplomacia, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
