@@ -1,0 +1,141 @@
+{
+  "event_id": "3e632f99-6651-5d07-8b5d-87ae521c610f",
+  "slug": "2026-12-31-trump-cin-otomobillerinin-abdye-ithalatini-yasakladi",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "tr",
+  "route_to_global": true,
+  "original_headline": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+  "original_summary": "ABD Başkanı Donald Trump, Çin bağlantılı otomobillerin ithalatını engelleyen yasayı imzaladı. Pekin'in sert tepkisini çeken yasa, iktidardaki Cumhuriyetçiler ile muhalefetteki Demokratlar tarafından ortak hazırlandı.",
+  "event_date": "2026-12-31",
+  "captured_at": "2026-12-31T07:18:04Z",
+  "published_at": "2026-12-31T07:18:04Z",
+  "updated_at": "2026-12-31T07:18:04Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · BBC Türkçe / DW Türkçe",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_c682becd0e98",
+      "url": "https://www.bbc.com/turkce/articles/c670058zzqnko?at_medium=RSS&at_campaign=rss",
+      "publisher_id": "bbc",
+      "publisher_name": "BBC Türkçe",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:bbc",
+      "original_title": "Trump, Çin otomobillerinin ABD pazarına girişini yasaklayan yasayı imzaladı",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T07:18:04Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_500cd669df29",
+      "url": "https://www.dw.com/tr/trump-çin-otomobillerinin-abd-ye-ithalatını-yasakladı/a-80325255?maca=tur-rss-tur-all-1495-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Türkçe",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T11:56:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_c682becd0e98",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_500cd669df29",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Estados Unidos"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "BBC Türkçe",
+      "titular": "Trump, Çin otomobillerinin ABD pazarına girişini yasaklayan yasayı imzaladı",
+      "url": "https://www.bbc.com/turkce/articles/c670058zzqnko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "medio": "DW Türkçe",
+      "titular": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+      "url": "https://www.dw.com/tr/trump-çin-otomobillerinin-abd-ye-ithalatını-yasakladı/a-80325255?maca=tur-rss-tur-all-1495-xml-mrss"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

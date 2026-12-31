@@ -1,0 +1,1139 @@
+{
+  "lote": 1,
+  "total_lotes": 2,
+  "generado_utc": "2026-12-31T17:58:25Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "ff106e3c-ce55-5510-ac62-ea06adbb6ad1",
+      "slug": "2026-12-31-zh-4744047434",
+      "date": "2026-12-31",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "纽时揭北京疑利用中国籍律师美人计接近驻京美国外交官",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/女律师被指受命接近美外交官-美司法部展开调查/a-80326185?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T14:01:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BA%BD%E6%97%B6%E6%8F%AD%E5%8C%97%E4%BA%AC%E7%96%91%E5%88%A9%E7%94%A8%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%BE%8B%E5%B8%88%E7%BE%8E%E4%BA%BA%E8%AE%A1%E6%8E%A5%E8%BF%91%E9%A9%BB%E4%BA%AC%E7%BE%8E%E5%9B%BD%E5%A4%96%E4%BA%A4%E5%AE%98",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T20:17:52Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "女律师被指受命接近美外交官 美司法部展开调查",
+          "url": "https://www.dw.com/zh/女律师被指受命接近美外交官-美司法部展开调查/a-80326185?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "纽时揭北京疑利用中国籍律师美人计接近驻京美国外交官",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BA%BD%E6%97%B6%E6%8F%AD%E5%8C%97%E4%BA%AC%E7%96%91%E5%88%A9%E7%94%A8%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%BE%8B%E5%B8%88%E7%BE%8E%E4%BA%BA%E8%AE%A1%E6%8E%A5%E8%BF%91%E9%A9%BB%E4%BA%AC%E7%BE%8E%E5%9B%BD%E5%A4%96%E4%BA%A4%E5%AE%98"
+        }
+      ]
+    },
+    {
+      "event_id": "45f7492e-1ad7-53d1-b629-0cbae79c1a48",
+      "slug": "2026-12-31-zh-11e19159c9",
+      "date": "2026-12-31",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "特朗普签署法案 中国汽车至少15年进不了美国",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:05:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E7%BD%B2%E4%B8%AD%E5%9B%BD%E4%BA%A7%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%8F%A3%E7%A6%81%E4%BB%A4%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E8%BE%BE-%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T12:16:33Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "特朗普签署法案 中国汽车至少15年进不了美国",
+          "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "特朗普签署中国产汽车进口禁令，中国表达“强烈不满”",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E7%BD%B2%E4%B8%AD%E5%9B%BD%E4%BA%A7%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%8F%A3%E7%A6%81%E4%BB%A4%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E8%BE%BE-%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1"
+        }
+      ]
+    },
+    {
+      "event_id": "8a24a860-e33a-50d0-b2cf-b94caf591388",
+      "slug": "2026-12-31-xi-destaca-que-cumbre-con-trump-y-putin-aporto-a-la-estabilidad-global",
+      "date": "2026-12-31",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Xi destaca que cumbre con Trump y Putin aportó a la estabilidad global",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Español",
+          "url": "https://www.dw.com/es/xi-destaca-que-cumbre-con-trump-y-putin-aportó-a-la-estabilidad-global/a-80326684?maca=spa-rss-sp-all-1122-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T14:32:00Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/asia/xi-reivindica-la-historica-cumbre-con-trump-y-putin-en-su-discurso-de-fin-de-ano-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T16:17:14Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Español",
+          "titular": "Xi destaca que cumbre con Trump y Putin aportó a la estabilidad global",
+          "url": "https://www.dw.com/es/xi-destaca-que-cumbre-con-trump-y-putin-aportó-a-la-estabilidad-global/a-80326684?maca=spa-rss-sp-all-1122-xml-mrss"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Xi reivindica la “histórica” cumbre con Trump y Putin en su discurso de fin de año",
+          "url": "https://elcomercio.pe/mundo/asia/xi-reivindica-la-historica-cumbre-con-trump-y-putin-en-su-discurso-de-fin-de-ano-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "e6fa265e-3858-5025-958a-837ea116bb92",
+      "slug": "2026-12-31-una-avalancha-en-cachemira-india-deja-al-menos-60-muertos-y-decenas-de-d",
+      "date": "2026-12-31",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Tiempo Mundo, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Tiempo Mundo",
+          "url": "https://www.eltiempo.com/mundo/asia/mas-de-65-muertos-en-una-aldea-de-la-cachemira-india-arrasada-por-un-alud-de-nieve-3613011",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T16:07:33Z"
+        },
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:21:26Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Tiempo Mundo",
+          "titular": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud de nieve",
+          "url": "https://www.eltiempo.com/mundo/asia/mas-de-65-muertos-en-una-aldea-de-la-cachemira-india-arrasada-por-un-alud-de-nieve-3613011"
+        },
+        {
+          "medio": "ABC Internacional",
+          "titular": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+          "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
+        }
+      ]
+    },
+    {
+      "event_id": "08018de1-ba19-552f-8d83-2e12bd435b52",
+      "slug": "2026-12-31-uk-khto-takiy-marko-rubio-sin-kubinskikh-immigrantiv-yakiy-opinivsya-v",
+      "date": "2026-12-31",
+      "original_language": "uk",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Хто такий Марко Рубіо: син кубинських іммігрантів, який опинився в центрі уваги після ударів США по Гавані",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Ukrainian",
+          "url": "https://www.bbc.com/ukrainian/articles/cmy00yqx71w7o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T07:22:14Z"
+        },
+        {
+          "publisher_name": "DW Ukrainian",
+          "url": "https://www.dw.com/uk/трамп-рубіо-розпочав-переговори-з-владою-куби-після-удару-сша/a-80318887?maca=ukr-rss-ukr-all-1496-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T09:46:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Хто такий Марко Рубіо: син кубинських іммігрантів, який опинився в центрі уваги після ударів США по Гавані",
+          "url": "https://www.bbc.com/ukrainian/articles/cmy00yqx71w7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "60 років ворожнечі: як почалося протистояння США та Куби",
+          "url": "https://www.bbc.com/ukrainian/articles/c6z77vx5xwg9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Ukrainian",
+          "titular": "Трамп: Рубіо розпочав переговори з владою Куби після удару США",
+          "url": "https://www.dw.com/uk/трамп-рубіо-розпочав-переговори-з-владою-куби-після-удару-сша/a-80318887?maca=ukr-rss-ukr-all-1496-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "1ba4b119-e768-5c0c-88e9-3448f18c795d",
+      "slug": "2026-12-31-trump-slaps-15-tariff-on-copper-imports",
+      "date": "2026-12-31",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Trump slaps 15% tariff on copper imports",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de SCMP Asia, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T10:31:51Z"
+        },
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T10:13:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "SCMP Asia",
+          "titular": "Trump slaps 15% tariff on copper imports",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+        },
+        {
+          "medio": "The Japan Times",
+          "titular": "Trump hits refined copper imports with 15% import tariff",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/"
+        }
+      ]
+    },
+    {
+      "event_id": "0ac076ab-8984-5be6-b6ec-93abb15028b9",
+      "slug": "2026-12-31-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+      "date": "2026-12-31",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, The Japan Times, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El control de tecnología o infraestructura crítica puede afectar la autonomía estratégica y las dependencias entre países; el alcance dependerá de las medidas que se adopten. La actuación de una empresa o figura empresarial con alcance internacional puede afectar el acceso a capital, mercados o tecnologías estratégicas; conviene distinguir sus intereses comerciales de las decisiones estatales y observar la respuesta regulatoria. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T07:20:23Z"
+        },
+        {
+          "publisher_name": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+          "country": "JP",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T06:37:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T09:45:03Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC World",
+          "titular": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "The Japan Times",
+          "titular": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "09205d84-d7ee-5343-9f80-98e8a6465119",
+      "slug": "2026-12-31-trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-s",
+      "date": "2026-12-31",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Español, Infobae América, Clarín Mundo, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Español",
+          "url": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:41:00Z"
+        },
+        {
+          "publisher_name": "Infobae América",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:59:26Z"
+        },
+        {
+          "publisher_name": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/trump-abre-2027-arancel-15-cobre-desata-salto-mercados-reaviva-temor-suministro-global_0_mGoeYrnCA4.html",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:31:11Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:59:26Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Español",
+          "titular": "Trump anuncia arancel del 15 % a las importaciones de cobre",
+          "url": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-xml-mrss"
+        },
+        {
+          "medio": "Infobae América",
+          "titular": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/"
+        },
+        {
+          "medio": "Clarín Mundo",
+          "titular": "Trump abre 2027 con un arancel del 15% al cobre, desata un salto en los mercados y reaviva el temor por el suministro global",
+          "url": "https://www.clarin.com/mundo/trump-abre-2027-arancel-15-cobre-desata-salto-mercados-reaviva-temor-suministro-global_0_mGoeYrnCA4.html"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/"
+        }
+      ]
+    },
+    {
+      "event_id": "3e632f99-6651-5d07-8b5d-87ae521c610f",
+      "slug": "2026-12-31-trump-cin-otomobillerinin-abdye-ithalatini-yasakladi",
+      "date": "2026-12-31",
+      "original_language": "tr",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/c670058zzqnko?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T07:18:04Z"
+        },
+        {
+          "publisher_name": "DW Türkçe",
+          "url": "https://www.dw.com/tr/trump-çin-otomobillerinin-abd-ye-ithalatını-yasakladı/a-80325255?maca=tur-rss-tur-all-1495-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:56:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Türkçe",
+          "titular": "Trump, Çin otomobillerinin ABD pazarına girişini yasaklayan yasayı imzaladı",
+          "url": "https://www.bbc.com/turkce/articles/c670058zzqnko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Türkçe",
+          "titular": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+          "url": "https://www.dw.com/tr/trump-çin-otomobillerinin-abd-ye-ithalatını-yasakladı/a-80325255?maca=tur-rss-tur-all-1495-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "3fab5d44-0ab4-5db9-a040-9843904d712c",
+      "slug": "2026-12-31-trump-aseguro-que-eeuu-mantiene-buenas-conversaciones-con-cuba-pero-advi",
+      "date": "2026-12-31",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Trump aseguró que EE.UU. mantiene “buenas conversaciones” con Cuba, pero advirtió: “Nuestra paciencia no es ilimitada”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de La Nación Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/el-mundo/trump-aseguro-que-eeuu-mantiene-buenas-conversaciones-con-cuba-pero-advirtio-nuestra-paciencia-no-es-nid30122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T06:38:57Z"
+        },
+        {
+          "publisher_name": "Semana Mundo",
+          "url": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/marco-rubio-envio-mensaje-directo-a-cuba-no-mientras-trump-sea-presidente/202623/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T22:40:23Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Trump aseguró que EE.UU. mantiene “buenas conversaciones” con Cuba, pero advirtió: “Nuestra paciencia no es ilimitada”",
+          "url": "https://www.lanacion.com.ar/el-mundo/trump-aseguro-que-eeuu-mantiene-buenas-conversaciones-con-cuba-pero-advirtio-nuestra-paciencia-no-es-nid30122026/"
+        },
+        {
+          "medio": "Semana Mundo",
+          "titular": "Marco Rubio envió mensaje directo a Cuba: “No mientras Trump sea presidente”",
+          "url": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/marco-rubio-envio-mensaje-directo-a-cuba-no-mientras-trump-sea-presidente/202623/"
+        }
+      ]
+    },
+    {
+      "event_id": "fd9e2efe-bb4e-5776-ad40-6af99d1681a9",
+      "slug": "2026-12-31-s-400lerin-turkiyeden-cikisi-sonrasi-takvim-nasil-isleyecek-f-35-program",
+      "date": "2026-12-31",
+      "original_language": "tr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cj755dqn1kvlo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T08:39:12Z"
+        },
+        {
+          "publisher_name": "Euronews Türkçe",
+          "url": "https://tr.euronews.com/2026/12/31/msbden-s-400-aciklamasi-hani-ulkeye-devredildigi-aciklanmayacak-abdden-somut-adim-bekliyor",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T10:43:30Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Türkçe",
+          "titular": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?",
+          "url": "https://www.bbc.com/turkce/articles/cj755dqn1kvlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "BBC Türkçe",
+          "titular": "MSB: S-400 sistemlerinin hangi ülkeye devredildiği güvenlik nedeniyle açıklanmayacak",
+          "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "Euronews Türkçe",
+          "titular": "MSB'den S-400 açıklaması: Hangi ülkeye devredildiği açıklanmayacak, ABD'den somut adım bekliyoruz",
+          "url": "https://tr.euronews.com/2026/12/31/msbden-s-400-aciklamasi-hani-ulkeye-devredildigi-aciklanmayacak-abdden-somut-adim-bekliyor"
+        }
+      ]
+    },
+    {
+      "event_id": "37057dfb-af1f-5b15-a1f8-59bf65f369d3",
+      "slug": "2026-12-31-ru-smi-ssha-mogut-snova-atakovat-iran-dlya-vozobnovleniya-peregovorov",
+      "date": "2026-12-31",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "СМИ: США могут снова атаковать Иран для возобновления переговоров",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/31/tramp-obsuzhdaet-vozobnovlenie-masshtabnyh-udarov-po-iranu-on-vernulsya-k-etoy-idee-iz-za-iranskih-atak-na-suda-v-ormuzskom-prolive",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T07:58:31Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/сми-сша-могут-снова-атаковать-иран-для-возобновления-переговоров/a-80323567?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T04:30:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Трамп обсуждает возобновление масштабных ударов по Ирану. Он вернулся к этой идее из-за иранских атак на суда в Ормузском проливе",
+          "url": "https://meduza.io/news/2026/12/31/tramp-obsuzhdaet-vozobnovlenie-masshtabnyh-udarov-po-iranu-on-vernulsya-k-etoy-idee-iz-za-iranskih-atak-na-suda-v-ormuzskom-prolive"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "СМИ: США могут снова атаковать Иран для возобновления переговоров",
+          "url": "https://www.dw.com/ru/сми-сша-могут-снова-атаковать-иран-для-возобновления-переговоров/a-80323567?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "e466800f-5242-5467-8963-b7b6bf1a43a7",
+      "slug": "2026-12-31-ru-novogodniy-podarok-rossiyskaya-aktivistka-yuliya-emelyanova-arestova",
+      "date": "2026-12-31",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "«Новогодний подарок». Российская активистка Юлия Емельянова, арестованная в Казахстане, смогла уехать во Францию",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, BBC Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/30/aktivistka-yuliya-emelyanova-nahodivshayasya-pod-arestom-v-kazahstane-smogla-pokinut-stranu-i-uletet-vo-frantsiyu-ee-vydachi-dobivalas-rossiya",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T20:12:01Z"
+        },
+        {
+          "publisher_name": "BBC Russian",
+          "url": "https://www.bbc.com/russian/articles/cmp33y3ej8gdo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T19:00:25Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Активистка Юлия Емельянова, находившаяся под арестом в Казахстане, смогла покинуть страну и улететь во Францию. Ее выдачи добивалась Россия",
+          "url": "https://meduza.io/news/2026/12/30/aktivistka-yuliya-emelyanova-nahodivshayasya-pod-arestom-v-kazahstane-smogla-pokinut-stranu-i-uletet-vo-frantsiyu-ee-vydachi-dobivalas-rossiya"
+        },
+        {
+          "medio": "BBC Russian",
+          "titular": "«Новогодний подарок». Российская активистка Юлия Емельянова, арестованная в Казахстане, смогла уехать во Францию",
+          "url": "https://www.bbc.com/russian/articles/cmp33y3ej8gdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "event_id": "4a766ca9-27fa-5393-8f09-8a77d0956b09",
+      "slug": "2026-12-31-ru-kreml-novyy-raund-peregovorov-v-abu-dabi-mozhet-proyti-uzhe-v-yanvar",
+      "date": "2026-12-31",
+      "original_language": "ru",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Кремль: Новый раунд переговоров в Абу-Даби может пройти уже в январе",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Meduza Russian",
+          "url": "https://meduza.io/news/2026/12/30/putin-pozvonil-trampu-kreml-anonsiroval-novyy-raund-mirnyh-peregovorov-v-yanvare",
+          "country": "LV",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T15:22:08Z"
+        },
+        {
+          "publisher_name": "DW Russian",
+          "url": "https://www.dw.com/ru/кремль-новый-раунд-переговоров-в-абу-даби-может-пройти-уже-в-январе/a-80323531?maca=rus-rss-ru-all-1126-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T02:57:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Meduza Russian",
+          "titular": "Путин позвонил Трампу. Hовый раунд мирных переговоров запланирован на январь",
+          "url": "https://meduza.io/news/2026/12/30/putin-pozvonil-trampu-kreml-anonsiroval-novyy-raund-mirnyh-peregovorov-v-yanvare"
+        },
+        {
+          "medio": "DW Russian",
+          "titular": "Кремль: Новый раунд переговоров в Абу-Даби может пройти уже в январе",
+          "url": "https://www.dw.com/ru/кремль-новый-раунд-переговоров-в-абу-даби-может-пройти-уже-в-январе/a-80323531?maca=rus-rss-ru-all-1126-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "dd12a237-3a1d-53d8-84b4-f802f6c581f5",
+      "slug": "2026-12-31-panama-lex-presidente-ricardo-martinelli-condannato-a-dieci-anni",
+      "date": "2026-12-31",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Panama, l'ex presidente Ricardo Martinelli condannato a dieci anni",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T01:28:49Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2026/12/31/panama-lex-presidente-ricardo-martinelli-condannato-a-dieci-anni",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T16:45:45Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Panama, l'ex presidente Ricardo Martinelli condannato a dieci anni",
+          "url": "https://it.euronews.com/2026/12/31/panama-lex-presidente-ricardo-martinelli-condannato-a-dieci-anni"
+        }
+      ]
+    },
+    {
+      "event_id": "f4c1f8c0-e45a-5d96-87f1-df58901a935b",
+      "slug": "2026-12-31-o-bombardeio-americano-a-havana-e-a-crise-humanitaria-em-cuba-o-assunto",
+      "date": "2026-12-31",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "O bombardeio americano a Havana e a crise humanitária em Cuba - O Assunto #1874",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/por-que-a-economia-de-cuba-está-em-colapso/a-80316086?maca=bra-rss-br-all-1030-xml-mrss",
+          "country": "DE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T15:42:00Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/29/o-bombardeio-americano-a-havana-e-a-crise-humanitaria-em-cuba-o-assunto-1874.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-29T03:30:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Brasil",
+          "titular": "Por que a economia de Cuba está em colapso",
+          "url": "https://www.dw.com/pt-br/por-que-a-economia-de-cuba-está-em-colapso/a-80316086?maca=bra-rss-br-all-1030-xml-mrss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "O bombardeio americano a Havana e a crise humanitária em Cuba - O Assunto #1874",
+          "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/29/o-bombardeio-americano-a-havana-e-a-crise-humanitaria-em-cuba-o-assunto-1874.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "52cf95dd-88e9-5bf6-a34a-97086dac7ff2",
+      "slug": "2026-12-31-ko-yeongsang-kuba-jeguk-ape-mureup-kkulji-anajintoeyangnan-teureompeu-t",
+      "date": "2026-12-31",
+      "original_language": "ko",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "[영상] 쿠바 \"제국 앞에 무릎 꿇지 않아\"…'진퇴양난' 트럼프 또 탄핵론",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Korean",
+          "url": "https://www.bbc.com/korean/articles/c54ggrrr2wyzo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T03:00:19Z"
+        },
+        {
+          "publisher_name": "Yonhap World KO",
+          "url": "https://www.yna.co.kr/view/AKR20261231082100704",
+          "country": "KR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T03:56:07Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Korean",
+          "titular": "쿠바 대통령, '제국 앞에 무릎 꿇지 않을 것'",
+          "url": "https://www.bbc.com/korean/articles/c54ggrrr2wyzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "Yonhap World KO",
+          "titular": "[영상] 쿠바 \"제국 앞에 무릎 꿇지 않아\"…'진퇴양난' 트럼프 또 탄핵론",
+          "url": "https://www.yna.co.kr/view/AKR20261231082100704"
+        }
+      ]
+    },
+    {
+      "event_id": "b930df38-99fe-5b85-a9bf-329b149b5f02",
+      "slug": "2026-12-31-iran-says-it-is-locked-and-loaded-after-reports-trump-is-planning-large",
+      "date": "2026-12-31",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, The Guardian World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T12:33:17Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:43:09Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T13:32:48Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC World",
+          "titular": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+          "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "9360154c-c1e4-5b05-b899-62d309665d57",
+      "slug": "2026-12-31-il-bambino-sacro-della-mongolia-al-centro-di-una-nuova-sfida-tra-il-dala",
+      "date": "2026-12-31",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T06:16:29Z"
+        },
+        {
+          "publisher_name": "La Repubblica Esteri",
+          "url": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T08:26:24Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Mongolia, un bambino di 11 anni è il nuovo massimo leader buddhista",
+          "url": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "In Mongolia un ragazzo di 11 anni è il nuovo leader spirituale buddista, Pechino contraria",
+          "url": "https://it.euronews.com/2026/12/29/in-mongolia-un-ragazzo-di-11-anni-e-il-nuovo-leader-spirituale-buddista-pechino-contraria"
+        },
+        {
+          "medio": "La Repubblica Esteri",
+          "titular": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+          "url": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss"
+        }
+      ]
+    },
+    {
+      "event_id": "1a8be692-2e40-5c80-b716-01733dabc1d1",
+      "slug": "2026-12-31-hungarian-police-arrest-man-after-nine-year-old-roma-girl-shot-and-kille",
+      "date": "2026-12-31",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, SCMP Asia, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T13:41:41Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T12:34:45Z"
+        },
+        {
+          "publisher_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+          "country": "QA",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:28:13Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Guardian World",
+          "titular": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Man shoots dead girl, 9, in Hungary, shocking nation",
+          "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titular": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+          "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss"
+        }
+      ]
+    }
+  ]
+}

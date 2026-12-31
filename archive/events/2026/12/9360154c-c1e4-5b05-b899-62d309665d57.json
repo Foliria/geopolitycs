@@ -1,0 +1,163 @@
+{
+  "event_id": "9360154c-c1e4-5b05-b899-62d309665d57",
+  "slug": "2026-12-31-il-bambino-sacro-della-mongolia-al-centro-di-una-nuova-sfida-tra-il-dala",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+  "original_summary": "Riconosciuto come decima reincarnazione del Bogd, terza carica nel buddismo tibetano, è stato intronizzato ieri a Ulan Bator. Nato negli Stati Uniti ma da genitori mongoli, la sua identità resta segreta e compare sempre insieme al fratello gemello. La nomina riaccende lo scontro...",
+  "event_date": "2026-12-31",
+  "captured_at": "2026-12-29T10:57:08Z",
+  "published_at": "2026-12-29T10:57:08Z",
+  "updated_at": "2026-12-29T10:57:08Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Poder y orden internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Poder y orden internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Euronews Italiano / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_8e8c023d915b",
+      "url": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Mongolia, un bambino di 11 anni è il nuovo massimo leader buddhista",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T06:16:29Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3d925129407b",
+      "url": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T08:26:24Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_8e8c023d915b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3d925129407b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Mongolia",
+    "OTAN"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Euronews Italiano, La Repubblica Esteri se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Mongolia, un bambino di 11 anni è il nuovo massimo leader buddhista",
+      "url": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "In Mongolia un ragazzo di 11 anni è il nuovo leader spirituale buddista, Pechino contraria",
+      "url": "https://it.euronews.com/2026/12/29/in-mongolia-un-ragazzo-di-11-anni-e-il-nuovo-leader-spirituale-buddista-pechino-contraria"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+      "url": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Euronews Italiano",
+      "titular": "Mongolia, un bambino di 11 anni è il nuovo massimo leader buddhista",
+      "url": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "La Repubblica Esteri",
+      "titular": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+      "url": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
