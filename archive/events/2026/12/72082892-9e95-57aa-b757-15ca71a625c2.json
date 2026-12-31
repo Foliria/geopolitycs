@@ -3,9 +3,9 @@
   "slug": "2026-12-30-cuatro-cazas-bombas-pequenas-y-mal-tiempo-asi-fue-el-meticuloso-ataque-d",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el “meticuloso” ataque de EE.UU. a Cuba",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cuatro cazas, nocturnidad y bombas pequeñas: reconstruyen el perfil operativo del ataque de Estados Unidos a Cuba",
+  "event_summary": "La Vanguardia Internacional y El Comercio Mundo detallan entre el 28 y el 29 de diciembre que la incursión aérea estadounidense contra Cuba empleó cuatro aviones de combate, munición ligera y cobertura nocturna pese al mal tiempo.",
+  "informative_summary": "La Vanguardia Internacional y El Comercio Mundo detallan entre el 28 y el 29 de diciembre que la incursión aérea estadounidense contra Cuba empleó cuatro aviones de combate, munición ligera y cobertura nocturna pese al mal tiempo.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el “meticuloso” ataque de EE.UU. a Cuba",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-28T18:17:28Z",
   "published_at": "2026-12-28T18:17:28Z",
-  "updated_at": "2026-12-28T18:17:28Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_72082892-9e9",
+      "event_id": "72082892-9e95-57aa-b757-15ca71a625c2",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El ataque aéreo de Estados Unidos contra Cuba fue ejecutado en horario nocturno y bajo condiciones de mal tiempo por cuatro cazas equipados con «bombas pequeñas», según la reconstrucción publicada entre el 28 y el 29 de diciembre por La Vanguardia Internacional y El Comercio Mundo. Ambos reportes describen la operación como un golpe focalizado y planificado con precisión táctica.",
+    "La Vanguardia Internacional, desde España, destaca la combinación de cuatro aeronaves de combate, la nocturnidad y el empleo de bombas de menor calibre. El Comercio Mundo, desde Perú, añade la mención a las condiciones meteorológicas adversas y recoge la caracterización del operativo como un ataque «meticuloso»; pese a tratarse de dos cabeceras de distintos países, la coincidencia en los mismos detalles tácticos sugiere un origen informativo común que no está verificado de forma independiente.",
+    "El empleo de una fuerza aérea reducida con munición de menor potencia sugiere que Washington buscó enviar una señal coercitiva calibrada y acotar daños colaterales que pudieran acelerar una escalada incontrolable. La incógnita operativa reside en la evaluación real del daño causado a las instalaciones cubanas y en si el Pentágono considera suficiente ese nivel de fuerza para sus objetivos políticos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

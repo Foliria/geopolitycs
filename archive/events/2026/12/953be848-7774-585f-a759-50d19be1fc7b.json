@@ -3,9 +3,9 @@
   "slug": "2026-12-30-antonio-barrios-vicepresidente-de-paraguay-eeuu-se-sintio-amenazado-por",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Antonio Barrios, vicepresidente de Paraguay: “EE.UU se sintió amenazado por la fuerza que estaba creciendo en Cuba”",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Voces regionales en el Escudo de las Américas respaldan la presión sobre Cuba mientras trascienden opciones previas de la CIA",
+  "event_summary": "Infobae América recoge declaraciones del vicepresidente paraguayo Antonio Barrios y de Rodrigo Paz en apoyo a la postura estadounidense sobre Cuba, en paralelo a un reporte de Semana sobre las opciones que la CIA presentó a Trump.",
+  "informative_summary": "Infobae América recoge declaraciones del vicepresidente paraguayo Antonio Barrios y de Rodrigo Paz en apoyo a la postura estadounidense sobre Cuba, en paralelo a un reporte de Semana sobre las opciones que la CIA presentó a Trump.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Antonio Barrios, vicepresidente de Paraguay: “EE.UU se sintió amenazado por la fuerza que estaba creciendo en Cuba”",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T11:35:08Z",
   "published_at": "2026-12-29T11:35:08Z",
-  "updated_at": "2026-12-29T11:35:08Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -115,13 +115,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_953be848-777",
+      "event_id": "953be848-7774-585f-a759-50d19be1fc7b",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Infobae América, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Dirigentes latinoamericanos presentes en la órbita del Escudo de las Américas expresaron el 30 de diciembre su comprensión o respaldo hacia la ofensiva de Estados Unidos sobre Cuba, según informa Infobae América, mientras Semana Mundo difundió el 29 de diciembre reportes sobre las opciones previas que la CIA habría presentado a Donald Trump antes del ataque. Las declaraciones y revelaciones exponen tanto el alineamiento de ciertos Gobiernos sudamericanos como la preparación de inteligencia detrás de la operación.",
+    "Infobae América, desde Argentina, cita al vicepresidente de Paraguay, Antonio Barrios, quien afirmó que Estados Unidos «se sintió amenazado por la fuerza que estaba creciendo en Cuba», y recoge además la postura de Rodrigo Paz en la cumbre respaldando todo lo que «avance hacia la libertad en Cuba». Semana Mundo, desde Colombia, aporta un ángulo distinto centrado en el papel previo de la CIA y las alternativas elevadas a la Casa Blanca; debido a que ambas cabeceras cubren aspectos diferentes de la crisis cubana, sus despachos se complementan sin corroborarse mutuamente sobre un mismo hecho puntual.",
+    "El respaldo explícito de autoridades y referentes políticos sudamericanos muestra que la acción de Washington encuentra eco en un sector del arco político latinoamericano, acentuando la polarización regional frente a la crisis cubana. Queda por observar si ese apoyo discursivo cristalizará en medidas diplomáticas o económicas concertadas y qué repercusión tendrán las revelaciones sobre la fase previa de inteligencia en el debate internacional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

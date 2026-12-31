@@ -3,9 +3,9 @@
   "slug": "2026-12-30-selenskyj-warnt-vor-neuen-russischen-angriffen",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Selenskyj warnt vor neuen russischen Angriffen",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Zelenski advierte de nuevos ataques rusos mientras una ofensiva previa a la tregua deja mineros temporalmente atrapados en Ucrania",
+  "event_summary": "DW Deutsch y Tagesschau Ausland informan sobre nuevas ofensivas rusas en Ucrania antes de la pausa prevista, que dejaron temporalmente atrapados a trabajadores mineros, y recogen las alertas de Volodímir Zelenski.",
+  "informative_summary": "DW Deutsch y Tagesschau Ausland informan sobre nuevas ofensivas rusas en Ucrania antes de la pausa prevista, que dejaron temporalmente atrapados a trabajadores mineros, y recogen las alertas de Volodímir Zelenski.",
   "original_language": "de",
   "route_to_global": true,
   "original_headline": "Selenskyj warnt vor neuen russischen Angriffen",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-26T19:15:12Z",
   "published_at": "2026-12-26T19:15:12Z",
-  "updated_at": "2026-12-26T19:15:12Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_ecd8bef7-f27",
+      "event_id": "ecd8bef7-f273-51e7-b046-56d034446f5c",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente ucraniano, Volodímir Zelenski, advirtió el 30 de diciembre sobre el riesgo de nuevos ataques rusos mientras Moscú ejecutaba ofensivas previas a la entrada en vigor de la pausa de fuego, según informan DW Deutsch y Tagesschau Ausland. A consecuencia de esos ataques, varios mineros quedaron temporalmente atrapados en territorio ucraniano.",
+    "DW Deutsch se centra en el episodio de los trabajadores mineros que permanecieron bloqueados tras los bombardeos rusos, mientras que Tagesschau Ausland subraya la proximidad de las agresiones respecto a la tregua anunciada y recoge las advertencias directas de Zelenski. Los dos medios alemanes coinciden en el cuadro general de la jornada, aunque al compartir país de origen la independencia de sus fuentes primarias requiere verificación editorial adicional.",
+    "La afectación a instalaciones extractivas y la persistencia de bombardeos en vísperas de una tregua ilustran la vulnerabilidad de la retaguardia económica ucraniana y la dificultad de sostener compromisos de desescalada sobre el terreno. Habrá que observar si las defensas aéreas ucranianas logran mitigar nuevas oleadas y si la pausa de fuego llega a materializarse de forma verificable."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

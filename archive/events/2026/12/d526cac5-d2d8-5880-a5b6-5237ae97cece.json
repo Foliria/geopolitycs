@@ -3,9 +3,9 @@
   "slug": "2026-12-30-ru-tramp-utverzhdaet-chto-rubio-vedet-peregovory-s-kuboy-kubinskie-vlas",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Трамп утверждает, что Рубио ведет переговоры с Кубой. Кубинские власти это отрицают. Что известно?",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump afirma que Marco Rubio negocia con las autoridades de Cuba, pero La Habana lo desmiente",
+  "event_summary": "Donald Trump prometió «liberar a Cuba» y sostuvo que Marco Rubio dialoga con el Gobierno de la isla en nombre de Washington tras el ataque militar, una versión negada por las autoridades cubanas.",
+  "informative_summary": "Donald Trump prometió «liberar a Cuba» y sostuvo que Marco Rubio dialoga con el Gobierno de la isla en nombre de Washington tras el ataque militar, una versión negada por las autoridades cubanas.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Трамп утверждает, что Рубио ведет переговоры с Кубой. Кубинские власти это отрицают. Что известно?",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T03:50:00Z",
   "published_at": "2026-12-30T03:50:00Z",
-  "updated_at": "2026-12-30T03:50:00Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -138,13 +138,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_d526cac5-d2d",
+      "event_id": "d526cac5-d2d8-5880-a5b6-5237ae97cece",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente estadounidense, Donald Trump, afirmó el 30 de diciembre que el secretario de Estado, Marco Rubio, mantiene negociaciones con las autoridades de Cuba en nombre de Washington tras el ataque militar contra la isla, pero el Gobierno cubano negó la existencia de esas conversaciones, según informan Meduza Russian, BBC Russian y DW Russian. En las mismas declaraciones, Trump prometió «liberar a Cuba».",
+    "Meduza Russian, desde Letonia, recoge tanto la promesa de Trump como la precisión de que Rubio actuaría en representación de la Casa Blanca y el desmentido inmediato de La Habana. BBC Russian, desde el Reino Unido, subraya la contradicción abierta entre ambos Gobiernos sobre el alcance real de los contactos, mientras que DW Russian, desde Alemania, vincula directamente el supuesto inicio de negociaciones con el escenario posterior al bombardeo estadounidense; los tres medios europeos coinciden en el choque de versiones, aunque sin verificación independiente de los canales diplomáticos privados.",
+    "La disputa pública sobre si existen o no conversaciones reservadas refleja la asimetría comunicacional y la presión política que rodea la crisis entre Washington y La Habana tras la ruptura diplomática. Queda por comprobar si operan canales discretos a través de terceros Estados o si el desmentido cubano cierra la puerta a una desescalada negociada a corto plazo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-30-outgunned-and-alone-cuba-has-little-ability-to-retaliate-after-us-strike",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Medios estadounidenses evalúan la escasa capacidad de represalia militar de Cuba y el factor Florida tras el ataque de EE. UU.",
+  "event_summary": "The New York Times y NPR analizan la asimetría militar y el aislamiento de La Habana tras los bombardeos estadounidenses, así como el peso de la política de Florida y de Marco Rubio en la crisis bilateral.",
+  "informative_summary": "The New York Times y NPR analizan la asimetría militar y el aislamiento de La Habana tras los bombardeos estadounidenses, así como el peso de la política de Florida y de Marco Rubio en la crisis bilateral.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-28T19:21:51Z",
   "published_at": "2026-12-28T19:21:51Z",
-  "updated_at": "2026-12-28T19:21:51Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -142,13 +142,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_04032b2a-b70",
+      "event_id": "04032b2a-b705-5c74-b9f5-0ec122f368ea",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de New York Times World, New York Times Americas, NPR World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Tras los ataques militares de Estados Unidos contra Cuba, análisis publicados entre el 28 y el 30 de diciembre por The New York Times y NPR subrayan la marcada asimetría militar y el aislamiento diplomático que dejan a La Habana con un margen muy reducido para ejecutar represalias directas. Las piezas enmarcan el episodio en la trayectoria histórica de tensiones entre ambos países y en los cálculos internos de la política estadounidense.",
+    "The New York Times —a través de sus secciones World y Americas— destaca la inferioridad armamentística cubana tras los bombardeos y dedica una nota específica al peso personal que tiene la cuestión cubana para Marco Rubio y para el electorado republicano en Florida. NPR World complementa esa lectura situando la crisis actual en cinco momentos históricos que definieron la relación bilateral; al tratarse de dos cabeceras radicadas en Estados Unidos, su coincidencia refleja principalmente la perspectiva del debate público norteamericano y requiere contraste con fuentes de otras regiones.",
+    "La combinación de desventaja militar cubana e incentivos electorales internos en Estados Unidos condiciona los márgenes de disuasión y negociación en el Caribe. Queda por observar qué instrumentos no militares —diplomáticos, regionales o de movilización interna— puede desplegar La Habana y hasta dónde condicionará la política de Florida las próximas decisiones de la Casa Blanca."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

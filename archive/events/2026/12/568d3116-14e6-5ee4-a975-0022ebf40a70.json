@@ -3,9 +3,9 @@
   "slug": "2026-12-30-pakistan-central-bank-says-financial-firms-may-suspend-online-services-o",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Pakistan central bank says financial firms may suspend online services over cyber risks",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El banco central de Pakistán advierte que las entidades financieras podrían suspender servicios en línea por riesgos cibernéticos",
+  "event_summary": "El regulador monetario paquistaní comunicó el 30 de diciembre que bancos y firmas financieras están autorizados a interrumpir temporalmente sus plataformas digitales ante amenazas de ciberseguridad.",
+  "informative_summary": "El regulador monetario paquistaní comunicó el 30 de diciembre que bancos y firmas financieras están autorizados a interrumpir temporalmente sus plataformas digitales ante amenazas de ciberseguridad.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Pakistan central bank says financial firms may suspend online services over cyber risks",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T11:13:45Z",
   "published_at": "2026-12-30T11:13:45Z",
-  "updated_at": "2026-12-30T11:13:45Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_568d3116-14e",
+      "event_id": "568d3116-14e6-5ee4-a975-0022ebf40a70",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El banco central de Pakistán anunció el 30 de diciembre que las entidades financieras del país podrían suspender sus servicios en línea debido a riesgos cibernéticos, según informan South China Morning Post (SCMP Asia) y The Hindu International. La advertencia apunta a la vulnerabilidad operativa de las infraestructuras digitales bancarias frente a posibles incidentes de seguridad.",
+    "SCMP Asia, desde Hong Kong, y The Hindu International, desde India, reproducen el mismo aviso regulatorio con redacciones casi idénticas y pocas horas de diferencia, señalando el carácter preventivo de una eventual desconexión de servicios digitales. Aunque ambos medios operan desde jurisdicciones distintas de Asia-Pacífico, la similitud en sus titulares sugiere que podrían apoyarse en un mismo comunicado oficial o despacho de agencia cuya independencia aún debe confirmarse.",
+    "La posibilidad de interrupciones en la banca en línea subraya el peso creciente de la ciberseguridad como riesgo sistémico para la estabilidad financiera y la seguridad nacional en el sur de Asia. Permanecen abiertas preguntas clave sobre el origen de la amenaza detectada, la capacidad de resiliencia del sector bancario paquistaní y el impacto potencial en pagos transfronterizos y remesas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-30-kubaya-yonelik-abd-saldirisi-kuzey-korenin-nukleer-silahlanma-soylemini",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Küba'ya yönelik ABD saldırısı Kuzey Kore'nin nükleer silahlanma söylemini güçlendirdi",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El ataque de EE. UU. a Cuba refuerza el discurso nuclear de Corea del Norte mientras la ONU y Alemania cuestionan su legalidad",
+  "event_summary": "Euronews Türkçe y DW Türkçe recogen el 29 y 30 de diciembre el impacto global del bombardeo a Cuba: Pyongyang endurece su narrativa nuclear mientras Guterres y Berlín señalan una vulneración del derecho internacional.",
+  "informative_summary": "Euronews Türkçe y DW Türkçe recogen el 29 y 30 de diciembre el impacto global del bombardeo a Cuba: Pyongyang endurece su narrativa nuclear mientras Guterres y Berlín señalan una vulneración del derecho internacional.",
   "original_language": "tr",
   "route_to_global": true,
   "original_headline": "Küba'ya yönelik ABD saldırısı Kuzey Kore'nin nükleer silahlanma söylemini güçlendirdi",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T16:48:39Z",
   "published_at": "2026-12-29T16:48:39Z",
-  "updated_at": "2026-12-29T16:48:39Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_01a00bdf-fb5",
+      "event_id": "01a00bdf-fb54-5886-9325-004196573379",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El ataque militar estadounidense contra Cuba desencadenó repercusiones estratégicas y jurídicas más allá del continente americano, al reforzar el discurso de Corea del Norte a favor del armamento nuclear y suscitar críticas de Naciones Unidas y Alemania sobre su legalidad internacional, según informan DW Türkçe y Euronews Türkçe entre el 29 y el 30 de diciembre.",
+    "Euronews Türkçe, desde Francia, destaca que la ofensiva en el Caribe dio nuevos argumentos a la retórica nuclear de Pyongyang y recoge la declaración del secretario general de la ONU, António Guterres, señalando que el ataque violó el derecho internacional. DW Türkçe, desde Alemania, subraya la postura oficial de Berlín —que considera la acción contraria al derecho— junto con los interrogantes sobre el futuro de la economía cubana; aunque ambas cabeceras coinciden en el alcance internacional de la crisis, sus reportes agrupan reacciones diversas cuya conexión estratégica merece seguimiento independiente.",
+    "La reacción norcoreana ilustra cómo una intervención militar contra un Estado no nuclear puede ser utilizada por potencias revisionistas para justificar la disuasión atómica como garantía de supervivencia de régimen. Al mismo tiempo, las objeciones de la ONU y de aliados europeos como Alemania abren un frente normativo sobre los límites del uso unilateral de la fuerza en el orden internacional."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

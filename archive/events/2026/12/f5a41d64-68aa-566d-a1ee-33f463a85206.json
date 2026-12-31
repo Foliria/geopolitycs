@@ -3,9 +3,9 @@
   "slug": "2026-12-30-zh-aa2a838689",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "德国政界和媒体看美国袭击古巴",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Gobierno y la prensa de Alemania cuestionan la legalidad del ataque militar de Estados Unidos contra Cuba",
+  "event_summary": "Tras el anuncio de La Habana de romper relaciones diplomáticas con Washington, el Ejecutivo alemán y los medios germanos plantean dudas sobre la base jurídica de la operación estadounidense.",
+  "informative_summary": "Tras el anuncio de La Habana de romper relaciones diplomáticas con Washington, el Ejecutivo alemán y los medios germanos plantean dudas sobre la base jurídica de la operación estadounidense.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "德国政界和媒体看美国袭击古巴",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-28T15:28:00Z",
   "published_at": "2026-12-28T15:28:00Z",
-  "updated_at": "2026-12-28T15:28:00Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_f5a41d64-68a",
+      "event_id": "f5a41d64-68aa-566d-a1ee-33f463a85206",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Tras el anuncio de Cuba de romper relaciones diplomáticas con Estados Unidos, el Gobierno de Alemania puso en duda la legalidad internacional del ataque militar estadounidense contra la isla, según informan DW Chinese y RFI Chinese en sus reportes del 28 y 29 de diciembre. La reacción de Berlín abre un debate político y mediático en Europa sobre el alcance del uso de la fuerza ordenado por Washington.",
+    "DW Chinese, con sede en Alemania, destaca la posición oficial del Gobierno germano al vincular directamente la ruptura diplomática anunciada por La Habana con las objeciones jurídicas de Berlín sobre la ofensiva. RFI Chinese, desde Francia, amplía el foco hacia la discusión en el arco político y en la prensa alemana respecto a la operación contra Cuba; la coincidencia de ambas cabeceras europeas confirma la repercusión política del episodio, aunque la independencia editorial entre sus fuentes primarias permanece sin verificar.",
+    "Las reservas expresadas desde Berlín ponen de relieve las fricciones jurídicas y diplomáticas dentro del bloque transatlántico ante acciones unilaterales de Washington fuera de un mandato multilateral. Queda abierto si la postura alemana se traducirá en una declaración coordinada de la Unión Europea o si el desacuerdo se limitará a posicionamientos nacionales mientras evoluciona la crisis en el Caribe."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

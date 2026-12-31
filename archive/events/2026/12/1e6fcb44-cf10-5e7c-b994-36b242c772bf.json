@@ -3,9 +3,9 @@
   "slug": "2026-12-30-vladimir-putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-miguel",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Vladimir Putin expresa apoyo solidario a Cuba en conversación con Miguel Díaz-Canel",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Vladímir Putin expresa su respaldo solidario a Cuba en una llamada con Miguel Díaz-Canel tras el ataque de EE. UU.",
+  "event_summary": "Los presidentes de Rusia y Cuba conversaron por teléfono el 29 de diciembre y coincidieron en calificar el bombardeo estadounidense como ilegal e injustificado, según reportes de 20minutos y El Comercio.",
+  "informative_summary": "Los presidentes de Rusia y Cuba conversaron por teléfono el 29 de diciembre y coincidieron en calificar el bombardeo estadounidense como ilegal e injustificado, según reportes de 20minutos y El Comercio.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Vladimir Putin expresa apoyo solidario a Cuba en conversación con Miguel Díaz-Canel",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T15:49:56Z",
   "published_at": "2026-12-29T15:49:56Z",
-  "updated_at": "2026-12-29T15:49:56Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_1e6fcb44-cf1",
+      "event_id": "1e6fcb44-cf10-5e7c-b994-36b242c772bf",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente ruso, Vladímir Putin, mantuvo el 29 de diciembre una conversación telefónica con su homólogo cubano, Miguel Díaz-Canel, en la que transmitió su respaldo solidario a la isla tras el ataque militar de Estados Unidos, según informan 20minutos Internacional y El Comercio Mundo. Ambos mandatarios coincidieron en calificar la operación estadounidense como una agresión ilegal e injustificada.",
+    "Desde España, 20minutos Internacional subraya la condena conjunta expresada por Moscú y La Habana y el mensaje de firme solidaridad dirigido por Putin al pueblo cubano. Desde Perú, El Comercio Mundo recoge el mismo diálogo presidencial poniendo el acento en el gesto político de respaldo del Kremlin hacia Díaz-Canel; si bien ambos medios de distintos países coinciden en los hechos esenciales dentro de un margen de horas, su independencia respecto de un mismo comunicado oficial requiere contraste adicional.",
+    "El contacto directo entre Moscú y La Habana reactiva el eje diplomático ruso-cubano en un momento de ruptura abierta entre la isla y Washington. La principal incógnita estratégica pasa por determinar si el apoyo ruso se mantendrá en el plano retórico y diplomático en foros internacionales o si derivará en asistencia económica, energética o de seguridad más tangible para el Gobierno cubano."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

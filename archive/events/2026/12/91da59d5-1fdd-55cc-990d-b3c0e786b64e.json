@@ -3,9 +3,9 @@
   "slug": "2026-12-30-former-russian-deputy-defense-ministers-sentence-increased-to-135-years",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Aumentan a 13 años y medio la condena contra el exviceministro de Defensa ruso Timur Ivanov por un nuevo fallo de soborno",
+  "event_summary": "La justicia rusa impuso el 29 de diciembre una nueva sentencia por soborno al exviceministro de Defensa Timur Ivanov, elevando su pena total de prisión a 13,5 años, según Meduza y Kyiv Independent.",
+  "informative_summary": "La justicia rusa impuso el 29 de diciembre una nueva sentencia por soborno al exviceministro de Defensa Timur Ivanov, elevando su pena total de prisión a 13,5 años, según Meduza y Kyiv Independent.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T14:30:52Z",
   "published_at": "2026-12-29T14:30:52Z",
-  "updated_at": "2026-12-29T14:30:52Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_91da59d5-1fd",
+      "event_id": "91da59d5-1fdd-55cc-990d-b3c0e786b64e",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La condena de prisión contra el exviceministro de Defensa de Rusia Timur Ivanov fue elevada el 29 de diciembre a 13 años y medio tras un nuevo fallo condenatorio por soborno, según informan Meduza y Kyiv Independent. Ivanov formó parte de la cúpula administrativa del Ministerio de Defensa ruso antes de quedar envuelto en procesos judiciales por corrupción.",
+    "Meduza, desde Letonia, identifica por nombre a Timur Ivanov y precisa que la ampliación a 13,5 años responde a una nueva condena por soborno, citando información con origen en la agencia estatal rusa TASS. Kyiv Independent, desde Ucrania, confirma el incremento de la pena contra el ex alto cargo militar; dado el origen en fuentes judiciales y agencias rusas, la independencia plena de la información subyacente permanece limitada.",
+    "El endurecimiento de la condena contra un exviceministro clave de Defensa ilustra la continuidad de la purga anticorrupción impulsada por el Kremlin dentro del aparato militar y de contrataciones en plena guerra contra Ucrania. Queda por observar si estos procesos buscan disciplinar a las élites administrativas de defensa para mejorar la eficiencia logística bélica o reequilibrar cuotas de poder interno en Moscú."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

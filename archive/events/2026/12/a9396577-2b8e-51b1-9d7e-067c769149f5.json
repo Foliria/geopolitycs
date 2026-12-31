@@ -3,9 +3,9 @@
   "slug": "2026-12-30-ru-ataki-vsu-vo-lgove-kurskoy-oblasti-pogibli-10-chelovek-postradali-27",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Атаки ВСУ: во Льгове Курской области погибли 10 человек, пострадали 27",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Un ataque ucraniano en Lgov, región rusa de Kursk, deja entre 10 y 15 fallecidos y al menos 27 heridos",
+  "event_summary": "Fuentes en ruso reportan el 30 de diciembre un bombardeo de las fuerzas ucranianas sobre la localidad fronteriza de Lgov, en Kursk, con balances dispares de víctimas que oscilan entre 10 y 15 muertos.",
+  "informative_summary": "Fuentes en ruso reportan el 30 de diciembre un bombardeo de las fuerzas ucranianas sobre la localidad fronteriza de Lgov, en Kursk, con balances dispares de víctimas que oscilan entre 10 y 15 muertos.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Атаки ВСУ: во Льгове Курской области погибли 10 человек, пострадали 27",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T10:44:12Z",
   "published_at": "2026-12-30T10:44:12Z",
-  "updated_at": "2026-12-30T10:44:12Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -140,13 +140,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_a9396577-2b8",
+      "event_id": "a9396577-2b8e-51b1-9d7e-067c769149f5",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un ataque atribuido a las Fuerzas Armadas de Ucrania contra la localidad de Lgov, en la región fronteriza rusa de Kursk, dejó el 30 de diciembre entre diez y quince personas fallecidas y al menos 27 heridas, según informan Meduza Russian, BBC Russian y DW Russian. El bombardeo se produjo en paralelo a las negociaciones sobre nuevos intercambios de prisioneros entre ambos países.",
+    "Los tres servicios europeos presentan diferencias en el balance preliminar de víctimas mortales: DW Russian y BBC Russian informan de diez fallecidos —con DW añadiendo la cifra de 27 heridos—, mientras que Meduza Russian eleva el recuento a quince muertos en su actualización sobre el mismo golpe en Lgov. Las diferencias reflejan la evolución habitual de los balances en zonas de conflicto activo, donde la verificación independiente sobre el terreno sigue siendo limitada.",
+    "Los ataques sobre localidades de la región de Kursk evidencian que la guerra mantiene un componente transfronterizo activo en territorio ruso pese a las conversaciones sobre pausas temporales y canjes humanitarios. Habrá que seguir el efecto de este episodio sobre la seguridad de la franja fronteriza y sobre el cumplimiento de las treguas previstas para el cambio de año."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

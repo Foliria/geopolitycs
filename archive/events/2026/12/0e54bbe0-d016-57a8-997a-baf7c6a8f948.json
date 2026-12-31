@@ -3,9 +3,9 @@
   "slug": "2026-12-30-uk-putin-obstrilyuye-ukrayinu-desyatkami-raket-i-vibachayetsya-pered-fi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Путін обстрілює Україну десятками ракет і вибачається перед фінами за \"заблукалу\" ракету",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia ataca Ucrania con decenas de misiles y provoca apagones en varias ciudades horas antes de la tregua de Año Nuevo",
+  "event_summary": "Reportes de BBC Ukrainian y DW Ukrainian señalan una oleada rusa de misiles que dejó sin electricidad a varias ciudades ucranianas antes de la tregua, mientras Putin pidió disculpas a Finlandia por un misil desviado.",
+  "informative_summary": "Reportes de BBC Ukrainian y DW Ukrainian señalan una oleada rusa de misiles que dejó sin electricidad a varias ciudades ucranianas antes de la tregua, mientras Putin pidió disculpas a Finlandia por un misil desviado.",
   "original_language": "uk",
   "route_to_global": true,
   "original_headline": "Путін обстрілює Україну десятками ракет і вибачається перед фінами за \"заблукалу\" ракету",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T00:00:00Z",
   "published_at": "2026-12-30T00:00:00Z",
-  "updated_at": "2026-12-30T00:00:00Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_0e54bbe0-d01",
+      "event_id": "0e54bbe0-d016-57a8-997a-baf7c6a8f948",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Las fuerzas rusas lanzaron decenas de misiles contra territorio ucraniano el 30 de diciembre, horas antes del inicio previsto de una tregua de Año Nuevo, provocando apagones eléctricos en varias ciudades del país, según informan BBC Ukrainian y DW Ukrainian. De forma paralela, los reportes recogen las disculpas del presidente ruso, Vladímir Putin, dirigidas a Finlandia por un misil que se desvió hacia su territorio.",
+    "DW Ukrainian pone el foco en el impacto sobre la red eléctrica ucraniana y en la proximidad temporal de la ofensiva respecto a la pausa de Año Nuevo. BBC Ukrainian destaca el volumen de decenas de misiles disparados contra Ucrania y contrasta esa escalada militar con el gesto diplomático de Putin hacia Helsinki tras el incidente del proyectil desviado; las dos cabeceras europeas convergen en la cronología de la jornada, aunque la independencia de sus fuentes operativas no ha sido verificada por separado.",
+    "El ataque previo a la tregua refuerza la presión sobre la infraestructura energética ucraniana en pleno invierno y evidencia la fragilidad de los ceses del fuego temporales en el frente oriental. Al mismo tiempo, las disculpas a Finlandia reflejan el interés de Moscú en contener incidentes directos con miembros de la OTAN mientras mantiene la intensidad ofensiva sobre Ucrania."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

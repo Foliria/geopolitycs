@@ -3,9 +3,9 @@
   "slug": "2026-12-30-cuba-la-crainte-de-nouvelles-frappes-americaines-assombrit-le-nouvel-an",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El temor a nuevos bombardeos de Estados Unidos ensombrece el cierre de año en Cuba",
+  "event_summary": "France 24 Français y BBC Afrique reseñan entre el 29 y el 30 de diciembre la incertidumbre en la isla ante la posibilidad de nuevas incursiones militares estadounidenses y repasan las claves del ataque.",
+  "informative_summary": "France 24 Français y BBC Afrique reseñan entre el 29 y el 30 de diciembre la incertidumbre en la isla ante la posibilidad de nuevas incursiones militares estadounidenses y repasan las claves del ataque.",
   "original_language": "fr",
   "route_to_global": true,
   "original_headline": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T08:44:39Z",
   "published_at": "2026-12-29T08:44:39Z",
-  "updated_at": "2026-12-29T08:44:39Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_b81a170e-ecc",
+      "event_id": "b81a170e-ecc4-503b-986a-9d15263bba11",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de France 24 Français, BBC Afrique se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La preocupación por eventuales nuevos bombardeos estadounidenses marca el ambiente previo al Año Nuevo en Cuba, pocos días después de la ofensiva ordenada por Washington contra la isla, según informan France 24 Français y BBC Afrique entre el 29 y el 30 de diciembre. Las dos cadenas francófonas abordan tanto el impacto inmediato sobre la población como las incógnitas que rodean los motivos de la operación.",
+    "France 24 Français, desde Francia, retrata cómo el temor a una segunda ola de ataques ensombrece las vísperas de Año Nuevo en territorio cubano. BBC Afrique, desde el Reino Unido, propone un recuento explicativo sobre por qué Estados Unidos atacó Cuba y qué elementos están confirmados hasta el momento; ambas cabeceras coinciden en la persistencia de la tensión, aunque la verificación independiente sobre el terreno sigue acotada.",
+    "El clima de incertidumbre prolongada aumenta el desgaste económico, social y logístico en Cuba, al tiempo que mantiene en alerta a los países vecinos del Caribe y a operadores comerciales y turísticos internacionales. La evolución en las primeras semanas de enero dependerá de si Washington concreta nuevas acciones armadas o si las gestiones diplomáticas logran estabilizar el escenario."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

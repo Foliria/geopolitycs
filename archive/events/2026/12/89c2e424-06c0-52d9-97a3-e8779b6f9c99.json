@@ -3,9 +3,9 @@
   "slug": "2026-12-30-democrats-push-war-powers-measure-after-trumps-strikes-on-cuba",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Los demócratas impulsan en el Congreso de EE. UU. una resolución de poderes de guerra tras los ataques de Trump a Cuba",
+  "event_summary": "Legisladores demócratas, insatisfechos con la sesión informativa de la Casa Blanca, promueven una medida para limitar el uso de la fuerza presidencial contra Cuba, según CNN World y BBC World.",
+  "informative_summary": "Legisladores demócratas, insatisfechos con la sesión informativa de la Casa Blanca, promueven una medida para limitar el uso de la fuerza presidencial contra Cuba, según CNN World y BBC World.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-28T19:53:36Z",
   "published_at": "2026-12-28T19:53:36Z",
-  "updated_at": "2026-12-28T19:53:36Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "america-latina",
-  "region_label": "América Latina",
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
   "regions": [
-    "america-latina"
+    "norteamerica"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_89c2e424-06c",
+      "event_id": "89c2e424-06c0-52d9-97a3-e8779b6f9c99",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CNN World, BBC World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Legisladores del Partido Demócrata en el Congreso de Estados Unidos impulsaron entre el 28 y el 29 de diciembre una resolución sobre poderes de guerra orientada a restringir la autoridad militar del presidente Donald Trump tras los bombardeos contra Cuba, según informan CNN World y BBC World. La iniciativa tomó fuerza después de que congresistas demócratas expresaran su insatisfacción con la sesión informativa ofrecida por la Administración sobre el ataque.",
+    "CNN World, desde Estados Unidos, detalla que un comité de la Cámara de Representantes evalúa la resolución de poderes de guerra tras las críticas demócratas al informe del Ejecutivo, e incorpora además una cobertura sobre el terreno en torno a una instalación militar cubana atacada. BBC World, desde el Reino Unido, confirma el empuje parlamentario demócrata para acotar futuras operaciones militares; la coincidencia de ambas cabeceras respalda el movimiento legislativo, aunque sin verificación independiente sobre los respaldos numéricos en ambas cámaras.",
+    "La disputa reabre el debate constitucional estadounidense sobre el equilibrio entre las prerrogativas del Ejecutivo y la autorización del Congreso para acciones armadas en el exterior. Habrá que observar si la resolución consigue votos suficientes para avanzar en el pleno y si logra imponer límites efectivos o condicionar políticamente nuevas decisiones militares de Washington en el Caribe."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

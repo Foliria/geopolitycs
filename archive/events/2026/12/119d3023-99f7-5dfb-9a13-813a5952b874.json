@@ -3,9 +3,9 @@
   "slug": "2026-12-30-cuba-espera-que-siga-con-espana-una-relacion-de-amistad-respeto-y-benefi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cuba busca preservar su relación con España mientras Air Europa cancela los vuelos entre Madrid y La Habana hasta el 4 de enero",
+  "event_summary": "La Habana expresó su deseo de mantener una relación de amistad y beneficio mutuo con España el 29 de diciembre, al día siguiente de lo cual se anunció la suspensión temporal de los vuelos de Air Europa hacia la capital cubana.",
+  "informative_summary": "La Habana expresó su deseo de mantener una relación de amistad y beneficio mutuo con España el 29 de diciembre, al día siguiente de lo cual se anunció la suspensión temporal de los vuelos de Air Europa hacia la capital cubana.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T17:08:50Z",
   "published_at": "2026-12-29T17:08:50Z",
-  "updated_at": "2026-12-29T17:08:50Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_119d3023-99f",
+      "event_id": "119d3023-99f7-5dfb-9a13-813a5952b874",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de 20minutos Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Gobierno de Cuba expresó el 29 de diciembre su expectativa de mantener con España una relación de «amistad, respeto y beneficio mutuo», mientras que el 30 de diciembre se informó de la cancelación de todos los vuelos de Air Europa entre Madrid y La Habana hasta el 4 de enero, según reportan 20minutos Internacional y El Comercio Mundo. Ambos hechos reflejan el doble plano diplomático y operativo que afecta los vínculos entre la isla y Europa tras el ataque estadounidense.",
+    "Desde España, 20minutos Internacional recoge el mensaje político de La Habana dirigido a preservar el canal bilateral con Madrid. Desde Perú, El Comercio Mundo informa de la decisión de Air Europa de suspender su puente aéreo entre Madrid y La Habana hasta comienzos de enero; aunque ambos medios de países distintos cubren la misma coyuntura hispano-cubana, abordan vertientes complementarias cuya relación operativa directa no figura detallada en los titulares enlazados.",
+    "España constituye uno de los principales nexos diplomáticos, comerciales y aéreos de Cuba con la Unión Europea, por lo que las alteraciones en la conectividad aérea evidencian efectos inmediatos de la crisis de seguridad sobre el transporte civil y el turismo. Queda abierto si la suspensión aérea se extenderá más allá del 4 de enero y qué postura adoptará Madrid en el marco comunitario europeo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

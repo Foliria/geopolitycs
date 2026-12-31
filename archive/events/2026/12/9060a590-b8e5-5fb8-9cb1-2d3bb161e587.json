@@ -3,9 +3,9 @@
   "slug": "2026-12-30-as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Análisis en Foreign Affairs y The Hindu advierten sobre el costo regional para EE. UU. tras los bombardeos en Cuba",
+  "event_summary": "Dos textos publicados el 29 de diciembre examinan cómo la ofensiva ordenada por Donald Trump contra Cuba reaviva temores bélicos en América Latina y amenaza la influencia política de Washington en el hemisferio.",
+  "informative_summary": "Dos textos publicados el 29 de diciembre examinan cómo la ofensiva ordenada por Donald Trump contra Cuba reaviva temores bélicos en América Latina y amenaza la influencia política de Washington en el hemisferio.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T15:24:24Z",
   "published_at": "2026-12-29T15:24:24Z",
-  "updated_at": "2026-12-29T15:24:24Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_9060a590-b8e",
+      "event_id": "9060a590-b8e5-5fb8-9cb1-2d3bb161e587",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Foreign Affairs, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Los bombardeos estadounidenses sobre Cuba han despertado preocupación por una posible deriva bélica en América Latina y abierto cuestionamientos sobre el costo estratégico de esa política para Washington, según análisis publicados el 29 de diciembre por Foreign Affairs y The Hindu International. Las dos publicaciones abordan el giro coercitivo de la Administración de Donald Trump en el hemisferio occidental desde ángulos complementarios.",
+    "Foreign Affairs, desde Estados Unidos, plantea el riesgo de que la estrategia militar hacia Cuba termine erosionando la posición estadounidense en el continente, bajo el título «Cómo perder América Latina». The Hindu International, desde India, subraya la percepción regional de «tambores de guerra» ante los ataques sobre la isla; la coincidencia de dos cabeceras de regiones distintas aporta contraste analítico, si bien ambos textos corresponden a piezas de interpretación política y no a verificaciones de campo.",
+    "La reactivación del uso directo de la fuerza militar en el Caribe revive recelos históricos sobre el intervencionismo estadounidense y podría empujar a varios Estados latinoamericanos a diversificar alianzas diplomáticas y económicas fuera de Washington. Queda abierto si la Casa Blanca logrará consolidar un bloque afín mediante presión o si el costo reputacional facilitará mayor espacio a actores extrarregionales en la región."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-30-rifirrafe-entre-trump-y-el-presidente-de-panama-por-el-canal-el-mejor-ne",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Rifirrafe entre Trump y el presidente de Panamá por el Canal: \"El mejor negocio de la historia, lo compraron por 1 dólar\"",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Cruce diplomático entre Donald Trump y el presidente de Panamá por el Canal durante la cumbre del Escudo de las Américas",
+  "event_summary": "José Raúl Mulino corrigió en Florida las afirmaciones de Donald Trump sobre el traspaso histórico del Canal de Panamá, generando un momento de tensión en plena cumbre regional.",
+  "informative_summary": "José Raúl Mulino corrigió en Florida las afirmaciones de Donald Trump sobre el traspaso histórico del Canal de Panamá, generando un momento de tensión en plena cumbre regional.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Rifirrafe entre Trump y el presidente de Panamá por el Canal: \"El mejor negocio de la historia, lo compraron por 1 dólar\"",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T03:20:44Z",
   "published_at": "2026-12-30T03:20:44Z",
-  "updated_at": "2026-12-30T03:20:44Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -143,13 +143,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_4408131e-ac5",
+      "event_id": "4408131e-ac54-5b32-955f-bdcd4f9786ea",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de CNN en Español, 20minutos Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Un intercambio tenso entre el presidente estadounidense, Donald Trump, y el mandatario panameño, José Raúl Mulino, por el estatus y la historia del Canal de Panamá marcó el 30 de diciembre la cumbre del Escudo de las Américas celebrada en Florida, según informan CNN en Español, 20minutos Internacional y La Nación Mundo. Durante el cruce, Trump calificó el traspaso de la vía interoceánica como «el mejor negocio de la historia» al asegurar que Panamá «lo compró por 1 dólar», comentario que Mulino corrigió públicamente.",
+    "CNN en Español, desde Estados Unidos, pone el acento en la corrección inmediata del jefe de Estado panameño frente a la afirmación de Trump. 20minutos Internacional, desde España, cita de manera literal la frase del mandatario estadounidense y encuadra el episodio como un rifirrafe diplomático, mientras que La Nación Mundo, desde Argentina, destaca cómo el desencuentro entre Trump y Mulino tensionó el clima de la cumbre en Florida; la convergencia de tres medios de países distintos respalda el hecho, aunque la independencia de sus fuentes de cobertura no está verificada.",
+    "El roce expone la sensibilidad política en torno a la soberanía del Canal de Panamá, una arteria estratégica para el comercio marítimo global y la seguridad hemisférica. Queda abierto si la fricción quedará contenida como un episodio retórico o si anticipa presiones renovadas de Washington sobre tarifas, tránsito marítimo y gobernanza de infraestructura crítica en América Central."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

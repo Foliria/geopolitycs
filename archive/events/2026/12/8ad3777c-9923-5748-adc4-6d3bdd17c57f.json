@@ -3,9 +3,9 @@
   "slug": "2026-12-30-ru-rossiya-i-ukraina-nachali-posledniy-v-tekushchem-godu-obmen-plennymi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Россия и Украина начали последний в текущем году обмен пленными",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia y Ucrania ejecutan el último canje de prisioneros de 2026 con la entrega de 350 personas por bando",
+  "event_summary": "Moscú y Kiev concretaron el 30 de diciembre una nueva etapa del mayor intercambio de prisioneros de la guerra, con el retorno de 350 personas a cada país, según Meduza, BBC Russian y DW Russian.",
+  "informative_summary": "Moscú y Kiev concretaron el 30 de diciembre una nueva etapa del mayor intercambio de prisioneros de la guerra, con el retorno de 350 personas a cada país, según Meduza, BBC Russian y DW Russian.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "Россия и Украина начали последний в текущем году обмен пленными",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T13:13:00Z",
   "published_at": "2026-12-30T13:13:00Z",
-  "updated_at": "2026-12-30T13:13:00Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -140,13 +140,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_8ad3777c-992",
+      "event_id": "8ad3777c-9923-5748-adc4-6d3bdd17c57f",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, BBC Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia y Ucrania llevaron a cabo el 30 de diciembre el último intercambio de prisioneros de guerra del año, en el que ambas partes se entregaron mutuamente a 350 personas, según informan Meduza Russian, BBC Russian y DW Russian. La operación constituye una nueva etapa dentro del mayor canje de cautivos registrado desde el inicio del conflicto.",
+    "Meduza Russian y BBC Russian coinciden en cifrar el intercambio en 350 prisioneros devueltos a cada lado y en calificar la serie actual como la más amplia de toda la guerra. DW Russian, por su parte, enmarca el operativo como el cierre del calendario de canjes de 2026 entre Moscú y Kiev; aunque los tres servicios europeos difunden el reporte desde distintos países en un margen de poco más de una hora, la independencia respecto de los anuncios oficiales de ambos bandos no ha sido verificada por separado.",
+    "La concreción del canje confirma que las gestiones humanitarias siguen siendo el mecanismo bilateral más estable entre los dos Estados beligerantes pese a la intensidad sostenida de los combates. Queda abierto si la dinámica de intercambios amplios podrá sostenerse en las primeras semanas de 2027 sin verse bloqueada por nuevas escaladas en el frente."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

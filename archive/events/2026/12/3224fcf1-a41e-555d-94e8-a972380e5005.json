@@ -3,9 +3,9 @@
   "slug": "2026-12-30-explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Explosion near nuclear safety agency office in Kyiv partially collapses building, injures four",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Una explosión diurna sin alerta aérea junto a la sede de seguridad nuclear en Kiev deja cuatro heridos y derrumbe parcial",
+  "event_summary": "Meduza y Kyiv Independent reportan el 30 de diciembre un estallido cerca de la oficina del centro de seguridad nuclear en la capital ucraniana que dañó parcialmente un edificio y causó cuatro heridos.",
+  "informative_summary": "Meduza y Kyiv Independent reportan el 30 de diciembre un estallido cerca de la oficina del centro de seguridad nuclear en la capital ucraniana que dañó parcialmente un edificio y causó cuatro heridos.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Explosion near nuclear safety agency office in Kyiv partially collapses building, injures four",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T15:20:47Z",
   "published_at": "2026-12-30T15:20:47Z",
-  "updated_at": "2026-12-30T15:20:47Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_3224fcf1-a41",
+      "event_id": "3224fcf1-a41e-555d-94e8-a972380e5005",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Su impacto dependerá de cómo afecte el suministro, las rutas de tránsito o los precios; cambios persistentes podrían modificar dependencias y capacidad de negociación. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Una explosión ocurrida a plena luz del día el 30 de diciembre en las inmediaciones de una oficina de la agencia de seguridad nuclear en Kiev provocó el derrumbe parcial de un edificio y dejó cuatro personas heridas, según informan Meduza y Kyiv Independent. El estallido se produjo sin que se hubiera activado previamente una alerta de ataque aéreo en la capital ucraniana.",
+    "Meduza, desde Letonia, resalta el colapso parcial del inmueble cercano a la sede del organismo nuclear y confirma el balance de cuatro heridos. Kyiv Independent, desde Ucrania, añade el detalle operativo de que la detonación tuvo lugar durante el día y sin sirenas antiaéreas; ambas cabeceras coinciden en el lugar y las víctimas, aunque las causas exactas del incidente no figuraban aún esclarecidas en los reportes iniciales.",
+    "Cualquier explosión en las cercanías de instituciones vinculadas a la seguridad nuclear ucraniana eleva la atención internacional por la sensibilidad estratégica de esa infraestructura en un país en guerra. Permanecen abiertas la investigación sobre si se trató de un sabotaje, un accidente o un proyectil no detectado, así como la verificación oficial de que no haya afectación a funciones regulatorias críticas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-30-trump-reune-a-sus-aliados-del-escudo-de-las-americas-en-busca-de-apoyo-f",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump reúne a sus aliados del Escudo de las Américas en busca de apoyo frente a Cuba",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump reúne a sus aliados del Escudo de las Américas y advierte a Cuba que se reserva todas las opciones",
+  "event_summary": "El presidente estadounidense convocó a los Gobiernos afines del Escudo de las Américas para recabar respaldo político tras el ataque a Cuba, manteniendo abierta cualquier medida futura contra La Habana.",
+  "informative_summary": "El presidente estadounidense convocó a los Gobiernos afines del Escudo de las Américas para recabar respaldo político tras el ataque a Cuba, manteniendo abierta cualquier medida futura contra La Habana.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump reúne a sus aliados del Escudo de las Américas en busca de apoyo frente a Cuba",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-29T19:46:49Z",
   "published_at": "2026-12-29T19:46:49Z",
-  "updated_at": "2026-12-29T19:46:49Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -114,13 +114,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_c161401d-bfc",
+      "event_id": "c161401d-bfc4-55da-8f66-4a211272865c",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ABC Internacional, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Estados Unidos, Donald Trump, reunió entre el 29 y el 30 de diciembre a los países aliados integrados en la iniciativa Escudo de las Américas con el objetivo de sumar apoyo regional frente a Cuba, según informan ABC Internacional y El Comercio Mundo. Durante el encuentro, el mandatario advirtió a La Habana que Washington se reserva todas las opciones con el respaldo de sus socios regionales.",
+    "ABC Internacional, desde España, encuadra la cumbre como una gestión diplomática de Trump orientada a consolidar una coalición hemisférica en torno a su ofensiva hacia Cuba. El Comercio Mundo, desde Perú, enfatiza la advertencia directa lanzada contra el Gobierno cubano y el mensaje de respaldo político recabado entre los asistentes; ambas cabeceras coinciden en el tono disuasivo de la reunión, aunque no está verificada la independencia de los despachos en los que se basan.",
+    "La activación del Escudo de las Américas busca otorgar legitimidad multilateral regional a la estrategia de presión de Washington sobre La Habana y marcar líneas de alineamiento político en el hemisferio occidental. Permanecen abiertas dos variables centrales: el alcance efectivo de los compromisos que asumirán los países participantes y la reacción diplomática de los Gobiernos latinoamericanos críticos con una intervención militar."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

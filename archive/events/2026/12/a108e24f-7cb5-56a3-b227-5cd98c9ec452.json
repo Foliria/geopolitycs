@@ -3,9 +3,9 @@
   "slug": "2026-12-30-ar-ktayb-hzb-allh-alaraqya-tjdd-altzamha-batfaq-tnzym-alslah-ma-alhkwma",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "كتائب حزب الله العراقية تجدد التزامها باتفاق تنظيم السلاح مع الحكومة.. ما التفاصيل؟",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Kataib Hezbolá en Irak renueva su compromiso con el acuerdo de regulación de armas con el Gobierno de Bagdad",
+  "event_summary": "BBC Arabic y France 24 Arabic informan el 30 de diciembre que la milicia iraquí reafirmó su adhesión al pacto gubernamental sobre control de armas y aseguró que la reunión de Al Zaidi frenó intentos de discordia.",
+  "informative_summary": "BBC Arabic y France 24 Arabic informan el 30 de diciembre que la milicia iraquí reafirmó su adhesión al pacto gubernamental sobre control de armas y aseguró que la reunión de Al Zaidi frenó intentos de discordia.",
   "original_language": "ar",
   "route_to_global": true,
   "original_headline": "كتائب حزب الله العراقية تجدد التزامها باتفاق تنظيم السلاح مع الحكومة.. ما التفاصيل؟",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-30T06:25:47Z",
   "published_at": "2026-12-30T06:25:47Z",
-  "updated_at": "2026-12-30T06:25:47Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_a108e24f-7cb",
+      "event_id": "a108e24f-7cb5-56a3-b227-5cd98c9ec452",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La facción armada iraquí Kataib Hezbolá renovó el 30 de diciembre su compromiso con el acuerdo alcanzado con el Gobierno de Bagdad para regular la tenencia y el control de armas, según informan BBC Arabic y France 24 Arabic. El pronunciamiento busca reducir la fricción interna en torno a la autonomía operativa de las milicias frente a las instituciones estatales iraquíes.",
+    "France 24 Arabic, desde Francia, destaca la reafirmación formal del pacto de regulación armamentística con el Ejecutivo y plantea los detalles pendientes de su aplicación. BBC Arabic, desde el Reino Unido, recoge la declaración de Kataib Hezbolá asegurando que la reunión vinculada a Al Zaidi «frustró los intentos de provocar discordia»; las dos cadenas internacionales confirman el mensaje político de la organización dentro de la misma jornada, aunque su verificación independiente sobre el cumplimiento práctico sigue abierta.",
+    "El control efectivo del armamento de las facciones armadas constituye un eje central para la soberanía del Estado iraquí y para la estabilidad de Irak en sus equilibrios con Irán, Estados Unidos y los vecinos árabes. La variable decisiva será comprobar si el compromiso declarado se traduce en supervisión estatal real y en una contención duradera de acciones armadas fuera de la cadena de mando oficial."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

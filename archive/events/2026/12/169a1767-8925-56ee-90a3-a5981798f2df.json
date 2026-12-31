@@ -3,9 +3,9 @@
   "slug": "2026-12-30-el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista Hezbollah cerca de Beirut",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Hezbolá confirma la muerte de su jefe de Estado Mayor tras un ataque del Ejército de Israel cerca de Beirut",
+  "event_summary": "La Vanguardia e Infobae reportaron entre el 26 y el 27 de diciembre la ofensiva israelí cerca de la capital libanesa contra el jefe de Estado Mayor de Hezbolá y la confirmación de su muerte por el movimiento chií.",
+  "informative_summary": "La Vanguardia e Infobae reportaron entre el 26 y el 27 de diciembre la ofensiva israelí cerca de la capital libanesa contra el jefe de Estado Mayor de Hezbolá y la confirmación de su muerte por el movimiento chií.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista Hezbollah cerca de Beirut",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-26T21:42:08Z",
   "published_at": "2026-12-26T21:42:08Z",
-  "updated_at": "2026-12-26T21:42:08Z",
+  "updated_at": "2026-12-31T00:05:51Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_169a1767-892",
+      "event_id": "169a1767-8925-56ee-90a3-a5981798f2df",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Vanguardia Internacional, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Ejército de Israel ejecutó un ataque cerca de Beirut contra el jefe de Estado Mayor de Hezbolá, cuya muerte fue posteriormente confirmada por la propia organización libanesa, según informan Infobae Mundo y La Vanguardia Internacional en reportes publicados el 26 y el 27 de diciembre. La operación golpea directamente la cúpula militar del movimiento armado chií en las proximidades de la capital de Líbano.",
+    "Infobae Mundo, desde Argentina, reportó inicialmente la ofensiva israelí dirigida contra el jefe de Estado Mayor cerca de Beirut, calificando a Hezbolá como grupo terrorista. Horas después, La Vanguardia Internacional, desde España, recogió la confirmación oficial de Hezbolá sobre el fallecimiento de su mando militar; ambos medios en español provienen de países distintos y completan la secuencia del suceso, si bien la independencia de las agencias en que se apoyan no está verificada.",
+    "La eliminación de un comandante de máximo rango cerca de Beirut intensifica la presión militar sobre la estructura de mando de Hezbolá y eleva el riesgo de una nueva espiral de represalias en la frontera israelí-libanesa. Queda abierto cómo recompondrá la milicia su cadena de mando, cuál será la respuesta de Teherán y sus aliados regionales y qué margen queda para sostener acuerdos de contención en el Líbano."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

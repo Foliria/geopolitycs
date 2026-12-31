@@ -3,9 +3,9 @@
   "slug": "2026-12-30-russia-fires-missiles-on-kyiv-hours-before-new-year-truce",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Russia fires missiles on Kyiv, hours before New Year truce",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Rusia dispara misiles sobre Kiev y otras ciudades ucranianas horas antes de la tregua de Año Nuevo",
+  "event_summary": "The New York Times y The Hindu reportan una nueva oleada de misiles rusos contra la capital ucraniana el 30 de diciembre en vísperas del alto el fuego de Año Nuevo, prolongando la escalada iniciada tras Navidad.",
+  "informative_summary": "The New York Times y The Hindu reportan una nueva oleada de misiles rusos contra la capital ucraniana el 30 de diciembre en vísperas del alto el fuego de Año Nuevo, prolongando la escalada iniciada tras Navidad.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Russia fires missiles on Kyiv, hours before New Year truce",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-30",
   "captured_at": "2026-12-26T20:29:00Z",
   "published_at": "2026-12-26T20:29:00Z",
-  "updated_at": "2026-12-26T20:29:00Z",
+  "updated_at": "2026-12-31T00:04:16Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -140,13 +140,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_d3207796-c04",
+      "event_id": "d3207796-c042-5b9d-bd39-db07979dd57b",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Associated Press World, New York Times World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Rusia lanzó una nueva oleada de misiles contra Kiev y otras ciudades ucranianas el 30 de diciembre, apenas unas horas antes de la prevista tregua de Año Nuevo, según informan New York Times World y The Hindu International. Los ataques prolongan la presión aérea rusa registrada días antes al expirar la pausa navideña.",
+    "Desde Estados Unidos, New York Times World describe el bombardeo simultáneo sobre la capital y varios núcleos urbanos ucranianos antes del cese del fuego, mientras que The Hindu International, desde India, resalta el ataque específico con misiles sobre Kiev en la antesala de la tregua de Año Nuevo. La referencia enlazada de Associated Press World corresponde a un despacho previo del 26 de diciembre sobre un bombardeo con al menos un fallecido tras la tregua navideña, lo que enmarca la continuidad operativa sin constituir confirmación independiente del episodio del día 30.",
+    "El uso reiterado de misiles contra centros urbanos en los umbrales de pausas temporales refuerza la estrategia rusa de desgaste militar y psicológico sobre Ucrania. La evolución inmediata dependerá de si Moscú y Kiev cumplen la tregua de Año Nuevo y de cómo respondan los socios occidentales ante la persistencia de los ataques sobre la capital."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
