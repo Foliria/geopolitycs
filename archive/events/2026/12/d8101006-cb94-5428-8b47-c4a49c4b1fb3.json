@@ -1,0 +1,201 @@
+{
+  "event_id": "d8101006-cb94-5428-8b47-c4a49c4b1fb3",
+  "slug": "2026-12-30-slovak-government-plane-lands-in-moscow-amid-reports-of-unannounced-fico",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+  "original_summary": "\"This is what shame looks like,\" Slovak opposition leader Michal Simecka wrote on social media. \"Quietly, behind the backs of his own citizens, and bypassing his allies, Fico is rushing to serve the interests of a foreign power that is murdering civilians in a neighboring state.\"",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-27T15:46:49Z",
+  "published_at": "2026-12-27T15:46:49Z",
+  "updated_at": "2026-12-31T00:04:16Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / The Moscow Times / Kyiv Independent",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_82396c2af224",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblRSUkFQSmxVYXBPOW0wb0dKRTR4Um53V1VuODVaemQzeTFXQTNjZThla01IRG11VW9mNDNPbnc1RnlwRElMZUxSTW5jMUJnYy10c1ZmRW0tczdnTHhQNnpNOUJ4VGVSQ3BqUnhVWTV5a2VOT2VYVUpNX0RiNHZQa3FER3BCMmpLdlpmWmhMTTc5MzFZX1hnM0NQRnpEbTA?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Putin hosts Slovakian Prime Minister Fico, a rare visit to Moscow by an EU leader - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-28T10:29:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a2cbb189a698",
+      "url": "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623",
+      "publisher_id": "moscow-times",
+      "publisher_name": "The Moscow Times",
+      "author": null,
+      "source_country": "NL",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:moscow-times",
+      "original_title": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T15:46:49Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4c03471ce49b",
+      "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
+      "publisher_id": "kyiv-independent",
+      "publisher_name": "Kyiv Independent",
+      "author": null,
+      "source_country": "UA",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:kyiv-independent",
+      "original_title": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-27T18:45:11Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_82396c2af224",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a2cbb189a698",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4c03471ce49b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Eslovaquia",
+    "Rusia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_d8101006-cb9",
+      "event_id": "d8101006-cb94-5428-8b47-c4a49c4b1fb3",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Duplicado en inglés del viaje de Robert Fico a Moscú (27-28 de diciembre) ya publicado y actualizado con el desarrollo completo de la reunión en la ficha 2026-12-28-slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Associated Press World, The Moscow Times, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "Putin hosts Slovakian Prime Minister Fico, a rare visit to Moscow by an EU leader - AP News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblRSUkFQSmxVYXBPOW0wb0dKRTR4Um53V1VuODVaemQzeTFXQTNjZThla01IRG11VW9mNDNPbnc1RnlwRElMZUxSTW5jMUJnYy10c1ZmRW0tczdnTHhQNnpNOUJ4VGVSQ3BqUnhVWTV5a2VOT2VYVUpNX0RiNHZQa3FER3BCMmpLdlpmWmhMTTc5MzFZX1hnM0NQRnpEbTA?oc=5"
+    },
+    {
+      "medio": "The Moscow Times",
+      "titular": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+      "url": "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623"
+    },
+    {
+      "medio": "Kyiv Independent",
+      "titular": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+      "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Associated Press World",
+      "titular": "Putin hosts Slovakian Prime Minister Fico, a rare visit to Moscow by an EU leader - AP News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblRSUkFQSmxVYXBPOW0wb0dKRTR4Um53V1VuODVaemQzeTFXQTNjZThla01IRG11VW9mNDNPbnc1RnlwRElMZUxSTW5jMUJnYy10c1ZmRW0tczdnTHhQNnpNOUJ4VGVSQ3BqUnhVWTV5a2VOT2VYVUpNX0RiNHZQa3FER3BCMmpLdlpmWmhMTTc5MzFZX1hnM0NQRnpEbTA?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Moscow Times",
+      "titular": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+      "url": "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

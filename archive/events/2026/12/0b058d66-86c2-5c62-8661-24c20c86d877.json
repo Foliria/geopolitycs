@@ -1,0 +1,232 @@
+{
+  "event_id": "0b058d66-86c2-5c62-8661-24c20c86d877",
+  "slug": "2026-12-30-cuba-migliaia-in-piazza-contro-gli-usa-qui-non-succedera-quello-che-e-su",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Miles de personas marchan en Cuba contra EE. UU. mientras Putin, Trump y Lula activan gestiones diplomáticas sobre la crisis",
+  "event_summary": "La prensa italiana y Euronews informan de movilizaciones multitudinarias en Cuba en rechazo al ataque estadounidense, en paralelo a contactos del Kremlin con Trump, una llamada de Lula a Díaz-Canel y advertencias de Washington.",
+  "informative_summary": "La prensa italiana y Euronews informan de movilizaciones multitudinarias en Cuba en rechazo al ataque estadounidense, en paralelo a contactos del Kremlin con Trump, una llamada de Lula a Díaz-Canel y advertencias de Washington.",
+  "original_language": "it",
+  "route_to_global": true,
+  "original_headline": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+  "original_summary": "Il presidente Díaz-Canel ha chiamato la gente a manifestare dopo l’attacco di Trump sull’isola. Proteste per le strade di L’Avana, si sono poi concentrate davanti all’ambasciata statunitense. Hanno partecipato anche diversi membri della famiglia Castro",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-29T10:22:18Z",
+  "published_at": "2026-12-29T10:22:18Z",
+  "updated_at": "2026-12-31T00:05:51Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · ANSA Mondo / Euronews Italiano / La Repubblica Esteri",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_4a9a6a6cd1df",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_ffe8f972-c170-4883-9705-936ac4e753f6.html",
+      "publisher_id": "ansa",
+      "publisher_name": "ANSA Mondo",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "",
+      "origin_key": "publisher:ansa",
+      "original_title": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T15:43:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_b021047e9989",
+      "url": "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Italiano",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "Putin esprime la sua \"ferma solidarietà\" a Cuba dopo l'attacco degli Usa",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-29T17:20:15Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_7f01164ece85",
+      "url": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_protesta_piazza_contro_attacco_usa_famiglia_castro_diaz_canel-425832503/?rss",
+      "publisher_id": "repubblica",
+      "publisher_name": "La Repubblica Esteri",
+      "author": null,
+      "source_country": "IT",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:repubblica",
+      "original_title": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-29T10:22:18Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_4a9a6a6cd1df",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_b021047e9989",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_7f01164ece85",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba",
+    "Estados Unidos",
+    "ONU",
+    "Venezuela"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_0b058d66-86c",
+      "event_id": "0b058d66-86c2-5c62-8661-24c20c86d877",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Miles de personas se manifestaron en las calles de Cuba el 29 de diciembre contra Estados Unidos tras los ataques militares, bajo la consigna de que en la isla «no sucederá lo que ocurrió en Venezuela», según informa La Repubblica Esteri. En paralelo, despachos de ANSA Mondo y Euronews Italiano entre el 29 y el 30 de diciembre reportan gestiones diplomáticas que involucran a Moscú, Washington y Brasilia.",
+    "La Repubblica Esteri retrata la protesta en la isla, mientras ANSA Mondo reúne cuatro anuncios del 30 de diciembre: el Kremlin informó que Vladímir Putin habló con Donald Trump sobre «posibles soluciones» para Cuba; Trump dijo que los contactos de Marco Rubio avanzan sin descartar otro bombardeo; Luiz Inácio Lula da Silva llamó a Miguel Díaz-Canel en señal de solidaridad y una delegación de su partido viajará a La Habana el 10 de enero. Euronews Italiano confirma además el respaldo de Putin a Cuba, aunque varios cables proceden de la misma agencia italiana.",
+    "La combinación de movilización interna y contactos entre Washington, Moscú y Brasilia muestra cómo la crisis caribeña activa mediaciones extrarregionales y sudamericanas. Queda por verificar si estas gestiones abren una vía de distensión o si prevalece la amenaza estadounidense de nuevas incursiones."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_ffe8f972-c170-4883-9705-936ac4e753f6.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_ebc992f6-b515-4859-af7e-8d41985e0dcc.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_dd6749d0-e1e2-45a9-8470-a7e5aa2d0ad0.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Delegazione del partito di Lula in viaggio a Cuba il 10 gennaio",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/delegazione-del-partito-di-lula-in-viaggio-a-cuba-il-10-gennaio_ecfebaad-8c95-4c53-8455-8eef228435cf.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_fe9e8f55-64b1-4c77-bca4-71d3451e49fe.html"
+    },
+    {
+      "medio": "ANSA Mondo",
+      "titular": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html"
+    },
+    {
+      "medio": "Euronews Italiano",
+      "titular": "Putin esprime la sua \"ferma solidarietà\" a Cuba dopo l'attacco degli Usa",
+      "url": "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa"
+    },
+    {
+      "medio": "La Repubblica Esteri",
+      "titular": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+      "url": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_protesta_piazza_contro_attacco_usa_famiglia_castro_diaz_canel-425832503/?rss"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "ANSA Mondo",
+      "titular": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_ffe8f972-c170-4883-9705-936ac4e753f6.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Italiano",
+      "titular": "Putin esprime la sua \"ferma solidarietà\" a Cuba dopo l'attacco degli Usa",
+      "url": "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Los metadatos RSS contienen señales sobre instituciones, normas o acuerdos. Lente liberal: ¿qué instituciones, normas, cooperación o interdependencias están implicadas? ¿Qué papel tienen los actores no estatales y los marcos legales? La mención de estos temas no demuestra por sí sola sus efectos.",
+    "sintesis": "Los metadatos RSS apuntan a instituciones, normas o acuerdos. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

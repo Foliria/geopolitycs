@@ -1,0 +1,166 @@
+{
+  "event_id": "119d3023-99f7-5dfb-9a13-813a5952b874",
+  "slug": "2026-12-30-cuba-espera-que-siga-con-espana-una-relacion-de-amistad-respeto-y-benefi",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Cuba busca preservar su relación con España mientras Air Europa cancela los vuelos entre Madrid y La Habana hasta el 4 de enero",
+  "event_summary": "La Habana expresó su deseo de mantener una relación de amistad y beneficio mutuo con España el 29 de diciembre, al día siguiente de lo cual se anunció la suspensión temporal de los vuelos de Air Europa hacia la capital cubana.",
+  "informative_summary": "La Habana expresó su deseo de mantener una relación de amistad y beneficio mutuo con España el 29 de diciembre, al día siguiente de lo cual se anunció la suspensión temporal de los vuelos de Air Europa hacia la capital cubana.",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
+  "original_summary": "El embajador de cubano en Madrid, Marcelino Medina, ha evitado pronunciarse al ser interrogado sobre los comentarios del líder del PP, Alberto Núñez Feijóo, respecto al ataque norteamericano contra La Habana.",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-29T17:08:50Z",
+  "published_at": "2026-12-29T17:08:50Z",
+  "updated_at": "2026-12-31T00:05:51Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · 20minutos Internacional / El Comercio Mundo",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_9020365712b6",
+      "url": "https://www.20minutos.es/internacional/cuba-espera-que-siga-con-espana-una-relacion-amistad-respeto-beneficio-mutuo_7078845_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-29T17:08:50Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4f5368fa51e7",
+      "url": "https://elcomercio.pe/mundo/europa/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero-espana-cuba-ultimas-noticia/",
+      "publisher_id": "elcomercio",
+      "publisher_name": "El Comercio Mundo",
+      "author": null,
+      "source_country": "PE",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elcomercio",
+      "original_title": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T14:20:50Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_9020365712b6",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4f5368fa51e7",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba",
+    "España"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-02_119d3023-99f",
+      "event_id": "119d3023-99f7-5dfb-9a13-813a5952b874",
+      "date_utc": "2026-12-31T00:05:51Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-02) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El Gobierno de Cuba expresó el 29 de diciembre su expectativa de mantener con España una relación de «amistad, respeto y beneficio mutuo», mientras que el 30 de diciembre se informó de la cancelación de todos los vuelos de Air Europa entre Madrid y La Habana hasta el 4 de enero, según reportan 20minutos Internacional y El Comercio Mundo. Ambos hechos reflejan el doble plano diplomático y operativo que afecta los vínculos entre la isla y Europa tras el ataque estadounidense.",
+    "Desde España, 20minutos Internacional recoge el mensaje político de La Habana dirigido a preservar el canal bilateral con Madrid. Desde Perú, El Comercio Mundo informa de la decisión de Air Europa de suspender su puente aéreo entre Madrid y La Habana hasta comienzos de enero; aunque ambos medios de países distintos cubren la misma coyuntura hispano-cubana, abordan vertientes complementarias cuya relación operativa directa no figura detallada en los titulares enlazados.",
+    "España constituye uno de los principales nexos diplomáticos, comerciales y aéreos de Cuba con la Unión Europea, por lo que las alteraciones en la conectividad aérea evidencian efectos inmediatos de la crisis de seguridad sobre el transporte civil y el turismo. Queda abierto si la suspensión aérea se extenderá más allá del 4 de enero y qué postura adoptará Madrid en el marco comunitario europeo."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "20minutos Internacional",
+      "titular": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
+      "url": "https://www.20minutos.es/internacional/cuba-espera-que-siga-con-espana-una-relacion-amistad-respeto-beneficio-mutuo_7078845_0.html"
+    },
+    {
+      "medio": "El Comercio Mundo",
+      "titular": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
+      "url": "https://elcomercio.pe/mundo/europa/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero-espana-cuba-ultimas-noticia/"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "20minutos Internacional",
+      "titular": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
+      "url": "https://www.20minutos.es/internacional/cuba-espera-que-siga-con-espana-una-relacion-amistad-respeto-beneficio-mutuo_7078845_0.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "El Comercio Mundo",
+      "titular": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
+      "url": "https://elcomercio.pe/mundo/europa/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero-espana-cuba-ultimas-noticia/"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

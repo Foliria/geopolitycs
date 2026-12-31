@@ -1,0 +1,170 @@
+{
+  "event_id": "ecd8bef7-f273-51e7-b046-56d034446f5c",
+  "slug": "2026-12-30-selenskyj-warnt-vor-neuen-russischen-angriffen",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Zelenski advierte de nuevos ataques rusos mientras una ofensiva previa a la tregua deja mineros temporalmente atrapados en Ucrania",
+  "event_summary": "DW Deutsch y Tagesschau Ausland informan sobre nuevas ofensivas rusas en Ucrania antes de la pausa prevista, que dejaron temporalmente atrapados a trabajadores mineros, y recogen las alertas de Volodímir Zelenski.",
+  "informative_summary": "DW Deutsch y Tagesschau Ausland informan sobre nuevas ofensivas rusas en Ucrania antes de la pausa prevista, que dejaron temporalmente atrapados a trabajadores mineros, y recogen las alertas de Volodímir Zelenski.",
+  "original_language": "de",
+  "route_to_global": true,
+  "original_headline": "Selenskyj warnt vor neuen russischen Angriffen",
+  "original_summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+  "event_date": "2026-12-30",
+  "captured_at": "2026-12-26T19:15:12Z",
+  "published_at": "2026-12-26T19:15:12Z",
+  "updated_at": "2026-12-31T00:04:16Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · DW Deutsch / Tagesschau Ausland",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_66e2876c475a",
+      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
+      "publisher_id": "dw",
+      "publisher_name": "DW Deutsch",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:dw",
+      "original_title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T11:31:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_2fe7a19d2542",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+      "publisher_id": "tagesschau",
+      "publisher_name": "Tagesschau Ausland",
+      "author": null,
+      "source_country": "DE",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:tagesschau",
+      "original_title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T15:37:06Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_66e2876c475a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_2fe7a19d2542",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Ucrania"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-30-lote-01_ecd8bef7-f27",
+      "event_id": "ecd8bef7-f273-51e7-b046-56d034446f5c",
+      "date_utc": "2026-12-31T00:04:16Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-30-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El presidente ucraniano, Volodímir Zelenski, advirtió el 30 de diciembre sobre el riesgo de nuevos ataques rusos mientras Moscú ejecutaba ofensivas previas a la entrada en vigor de la pausa de fuego, según informan DW Deutsch y Tagesschau Ausland. A consecuencia de esos ataques, varios mineros quedaron temporalmente atrapados en territorio ucraniano.",
+    "DW Deutsch se centra en el episodio de los trabajadores mineros que permanecieron bloqueados tras los bombardeos rusos, mientras que Tagesschau Ausland subraya la proximidad de las agresiones respecto a la tregua anunciada y recoge las advertencias directas de Zelenski. Los dos medios alemanes coinciden en el cuadro general de la jornada, aunque al compartir país de origen la independencia de sus fuentes primarias requiere verificación editorial adicional.",
+    "La afectación a instalaciones extractivas y la persistencia de bombardeos en vísperas de una tregua ilustran la vulnerabilidad de la retaguardia económica ucraniana y la dificultad de sostener compromisos de desescalada sobre el terreno. Habrá que observar si las defensas aéreas ucranianas logran mitigar nuevas oleadas y si la pausa de fuego llega a materializarse de forma verificable."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "DW Deutsch",
+      "titular": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+      "medio": "Tagesschau Ausland",
+      "titular": "Selenskyj warnt vor neuen russischen Angriffen",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "DW Deutsch",
+      "titular": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Tagesschau Ausland",
+      "titular": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
