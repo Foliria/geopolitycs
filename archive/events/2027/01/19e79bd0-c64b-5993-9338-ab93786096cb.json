@@ -1,0 +1,192 @@
+{
+  "event_id": "19e79bd0-c64b-5993-9338-ab93786096cb",
+  "slug": "2027-01-01-trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-reigniting-tr",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+  "original_summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+  "event_date": "2027-01-01",
+  "captured_at": "2026-12-31T23:20:27Z",
+  "published_at": "2026-12-31T23:20:27Z",
+  "updated_at": "2026-12-31T23:20:27Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "norteamerica",
+  "region_label": "Norteamérica",
+  "regions": [
+    "norteamerica"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Economía política internacional"
+  ],
+  "event_type": "",
+  "tags": [
+    "Economía política internacional"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · Associated Press World / The Guardian World / The Hindu International",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_6a656ae6dc29",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+      "publisher_id": "ap",
+      "publisher_name": "Associated Press World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "agencia_cable",
+      "legacy_tipo": "agencia",
+      "shared_agency": "AP",
+      "origin_key": "agency:ap",
+      "original_title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - AP News",
+      "original_rss_excerpt": "",
+      "published_at": "2027-01-01T12:18:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_848f7901c679",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "publisher_id": "guardian",
+      "publisher_name": "The Guardian World",
+      "author": null,
+      "source_country": "GB",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:guardian",
+      "original_title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T23:20:27Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_44e03b31e09b",
+      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+      "publisher_id": "the-hindu",
+      "publisher_name": "The Hindu International",
+      "author": null,
+      "source_country": "IN",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:the-hindu",
+      "original_title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "original_rss_excerpt": "",
+      "published_at": "2027-01-01T05:23:16Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_6a656ae6dc29",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_848f7901c679",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_44e03b31e09b",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Canadá",
+    "México"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de Associated Press World, The Guardian World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "Associated Press World",
+      "titular": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - AP News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5"
+    },
+    {
+      "medio": "The Guardian World",
+      "titular": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+      "medio": "The Hindu International",
+      "titular": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "Associated Press World",
+      "titular": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - AP News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "The Guardian World",
+      "titular": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,154 @@
+{
+  "event_id": "cc746a44-34da-5d14-817a-13f547c705ec",
+  "slug": "2027-01-01-mongolia-entroniza-a-un-nino-de-11-anos-como-nuevo-lider-espiritual-lo-q",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual, lo que provoca las críticas de China",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual, lo que provoca las críticas de China",
+  "original_summary": "El Bogd es el líder del budismo tibetano en Mongolia, donde esta religión es la predominante. Su elección y entronización contaron con el respaldo del dalái lama, líder espiritual del budismo tibetano Leer",
+  "event_date": "2027-01-01",
+  "captured_at": "2026-12-30T11:43:20Z",
+  "published_at": "2026-12-30T11:43:20Z",
+  "updated_at": "2026-12-30T11:43:20Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Mundo Internacional / 20minutos Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_42497387a2c4",
+      "url": "https://www.elmundo.es/internacional/2026/12/30/6b34ee2dfdddffe12c8b4577.html",
+      "publisher_id": "elmundo",
+      "publisher_name": "El Mundo Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elmundo",
+      "original_title": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual, lo que provoca las críticas de China",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T11:43:20Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_51fb9e8ea99a",
+      "url": "https://www.20minutos.es/internacional/budismo-tibetano-tiene-nuevo-bogd-asi-es-nino-11-anos-que-ya-es-lider-espiritual-medio-las-tensiones-entre-pekin-dalai_7079400_0.html",
+      "publisher_id": "20minutos",
+      "publisher_name": "20minutos Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:20minutos",
+      "original_title": "El budismo tibetano tiene nuevo Bogd: así es el niño de 11 años que ya es líder espiritual en medio de las tensiones entre Pekín y el dalái",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T11:49:30Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_42497387a2c4",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_51fb9e8ea99a",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "China",
+    "Mongolia"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Mundo Internacional, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Mundo Internacional",
+      "titular": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual, lo que provoca las críticas de China",
+      "url": "https://www.elmundo.es/internacional/2026/12/30/6b34ee2dfdddffe12c8b4577.html"
+    },
+    {
+      "medio": "20minutos Internacional",
+      "titular": "El budismo tibetano tiene nuevo Bogd: así es el niño de 11 años que ya es líder espiritual en medio de las tensiones entre Pekín y el dalái",
+      "url": "https://www.20minutos.es/internacional/budismo-tibetano-tiene-nuevo-bogd-asi-es-nino-11-anos-que-ya-es-lider-espiritual-medio-las-tensiones-entre-pekin-dalai_7079400_0.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Mundo Internacional",
+      "titular": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual, lo que provoca las críticas de China",
+      "url": "https://www.elmundo.es/internacional/2026/12/30/6b34ee2dfdddffe12c8b4577.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "20minutos Internacional",
+      "titular": "El budismo tibetano tiene nuevo Bogd: así es el niño de 11 años que ya es líder espiritual en medio de las tensiones entre Pekín y el dalái",
+      "url": "https://www.20minutos.es/internacional/budismo-tibetano-tiene-nuevo-bogd-asi-es-nino-11-anos-que-ya-es-lider-espiritual-medio-las-tensiones-entre-pekin-dalai_7079400_0.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

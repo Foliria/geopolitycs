@@ -1,0 +1,174 @@
+{
+  "event_id": "d74bd3f0-98d5-581f-b470-f7f8e214a61b",
+  "slug": "2027-01-01-venezuela-a-un-ano-de-la-captura-de-maduro-un-sabor-agridulce-por-la-len",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
+  "original_summary": "Este 3 de enero se cumple un año de la operación militar estadounidense que derrocó a Nicolás Maduro. Desde entonces, la vicepresidenta del régimen, Delcy Rodríguez, asumió la presidenta interina y pasó de adversaria a decirse amiga de Donald Trump. Para los venezolanos, hubo avances tangibles en cuanto a las libertades, pero las próximas elecciones siguen sin fecha y las necesidades básicas aún no están cubiertas.",
+  "event_date": "2027-01-01",
+  "captured_at": "2026-12-31T14:06:34Z",
+  "published_at": "2026-12-31T14:06:34Z",
+  "updated_at": "2026-12-31T14:06:34Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · EL PAÍS América / EL PAÍS Internacional / RFI Español",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_468688a2056f",
+      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS América",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T20:42:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_468688a2056f",
+      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T20:42:03Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3daf03a14ea0",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261231-venezuela-a-un-a%C3%B1o-de-la-captura-de-maduro-un-sabor-agridulce-por-la-lentitud-del-cambio",
+      "publisher_id": "rfi",
+      "publisher_name": "RFI Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:rfi",
+      "original_title": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T14:06:34Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_468688a2056f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_468688a2056f",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3daf03a14ea0",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Venezuela"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de EL PAÍS América, EL PAÍS Internacional, RFI Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "EL PAÍS América",
+      "titular": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html"
+    },
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html"
+    },
+    {
+      "medio": "RFI Español",
+      "titular": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
+      "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261231-venezuela-a-un-a%C3%B1o-de-la-captura-de-maduro-un-sabor-agridulce-por-la-lentitud-del-cambio"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}
