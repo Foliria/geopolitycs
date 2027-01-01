@@ -3,9 +3,9 @@
   "slug": "2026-12-31-ru-smi-ssha-mogut-snova-atakovat-iran-dlya-vozobnovleniya-peregovorov",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "СМИ: США могут снова атаковать Иран для возобновления переговоров",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Reportan que Donald Trump evalúa reanudar ataques a gran escala contra Irán tras agresiones a buques en el estrecho de Ormuz",
+  "event_summary": "Meduza Russian y DW Russian recogen el 31 de diciembre informes de prensa según los cuales Washington sopesa nuevos bombardeos contra territorio iraní para forzar la reanudación de negociaciones tras ataques marítimos en Ormuz.",
+  "informative_summary": "Meduza Russian y DW Russian recogen el 31 de diciembre informes de prensa según los cuales Washington sopesa nuevos bombardeos contra territorio iraní para forzar la reanudación de negociaciones tras ataques marítimos en Ormuz.",
   "original_language": "ru",
   "route_to_global": true,
   "original_headline": "СМИ: США могут снова атаковать Иран для возобновления переговоров",
@@ -13,13 +13,13 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T04:30:00Z",
   "published_at": "2026-12-31T04:30:00Z",
-  "updated_at": "2026-12-31T04:30:00Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
-  "primary_region": "norteamerica",
-  "region_label": "Norteamérica",
+  "primary_region": "oriente-medio",
+  "region_label": "Oriente Medio",
   "regions": [
-    "norteamerica"
+    "oriente-medio"
   ],
   "countries": [],
   "strategic_sectors": [],
@@ -111,13 +111,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_37057dfb-af1",
+      "event_id": "37057dfb-af1f-5b15-a1f8-59bf65f369d3",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de Meduza Russian, DW Russian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Donald Trump estaría evaluando reanudar ataques militares a gran escala contra Irán en respuesta a agresiones iraníes contra embarcaciones en el estrecho de Ormuz y con el objetivo de presionar para reanudar negociaciones, según recogen el 31 de diciembre Meduza Russian y DW Russian citando reportes de prensa. La información reaviva la alarma sobre una escalada directa entre Washington y Teherán en el golfo Pérsico.",
+    "Meduza Russian, desde Letonia, vincula explícitamente el retorno de la opción de bombardeos masivos con los ataques iraníes contra buques en el estrecho de Ormuz. DW Russian, desde Alemania, pone el acento en la lógica coercitiva atribuida a Washington de recurrir de nuevo a la fuerza para reactivar el proceso negociador; al basarse ambos despachos en versiones de medios no corroboradas oficialmente por la Casa Blanca, la confirmación de una decisión operativa permanece abierta.",
+    "Una ofensiva estadounidense ligada a la seguridad marítima en el estrecho de Ormuz amenazaría una de las arterias energéticas más críticas del comercio mundial de petróleo y gas natural licuado. Queda por observar si la presión mediática busca disuadir nuevas acciones iraníes en el golfo o si anticipa movimientos militares concretos con impacto inmediato en fletes, seguros y precios energéticos."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

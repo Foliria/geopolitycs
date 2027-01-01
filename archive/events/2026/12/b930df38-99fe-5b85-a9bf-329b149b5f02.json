@@ -3,9 +3,9 @@
   "slug": "2026-12-31-iran-says-it-is-locked-and-loaded-after-reports-trump-is-planning-large",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Irán advierte estar listo para responder ante versiones de que Trump planea un ataque estadounidense a gran escala",
+  "event_summary": "BBC World, The Guardian y The Hindu reportan el 31 de diciembre que Teherán se declaró en máxima disposición militar tras filtraciones según las cuales la Casa Blanca sopesa nuevos bombardeos de gran alcance contra Irán.",
+  "informative_summary": "BBC World, The Guardian y The Hindu reportan el 31 de diciembre que Teherán se declaró en máxima disposición militar tras filtraciones según las cuales la Casa Blanca sopesa nuevos bombardeos de gran alcance contra Irán.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T11:43:09Z",
   "published_at": "2026-12-31T11:43:09Z",
-  "updated_at": "2026-12-31T11:43:09Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "oriente-medio",
@@ -139,13 +139,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_b930df38-99f",
+      "event_id": "b930df38-99fe-5b85-a9bf-329b149b5f02",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC World, The Guardian World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
-    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "Irán advirtió el 31 de diciembre que sus fuerzas están listas y en máxima alerta («locked and loaded») tras difundirse reportes según los cuales el presidente estadounidense, Donald Trump, evalúa ordenar un ataque militar a gran escala contra el país persa, según informan BBC World, The Guardian World y The Hindu International. El cruce de advertencias eleva nuevamente la tensión militar en Oriente Medio al cierre de 2026.",
+    "BBC World y The Guardian World, ambos desde el Reino Unido, coinciden en recoger la advertencia literal de Teherán frente a las versiones de que Trump sopesa bombardeos importantes o una ofensiva a gran escala; al tratarse de dos cabeceras británicas que reaccionan a los mismos informes, su coincidencia requiere cautela respecto a la verificación independiente del plan estadounidense. The Hindu International, desde India, refuerza el alcance internacional del reporte al replicar la alerta iraní horas después.",
+    "Una eventual reactivación de ataques directos entre Estados Unidos e Irán pondría en tensión inmediata las rutas marítimas del golfo Pérsico, los precios de la energía y la seguridad de aliados regionales y bases militares en Oriente Medio. La variable decisiva será si el intercambio queda en una señalización disuasiva mutua o si deriva en enfrentamientos abiertos a comienzos de 2027."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

@@ -3,9 +3,9 @@
   "slug": "2026-12-31-o-bombardeio-americano-a-havana-e-a-crise-humanitaria-em-cuba-o-assunto",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "O bombardeio americano a Havana e a crise humanitária em Cuba - O Assunto #1874",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Medios en portugués analizan el colapso económico y el agravamiento de la crisis humanitaria en Cuba tras el bombardeo a La Habana",
+  "event_summary": "DW Brasil y G1 Mundo examinan el 29 de diciembre las raíces del desplome económico cubano y el deterioro humanitario que afronta la población de la isla luego del ataque militar de Estados Unidos.",
+  "informative_summary": "DW Brasil y G1 Mundo examinan el 29 de diciembre las raíces del desplome económico cubano y el deterioro humanitario que afronta la población de la isla luego del ataque militar de Estados Unidos.",
   "original_language": "pt",
   "route_to_global": true,
   "original_headline": "O bombardeio americano a Havana e a crise humanitária em Cuba - O Assunto #1874",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-29T03:30:00Z",
   "published_at": "2026-12-29T03:30:00Z",
-  "updated_at": "2026-12-29T03:30:00Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -126,13 +126,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_f4c1f8c0-e45",
+      "event_id": "f4c1f8c0-e45a-5d96-87f1-df58901a935b",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El bombardeo estadounidense sobre La Habana golpea a una Cuba sumida en un profundo colapso económico y en una crisis humanitaria en expansión, según analizan el 29 de diciembre DW Brasil y G1 Mundo. Ambas coberturas en portugués abordan la fragilidad estructural de la isla más allá del choque estrictamente militar con Washington.",
+    "DW Brasil, desde Alemania, indaga en las causas económicas que explican el deterioro prolongado del modelo productivo y de abastecimiento cubano. G1 Mundo, desde Brasil —con referencias vinculadas a Reuters—, conecta directamente el ataque estadounidense sobre la capital con el empeoramiento de las condiciones humanitarias en el país; aunque ambas cabeceras coinciden en la gravedad de la situación, ofrecen piezas de análisis contextual más que un nuevo parte operativo sobre el terreno.",
+    "El entrelazamiento entre presión militar externa y vulnerabilidad económica interna amplifica los riesgos de inestabilidad social y nuevos flujos migratorios hacia países vecinos de América Latina y el Caribe. Permanecen abiertas preguntas clave sobre el acceso de la isla a divisas, energía y ayuda humanitaria internacional en los primeros meses de 2027."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, diplomacia e instituciones, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

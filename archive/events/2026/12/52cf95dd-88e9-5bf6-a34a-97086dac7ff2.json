@@ -3,9 +3,9 @@
   "slug": "2026-12-31-ko-yeongsang-kuba-jeguk-ape-mureup-kkulji-anajintoeyangnan-teureompeu-t",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "[영상] 쿠바 \"제국 앞에 무릎 꿇지 않아\"…'진퇴양난' 트럼프 또 탄핵론",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El presidente de Cuba advierte que no se arrodillará ante «el imperio» mientras resurgen voces de juicio político contra Trump",
+  "event_summary": "BBC Korean y Yonhap recogen el 31 de diciembre el mensaje desafiante del mandatario cubano tras el ataque estadounidense y señalan el dilema político en Washington ante renovados planteamientos de impeachment.",
+  "informative_summary": "BBC Korean y Yonhap recogen el 31 de diciembre el mensaje desafiante del mandatario cubano tras el ataque estadounidense y señalan el dilema político en Washington ante renovados planteamientos de impeachment.",
   "original_language": "ko",
   "route_to_global": true,
   "original_headline": "[영상] 쿠바 \"제국 앞에 무릎 꿇지 않아\"…'진퇴양난' 트럼프 또 탄핵론",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T03:00:19Z",
   "published_at": "2026-12-31T03:00:19Z",
-  "updated_at": "2026-12-31T03:00:19Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_52cf95dd-88e",
+      "event_id": "52cf95dd-88e9-5bf6-a34a-97086dac7ff2",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Korean, Yonhap World KO se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Cuba reafirmó que la isla «no se arrodillará ante el imperio» frente a la ofensiva de Estados Unidos, mientras en el plano interno estadounidense resurgen planteamientos de juicio político contra Donald Trump en medio de un complejo dilema estratégico, según informan BBC Korean y Yonhap World KO el 31 de diciembre. Las declaraciones reflejan el endurecimiento retórico de La Habana junto a las repercusiones políticas que la operación genera en Washington.",
+    "BBC Korean, desde el Reino Unido, enfoca su cobertura en el pronunciamiento desafiante del mandatario cubano. Yonhap World KO, desde Corea del Sur, incorpora además el frente doméstico estadounidense al señalar que Trump afronta un escenario de difícil salida política y nuevas discusiones sobre un eventual impeachment; ambos medios asiático-europeos convergen en la cita presidencial cubana dentro de la misma hora, aunque la independencia de los despachos sobre el frente legislativo en EE. UU. requiere verificación adicional.",
+    "La doble dinámica de resistencia discursiva en La Habana y cuestionamiento institucional en Washington limita el margen para una resolución rápida de la crisis caribeña. Queda por observar si el debate interno estadounidense restringe la capacidad de maniobra militar de la Casa Blanca o si la presión externa consolida el cierre político del Gobierno cubano."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

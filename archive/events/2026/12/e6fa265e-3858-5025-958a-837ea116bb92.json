@@ -2,7 +2,7 @@
   "event_id": "e6fa265e-3858-5025-958a-837ea116bb92",
   "slug": "2026-12-31-una-avalancha-en-cachemira-india-deja-al-menos-60-muertos-y-decenas-de-d",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T11:21:26Z",
   "published_at": "2026-12-31T11:21:26Z",
-  "updated_at": "2026-12-31T11:21:26Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "indo-pacifico",
@@ -110,7 +110,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_e6fa265e-385",
+      "event_id": "e6fa265e-3858-5025-958a-837ea116bb92",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Desastre natural local (alud de nieve en una aldea de Cachemira india) sin dimensión diplomática, militar, energética ni transfronteriza verificable en las fuentes enlazadas.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de El Tiempo Mundo, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

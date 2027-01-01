@@ -3,9 +3,9 @@
   "slug": "2026-12-31-trump-aseguro-que-eeuu-mantiene-buenas-conversaciones-con-cuba-pero-advi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump aseguró que EE.UU. mantiene “buenas conversaciones” con Cuba, pero advirtió: “Nuestra paciencia no es ilimitada”",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump afirma mantener «buenas conversaciones» con Cuba pero advierte que la paciencia de EE. UU. «no es ilimitada»",
+  "event_summary": "La Nación Mundo y Semana Mundo recogen el 30 de diciembre declaraciones de Donald Trump y un mensaje tajante de Marco Rubio hacia La Habana que combinan menciones al diálogo con advertencias de presión sostenida.",
+  "informative_summary": "La Nación Mundo y Semana Mundo recogen el 30 de diciembre declaraciones de Donald Trump y un mensaje tajante de Marco Rubio hacia La Habana que combinan menciones al diálogo con advertencias de presión sostenida.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump aseguró que EE.UU. mantiene “buenas conversaciones” con Cuba, pero advirtió: “Nuestra paciencia no es ilimitada”",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-30T06:38:57Z",
   "published_at": "2026-12-30T06:38:57Z",
-  "updated_at": "2026-12-30T06:38:57Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -109,13 +109,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_3fab5d44-0ab",
+      "event_id": "3fab5d44-0ab4-5db9-a040-9843904d712c",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de La Nación Mundo, Semana Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente estadounidense, Donald Trump, aseguró el 30 de diciembre que Estados Unidos mantiene «buenas conversaciones» con Cuba, pero advirtió que la paciencia de su Gobierno «no es ilimitada», según informa La Nación Mundo, mientras Semana Mundo recogió ese mismo día un mensaje directo de Marco Rubio dirigido a La Habana con la frase «No mientras Trump sea presidente». Ambas intervenciones marcan el tono de presión diplomática tras el bombardeo estadounidense sobre la isla.",
+    "La Nación Mundo, desde Argentina, centra su despacho en el doble mensaje de Trump, que combina la afirmación de contactos en curso con un ultimátum implícito sobre los plazos. Semana Mundo, desde Colombia, subraya la postura inflexible atribuida al secretario de Estado Marco Rubio; aunque ambos medios sudamericanos cubren el mismo frente bilateral, enfocan declaraciones distintas de la cúpula estadounidense cuya evolución en el plano diplomático real no ha sido verificada por separado.",
+    "La combinación de señales sobre supuestas negociaciones y advertencias sobre límites de tiempo busca mantener la iniciativa coercitiva de Washington frente a un Gobierno cubano que ha negado públicamente esos diálogos. La variable crítica en las próximas semanas será si los mensajes de la Casa Blanca desembocan en concesiones verificables o en una nueva fase de medidas militares o económicas."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

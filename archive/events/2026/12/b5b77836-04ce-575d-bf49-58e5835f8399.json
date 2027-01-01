@@ -2,7 +2,7 @@
   "event_id": "b5b77836-04ce-575d-bf49-58e5835f8399",
   "slug": "2026-12-31-el-primer-ministro-de-hungria-pide-calma-tras-el-asesinato-a-tiros-de-un",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T08:41:08Z",
   "published_at": "2026-12-31T08:41:08Z",
-  "updated_at": "2026-12-31T08:41:08Z",
+  "updated_at": "2027-01-01T02:29:43Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -109,7 +109,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_b5b77836-04c",
+      "event_id": "b5b77836-04ce-575d-bf49-58e5835f8399",
+      "date_utc": "2027-01-01T02:29:43Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Hecho de crónica policial interna en Hungría sin vínculo transfronterizo, diplomático ni impacto verificable en relaciones internacionales.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de EL PAÍS Internacional, Euronews Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

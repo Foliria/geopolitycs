@@ -3,9 +3,9 @@
   "slug": "2026-12-31-trump-cin-otomobillerinin-abdye-ithalatini-yasakladi",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Trump promulga el veto legal a la importación y entrada de automóviles chinos en el mercado de Estados Unidos",
+  "event_summary": "BBC Türkçe y DW Türkçe reportan el 31 de diciembre la firma de la ley estadounidense que prohíbe la importación de vehículos chinos, cerrando el acceso de fabricantes de Pekín al mercado norteamericano.",
+  "informative_summary": "BBC Türkçe y DW Türkçe reportan el 31 de diciembre la firma de la ley estadounidense que prohíbe la importación de vehículos chinos, cerrando el acceso de fabricantes de Pekín al mercado norteamericano.",
   "original_language": "tr",
   "route_to_global": true,
   "original_headline": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T07:18:04Z",
   "published_at": "2026-12-31T07:18:04Z",
-  "updated_at": "2026-12-31T07:18:04Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_3e632f99-665",
+      "event_id": "3e632f99-6651-5d07-8b5d-87ae521c610f",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Estados Unidos, Donald Trump, firmó el 31 de diciembre la ley que prohíbe la importación y entrada de automóviles chinos en el mercado estadounidense, según informan BBC Türkçe y DW Türkçe. La decisión convierte en norma legal de alcance estructural las restricciones que Washington venía endureciendo frente al sector automotor de China.",
+    "BBC Türkçe, desde el Reino Unido, subraya la firma de la legislación que impide el ingreso de automóviles chinos al mercado de Estados Unidos, mientras DW Türkçe, desde Alemania, enmarca el anuncio directamente como una prohibición de importaciones dictada por Trump. Ambos servicios europeos coinciden en el hecho legislativo dentro de la misma mañana, si bien la independencia editorial respecto de los despachos originales no está verificada.",
+    "El cierre del mercado estadounidense a los vehículos chinos intensifica la competencia industrial en mercados intermedios como Europa, Turquía y América Latina, donde los fabricantes asiáticos buscan absorber su capacidad exportadora. Queda abierto si Ankara y la Unión Europea revisarán sus propios aranceles o acuerdos de manufactura ante un previsible aumento de la oferta china fuera de Norteamérica."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

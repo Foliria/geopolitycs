@@ -3,9 +3,9 @@
   "slug": "2026-12-31-panama-lex-presidente-ricardo-martinelli-condannato-a-dieci-anni",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Panama, l'ex presidente Ricardo Martinelli condannato a dieci anni",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Condenan a diez años de prisión al expresidente panameño Ricardo Martinelli por el caso Odebrecht",
+  "event_summary": "ANSA Mondo y Euronews Italiano informan el 31 de diciembre la sentencia de diez años de cárcel dictada en Panamá contra el exmandatario Ricardo Martinelli por la trama transnacional de corrupción de Odebrecht.",
+  "informative_summary": "ANSA Mondo y Euronews Italiano informan el 31 de diciembre la sentencia de diez años de cárcel dictada en Panamá contra el exmandatario Ricardo Martinelli por la trama transnacional de corrupción de Odebrecht.",
   "original_language": "it",
   "route_to_global": true,
   "original_headline": "Panama, l'ex presidente Ricardo Martinelli condannato a dieci anni",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T01:28:49Z",
   "published_at": "2026-12-31T01:28:49Z",
-  "updated_at": "2026-12-31T01:28:49Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "america-latina",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_dd12a237-3a1",
+      "event_id": "dd12a237-3a1d-53d8-84b4-f802f6c581f5",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La justicia de Panamá condenó al expresidente Ricardo Martinelli a diez años de prisión en el marco del caso Odebrecht, según informan ANSA Mondo y Euronews Italiano el 31 de diciembre. El fallo supone un nuevo capítulo judicial contra un exjefe de Estado latinoamericano implicado en la red continental de sobornos de la constructora brasileña.",
+    "ANSA Mondo, desde Italia, precisa desde las primeras horas del 31 de diciembre que la condena de diez años corresponde específicamente a la causa Odebrecht, mientras Euronews Italiano, desde Francia, confirma la pena impuesta al exmandatario horas más tarde. Ambos medios europeos convergen en el veredicto y la duración de la condena, aunque la independencia de los cables de agencia que sustentan sus despachos no está verificada.",
+    "La sentencia llega en una coyuntura de alta exposición internacional para Panamá —tensa por los recientes cruces con Washington sobre el Canal— y reafirma el impacto institucional prolongado de la trama transnacional de Odebrecht sobre la gobernanza centroamericana. Queda abierto qué recursos judiciales o derivaciones diplomáticas alrededor de la situación legal del exmandatario se abrirán tras este fallo."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

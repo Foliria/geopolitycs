@@ -3,9 +3,9 @@
   "slug": "2026-12-31-zh-4744047434",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "纽时揭北京疑利用中国籍律师美人计接近驻京美国外交官",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El Departamento de Justicia de EE. UU. investiga un presunto intento chino de captar diplomáticos en Pekín mediante una abogada",
+  "event_summary": "DW Chinese y RFI Chinese recogen el 30 y 31 de diciembre una investigación de The New York Times según la cual Pekín habría utilizado a una abogada china para acercarse a diplomáticos estadounidenses.",
+  "informative_summary": "DW Chinese y RFI Chinese recogen el 30 y 31 de diciembre una investigación de The New York Times según la cual Pekín habría utilizado a una abogada china para acercarse a diplomáticos estadounidenses.",
   "original_language": "zh",
   "route_to_global": true,
   "original_headline": "纽时揭北京疑利用中国籍律师美人计接近驻京美国外交官",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-30T20:17:52Z",
   "published_at": "2026-12-30T20:17:52Z",
-  "updated_at": "2026-12-30T20:17:52Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -110,13 +110,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_ff106e3c-ce5",
+      "event_id": "ff106e3c-ce55-5510-ac62-ea06adbb6ad1",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El Departamento de Justicia de Estados Unidos abrió una investigación sobre el presunto uso de una abogada de nacionalidad china para acercarse a diplomáticos estadounidenses destinados en Pekín, según informan DW Chinese y RFI Chinese entre el 30 y el 31 de diciembre. Las revelaciones parten de un reporte publicado originalmente por The New York Times sobre presuntas maniobras de captación de personal diplomático.",
+    "RFI Chinese, desde Francia, atribuye la noticia a The New York Times y describe la sospecha de que Pekín recurrió a una estrategia de acercamiento sentimental mediante una abogada china frente a funcionarios estadounidenses en la capital china. DW Chinese, desde Alemania, pone el acento en la acusación de que la letrada actuó por encargo para aproximarse a diplomáticos y en la apertura de pesquisas por parte del Departamento de Justicia; al derivar ambos reportes de una misma revelación periodística, su coincidencia no equivale a una confirmación independiente de los hechos.",
+    "El caso añade un nuevo frente de contrainteligencia a la rivalidad entre Washington y Pekín y tensa la seguridad operativa de las misiones diplomáticas en territorio chino. Queda abierto si la investigación judicial derivará en imputaciones formales, restricciones adicionales para el personal diplomático estadounidense en China o réplicas recíprocas entre ambas cancillerías."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

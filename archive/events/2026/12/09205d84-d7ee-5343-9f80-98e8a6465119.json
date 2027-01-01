@@ -3,9 +3,9 @@
   "slug": "2026-12-31-trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-s",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "El arancel del 15% de Trump al cobre refinado dispara su precio internacional y reaviva alertas sobre el suministro global",
+  "event_summary": "DW Español, Infobae y Clarín informan el 31 de diciembre que el nuevo gravamen estadounidense al cobre refinado provocó un salto en los mercados al abrir 2027 y elevó la inquietud sobre la oferta mundial del metal.",
+  "informative_summary": "DW Español, Infobae y Clarín informan el 31 de diciembre que el nuevo gravamen estadounidense al cobre refinado provocó un salto en los mercados al abrir 2027 y elevó la inquietud sobre la oferta mundial del metal.",
   "original_language": "es",
   "route_to_global": false,
   "original_headline": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T11:31:11Z",
   "published_at": "2026-12-31T11:31:11Z",
-  "updated_at": "2026-12-31T11:31:11Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "norteamerica",
@@ -173,13 +173,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_09205d84-d7e",
+      "event_id": "09205d84-d7ee-5343-9f80-98e8a6465119",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de DW Español, Infobae América, Clarín Mundo, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "La decisión de Donald Trump de imponer el 31 de diciembre un arancel del 15% a las importaciones de cobre refinado desató un repunte inmediato del precio internacional del metal y reavivó las preocupaciones sobre el suministro global al inicio de 2027, según informan DW Español, Infobae y Clarín Mundo. La medida impacta de lleno en uno de los minerales más sensibles para la transición energética y la infraestructura eléctrica.",
+    "DW Español, desde Alemania, consigna el anuncio del gravamen del 15% sobre las importaciones de cobre, mientras Infobae (en sus ediciones América y Mundo) y Clarín Mundo, desde Argentina, destacan la reacción alcista en los mercados internacionales y el temor por tensiones en la oferta mundial. Aunque los reportes de Alemania y Argentina coinciden en el anuncio y su repercusión financiera, la independencia de las fuentes de mercado citadas requiere verificación adicional.",
+    "El salto de precios evidencia la alta sensibilidad de los mercados de materias primas ante medidas comerciales unilaterales de Estados Unidos y plantea efectos asimétricos para países exportadores de América Latina y consumidores industriales en Asia y Europa. Queda por verificar si la subida de precios se consolida en las primeras semanas de 2027 y qué respuestas comerciales adoptan los principales socios proveedores."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [

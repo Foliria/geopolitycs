@@ -2,7 +2,7 @@
   "event_id": "1a8be692-2e40-5c80-b716-01733dabc1d1",
   "slug": "2026-12-31-hungarian-police-arrest-man-after-nine-year-old-roma-girl-shot-and-kille",
   "schema_version": 2,
-  "editorial_status": "published",
+  "editorial_status": "archived",
   "headline": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
   "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
   "informative_summary": "",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T11:28:13Z",
   "published_at": "2026-12-31T11:28:13Z",
-  "updated_at": "2026-12-31T11:28:13Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "europa-eurasia",
@@ -139,7 +139,20 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_1a8be692-2e4",
+      "event_id": "1a8be692-2e40-5c80-b716-01733dabc1d1",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Delito interno y detención policial en Hungría sin dimensión transfronteriza, diplomática ni de política internacional demostrable en las fuentes enlazadas.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
     "Los titulares RSS enlazados de The Guardian World, SCMP Asia, Al Jazeera se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",

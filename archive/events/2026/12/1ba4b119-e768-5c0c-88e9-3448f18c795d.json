@@ -3,9 +3,9 @@
   "slug": "2026-12-31-trump-slaps-15-tariff-on-copper-imports",
   "schema_version": 2,
   "editorial_status": "published",
-  "headline": "Trump slaps 15% tariff on copper imports",
-  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
-  "informative_summary": "",
+  "headline": "Donald Trump impone un arancel del 15% a las importaciones de cobre refinado en Estados Unidos",
+  "event_summary": "South China Morning Post y The Japan Times reportan el 31 de diciembre la aplicación de una tarifa del 15% sobre el cobre refinado importado por Washington, con impacto directo en los flujos de minerales críticos.",
+  "informative_summary": "South China Morning Post y The Japan Times reportan el 31 de diciembre la aplicación de una tarifa del 15% sobre el cobre refinado importado por Washington, con impacto directo en los flujos de minerales críticos.",
   "original_language": "en",
   "route_to_global": true,
   "original_headline": "Trump slaps 15% tariff on copper imports",
@@ -13,7 +13,7 @@
   "event_date": "2026-12-31",
   "captured_at": "2026-12-31T10:13:00Z",
   "published_at": "2026-12-31T10:13:00Z",
-  "updated_at": "2026-12-31T10:13:00Z",
+  "updated_at": "2027-01-01T02:28:07Z",
   "read_time": "3 min",
   "image": null,
   "primary_region": "global",
@@ -113,13 +113,25 @@
   "related_events": [],
   "current_analysis_version": 0,
   "analysis_versions": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_1ba4b119-e76",
+      "event_id": "1ba4b119-e768-5c0c-88e9-3448f18c795d",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
   "is_dossier": false,
   "body": [
-    "Los titulares RSS enlazados de SCMP Asia, The Japan Times se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
-    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
-    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
-    "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+    "El presidente de Estados Unidos, Donald Trump, impuso el 31 de diciembre un arancel del 15% a las importaciones de cobre, con foco específico en el cobre refinado, según informan South China Morning Post (SCMP Asia) y The Japan Times. La medida extiende la agenda proteccionista de Washington hacia un metal esencial para la electrificación, la industria tecnológica y la defensa.",
+    "The Japan Times, desde Japón, precisa que el gravamen del 15% recae sobre las importaciones de cobre refinado, mientras que SCMP Asia, desde Hong Kong, recoge el anuncio general de la nueva tarifa estadounidense en la misma franja horaria. La convergencia de dos cabeceras financieras y regionales de Asia-Pacífico confirma la medida arancelaria, aunque la independencia de los cables utilizados no ha sido verificada.",
+    "El encarecimiento arancelario del cobre refinado altera el comercio internacional de insumos críticos, con repercusiones directas para grandes productores sudamericanos como Chile y Perú y para centros de refinación y manufactura en Asia. Queda abierto si la tarifa incentivará capacidad local en Estados Unidos o si provocará desvíos comerciales, represalias y mayores costos para las cadenas industriales globales."
   ],
   "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
   "coverage_reports": [
