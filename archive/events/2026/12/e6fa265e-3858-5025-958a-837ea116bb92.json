@@ -1,0 +1,167 @@
+{
+  "event_id": "e6fa265e-3858-5025-958a-837ea116bb92",
+  "slug": "2026-12-31-una-avalancha-en-cachemira-india-deja-al-menos-60-muertos-y-decenas-de-d",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+  "original_summary": "Al menos 60 personas han muerto y varias decenas están desaparecidas tras una avalancha en una aldea remota de la parte del valle de Cachemira administrada por India, en una localidad del valle de Gurez, cerca de la frontera con Pakistán, según ha informado el vicejefe del gobierno regional, Surinder Kumar Choudhary. El ministro principal de Jammu y Cachemira, Omar Abdulá, ha expresado que «aún no se ha determinado el número exacto de muertos por las avalanchas, pero todo indica que superará los 60». «Se están movilizando equipos y están haciendo todo lo posible para llegar a la zona afectada. La administración también se ha puesto en contacto con las unidades militares locales para movilizar tropas », ha explicado en... Ver Más",
+  "event_date": "2026-12-31",
+  "captured_at": "2026-12-31T11:21:26Z",
+  "published_at": "2026-12-31T11:21:26Z",
+  "updated_at": "2027-01-01T02:28:07Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "indo-pacifico",
+  "region_label": "Indo-Pacífico",
+  "regions": [
+    "indo-pacifico"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · El Tiempo Mundo / ABC Internacional",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f27e74c936a1",
+      "url": "https://www.eltiempo.com/mundo/asia/mas-de-65-muertos-en-una-aldea-de-la-cachemira-india-arrasada-por-un-alud-de-nieve-3613011",
+      "publisher_id": "eltiempo",
+      "publisher_name": "El Tiempo Mundo",
+      "author": null,
+      "source_country": "CO",
+      "source_region": "América Latina",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:eltiempo",
+      "original_title": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud de nieve",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T16:07:33Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_a9d039666e6d",
+      "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
+      "publisher_id": "abc",
+      "publisher_name": "ABC Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:abc",
+      "original_title": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T11:21:26Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f27e74c936a1",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_a9d039666e6d",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "India",
+    "Pakistán"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_e6fa265e-385",
+      "event_id": "e6fa265e-3858-5025-958a-837ea116bb92",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Desastre natural local (alud de nieve en una aldea de Cachemira india) sin dimensión diplomática, militar, energética ni transfronteriza verificable en las fuentes enlazadas.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de El Tiempo Mundo, ABC Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "El Tiempo Mundo",
+      "titular": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud de nieve",
+      "url": "https://www.eltiempo.com/mundo/asia/mas-de-65-muertos-en-una-aldea-de-la-cachemira-india-arrasada-por-un-alud-de-nieve-3613011"
+    },
+    {
+      "medio": "ABC Internacional",
+      "titular": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+      "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "El Tiempo Mundo",
+      "titular": "Más de 65 muertos en una aldea de la Cachemira india arrasada por un alud de nieve",
+      "url": "https://www.eltiempo.com/mundo/asia/mas-de-65-muertos-en-una-aldea-de-la-cachemira-india-arrasada-por-un-alud-de-nieve-3613011"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "ABC Internacional",
+      "titular": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+      "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Los metadatos RSS contienen señales sobre seguridad, defensa o conflicto, poder, alianzas o soberanía. Lente realista: ¿qué actores estatales ven afectados sus intereses o capacidades? ¿Hay evidencia de un cambio en el equilibrio de poder, las alianzas o la seguridad? Estas preguntas no prueban por sí solas que haya ocurrido tal cambio.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "Los metadatos RSS apuntan a poder, alianzas o soberanía, seguridad, defensa o conflicto. Las lentes plantean preguntas distintas, pero la información disponible no demuestra qué mecanismo explica mejor el hecho ni sus consecuencias. Esta síntesis es una interpretación preliminar, no una verificación independiente."
+  },
+  "editorial_review_required": true
+}

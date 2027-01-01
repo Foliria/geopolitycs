@@ -1,0 +1,156 @@
+{
+  "event_id": "1ba4b119-e768-5c0c-88e9-3448f18c795d",
+  "slug": "2026-12-31-trump-slaps-15-tariff-on-copper-imports",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Donald Trump impone un arancel del 15% a las importaciones de cobre refinado en Estados Unidos",
+  "event_summary": "South China Morning Post y The Japan Times reportan el 31 de diciembre la aplicación de una tarifa del 15% sobre el cobre refinado importado por Washington, con impacto directo en los flujos de minerales críticos.",
+  "informative_summary": "South China Morning Post y The Japan Times reportan el 31 de diciembre la aplicación de una tarifa del 15% sobre el cobre refinado importado por Washington, con impacto directo en los flujos de minerales críticos.",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Trump slaps 15% tariff on copper imports",
+  "original_summary": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well as the data centres powering the artificial intelligence boom, making it vital in the race to dominate the technology. The new tariff, announced by the White House late on Wednesday, takes effect from Friday, and will double to 30 per cent in January 2028. “Copper is being imported into the United...",
+  "event_date": "2026-12-31",
+  "captured_at": "2026-12-31T10:13:00Z",
+  "published_at": "2026-12-31T10:13:00Z",
+  "updated_at": "2027-01-01T02:28:07Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "global",
+  "region_label": "Agenda global",
+  "regions": [
+    "global"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Economía política internacional",
+    "Tecnología y soberanía"
+  ],
+  "event_type": "",
+  "tags": [
+    "Economía política internacional",
+    "Tecnología y soberanía"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · SCMP Asia / The Japan Times",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_f324281654ef",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+      "publisher_id": "scmp",
+      "publisher_name": "SCMP Asia",
+      "author": null,
+      "source_country": "HK",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:scmp",
+      "original_title": "Trump slaps 15% tariff on copper imports",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T10:31:51Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_734031cf5895",
+      "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+      "publisher_id": "japan-times",
+      "publisher_name": "The Japan Times",
+      "author": null,
+      "source_country": "JP",
+      "source_region": "Asia-Pacífico",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:japan-times",
+      "original_title": "Trump hits refined copper imports with 15% import tariff",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T10:13:00Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_f324281654ef",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_734031cf5895",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_rw_2026-12-31-lote-01_1ba4b119-e76",
+      "event_id": "1ba4b119-e768-5c0c-88e9-3448f18c795d",
+      "date_utc": "2027-01-01T02:28:07Z",
+      "correction_type": "editorial",
+      "field_changed": "body",
+      "before_summary": "Plantilla RSS (4 párrafos)",
+      "after_summary": "Redacción periodística (3 párrafos)",
+      "reason": "Transformación periodística editorial (2026-12-31-lote-01) validada con Stage 9.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "El presidente de Estados Unidos, Donald Trump, impuso el 31 de diciembre un arancel del 15% a las importaciones de cobre, con foco específico en el cobre refinado, según informan South China Morning Post (SCMP Asia) y The Japan Times. La medida extiende la agenda proteccionista de Washington hacia un metal esencial para la electrificación, la industria tecnológica y la defensa.",
+    "The Japan Times, desde Japón, precisa que el gravamen del 15% recae sobre las importaciones de cobre refinado, mientras que SCMP Asia, desde Hong Kong, recoge el anuncio general de la nueva tarifa estadounidense en la misma franja horaria. La convergencia de dos cabeceras financieras y regionales de Asia-Pacífico confirma la medida arancelaria, aunque la independencia de los cables utilizados no ha sido verificada.",
+    "El encarecimiento arancelario del cobre refinado altera el comercio internacional de insumos críticos, con repercusiones directas para grandes productores sudamericanos como Chile y Perú y para centros de refinación y manufactura en Asia. Queda abierto si la tarifa incentivará capacidad local en Estados Unidos o si provocará desvíos comerciales, represalias y mayores costos para las cadenas industriales globales."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "SCMP Asia",
+      "titular": "Trump slaps 15% tariff on copper imports",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+    },
+    {
+      "medio": "The Japan Times",
+      "titular": "Trump hits refined copper imports with 15% import tariff",
+      "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

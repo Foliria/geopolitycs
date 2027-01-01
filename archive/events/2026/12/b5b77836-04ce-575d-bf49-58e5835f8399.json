@@ -1,0 +1,166 @@
+{
+  "event_id": "b5b77836-04ce-575d-bf49-58e5835f8399",
+  "slug": "2026-12-31-el-primer-ministro-de-hungria-pide-calma-tras-el-asesinato-a-tiros-de-un",
+  "schema_version": 2,
+  "editorial_status": "archived",
+  "headline": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "es",
+  "route_to_global": false,
+  "original_headline": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años",
+  "original_summary": "Un hombre de 56 años mató a tiros a una niña gitana de 9 años en la localidad húngara de Zalaszentbalázs con una escopeta que poseía ilegalmente, según informó el primer ministro, Péter Magyar. Las autoridades investigan la posible motivación racista del crimen.",
+  "event_date": "2026-12-31",
+  "captured_at": "2026-12-31T08:41:08Z",
+  "published_at": "2026-12-31T08:41:08Z",
+  "updated_at": "2027-01-01T02:29:43Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "europa-eurasia",
+  "region_label": "Europa y Eurasia",
+  "regions": [
+    "europa-eurasia"
+  ],
+  "countries": [],
+  "strategic_sectors": [],
+  "event_type": "",
+  "tags": [],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · EL PAÍS Internacional / Euronews Español",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Alto",
+  "sources": [
+    {
+      "source_id": "src_2106fc203735",
+      "url": "https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html",
+      "publisher_id": "elpais",
+      "publisher_name": "EL PAÍS Internacional",
+      "author": null,
+      "source_country": "ES",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:elpais",
+      "original_title": "Un hombre mata a tiros a una niña romaní en Hungría en un posible crimen racista",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T08:41:08Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_3ed7a23a0772",
+      "url": "https://es.euronews.com/2026/12/31/hungria-investiga-el-asesinato-de-una-nina-gitana-de-nueve-anos-como-posible-crimen-racist",
+      "publisher_id": "euronews",
+      "publisher_name": "Euronews Español",
+      "author": null,
+      "source_country": "FR",
+      "source_region": "Europa",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:euronews",
+      "original_title": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-31T16:43:12Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_2106fc203735",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_3ed7a23a0772",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Hungría"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [
+    {
+      "correction_id": "cor_ed_arch_b5b77836-04c",
+      "event_id": "b5b77836-04ce-575d-bf49-58e5835f8399",
+      "date_utc": "2027-01-01T02:29:43Z",
+      "correction_type": "editorial",
+      "field_changed": "editorial_status",
+      "before_summary": "published",
+      "after_summary": "archived",
+      "reason": "Hecho de crónica policial interna en Hungría sin vínculo transfronterizo, diplomático ni impacto verificable en relaciones internacionales.",
+      "issue_url": null,
+      "author": "@editorial-gemini"
+    }
+  ],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de EL PAÍS Internacional, Euronews Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+    "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "EL PAÍS Internacional",
+      "titular": "Un hombre mata a tiros a una niña romaní en Hungría en un posible crimen racista",
+      "url": "https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html"
+    },
+    {
+      "medio": "Euronews Español",
+      "titular": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años",
+      "url": "https://es.euronews.com/2026/12/31/hungria-investiga-el-asesinato-de-una-nina-gitana-de-nueve-anos-como-posible-crimen-racist"
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "Perspectiva A",
+      "medio": "EL PAÍS Internacional",
+      "titular": "Un hombre mata a tiros a una niña romaní en Hungría en un posible crimen racista",
+      "url": "https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html"
+    },
+    {
+      "label": "Perspectiva B",
+      "medio": "Euronews Español",
+      "titular": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años",
+      "url": "https://es.euronews.com/2026/12/31/hungria-investiga-el-asesinato-de-una-nina-gitana-de-nueve-anos-como-posible-crimen-racist"
+    }
+  ],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}
