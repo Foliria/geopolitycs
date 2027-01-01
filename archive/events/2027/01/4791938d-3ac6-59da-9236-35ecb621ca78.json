@@ -1,0 +1,188 @@
+{
+  "event_id": "4791938d-3ac6-59da-9236-35ecb621ca78",
+  "slug": "2027-01-01-long-before-castro-dictators-ruled-cuba",
+  "schema_version": 2,
+  "editorial_status": "published",
+  "headline": "Long Before Castro, Dictators Ruled Cuba",
+  "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+  "informative_summary": "",
+  "original_language": "en",
+  "route_to_global": true,
+  "original_headline": "Long Before Castro, Dictators Ruled Cuba",
+  "original_summary": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
+  "event_date": "2027-01-01",
+  "captured_at": "2026-12-30T16:23:09Z",
+  "published_at": "2026-12-30T16:23:09Z",
+  "updated_at": "2026-12-30T16:23:09Z",
+  "read_time": "3 min",
+  "image": null,
+  "primary_region": "america-latina",
+  "region_label": "América Latina",
+  "regions": [
+    "america-latina"
+  ],
+  "countries": [],
+  "strategic_sectors": [
+    "Salud y medicamentos"
+  ],
+  "event_type": "",
+  "tags": [
+    "Salud y medicamentos"
+  ],
+  "relevance_level": null,
+  "relevance_justification": "",
+  "source_name": "EJE GLOBAL · New York Times World / New York Times Americas / Foreign Policy",
+  "corroboration_level": "independencia_no_verificada",
+  "triangulation_level": "Medio",
+  "sources": [
+    {
+      "source_id": "src_4f340b1eec75",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times World",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "original_rss_excerpt": "",
+      "published_at": "2027-01-01T10:02:06Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_4f340b1eec75",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "publisher_id": "nyt",
+      "publisher_name": "New York Times Americas",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:nyt",
+      "original_title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "original_rss_excerpt": "",
+      "published_at": "2027-01-01T10:02:06Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    },
+    {
+      "source_id": "src_e18999b7bdc2",
+      "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
+      "publisher_id": "foreign-policy",
+      "publisher_name": "Foreign Policy",
+      "author": null,
+      "source_country": "US",
+      "source_region": "América del Norte",
+      "language": "es",
+      "source_tier": "secundaria_medio",
+      "legacy_tipo": "medio-secundario",
+      "shared_agency": "",
+      "origin_key": "publisher:foreign-policy",
+      "original_title": "Trump Can Still Strike a Deal With Cuba",
+      "original_rss_excerpt": "",
+      "published_at": "2026-12-30T16:23:09Z",
+      "captured_at": null,
+      "http_status": null,
+      "last_checked_at": null,
+      "content_fingerprint": null,
+      "independent": false,
+      "independence_verified": false
+    }
+  ],
+  "event_sources": [
+    {
+      "source_id": "src_4f340b1eec75",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_4f340b1eec75",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    },
+    {
+      "source_id": "src_e18999b7bdc2",
+      "role": "referencia",
+      "independent_verified_by_human": false,
+      "corroboration_notes": ""
+    }
+  ],
+  "claims": [],
+  "actor_names": [
+    "Cuba"
+  ],
+  "actor_ids": [],
+  "actor_relations": [],
+  "strategic_geography": {
+    "ubicaciones": [],
+    "coordenadas_geojson": null,
+    "rutas_o_recursos": [],
+    "descripcion": ""
+  },
+  "infrastructure_ids": [],
+  "dossier_ids": [],
+  "related_events": [],
+  "current_analysis_version": 0,
+  "analysis_versions": [],
+  "corrections": [],
+  "is_dossier": false,
+  "body": [
+    "Los titulares RSS enlazados de New York Times World, New York Times Americas, Foreign Policy se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+    "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+    "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+    "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+  ],
+  "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+  "coverage_reports": [
+    {
+      "medio": "New York Times World",
+      "titular": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
+    },
+    {
+      "medio": "New York Times World",
+      "titular": "Long Before Castro, Dictators Ruled Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html"
+    },
+    {
+      "medio": "New York Times Americas",
+      "titular": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
+    },
+    {
+      "medio": "New York Times Americas",
+      "titular": "Long Before Castro, Dictators Ruled Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html"
+    },
+    {
+      "medio": "Foreign Policy",
+      "titular": "Trump Can Still Strike a Deal With Cuba",
+      "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/"
+    }
+  ],
+  "perspectives": [],
+  "legacy_analysis_lenses": {
+    "realista": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "liberal": "Sin evidencia suficiente para esta lente en los titulares y descripciones RSS disponibles.",
+    "sintesis": "La información RSS disponible no permite contrastar de forma responsable ambas lentes. No se formula una conclusión sobre sus efectos; hace falta revisar las fuentes completas."
+  },
+  "editorial_review_required": true
+}

@@ -1,0 +1,1124 @@
+{
+  "lote": 1,
+  "total_lotes": 2,
+  "generado_utc": "2027-01-01T18:16:49Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 20,
+  "articulos": [
+    {
+      "event_id": "a8c8ddc4-ecb6-546f-a3c9-28f992a76c37",
+      "slug": "2027-01-01-zh-c57a3a61a1",
+      "date": "2027-01-01",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "辞旧迎新之际，中美台三方互动寻找可能的平衡点",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T12:48:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20270101-%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E4%B9%8B%E9%99%85%EF%BC%8C%E4%B8%AD%E7%BE%8E%E5%8F%B0%E4%B8%89%E6%96%B9%E4%BA%92%E5%8A%A8%E5%AF%BB%E6%89%BE%E5%8F%AF%E8%83%BD%E7%9A%84%E5%B9%B3%E8%A1%A1%E7%82%B9",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T14:59:40Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "豪猪法案生效 对台140亿美元军售仍待批",
+          "url": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "辞旧迎新之际，中美台三方互动寻找可能的平衡点",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20270101-%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E4%B9%8B%E9%99%85%EF%BC%8C%E4%B8%AD%E7%BE%8E%E5%8F%B0%E4%B8%89%E6%96%B9%E4%BA%92%E5%8A%A8%E5%AF%BB%E6%89%BE%E5%8F%AF%E8%83%BD%E7%9A%84%E5%B9%B3%E8%A1%A1%E7%82%B9"
+        }
+      ]
+    },
+    {
+      "event_id": "6434392f-22ae-5c72-8bcf-c5d73df920ca",
+      "slug": "2027-01-01-zh-a2297deecb",
+      "date": "2027-01-01",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "德国总理默茨新年致辞：“我们不能让分裂塑造我们的国家”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/德国总理默茨新年致辞：为我们的国家增添一些自豪/a-80324775?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:05:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E9%BB%98%E8%8C%A8%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E8%AE%A9%E5%88%86%E8%A3%82%E5%A1%91%E9%80%A0%E6%88%91%E4%BB%AC%E7%9A%84%E5%9B%BD%E5%AE%B6",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T18:14:34Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "德国总理默茨新年致辞：为我们的国家增添一些自豪",
+          "url": "https://www.dw.com/zh/德国总理默茨新年致辞：为我们的国家增添一些自豪/a-80324775?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "德国总理默茨新年致辞：“我们不能让分裂塑造我们的国家”",
+          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E9%BB%98%E8%8C%A8%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E8%AE%A9%E5%88%86%E8%A3%82%E5%A1%91%E9%80%A0%E6%88%91%E4%BB%AC%E7%9A%84%E5%9B%BD%E5%AE%B6"
+        }
+      ]
+    },
+    {
+      "event_id": "8777c6fd-0be8-520e-b5ae-1226c229722f",
+      "slug": "2027-01-01-zh-695b5911eb",
+      "date": "2027-01-01",
+      "original_language": "zh",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "中国称将反制美国汽车禁令 措施“适时公布”",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Chinese, RFI Chinese se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Chinese",
+          "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-xml-mrss",
+          "country": "DE",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T14:55:00Z"
+        },
+        {
+          "publisher_name": "RFI Chinese",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261231-%E7%BE%8E%E4%B8%AD%E5%85%B3%E7%B3%BB2026%E5%B9%B4%E5%9B%9E%E9%A1%BE-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9B%9B%E5%BA%A6%E4%BC%9A%E9%9D%A2-%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E9%9A%BE%E6%8E%A9%E6%88%98%E7%95%A5%E5%88%86%E6%AD%A7",
+          "country": "FR",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T18:30:16Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Chinese",
+          "titular": "中国称将反制美国汽车禁令 措施“适时公布”",
+          "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-xml-mrss"
+        },
+        {
+          "medio": "RFI Chinese",
+          "titular": "美中关系2026年回顾：特朗普与习近平四度会面 贸易休战难掩战略分歧",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261231-%E7%BE%8E%E4%B8%AD%E5%85%B3%E7%B3%BB2026%E5%B9%B4%E5%9B%9E%E9%A1%BE-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9B%9B%E5%BA%A6%E4%BC%9A%E9%9D%A2-%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E9%9A%BE%E6%8E%A9%E6%88%98%E7%95%A5%E5%88%86%E6%AD%A7"
+        }
+      ]
+    },
+    {
+      "event_id": "78ad07d0-976c-5b71-a124-1849e5a70a95",
+      "slug": "2027-01-01-zelensky-denuncio-que-ucrania-fue-atacada-con-misiles-norcoreanos-en-una",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Zelensky denunció que Ucrania fue atacada con misiles norcoreanos en una ofensiva rusa antes de la tregua de Año Nuevo",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Español, Infobae Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Español",
+          "url": "https://www.france24.com/es/video/20270101-por-quinto-a%C3%B1o-consecutivo-ucrania-inicia-un-a%C3%B1o-nuevo-en-guerra",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T15:04:13Z"
+        },
+        {
+          "publisher_name": "Infobae Mundo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/30/zelensky-denuncio-que-ucrania-fue-atacada-con-misiles-norcoreanos-en-una-ofensiva-rusa-antes-de-la-tregua-de-ano-nuevo/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T23:30:28Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Español",
+          "titular": "Por quinto año consecutivo Ucrania inicia un Año Nuevo en guerra",
+          "url": "https://www.france24.com/es/video/20270101-por-quinto-a%C3%B1o-consecutivo-ucrania-inicia-un-a%C3%B1o-nuevo-en-guerra"
+        },
+        {
+          "medio": "Infobae Mundo",
+          "titular": "Zelensky denunció que Ucrania fue atacada con misiles norcoreanos en una ofensiva rusa antes de la tregua de Año Nuevo",
+          "url": "https://www.infobae.com/america/mundo/2026/12/30/zelensky-denuncio-que-ucrania-fue-atacada-con-misiles-norcoreanos-en-una-ofensiva-rusa-antes-de-la-tregua-de-ano-nuevo/"
+        }
+      ]
+    },
+    {
+      "event_id": "2d68808d-7d9b-5b34-a361-a39b81d7044f",
+      "slug": "2027-01-01-yoani-sanchez-en-las-calles-cubanas-hay-una-mezcla-de-expectativa-y-mied",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Yoani Sánchez: \"En las calles cubanas hay una mezcla de expectativa y miedo. Los cubanos nos preguntamos si estamos ante el fin del castrismo\"",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, La Nación Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33f5dcfc6c8301718b4583.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-29T21:47:01Z"
+        },
+        {
+          "publisher_name": "La Nación Mundo",
+          "url": "https://www.lanacion.com.ar/estados-unidos/yoani-sanchez-en-cuba-nos-preguntamos-si-estamos-ante-el-fin-del-castrismo-nid31122026/",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T14:57:52Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Yoani Sánchez: \"En las calles cubanas hay una mezcla de expectativa y miedo. Los cubanos nos preguntamos si estamos ante el fin del castrismo\"",
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33f5dcfc6c8301718b4583.html"
+        },
+        {
+          "medio": "La Nación Mundo",
+          "titular": "Yoani Sánchez: “En Cuba nos preguntamos si estamos ante el fin del castrismo”",
+          "url": "https://www.lanacion.com.ar/estados-unidos/yoani-sanchez-en-cuba-nos-preguntamos-si-estamos-ante-el-fin-del-castrismo-nid31122026/"
+        }
+      ]
+    },
+    {
+      "event_id": "56741254-6052-59a7-9be1-f27201480c00",
+      "slug": "2027-01-01-what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, Kyiv Independent se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T05:00:43Z"
+        },
+        {
+          "publisher_name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian-strikes/",
+          "country": "UA",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T14:55:53Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Guardian World",
+          "titular": "Chinese engines are powering new wave of Russian drones, experts say",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titular": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+          "url": "https://kyivindependent.com/what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian-strikes/"
+        }
+      ]
+    },
+    {
+      "event_id": "d74bd3f0-98d5-581f-b470-f7f8e214a61b",
+      "slug": "2027-01-01-venezuela-a-un-ano-de-la-captura-de-maduro-un-sabor-agridulce-por-la-len",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS América, EL PAÍS Internacional, RFI Español se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "EL PAÍS América",
+          "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T20:42:03Z"
+        },
+        {
+          "publisher_name": "EL PAÍS Internacional",
+          "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T20:42:03Z"
+        },
+        {
+          "publisher_name": "RFI Español",
+          "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261231-venezuela-a-un-a%C3%B1o-de-la-captura-de-maduro-un-sabor-agridulce-por-la-lentitud-del-cambio",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T14:06:34Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "EL PAÍS América",
+          "titular": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+          "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html"
+        },
+        {
+          "medio": "EL PAÍS Internacional",
+          "titular": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+          "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html"
+        },
+        {
+          "medio": "RFI Español",
+          "titular": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
+          "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261231-venezuela-a-un-a%C3%B1o-de-la-captura-de-maduro-un-sabor-agridulce-por-la-lentitud-del-cambio"
+        }
+      ]
+    },
+    {
+      "event_id": "8cff9034-c3e6-5828-9a27-9b5fc54b3c5b",
+      "slug": "2027-01-01-varios-ataques-contra-el-ejercito-de-colombia-dejan-al-menos-2-militares",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Varios ataques contra el Ejército de Colombia dejan al menos 2 militares muertos y 4 heridos",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CNN en Español, Euronews Español, El Comercio Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CNN en Español",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaVdkTnVwX0tkYUNhd09lUU84QnVNY25LU1pXZlpJc2tCUXdENFBHUVVsNWlwQ1FqRHd0d0ZKQVJSTUhTRGVZTnFKeDJMZ2huOG9JN1lPNTZaNkh3TzFBVUhkRTB2Y19xa2IzdzhfR0dKREtYQVZpLV82eUpXRDY0WjVsRXBvVjdwY1NTMW1ZYmlSdHBXckNaMVktU0FadGs?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T19:00:00Z"
+        },
+        {
+          "publisher_name": "Euronews Español",
+          "url": "https://es.euronews.com/2026/12/31/colombia-despide-2026-con-una-nueva-oleada-de-ataques-contra-el-ejercito",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T15:59:22Z"
+        },
+        {
+          "publisher_name": "El Comercio Mundo",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/colombia-cierra-ano-con-una-ola-de-violencia-que-deja-cinco-militares-muertos-en-dos-dias-ultimas-noticia/",
+          "country": "PE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T20:27:17Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CNN en Español",
+          "titular": "Nuevos ataques contra militares en Colombia dejan al menos dos muertos y ocho heridos - CNN en Español",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaVdkTnVwX0tkYUNhd09lUU84QnVNY25LU1pXZlpJc2tCUXdENFBHUVVsNWlwQ1FqRHd0d0ZKQVJSTUhTRGVZTnFKeDJMZ2huOG9JN1lPNTZaNkh3TzFBVUhkRTB2Y19xa2IzdzhfR0dKREtYQVZpLV82eUpXRDY0WjVsRXBvVjdwY1NTMW1ZYmlSdHBXckNaMVktU0FadGs?oc=5"
+        },
+        {
+          "medio": "Euronews Español",
+          "titular": "Varios ataques contra el Ejército de Colombia dejan al menos 2 militares muertos y 4 heridos",
+          "url": "https://es.euronews.com/2026/12/31/colombia-despide-2026-con-una-nueva-oleada-de-ataques-contra-el-ejercito"
+        },
+        {
+          "medio": "El Comercio Mundo",
+          "titular": "Colombia cierra año con una ola de violencia que deja cinco militares muertos en dos días",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/colombia-cierra-ano-con-una-ola-de-violencia-que-deja-cinco-militares-muertos-en-dos-dias-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "event_id": "3398513a-e642-559a-9369-3e2bfedf864c",
+      "slug": "2027-01-01-us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-re",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de NPR World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "NPR World",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T05:00:00Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T06:53:57Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "NPR World",
+          "titular": "The year ahead: What the world can expect in 2027",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+          "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "14cc8fff-59df-5fd8-aded-373b1abccd48",
+      "slug": "2027-01-01-ukraine-to-get-first-swedish-combat-jets-in-february",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Ukraine to get first Swedish combat jets in February",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T13:02:34Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T13:01:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC World",
+          "titular": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+          "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Ukraine to get first Swedish combat jets in February",
+          "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february"
+        }
+      ]
+    },
+    {
+      "event_id": "0194fb6d-184f-56d5-8e75-2953523079c2",
+      "slug": "2027-01-01-uk-zelenskiy-pidpisav-ukaz-pro-zvilnennya-zaluzhnogo-pershi-komentari-e",
+      "date": "2027-01-01",
+      "original_language": "uk",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Зеленський підписав указ про звільнення Залужного. Перші коментарі експосла",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Ukrainian, DW Ukrainian se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Ukrainian",
+          "url": "https://www.bbc.com/ukrainian/articles/c6x22l13078xo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T14:45:24Z"
+        },
+        {
+          "publisher_name": "DW Ukrainian",
+          "url": "https://www.dw.com/uk/зеленський-звільнив-залужного-з-посади-посла-у-великобританії/a-80327674?maca=ukr-rss-ukr-all-1496-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T18:54:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Ukrainian",
+          "titular": "Зеленський підписав указ про звільнення Залужного. Перші коментарі експосла",
+          "url": "https://www.bbc.com/ukrainian/articles/c6x22l13078xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Ukrainian",
+          "titular": "Зеленський звільнив Залужного з посади посла у Великобританії",
+          "url": "https://www.dw.com/uk/зеленський-звільнив-залужного-з-посади-посла-у-великобританії/a-80327674?maca=ukr-rss-ukr-all-1496-xml-mrss"
+        }
+      ]
+    },
+    {
+      "event_id": "4d921f83-a4e8-59e8-9f2a-e8d3d3ca4150",
+      "slug": "2027-01-01-trump-signs-bill-banning-chinese-car-sales-in-us-until-at-least-2042",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, The Guardian World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSTFUUkVQQWYzZW9Dc1JWRHprNVNjUDQwSjNaNUtPZlpQTjhMWFRGY0xCN21pZ0FqRm9WSlAtNFdXQk03bEllNTlRYVdGY09oWExpV0tEamEyUFJnY1J0WGZ0aklWb2JhXy1Ra1dPTUJncFpiVzVzSXB1QUxOV1lleTNrWC1kRV9OWFNxTFhndGlPSlFRY0ZCSUw5ejVIT3hLY1V3MWY1cDRUbWVvYTJxRTdsY0U4T1VaZzBVXzc5T2xRams3S1pveGJHejEwNUVR0gHQAUFVX3lxTFBoTHdBRlM3NmYyWUNtRmlJSzd0VnJ1YzUzcjZRSktIUlJoeURYa1ZvY3RjYlNiOEY3QUttV09yeEpDMzA4UEZod1JIUlljRWJKNkkzVm1RWktiUVFiU1djTmJyaVVtaTlyaXhOVEJhYXN1Z2MwcXVCS1NYZmlTeXpsOVFQSkZEMTlUQzNHc2VEWWdlN2hsSllIMXJZenBsTy1ZYjNsTXVIM0tGOHZkQnhGYkpiVjlUSWEzNTRLR3JGTWd1Nk1jR0VEbXZmMmRmaUU?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-31T00:00:16Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T10:27:05Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "US companies and 3 countries were main winners from Iran war: Chinese analysis - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSTFUUkVQQWYzZW9Dc1JWRHprNVNjUDQwSjNaNUtPZlpQTjhMWFRGY0xCN21pZ0FqRm9WSlAtNFdXQk03bEllNTlRYVdGY09oWExpV0tEamEyUFJnY1J0WGZ0aklWb2JhXy1Ra1dPTUJncFpiVzVzSXB1QUxOV1lleTNrWC1kRV9OWFNxTFhndGlPSlFRY0ZCSUw5ejVIT3hLY1V3MWY1cDRUbWVvYTJxRTdsY0U4T1VaZzBVXzc5T2xRams3S1pveGJHejEwNUVR0gHQAUFVX3lxTFBoTHdBRlM3NmYyWUNtRmlJSzd0VnJ1YzUzcjZRSktIUlJoeURYa1ZvY3RjYlNiOEY3QUttV09yeEpDMzA4UEZod1JIUlljRWJKNkkzVm1RWktiUVFiU1djTmJyaVVtaTlyaXhOVEJhYXN1Z2MwcXVCS1NYZmlTeXpsOVFQSkZEMTlUQzNHc2VEWWdlN2hsSllIMXJZenBsTy1ZYjNsTXVIM0tGOHZkQnhGYkpiVjlUSWEzNTRLR3JGTWd1Nk1jR0VEbXZmMmRmaUU?oc=5"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        }
+      ]
+    },
+    {
+      "event_id": "e6c6414a-1ab3-556c-b9f5-b3c6d1dd11c2",
+      "slug": "2027-01-01-trump-setzt-importverbot-fur-chinesische-autos-in-kraft",
+      "date": "2027-01-01",
+      "original_language": "de",
+      "route_to_global": true,
+      "region": "global",
+      "region_label": "Agenda global",
+      "headline": "Trump setzt Importverbot für chinesische Autos in Kraft",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Deutsch, Tagesschau Ausland se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Deutsch",
+          "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T12:04:00Z"
+        },
+        {
+          "publisher_name": "Tagesschau Ausland",
+          "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T09:39:06Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Deutsch",
+          "titular": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+          "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-xml-mrss"
+        },
+        {
+          "medio": "Tagesschau Ausland",
+          "titular": "Trump setzt Importverbot für chinesische Autos in Kraft",
+          "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
+        }
+      ]
+    },
+    {
+      "event_id": "8971d8a8-57ac-527b-9938-1655a7f9dc2b",
+      "slug": "2027-01-01-trump-seeks-use-of-1950s-anti-communist-law-to-target-supporters-of-cuba",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Guardian World, SCMP Asia, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2027-01-01T02:15:00Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T01:02:27Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T02:52:47Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T23:20:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law - AP News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Trump urges US probes under Cold War-era anti-communist law",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+          "url": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "19e79bd0-c64b-5993-9338-ab93786096cb",
+      "slug": "2027-01-01-trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-reigniting-tr",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, The Guardian World, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2027-01-01T12:18:00Z"
+        },
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T23:20:27Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T05:23:16Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5"
+        },
+        {
+          "medio": "The Guardian World",
+          "titular": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece"
+        }
+      ]
+    },
+    {
+      "event_id": "6510b285-59ba-5a91-a529-996839d0772e",
+      "slug": "2027-01-01-senegal-le-president-a-des-raisons-de-croire-en-une-annee-2027-moins-rud",
+      "date": "2027-01-01",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T17:58:07Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T12:07:05Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
+          "url": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va"
+        }
+      ]
+    },
+    {
+      "event_id": "29178f8a-3e0d-573e-a3ef-9d2d1c7a8bc5",
+      "slug": "2027-01-01-se-acaba-un-2026-marcado-por-guerras-ataques-a-venezuela-y-cuba-y-desast",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Se acaba un 2026 marcado por guerras, ataques a Venezuela y Cuba y desastres naturales",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Espectador Mundo, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Espectador Mundo",
+          "url": "https://www.elespectador.com/mundo/mas-paises/se-acaba-un-2026-marcado-por-guerras-ataques-a-venezuela-y-cuba-y-desastres-naturales/",
+          "country": "CO",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:54:35Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20261231/11719790/fiesta-supervivencia-cuba-normalidad-escalofriante-ataque-ee-uu.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T05:00:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Espectador Mundo",
+          "titular": "Se acaba un 2026 marcado por guerras, ataques a Venezuela y Cuba y desastres naturales",
+          "url": "https://www.elespectador.com/mundo/mas-paises/se-acaba-un-2026-marcado-por-guerras-ataques-a-venezuela-y-cuba-y-desastres-naturales/"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Fiesta y supervivencia en Cuba: la normalidad escalofriante después del ataque de EE.UU.",
+          "url": "https://www.lavanguardia.com/internacional/20261231/11719790/fiesta-supervivencia-cuba-normalidad-escalofriante-ataque-ee-uu.html"
+        }
+      ]
+    },
+    {
+      "event_id": "9c119d77-5703-5f8d-bd99-a8bd0fa1e30a",
+      "slug": "2027-01-01-pakistan-says-18-soldiers-killed-in-clashes-with-militants-in-flashpoint",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Associated Press World, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzdTQ1Yxa054M3lJZHpuMmhCZzhheHNKcXhjZ1pMWEtKYXpYdWc3Rzk5U2Ryem5feDNhWjZjNHFUMWRITE9pN1FGUjBleHpCa0l4R0xSeWtHTjNhalJqcXkwVVo5Tk00TmktbUFuaTNYTWNYY0RxN0hBSnNRVExwSTVaZXlRLVZZbVM4QVZEVVRRYVNWQXFjU29DYlFHZ0t0d0FJMXhyRVNlR2tlWTd2aEFqZ3daOExHX2JRUU1R?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-31T17:44:00Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T02:01:57Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Associated Press World",
+          "titular": "Militants target Pakistani troops in flashpoint southwest province and leave 18 soldiers dead - AP News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzdTQ1Yxa054M3lJZHpuMmhCZzhheHNKcXhjZ1pMWEtKYXpYdWc3Rzk5U2Ryem5feDNhWjZjNHFUMWRITE9pN1FGUjBleHpCa0l4R0xSeWtHTjNhalJqcXkwVVo5Tk00TmktbUFuaTNYTWNYY0RxN0hBSnNRVExwSTVaZXlRLVZZbVM4QVZEVVRRYVNWQXFjU29DYlFHZ0t0d0FJMXhyRVNlR2tlWTd2aEFqZ3daOExHX2JRUU1R?oc=5"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province"
+        }
+      ]
+    },
+    {
+      "event_id": "cc746a44-34da-5d14-817a-13f547c705ec",
+      "slug": "2027-01-01-mongolia-entroniza-a-un-nino-de-11-anos-como-nuevo-lider-espiritual-lo-q",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual, lo que provoca las críticas de China",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/30/6b34ee2dfdddffe12c8b4577.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T11:43:20Z"
+        },
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/budismo-tibetano-tiene-nuevo-bogd-asi-es-nino-11-anos-que-ya-es-lider-espiritual-medio-las-tensiones-entre-pekin-dalai_7079400_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T11:49:30Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Mongolia entroniza a un niño de 11 años como nuevo líder espiritual, lo que provoca las críticas de China",
+          "url": "https://www.elmundo.es/internacional/2026/12/30/6b34ee2dfdddffe12c8b4577.html"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "El budismo tibetano tiene nuevo Bogd: así es el niño de 11 años que ya es líder espiritual en medio de las tensiones entre Pekín y el dalái",
+          "url": "https://www.20minutos.es/internacional/budismo-tibetano-tiene-nuevo-bogd-asi-es-nino-11-anos-que-ya-es-lider-espiritual-medio-las-tensiones-entre-pekin-dalai_7079400_0.html"
+        }
+      ]
+    },
+    {
+      "event_id": "f05a84ee-8f17-5753-b9b1-bfe2cc57130e",
+      "slug": "2027-01-01-lunion-europeenne-met-fin-a-ses-importations-de-gaz-naturel-liquefie-rus",
+      "date": "2027-01-01",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "L'Union européenne met fin à ses importations de gaz naturel liquéfié russe",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T16:28:20Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T07:40:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe"
+        },
+        {
+          "medio": "France 24 Français",
+          "titular": "Guerre en Ukraine : une trêve de Nouvel an fragile",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "L'Union européenne met fin à ses importations de gaz naturel liquéfié russe",
+          "url": "https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe"
+        }
+      ]
+    }
+  ]
+}

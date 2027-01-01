@@ -1,0 +1,898 @@
+{
+  "lote": 2,
+  "total_lotes": 2,
+  "generado_utc": "2027-01-01T18:16:49Z",
+  "prompt_canonico": "prompts/transformacion_periodistica_v1.md",
+  "cantidad_articulos": 16,
+  "articulos": [
+    {
+      "event_id": "be0f65df-a73f-5276-9474-8d543aeccb99",
+      "slug": "2027-01-01-los-cascos-azules-se-despiden-del-libano-tras-casi-50-anos-donde-dejan-u",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Los cascos azules se despiden del Líbano tras casi 50 años donde dejan un escenario incierto",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ABC Internacional, La Vanguardia Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con diplomacia e instituciones. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ABC Internacional",
+          "url": "https://www.abc.es/internacional/onu-retira-libano-tras-anos-mandato-deja-20261231005435-nt.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T23:54:35Z"
+        },
+        {
+          "publisher_name": "La Vanguardia Internacional",
+          "url": "https://www.lavanguardia.com/internacional/20270101/11719806/libano-queda-cascos-azules.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T05:00:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ABC Internacional",
+          "titular": "Los cascos azules se despiden del Líbano tras casi 50 años donde dejan un escenario incierto",
+          "url": "https://www.abc.es/internacional/onu-retira-libano-tras-anos-mandato-deja-20261231005435-nt.html"
+        },
+        {
+          "medio": "La Vanguardia Internacional",
+          "titular": "Líbano se queda sin cascos azules",
+          "url": "https://www.lavanguardia.com/internacional/20270101/11719806/libano-queda-cascos-azules.html"
+        }
+      ]
+    },
+    {
+      "event_id": "4791938d-3ac6-59da-9236-35ecb621ca78",
+      "slug": "2027-01-01-long-before-castro-dictators-ruled-cuba",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Long Before Castro, Dictators Ruled Cuba",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de New York Times World, New York Times Americas, Foreign Policy se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "New York Times World",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T10:02:06Z"
+        },
+        {
+          "publisher_name": "New York Times Americas",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T10:02:06Z"
+        },
+        {
+          "publisher_name": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T16:23:09Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "New York Times World",
+          "titular": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
+        },
+        {
+          "medio": "New York Times World",
+          "titular": "Long Before Castro, Dictators Ruled Cuba",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html"
+        },
+        {
+          "medio": "New York Times Americas",
+          "titular": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
+        },
+        {
+          "medio": "New York Times Americas",
+          "titular": "Long Before Castro, Dictators Ruled Cuba",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html"
+        },
+        {
+          "medio": "Foreign Policy",
+          "titular": "Trump Can Still Strike a Deal With Cuba",
+          "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/"
+        }
+      ]
+    },
+    {
+      "event_id": "cbaba51e-6292-557d-98b7-9a7d80e64858",
+      "slug": "2027-01-01-istanbulda-gazzeye-destek-yuruyusu",
+      "date": "2027-01-01",
+      "original_language": "tr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "İstanbul'da Gazze'ye destek yürüyüşü",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Türkçe, DW Türkçe, Euronews Türkçe se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T09:36:26Z"
+        },
+        {
+          "publisher_name": "DW Türkçe",
+          "url": "https://www.dw.com/tr/i̇stanbul-da-yeni-yılın-ilk-günü-gazze-mitingi/a-80331398?maca=tur-rss-tur-all-1495-xml-mrss",
+          "country": "DE",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T12:14:00Z"
+        },
+        {
+          "publisher_name": "Euronews Türkçe",
+          "url": "https://tr.euronews.com/2027/01/01/istanbulda-yilin-ilk-gununde-gazzeye-destek-yuruyusu",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T11:30:14Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Türkçe",
+          "titular": "İstanbul'da Gazze'ye destek yürüyüşü",
+          "url": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "DW Türkçe",
+          "titular": "İstanbul'da yeni yılın ilk günü Gazze mitingi",
+          "url": "https://www.dw.com/tr/i̇stanbul-da-yeni-yılın-ilk-günü-gazze-mitingi/a-80331398?maca=tur-rss-tur-all-1495-xml-mrss"
+        },
+        {
+          "medio": "Euronews Türkçe",
+          "titular": "İstanbul'da yılın ilk gününde Gazze'ye destek yürüyüşü",
+          "url": "https://tr.euronews.com/2027/01/01/istanbulda-yilin-ilk-gununde-gazzeye-destek-yuruyusu"
+        }
+      ]
+    },
+    {
+      "event_id": "04890c06-26d4-5960-a98b-58f01ad78fc0",
+      "slug": "2027-01-01-iran-esplosioni-misteriose-nella-notte-di-capodanno-teheran-e-usa-negano",
+      "date": "2027-01-01",
+      "original_language": "it",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "Iran, esplosioni misteriose nella notte di Capodanno: Teheran e USA negano attacchi",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de ANSA Mondo, Euronews Italiano se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "ANSA Mondo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_e1a4a00b-ccb8-4397-8272-77b5dd141ddf.html",
+          "country": "IT",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T02:39:55Z"
+        },
+        {
+          "publisher_name": "Euronews Italiano",
+          "url": "https://it.euronews.com/2027/01/01/iran-esplosioni-misteriose-nella-notte-di-capodanno-teheran-e-usa-negano-attacchi",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T12:40:27Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "ANSA Mondo",
+          "titular": "Trump, 'nulla di imminente sull'Iran, ma si stanno comportando male'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_e1a4a00b-ccb8-4397-8272-77b5dd141ddf.html"
+        },
+        {
+          "medio": "Euronews Italiano",
+          "titular": "Iran, esplosioni misteriose nella notte di Capodanno: Teheran e USA negano attacchi",
+          "url": "https://it.euronews.com/2027/01/01/iran-esplosioni-misteriose-nella-notte-di-capodanno-teheran-e-usa-negano-attacchi"
+        }
+      ]
+    },
+    {
+      "event_id": "1d73d533-5d87-5914-9fc5-de46cfd3288e",
+      "slug": "2027-01-01-guerre-en-ukraine-une-treve-du-nouvel-an-fragile-et-des-accusations-de-v",
+      "date": "2027-01-01",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de RFI Français, Le Monde International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T13:53:16Z"
+        },
+        {
+          "publisher_name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T14:46:35Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "RFI Français",
+          "titular": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
+          "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front"
+        },
+        {
+          "medio": "Le Monde International",
+          "titular": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html"
+        }
+      ]
+    },
+    {
+      "event_id": "64aca8d7-7fd9-5fba-bc1f-baf78c99433b",
+      "slug": "2027-01-01-grecia-se-convierte-este-1-de-enero-en-el-primer-pais-de-la-ue-en-prohib",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Grecia se convierte este 1 de enero en el primer país de la UE en prohibir las cuentas en redes sociales a menores de 15 años",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de El Mundo Internacional, 20minutos Internacional se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T11:06:22Z"
+        },
+        {
+          "publisher_name": "20minutos Internacional",
+          "url": "https://www.20minutos.es/internacional/grecia-se-convierte-este-1-enero-primer-pais-ue-prohibir-las-cuentas-redes-sociales-menores-15-anos_7079601_0.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T10:09:20Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "El Mundo Internacional",
+          "titular": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años",
+          "url": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html"
+        },
+        {
+          "medio": "20minutos Internacional",
+          "titular": "Grecia se convierte este 1 de enero en el primer país de la UE en prohibir las cuentas en redes sociales a menores de 15 años",
+          "url": "https://www.20minutos.es/internacional/grecia-se-convierte-este-1-enero-primer-pais-ue-prohibir-las-cuentas-redes-sociales-menores-15-anos_7079601_0.html"
+        }
+      ]
+    },
+    {
+      "event_id": "288c4274-9c91-57e7-b1a3-cc0f3f5e5f95",
+      "slug": "2027-01-01-france-les-voeux-demmanuel-macron-suscitent-les-critiques-de-la-classe-p",
+      "date": "2027-01-01",
+      "original_language": "fr",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 Français, RFI Français se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Medio. Dos publicadores distintos del mismo país informaron el hecho dentro de 48 horas; la independencia requiere revisión editorial.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Medio",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 Français",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T11:38:49Z"
+        },
+        {
+          "publisher_name": "RFI Français",
+          "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T10:15:47Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 Français",
+          "titular": "Macron clame sa \"fidélité à la France\" dans ses derniers voeux de président",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident"
+        },
+        {
+          "medio": "RFI Français",
+          "titular": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
+          "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique"
+        }
+      ]
+    },
+    {
+      "event_id": "5f56736c-303c-5370-b850-26dbb61f1626",
+      "slug": "2027-01-01-fears-of-a-wider-war-grow-as-fighting-escalates-along-the-sudan-ethiopia",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border - AP News",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de AFP Internacional, Associated Press World se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "AFP Internacional",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcEFSQnZmVkVDZTlVWElweDZtczZOS3pTYWEtZ1BvY0k4N2lvZ1RqanFBV2JqU1BQNFN2Y2hlM2FRRlYyenlkekFmb096dmpDZTZDYllVU2Z0aGljdHhBWC0tbUtqUmw1NWZlcndGSW4tZE42djhnNThRRU9JV3dvclhHNFNDWVAyTmhSN3g2MzRGTGZHYW1N?oc=5",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "AFP",
+          "language": "es",
+          "published_at": "2026-12-31T16:36:15Z"
+        },
+        {
+          "publisher_name": "Associated Press World",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E0NUp4ZTFYZ01DdzBGRlk2UkM5eG4ybExDcnlxWDVBdXI3ZDlKcVdMTlhfZkVsWlhRRXhJYWl5UV9vN3NLc3d3MmhWaTZ4XzdMbnRPQW9URWM1bFJDNXd0MDNlLUpZWFBlMVNOVmp5emw2MGpWVllvYjBaS1NxVmZKR1pNdlFiQXRxQTNhcTNtbTJnNEJkRHM1OTdpT1VNOHlfeXJ4MENCcUNKc3M?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "AP",
+          "language": "es",
+          "published_at": "2026-12-30T17:49:00Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "AFP Internacional",
+          "titular": "Are Sudan and Ethiopia heading for war or diplomacy? - Arab News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcEFSQnZmVkVDZTlVWElweDZtczZOS3pTYWEtZ1BvY0k4N2lvZ1RqanFBV2JqU1BQNFN2Y2hlM2FRRlYyenlkekFmb096dmpDZTZDYllVU2Z0aGljdHhBWC0tbUtqUmw1NWZlcndGSW4tZE42djhnNThRRU9JV3dvclhHNFNDWVAyTmhSN3g2MzRGTGZHYW1N?oc=5"
+        },
+        {
+          "medio": "Associated Press World",
+          "titular": "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border - AP News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT3lGTEhkZDgwdHZSNlp0LTNSUnpvblcwbkotcGFxNWVMQ2E0NUp4ZTFYZ01DdzBGRlk2UkM5eG4ybExDcnlxWDVBdXI3ZDlKcVdMTlhfZkVsWlhRRXhJYWl5UV9vN3NLc3d3MmhWaTZ4XzdMbnRPQW9URWM1bFJDNXd0MDNlLUpZWFBlMVNOVmp5emw2MGpWVllvYjBaS1NxVmZKR1pNdlFiQXRxQTNhcTNtbTJnNEJkRHM1OTdpT1VNOHlfeXJ4MENCcUNKc3M?oc=5"
+        }
+      ]
+    },
+    {
+      "event_id": "8db4e578-a037-5e87-9b7b-3ae3f7fa1373",
+      "slug": "2027-01-01-dr-congo-agrees-one-month-humanitarian-ceasefire-with-rebel-groups",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "africa",
+      "region_label": "África",
+      "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de The Guardian World, The Hindu International, Africanews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+          "country": "GB",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T15:49:49Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T23:32:02Z"
+        },
+        {
+          "publisher_name": "Africanews",
+          "url": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/",
+          "country": "CG",
+          "region": "África",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T17:58:33Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "The Guardian World",
+          "titular": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+          "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece"
+        },
+        {
+          "medio": "Africanews",
+          "titular": "New humanitarian pause in DR Congo already undermined by accusations",
+          "url": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/"
+        }
+      ]
+    },
+    {
+      "event_id": "cd8d5914-79db-549d-b8af-aa6546cbec45",
+      "slug": "2027-01-01-donald-trump-no-descarto-nuevos-ataques-contra-cuba-y-lanzo-una-adverten",
+      "date": "2027-01-01",
+      "original_language": "es",
+      "route_to_global": false,
+      "region": "america-latina",
+      "region_label": "América Latina",
+      "headline": "Donald Trump no descartó nuevos ataques contra Cuba y lanzó una advertencia sobre el futuro del régimen",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de EL PAÍS América, Clarín Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "EL PAÍS América",
+          "url": "https://elpais.com/america-colombia/2026-12-31/la-guerra-contra-el-eln-da-una-entrada-a-de-la-espriella-para-apoyar-una-intervencion-de-washington-en-cuba.html",
+          "country": "ES",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T09:30:00Z"
+        },
+        {
+          "publisher_name": "Clarín Mundo",
+          "url": "https://www.clarin.com/mundo/donald-trump-descarto-nuevos-ataques-cuba-lanzo-advertencia-futuro-regimen_0_ktrFhVhJse.html",
+          "country": "AR",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T05:04:14Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "EL PAÍS América",
+          "titular": "La guerra contra el ELN da una entrada a De la Espriella para apoyar una intervención de Washington en Cuba",
+          "url": "https://elpais.com/america-colombia/2026-12-31/la-guerra-contra-el-eln-da-una-entrada-a-de-la-espriella-para-apoyar-una-intervencion-de-washington-en-cuba.html"
+        },
+        {
+          "medio": "Clarín Mundo",
+          "titular": "Donald Trump no descartó nuevos ataques contra Cuba y lanzó una advertencia sobre el futuro del régimen",
+          "url": "https://www.clarin.com/mundo/donald-trump-descarto-nuevos-ataques-cuba-lanzo-advertencia-futuro-regimen_0_ktrFhVhJse.html"
+        }
+      ]
+    },
+    {
+      "event_id": "41b91528-46aa-5e1d-b3b7-8d8e3521d6b6",
+      "slug": "2027-01-01-crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "norteamerica",
+      "region_label": "Norteamérica",
+      "headline": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de CNN World, Euronews se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "CNN World",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT1BhYXlsVFV4T2xOTWFOVlZhWHBlMGZXTjU5cE16NEN5TnZLOTg2NmZjZlc3aUJGb3BCNzlXNmFtNkw4ZWdZTGpHUTE3dm82YUo0ckZOOW9fQ2w3NHRDLXRyakZRZ0lHSjBuS0JnR3BLY1RPOWpQNkk2dWZMS3ZFbGEwazB5cVpDNE5j?oc=5",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T19:12:44Z"
+        },
+        {
+          "publisher_name": "Euronews",
+          "url": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T09:00:21Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "CNN World",
+          "titular": "New York City adds tightened security for Times Square ball drop amid evolving threats - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT1BhYXlsVFV4T2xOTWFOVlZhWHBlMGZXTjU5cE16NEN5TnZLOTg2NmZjZlc3aUJGb3BCNzlXNmFtNkw4ZWdZTGpHUTE3dm82YUo0ckZOOW9fQ2w3NHRDLXRyakZRZ0lHSjBuS0JnR3BLY1RPOWpQNkk2dWZMS3ZFbGEwazB5cVpDNE5j?oc=5"
+        },
+        {
+          "medio": "Euronews",
+          "titular": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+          "url": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop"
+        }
+      ]
+    },
+    {
+      "event_id": "b2c2bd69-6e16-56be-816f-d98cbc5214e8",
+      "slug": "2027-01-01-busca-pela-imortalidade-e-um-acidente-que-mudou-a-historia-a-curiosa-ori",
+      "date": "2027-01-01",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Si se confirma y se mantiene, puede alterar cálculos de seguridad y las posiciones de los actores implicados; habrá que observar sus respuestas y cualquier cambio operativo. El episodio puede modificar el control territorial, las capacidades o los cálculos de seguridad de los actores implicados; el alcance depende de hechos confirmados y de sus respuestas, no solo de las declaraciones iniciales. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/busca-pela-imortalidade-deu-origem-aos-fogos-de-artifício/a-80280158?maca=bra-rss-br-all-1030-xml-mrss",
+          "country": "DE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T10:09:00Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/busca-pela-imortalidade-deu-origem-aos-fogos-de-artificio.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2026-12-31T18:13:35Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Brasil",
+          "titular": "Busca pela imortalidade deu origem aos fogos de artifício",
+          "url": "https://www.dw.com/pt-br/busca-pela-imortalidade-deu-origem-aos-fogos-de-artifício/a-80280158?maca=bra-rss-br-all-1030-xml-mrss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/busca-pela-imortalidade-deu-origem-aos-fogos-de-artificio.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "51a5a2fe-9c4c-5d92-b506-3b3e9adcaa3b",
+      "slug": "2027-01-01-ar-mbashr-iyran-tstad-lastdafa-ajtmaa-wzary-iqlymy-wst-mkhawf-mn-drbat",
+      "date": "2027-01-01",
+      "original_language": "ar",
+      "route_to_global": true,
+      "region": "oriente-medio",
+      "region_label": "Oriente Medio",
+      "headline": "مباشر: إيران تستعد لاستضافة اجتماع وزاري إقليمي وسط مخاوف من ضربات أمريكية جديدة",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de BBC Arabic, France 24 Arabic se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: Con la información archivada no se identifica una conexión directa con relaciones internacionales, diplomacia, influencia transnacional o seguridad; por ello no se formula una conclusión geopolítica. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "BBC Arabic",
+          "url": "https://www.bbc.com/arabic/articles/crx227qd90xxo?at_medium=RSS&at_campaign=rss",
+          "country": "GB",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T14:15:14Z"
+        },
+        {
+          "publisher_name": "France 24 Arabic",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270101-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AD%D8%B1%D8%A8-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+          "country": "FR",
+          "region": "Oriente Medio",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T06:13:08Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "BBC Arabic",
+          "titular": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران لبحث \"التهديدات والتحديات الأمنية\"",
+          "url": "https://www.bbc.com/arabic/articles/crx227qd90xxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "medio": "France 24 Arabic",
+          "titular": "مباشر: إيران تستعد لاستضافة اجتماع وزاري إقليمي وسط مخاوف من ضربات أمريكية جديدة",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20270101-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AD%D8%B1%D8%A8-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+        }
+      ]
+    },
+    {
+      "event_id": "ad53fb47-c076-5700-b7ab-5c1cd28ba1fa",
+      "slug": "2027-01-01-ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia",
+      "date": "2027-01-01",
+      "original_language": "pt",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de DW Brasil, G1 Mundo se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: La negociación puede revelar alineamientos y límites entre los actores; el siguiente indicador será si se traduce en compromisos o cambios verificables. Las decisiones económicas pueden funcionar como instrumentos de poder estatal, alterar dependencias y repercutir en cadenas de suministro; conviene seguir las medidas concretas y las respuestas de los socios. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con seguridad y conflictos, economía y dependencias estratégicas. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/união-europeia-proíbe-importação-de-gás-natural-liquefeito-da-rússia/a-80332259?maca=bra-rss-br-all-1030-xml-mrss",
+          "country": "DE",
+          "region": "América Latina",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T16:24:00Z"
+        },
+        {
+          "publisher_name": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
+          "country": "BR",
+          "region": "América Latina",
+          "shared_agency": "Reuters",
+          "language": "es",
+          "published_at": "2027-01-01T12:05:13Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "DW Brasil",
+          "titular": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
+          "url": "https://www.dw.com/pt-br/união-europeia-proíbe-importação-de-gás-natural-liquefeito-da-rússia/a-80332259?maca=bra-rss-br-all-1030-xml-mrss"
+        },
+        {
+          "medio": "G1 Mundo",
+          "titular": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml"
+        }
+      ]
+    },
+    {
+      "event_id": "0e1a9225-50c0-5993-b66b-28fa39d8b0fa",
+      "slug": "2027-01-01-2027-is-shaping-up-as-a-pivotal-year-for-hong-kong-politics-5-things-to",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "indo-pacifico",
+      "region_label": "Indo-Pacífico",
+      "headline": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de Foreign Policy, SCMP Asia se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/",
+          "country": "US",
+          "region": "América del Norte",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-30T16:15:26Z"
+        },
+        {
+          "publisher_name": "SCMP Asia",
+          "url": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
+          "country": "HK",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T09:00:12Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "Foreign Policy",
+          "titular": "5 Things to Watch in South Asia Next Year",
+          "url": "https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/"
+        },
+        {
+          "medio": "SCMP Asia",
+          "titular": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
+          "url": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch"
+        }
+      ]
+    },
+    {
+      "event_id": "8a32ea2b-905f-559d-8961-e9e3f3e538d2",
+      "slug": "2027-01-01-15-injured-since-ceasefire-began-on-december-30-kyiv-says",
+      "date": "2027-01-01",
+      "original_language": "en",
+      "route_to_global": true,
+      "region": "europa-eurasia",
+      "region_label": "Europa y Eurasia",
+      "headline": "15 injured since ceasefire began on December 30, Kyiv says",
+      "event_summary": "Lectura editorial de los reportes enlazados; separa lo que publican las fuentes, el análisis geopolítico y los límites de corroboración.",
+      "body": [
+        "Los titulares RSS enlazados de France 24 English, The Hindu International se agruparon como reportes del mismo acontecimiento. Esta ficha no reproduce sus descripciones RSS; consulta las fuentes originales para leer el desarrollo completo.",
+        "Corroboración: independencia no verificada. Hay varios enlaces, pero su independencia editorial no está verificada.",
+        "Triangulación: Alto. Dos publicadores de países distintos y orígenes informativos distintos reportaron el hecho dentro de 48 horas.",
+        "Relevancia geopolítica: El contenido apunta a una dimensión internacional, pero los datos archivados no bastan para establecer su efecto; habrá que observar decisiones y consecuencias verificables. Es una interpretación preliminar basada en metadatos RSS, no una verificación independiente de los hechos."
+      ],
+      "corroboration_level": "independencia_no_verificada",
+      "triangulation_level": "Alto",
+      "selection_reason": "Se propone para revisión por su posible vínculo con relaciones internacionales. La persona editora debe confirmar la conexión en las fuentes completas antes de aprobarla.",
+      "sources": [
+        {
+          "publisher_name": "France 24 English",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+          "country": "FR",
+          "region": "Europa",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2027-01-01T11:44:04Z"
+        },
+        {
+          "publisher_name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+          "country": "IN",
+          "region": "Asia-Pacífico",
+          "shared_agency": "",
+          "language": "es",
+          "published_at": "2026-12-31T08:29:55Z"
+        }
+      ],
+      "coverage_reports": [
+        {
+          "medio": "France 24 English",
+          "titular": "Six civilians killed in Ukraine truce",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
+        },
+        {
+          "medio": "France 24 English",
+          "titular": "15 injured since ceasefire began on December 30, Kyiv says",
+          "url": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says"
+        },
+        {
+          "medio": "The Hindu International",
+          "titular": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece"
+        }
+      ]
+    }
+  ]
+}
